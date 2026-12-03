@@ -106,3 +106,31 @@ test('detachment matching preserves exact names, filters factions, deduplicates 
 test('unannotated detachment headers and attached-unit headers do not become dispositions',()=>{
  const C=require('../dist/core.js'),text='Multi (100 points)\nAeldari\nDetachments\nWindrider Host\nFateful Performance\nDisruption\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nFarseer (100 points)';const {army}=C.parseArmy(text,{detachments:[{name:'Windrider Host',faction:'Aeldari'},{name:'Fateful Performance',faction:'Aeldari'}]});assert.deepEqual(army.detachments,['Windrider Host','Fateful Performance']);assert.equal(army.disposition,'Disruption');
 });
+
+const listForge=require('node:fs').readFileSync(require('node:path').join(__dirname,'fixtures/listforge-admech.txt'),'utf8');
+const listForgeFlat='1. '+listForge.replace(/\n/g,'   ').replace('Infantry:', '\n2. Infantry:');
+for(const [format,text] of [ ['spaced',listForge],['flattened numbered paragraphs',listForgeFlat],['chat formatting',listForge.replace(/ /g,'&#x20;').replace(/\n/g,'\\\n')],['CRLF and tabs',listForge.replace(/  /g,'\t').replace(/\n/g,'\r\n')] ]){
+ test('ListForge '+format+' preserves the roster, metadata and source',()=>{
+  const {army,warnings}=parseArmy(text);
+  assert.equal(army.name,'Comp List Dec 5th');assert.equal(army.faction,'Adeptus Mechanicus');
+  assert.deepEqual(army.detachments,['Cohort Cybernetica','Eradication Cohort']);assert.equal(army.disposition,'Take and Hold');
+  assert.equal(army.units.length,16);assert.equal(army.points,1990);assert.equal(army.units.reduce((sum,u)=>sum+u.points,0),1990);
+  assert.equal(army.limit,null);assert.equal(army.originalExport,text);assert.equal(army.version,'ListForge text export');
+  assert.equal(new Set(army.units.map(u=>u.id)).size,16);assert.equal(warnings.length,1);
+  assert.equal(army.units.filter(u=>u.name==='Skitarii Rangers').length,2);assert.equal(army.units.filter(u=>u.name==='Skorpius Disintegrator').length,2);
+  const [datasmith,robots,hero,enginseer]=army.units;
+  assert.equal(datasmith.name,'Cybernetica Datasmith');assert.equal(robots.name,'Kastelan Robots');
+  assert.ok(datasmith.group);assert.equal(datasmith.group,robots.group);assert.equal(datasmith.role,'leader');assert.equal(robots.role,'bodyguard');
+  assert.equal(hero.group,'');assert.equal(enginseer.group,'');assert.ok(hero.details.includes('Warlord'));
+  assert.ok(datasmith.details.includes('Enhancement: Martial Signatum Amplificator'));assert.ok(enginseer.details.includes('Enhancement: Necromechanic'));
+  assert.ok(robots.details.includes('4x Twin Kastelan fist'));
+  assert.ok(army.units[5].details.includes('6x Galvanic rifle'));
+  assert.ok(army.units.every(u=>!u.details.some(d=>/^(?:\d+\. |Infantry:|Vehicle:)/.test(d))));
+ });
+}
+test('ListForge supports multiple attachment groups and resets before standalone units',()=>{
+ const text='My - Test army - Test faction - Disruption - Known, unknown (100 pts)\nAttached Units:\nLeader+Guard (30 pts)\n Leader (10 pts)\n Guard (20 pts)\nLeader+Guard (30 pts)\n Leader (10 pts)\n Guard (20 pts)\nSolo (40 pts)';
+ const {army,warnings}=parseArmy(text,{detachments:[{name:'Known',faction:'Test faction'}]});
+ assert.equal(army.name,'My - Test army');assert.equal(army.units.length,5);assert.deepEqual(army.units.map(u=>u.group),['1','1','2','2','']);
+ assert.deepEqual(army.detachments,['Known','unknown']);assert.ok(warnings.some(w=>w.includes('unknown')&&w.includes('not found')));
+});

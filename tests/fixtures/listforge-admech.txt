@@ -1,0 +1,139 @@
+Comp List Dec 5th - Adeptus Mechanicus - Take and Hold - Cohort Cybernetica, Eradication Cohort (1990 Points)
+
+Attached Units:
+Cybernetica Datasmith + Kastelan Robots (335 pts)
+  Cybernetica Datasmith (35 pts)
+    • Mechanicus pistol
+    • Power fist
+    • E: Martial Signatum Amplificator
+  Kastelan Robots (300 pts)
+    • 4x Kastelan Robot
+      • 4x Heavy phosphor blaster
+      • 4x Twin Kastelan fist
+
+Epic Hero:
+Thulia Ghuld (180 pts)
+  • Jericho-class conversion resonator
+  • Rod of the War Forge
+  • Warlord
+
+Character:
+Tech-Priest Enginseer (75 pts)
+  • Mechanicus pistol
+  • Omnissian axe
+  • Servo arm
+  • E: Necromechanic
+
+Battleline:
+Skitarii Rangers (85 pts)
+  • Skitarii Ranger Alpha
+    • Alpha combat weapon
+    • Close combat weapon
+    • Mechanicus pistol
+  • Skitarii Ranger w/ arc rifle
+    • Arc rifle
+    • Close combat weapon
+  • 5x Skitarii Ranger w/ galvanic rifle
+    • 5x Close combat weapon
+    • 5x Galvanic rifle
+  • Skitarii Ranger w/ omnispex
+    • Close combat weapon
+    • Galvanic rifle
+    • Omnispex
+  • Skitarii Ranger w/ plasma caliver
+    • Close combat weapon
+    • Plasma caliver
+  • Skitarii Ranger w/ transuranic arquebus
+    • Close combat weapon
+    • Transuranic arquebus
+
+Skitarii Rangers (85 pts)
+  • Skitarii Ranger Alpha
+    • Alpha combat weapon
+    • Close combat weapon
+    • Mechanicus pistol
+  • Skitarii Ranger w/ arc rifle
+    • Arc rifle
+    • Close combat weapon
+  • 6x Skitarii Ranger w/ galvanic rifle
+    • 6x Close combat weapon
+    • 6x Galvanic rifle
+  • Skitarii Ranger w/ omnispex
+    • Close combat weapon
+    • Galvanic rifle
+    • Omnispex
+  • Skitarii Ranger w/ transuranic arquebus
+    • Close combat weapon
+    • Transuranic arquebus
+
+Infantry:
+Hastarii Exterminators (100 pts)
+  • 4x Hastarii Exterminator
+    • 4x Close combat weapon
+    • 4x Eradication caster
+    • 4x Hastarii arc blaster
+  • Hastarii Exterminator Alpha
+    • Eradication caster
+    • Hastarii arc blaster
+    • Power weapon
+
+Hastarii Fusiliers (105 pts)
+  • 4x Hastarii Fusilier
+    • 4x Close combat weapon
+    • 4x Hastarii phosphor blaster
+    • 4x Neutron fusil
+  • Hastarii Fusilier Alpha
+    • Hastarii phosphor blaster
+    • Neutron fusil
+    • Power weapon
+
+Pteraxii Sterylizors (75 pts)
+  • Pteraxii Sterylizor Alpha
+    • Flechette blaster
+    • Pteraxii talons
+    • Taser goad
+  • 4x Pteraxii Sterylizors
+    • 4x Phosphor torch
+    • 4x Pteraxii talons
+
+Sicarian Infiltrators (75 pts)
+  • 4x Sicarian Infiltrator (Taser goad & flechette blaster)
+    • 4x Flechette blaster
+    • 4x Taser goad
+  • Sicarian Infiltrator Princeps (Taser goad & flechette blaster)
+    • Flechette blaster
+    • Taser goad
+
+Dedicated Transport:
+Skorpius Dunerider (75 pts)
+  • Armoured hull
+  • Cognis heavy stubber array
+
+Vehicle:
+Ironstrider Ballistarii (250 pts)
+  • 3x Ironstrider Ballistarius (Twin cognis autocannon)
+    • 3x Ironstrider feet
+    • 3x Twin cognis autocannon
+
+Onager Dunecrawler (150 pts)
+  • Broad spectrum data-tether
+  • Cognis heavy stubber
+  • Dunecrawler legs
+  • Twin Onager heavy phosphor blaster
+
+Skorpius Disintegrator (170 pts)
+  • Armoured hull
+  • 3x Cognis heavy stubber
+  • Disruptor missile launcher
+  • Ferrumite cannon
+
+Skorpius Disintegrator (170 pts)
+  • Armoured hull
+  • 3x Cognis heavy stubber
+  • Disruptor missile launcher
+  • Ferrumite cannon
+
+Sydonian Dragoons with taser lances (60 pts)
+  • Sydonian Dragoon with taser lance
+    • Phosphor serpenta
+    • Taser lance

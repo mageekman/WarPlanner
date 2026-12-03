@@ -17,7 +17,34 @@
     }
     return [...new Map(resolved.filter(Boolean).map(name=>[normalize(name),name])).values()];
   }
+  function listForgeText(text){
+    // ListForge puts roster metadata in the title and may flatten indentation into spaces.
+    const source=text.replace(/&#(?:x20|32);|&nbsp;/gi,' ').replace(/\r/g,'').replace(/\\(?=\s*(?:\n|$))/g,'').trimStart(),header=source.match(/^(?:\d+[.)]\s+)?(.+?)\s*\(([\d,]+)\s+(?:points?|pts\.?)\)/i);
+    if(!header)return null;
+    const parts=header[1].split(/\s+[-–—]\s+/);if(parts.length<4)return null;
+    const [faction,disposition,detachments]=parts.slice(-3),name=parts.slice(0,-3).join(' - ');
+    const categories='Attached Units?|Epic Hero(?:es|s)?|Characters?|Battle ?line|Infantry|Mounted|Beasts?|Monsters?|Vehicles?|Dedicated Transports?|Other Datasheets|Fortifications?|Aircraft|Swarms?';
+    const body=source.slice(header[0].length).replace(/[\u00a0\t]/g,' ').replace(/[ ]{2,}/g,'\n')
+      .replace(new RegExp('(?:^|\\n)\\s*\\d+[.)]\\s*(?=(?:'+categories+'):)', 'gi'),'\n')
+      .replace(new RegExp('(^|\\n|\\s)('+categories+'):\\s*','gi'),'\n$2:\n').replace(/[•●]/g,'\n• ');
+    const lines=[name+' ('+header[2]+' points)',faction,'Detachments: '+detachments,disposition];let attached=false,members=[],group=0;
+    for(const raw of body.split('\n')){
+      const line=raw.trim();if(!line)continue;
+      if(new RegExp('^(?:'+categories+'):$','i').test(line)){
+        attached=/^Attached Units?:$/i.test(line);members=[];lines.push('OTHER DATASHEETS');continue;
+      }
+      const unit=line.match(/^(.+?)\s*\(([\d,]+)\s+(?:points?|pts\.?)\)$/i);
+      if(unit&&!/^[•●]/.test(line)){
+        if(attached&&unit[1].includes('+')){members=unit[1].split(/\s*\+\s*/).map(normalize);lines.push('Attached Unit '+(++group));continue;}
+        if(members.length&&!members.includes(normalize(unit[1]))){members=[];lines.push('OTHER DATASHEETS');}
+        lines.push(unit[1]+' ('+unit[2]+' points)');
+        if(members.length)lines.push('Attached as: '+(normalize(unit[1])===members[0]?'Leader':'Bodyguard'));
+      }else lines.push(line.replace(/^([•\s]*)E:\s*/i,'$1Enhancement: '));
+    }
+    return lines.join('\n');
+  }
   function parseArmy(text,options={}){
+    const originalExport=text,listForge=listForgeText(text);if(listForge)text=listForge;
     const lines=text.replace(/\r/g,'').split('\n');const units=[];const warnings=[];let current=null,group='';let first=-1,firstUnit=-1;
     for(let i=0;i<lines.length;i++){
       const line=lines[i].trim();if(!line)continue;
@@ -46,7 +73,7 @@
     const detachmentNames=resolveDetachmentNames(detachmentLines,available);if(!detachmentNames.length)detachmentNames.push('Custom roster');
     for(const name of detachmentNames)if(available.length&&!available.some(d=>normalize(d.name||d)===normalize(name)))warnings.push('Detachment “'+name+'” was not found in this faction’s catalog. Review its name in the list editor.');
     const limit=text.match(/(?:Strike Force|Incursion|Onslaught)\s*\(([\d,]+) points?\)/i);const version=text.match(/Exported with App Version:\s*(.+)/i);
-    return {army:{name:heading[1],faction,detachment:detachmentNames[0],detachments:detachmentNames,disposition:(metadata.find(l=>l!==metadata[0]&&!detachmentLines.includes(l)&&!/^Detachments?$/i.test(l)&&!/Detachment Points?|Strike Force|Incursion|Onslaught|Combat Patrol/i.test(l))||'').replace(/^(?:Force )?Disposition\s*:\s*/i,''),points:declared,limit:limit?Number(limit[1].replace(/,/g,'')):null,version:version?version[1]:'Version not provided',units,originalExport:text},warnings};
+    return {army:{name:heading[1],faction,detachment:detachmentNames[0],detachments:detachmentNames,disposition:(metadata.find(l=>l!==metadata[0]&&!detachmentLines.includes(l)&&!/^Detachments?$/i.test(l)&&!/Detachment Points?|Strike Force|Incursion|Onslaught|Combat Patrol/i.test(l))||'').replace(/^(?:Force )?Disposition\s*:\s*/i,''),points:declared,limit:limit?Number(limit[1].replace(/,/g,'')):null,version:version?version[1]:listForge?'ListForge text export':'Version not provided',units,originalExport},warnings};
   }
   function next(s){const t={...s};if(t.phase<4)t.phase++;else{t.phase=0;const first=t.firstPlayer||'you';if(t.turn===first)t.turn=first==='you'?'opponent':'you';else{t.turn=first;t.round++;}}return t;}
   const api={phases,sample,resolveDetachmentNames,parseArmy,next};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WarPlan=api;
