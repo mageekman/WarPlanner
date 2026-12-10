@@ -283,7 +283,7 @@
   return {
    get isAdmin(){return isAdmin&&!disposed;},get records(){return copy(records);},get version(){return version;},get userId(){return userId;},
    get workshopReady(){return workshopReady&&!disposed;},
-   setPersonalRules(rows){check();for(const row of rows){validate(row);if(row.kind!=='rule'||!row.data.personalRule||!row.data.id.startsWith('personal-'))throw Error('Invalid private rule.');}personalRecords=copy(rows);version++;},
+   setPersonalRules(rows){check();for(const row of rows){validate(row);if(!['rule','unit','detachment'].includes(row.kind)||!(row.data.personalRule||row.data.personalEntry)||!row.data.id.startsWith('personal-'))throw Error('Invalid private rule.');}personalRecords=copy(rows);version++;},
    applyToLibrary(){check();apply([...records,...personalRecords],{excludedKeys});},
    ensureWorkshop,
    async load(){check();const [admin]=await Promise.all([client.from('site_admins').select('user_id').eq('user_id',userId).maybeSingle(),runtime?readRuntime():read()]);check();isAdmin=!!result(admin);return this;},

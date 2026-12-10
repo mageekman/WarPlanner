@@ -644,3 +644,9 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 @media(max-width:650px){.home-update-banner{padding:16px;margin-bottom:16px}.home-update-banner .eyebrow{font-size:10px;letter-spacing:1px}.home-update-banner h2{font-size:17px}.home-update-banner ul{font-size:12px}.guide-setup-dialog{padding:16px;width:calc(100vw - 24px)}}
 .home-get-started{margin:-4px 0 14px}
 .home-get-started>.text-button{color:var(--teal);font-size:13px;padding:8px 0}
+.personal-rules .personal-create-actions{margin:0;gap:8px}
+.personal-entities{margin:24px 0}
+.personal-entities>h2{font-size:20px;display:flex;align-items:center;gap:10px}
+.personal-entities .personal-rule-card h3{font-size:17px;margin:0 0 8px}
+.personal-rule-form h2{font-size:21px;margin:0 0 18px}
+@media(max-width:600px){.personal-rules .personal-create-actions{width:100%;display:grid;grid-template-columns:1fr 1fr}.personal-create-actions .primary{grid-column:1/-1}.personal-create-actions button{padding:12px 10px;font-size:12px}}
