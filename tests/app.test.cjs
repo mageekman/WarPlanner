@@ -488,11 +488,11 @@ test('guide editing is available only to admins and replaces checklist controls'
 
 test('rule-type settings stay pending through navigation and apply together on Reload Guide',()=>{
  const a=app();a.click({phase:'2'});a.at('shooting-activations');assert.match(a.html(),/Assured Destruction/);
- a.ruleType('ability',false);a.ruleType('army',false);assert.match(a.html(),/Assured Destruction/);
+ a.ruleType('ability',false);a.ruleType('army',false);a.ruleType('custom',false);assert.match(a.html(),/data-guide-rule-type="custom"/);assert.match(a.html(),/Assured Destruction/);
  assert.deepEqual(savedState(a.store,'warplan.prototype.v1').guideRuleTypes,{});
  a.click({phase:'1'});a.click({phase:'2'});a.at('shooting-activations');assert.match(a.html(),/Assured Destruction/);
  a.click({action:'reload-guide'});assert.doesNotMatch(a.html(),/<h4>Assured Destruction<\/h4>|<h4>Aspect Shrine Token<\/h4>/);
- let saved=savedState(a.store,'warplan.prototype.v1');assert.equal(saved.guideRuleTypes.ability,false);assert.equal(saved.phase,2);assert.equal(saved.guideRuleTypes.army,false);
+ let saved=savedState(a.store,'warplan.prototype.v1');assert.equal(saved.guideRuleTypes.ability,false);assert.equal(saved.phase,2);assert.equal(saved.guideRuleTypes.army,false);assert.equal(saved.guideRuleTypes.custom,false);
  a.ruleType('ability',true);assert.doesNotMatch(a.html(),/Assured Destruction/);a.click({action:'reload-guide'});assert.match(a.html(),/Assured Destruction/);
  const b=app([...a.store]);b.click({phase:'2'});b.at('shooting-activations');assert.match(b.html(),/Assured Destruction/);
 });

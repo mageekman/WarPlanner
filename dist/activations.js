@@ -200,6 +200,7 @@
    for(const row of rows)for(const a of row.cards){
     if(step.learningWindowed&&!a.borrowedEffect&&!L.timingMatches(a,state,step))continue;
     if(prepared?.skipAnyTime&&isAnyTimeRule(a,state)||step.anyTime&&!isAnyTimeRule(a,state))continue;
+    if(a.personalRule&&state.guideRuleTypes?.custom===false)continue;
     if(state.guideRuleTypes?.[a.category]===false)continue;
     if(a.borrowedEffect&&['walker','falcon','avatar-aura'].includes(a.id))continue;
     const key=ruleKey(a);if(seen.has(key))continue;seen.add(key);
