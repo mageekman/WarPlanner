@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="LYR lyre and sword">
+  <path d="M17 15C19 24 10 31 10 40C10 48 18 52 26 52H38C46 52 54 48 54 40C54 31 45 24 47 15M16 14C24 22 40 22 48 14" stroke="#8CD5BD" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M18 17L14 10H9L6 15L9 20H13M46 17L50 10H55L58 15L55 20H51" stroke="#8CD5BD" stroke-width="4"/>
+  <path d="M23 21V48M41 21V48" stroke="#8CD5BD" stroke-width="2"/>
+  <path d="M32 3L36 12V47L44 45L47 52L36 50V58L32 62L28 58V50L17 52L20 45L28 47V12Z" fill="#8CD5BD"/>
+  <path d="M32 7L34 13V45H30V13ZM21 47L32 50L43 47L44 50L34 53V58L32 60L30 58V53L20 50Z" fill="#F1EEE5"/>
+</svg>
