@@ -7,8 +7,8 @@ function setup(blockStorage=false,store=new Map()){
 }
 test('first visit introduces the workflow, moves back and forward, and finishes once per account',()=>{
  const h=setup();h.api.setAccount('alice');assert.ok(h.dialog.open);assert.match(h.dialog.innerHTML,/Welcome to WarPlanner/);
- h.click('next');assert.match(h.dialog.innerHTML,/1. Bring your army/);h.click('back');assert.match(h.dialog.innerHTML,/Welcome to WarPlanner/);
- for(let i=0;i<7;i++)h.click('next');assert.match(h.dialog.innerHTML,/7. Keep it useful/);h.click('next');assert.equal(h.dialog.open,false);
+ h.click('next');assert.match(h.dialog.innerHTML,/Bring your army/);h.click('back');assert.match(h.dialog.innerHTML,/Welcome to WarPlanner/);
+ for(let i=0;i<7;i++)h.click('next');assert.match(h.dialog.innerHTML,/Keep it useful/);h.click('next');assert.equal(h.dialog.open,false);
  h.api.setAccount('alice');assert.equal(h.dialog.open,false);h.api.setAccount('bob');assert.ok(h.dialog.open);
 });
 test('skip and Escape persist dismissal, replay remains available and sign out closes without dismissing another account',()=>{
@@ -35,5 +35,5 @@ test('leaving without dismissing or completing onboarding keeps it available nex
 });
 
 test('topic selection covers current features without dismissing the walkthrough',()=>{
- const h=setup();h.api.setAccount('alice');assert.match(h.dialog.innerHTML,/1 OF 8/);h.jump(2);assert.match(h.dialog.innerHTML,/unrecognised unit|missing rules/);h.jump(3);assert.match(h.dialog.innerHTML,/Learn to play|Custom rulesets|Add Disposition actions/);h.jump(4);assert.match(h.dialog.innerHTML,/Any time this phase/);assert.match(h.dialog.innerHTML,/Reload Guide/);h.jump(6);assert.match(h.dialog.innerHTML,/custom units|custom detachment/);assert.match(h.dialog.innerHTML,/private to your account/);h.jump(7);assert.match(h.dialog.innerHTML,/rule types/);assert.match(h.dialog.innerHTML,/My Account/);assert.ok(h.dialog.open);assert.equal(h.store.get('warplanner.onboarding.alice.v1'),undefined);h.jump(-1);assert.match(h.dialog.innerHTML,/7. Keep it useful/);h.jump(99);assert.match(h.dialog.innerHTML,/7. Keep it useful/);
+ const h=setup();h.api.setAccount('alice');assert.match(h.dialog.innerHTML,/1 OF 8/);h.jump(2);assert.match(h.dialog.innerHTML,/unrecognised unit|missing rules/);h.jump(3);assert.match(h.dialog.innerHTML,/Learn to play|Custom rulesets|Add Disposition actions/);h.jump(4);assert.match(h.dialog.innerHTML,/Any time this phase/);assert.match(h.dialog.innerHTML,/Reload Guide/);h.jump(6);assert.match(h.dialog.innerHTML,/custom units|custom detachment/);assert.match(h.dialog.innerHTML,/private to your account/);h.jump(7);assert.match(h.dialog.innerHTML,/rule types/);assert.match(h.dialog.innerHTML,/My Account/);assert.ok(h.dialog.open);assert.equal(h.store.get('warplanner.onboarding.alice.v1'),undefined);h.jump(-1);assert.match(h.dialog.innerHTML,/Keep it useful/);h.jump(99);assert.match(h.dialog.innerHTML,/Keep it useful/);
 });
