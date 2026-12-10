@@ -6,8 +6,8 @@ function setup(blockStorage=false,store=new Map()){
  return {api:window.WarPlannerOnboarding,dialog,store,click(action){events.click({target:{closest(){return {dataset:{onboarding:action}};}}});},jump(value){events.change({target:{id:'welcome-topic',value:String(value)}});},escape(){events.cancel({preventDefault(){}});}};
 }
 test('first visit introduces the workflow, moves back and forward, and finishes once per account',()=>{
- const h=setup();h.api.setAccount('alice');assert.ok(h.dialog.open);assert.match(h.dialog.innerHTML,/Welcome to WarPlanner/);
- h.click('next');assert.match(h.dialog.innerHTML,/Bring your army/);h.click('back');assert.match(h.dialog.innerHTML,/Welcome to WarPlanner/);
+ const h=setup();h.api.setAccount('alice');assert.ok(h.dialog.open);assert.match(h.dialog.innerHTML,/Welcome to Learn Your Rules/);
+ h.click('next');assert.match(h.dialog.innerHTML,/Bring your army/);h.click('back');assert.match(h.dialog.innerHTML,/Welcome to Learn Your Rules/);
  for(let i=0;i<7;i++)h.click('next');assert.match(h.dialog.innerHTML,/Keep it useful/);h.click('next');assert.equal(h.dialog.open,false);
  h.api.setAccount('alice');assert.equal(h.dialog.open,false);h.api.setAccount('bob');assert.ok(h.dialog.open);
 });

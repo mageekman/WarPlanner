@@ -1,7 +1,7 @@
 /* Public release notes, shared by signed-in and signed-out visitors. */
 (function(root){
  'use strict';
- const entries=[{date:'2026-11-17',label:'November 16–17, 2026',title:'WarPlanner feature updates',items:[
+ const entries=[{date:'2026-11-17',label:'November 16–17, 2026',title:'Learn Your Rules feature updates',items:[
   ['Learn to Play','Step-by-step core rules alongside your army’s abilities, with examples, quick questions, and collapsible explanations.'],
   ['Smoother Game Guide','Faster loading and swiping, optional empty-step skipping, an “Any time” rules section, and improved progress saving.'],
   ['More Guide Control','Settings before starting, rule-type filters, a collapsible phase overview, and optional disposition matchup reminders.'],

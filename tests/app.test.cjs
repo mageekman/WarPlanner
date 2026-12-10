@@ -425,7 +425,7 @@ test('saved lists group by army alliance and alphabetize names without changing 
 });
 
 test('home development notice retains pending areas, explains accuracy checks and links to rule reports',()=>{
- const a=app(undefined,{setup:true});a.click({view:'overview'});assert.match(a.html(),/WarPlanner is still in early development/);assert.match(a.html(),/confirm it against the current official rules/);assert.match(a.html(),/Early development<\/h2>/);assert.doesNotMatch(a.html(),/<p>(World Eaters|Emperor’s Children|Leagues of Votann|Genestealer Cults) ·/);assert.match(a.html(),/data-action="open-rule-picker">Report a rule error/);a.click({view:'guide',action:'open-rule-report'});assert.match(a.html(),/start the Guide to open the rule-report form/);
+ const a=app(undefined,{setup:true});a.click({view:'overview'});assert.match(a.html(),/Learn Your Rules is still in early development/);assert.match(a.html(),/confirm it against the current official rules/);assert.match(a.html(),/Early development<\/h2>/);assert.doesNotMatch(a.html(),/<p>(World Eaters|Emperor’s Children|Leagues of Votann|Genestealer Cults) ·/);assert.match(a.html(),/data-action="open-rule-picker">Report a rule error/);a.click({view:'guide',action:'open-rule-report'});assert.match(a.html(),/start the Guide to open the rule-report form/);
 });
 
 test('optional review marks persist without changing reminders or blocking navigation',()=>{
@@ -738,3 +738,5 @@ test('dismissed homepage updates stay hidden through navigation, refresh and acc
  const reloaded=app([...a.store]);reloaded.account({id:'one'});reloaded.click({view:'overview'});assert.doesNotMatch(reloaded.html(),/home-update-banner/);
  reloaded.account({id:'two'});reloaded.click({view:'overview'});assert.match(reloaded.html(),/home-update-banner/);reloaded.account({id:'one'});reloaded.click({view:'overview'});assert.doesNotMatch(reloaded.html(),/home-update-banner/);
 });
+
+test('rebrand announcement thanks Molly and appears after the previous update was dismissed',()=>{const a=app();a.run("state.dismissedHomeUpdate='2026-12-10';state.view='overview';render();");assert.match(a.html(),/WarPlanner is now Learn Your Rules/);assert.match(a.html(),/Molly/);assert.match(a.html(),/src="lyr-logo.svg"/);a.click({action:'dismiss-home-updates'});assert.doesNotMatch(a.html(),/home-update-banner/);});

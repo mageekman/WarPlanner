@@ -29,7 +29,7 @@
    if(!Array.isArray(data)&&(data?.format==='warplanner-rules'||Object.hasOwn(data||{},'entries'))){if(!Array.isArray(data.entries))throw Error(file.name+': entries must be an array.');canonical.push(...data.entries.map(row=>({row,file:file.name})));continue;}
    if(data?.key&&data?.kind){canonical.push({row:data,file:file.name});continue;}
    if(Array.isArray(data)&&data.some(x=>x?.key&&x?.kind)){if(data.some(x=>!x?.key||!x?.kind))throw Error(file.name+': mixed catalog and source records.');canonical.push(...data.map(row=>({row,file:file.name})));continue;}
-   if(!Array.isArray(data)){const key=Object.keys(data||{}).find(k=>Array.isArray(data[k])&&['abilities','units','detachments','factions','enhancements','stratagems','rules'].includes(k));if(key){data=data[key];file={...file,name:file.name.replace(/[^/\\]+$/,key+'.json')};}else throw Error(file.name+': expected a JSON array or WarPlanner export.');}
+   if(!Array.isArray(data)){const key=Object.keys(data||{}).find(k=>Array.isArray(data[k])&&['abilities','units','detachments','factions','enhancements','stratagems','rules'].includes(k));if(key){data=data[key];file={...file,name:file.name.replace(/[^/\\]+$/,key+'.json')};}else throw Error(file.name+': expected a JSON array or Learn Your Rules export.');}
    const key=baseName(file.name),known=['abilities','units','detachments','factions','enhancements','stratagems','phase-mappings','leader-attachments','unit-compositions','datasheets','datasheets_abilities','detachment_abilities','datasheets_keywords','datasheets_leader'];
    if(!known.includes(key)){warnings.push('Skipped '+file.name+' (unsupported source table).');continue;}
    if(!tables.has(key))tables.set(key,[]);tables.get(key).push(...data.map(raw=>({raw,file:file.name,csv:! /\.json$/i.test(file.name)})));
@@ -118,7 +118,7 @@
   for(const {row,file} of canonical)candidates.push({row:{...copy(row),revision:0},source:false,file});
   if(candidates.some(c=>c.source)&&!factionRecord){add('faction',slug(factionName),factionName,{group,aliases:importedFaction?.raw.aliases||[]},importedFaction?provenance(importedFaction.raw,importedFaction.file):null,'');}
   if(candidates.length>2000)throw Error('More than 2,000 entries found. Choose files for one faction and a smaller set of rules.');
-  if(!candidates.length)throw Error('No supported entries matched this faction. Include its factions/units files to resolve IDs, or use a WarPlanner JSON export.');
+  if(!candidates.length)throw Error('No supported entries matched this faction. Include its factions/units files to resolve IDs, or use a Learn Your Rules JSON export.');
   return {candidates,warnings:[...new Set(warnings)],faction:factionName};
  }
  function match(candidate,existing){
@@ -127,7 +127,7 @@
   if(direct)return direct;
   const same=existing.filter(r=>r.kind===row.kind&&norm(r.name)===norm(row.name)&&(row.kind==='faction'||L.factionMatches(r.faction,row.faction))&&(row.kind!=='rule'||r.data.category===row.data.category&&norm(r.data.detachment)===norm(row.data.detachment)));
   if(same.length>1&&row.kind==='rule'&&row.data.units?.length){const linked=same.filter(r=>r.data.units?.some(n=>row.data.units.some(u=>norm(n)===norm(u))));if(linked.length===1)return linked[0];}
-  if(same.length>1)throw Error('Ambiguous match for '+row.name+'. Use a WarPlanner export with its stable ID.');return same[0];
+  if(same.length>1)throw Error('Ambiguous match for '+row.name+'. Use a Learn Your Rules export with its stable ID.');return same[0];
  }
  function plan(parsed,existing){
   const rows=[],seen=new Map();

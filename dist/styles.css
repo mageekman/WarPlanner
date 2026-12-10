@@ -667,3 +667,9 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 .welcome-dialog ol{padding-left:21px}
 .welcome-dialog li{padding-left:2px}
 @media(max-width:500px){.welcome-dialog h2{font-size:21px}.welcome-dialog ol{font-size:13px;line-height:1.6}.welcome-dialog>p{font-size:13px}.welcome-dialog .welcome-topic{font-size:11px}}
+/* Learn Your Rules wordmark; retain the existing icon during the rebrand. */
+.brand-text{line-height:1.25;white-space:normal;letter-spacing:.025em}
+.avatar{font-size:11px}
+@media(max-width:650px){.brand-text{max-width:170px;font-size:16px}.tagline{font-size:8px}}
+.home-update-banner>p{font-size:13px;line-height:1.65;margin:10px 0;color:var(--muted)}
+.home-update-banner>.text-button{color:var(--teal);padding:8px 0;font-size:13px}

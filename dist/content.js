@@ -12,7 +12,7 @@
  const kinds=['rule','unit','detachment','faction','step'];
  const windows=['round','turn-start','start','core-cp','shock','act','select','before','after','react','arrivals','end','turn-end','round-end','prebattle'];
  L.catalog.factions=L.catalog.factions||[{id:'aeldari',name:'Aeldari',group:'Xenos',aliases:['Asuryani']}];
- L.sources.admin={name:'WarPlanner maintained content',version:'Edited in the site rules editor',url:'https://mageekman.github.io/WarPlanner/',status:'admin-reviewed'};
+ L.sources.admin={name:'Learn Your Rules maintained content',version:'Edited in the site rules editor',url:'https://mageekman.github.io/WarPlanner/',status:'admin-reviewed'};
  function siteExcluded(row){return row?.data?.siteExcluded==='combat-patrol';}
  function combatPatrolOnly(row){const d=row?.data||{},modes=[d.gameModes,d.importSource?.record?.game_modes,d.importSource?.stratagem?.game_modes].filter(Array.isArray).flat();return siteExcluded(row)||modes.length>0&&modes.every(v=>norm(v)==='combatpatrol');}
  function archiveCombatPatrol(row){row.enabled=false;row.data.siteExcluded='combat-patrol';return row;}

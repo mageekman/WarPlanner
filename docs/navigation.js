@@ -14,7 +14,7 @@
   const meta=()=>win.history.state?.warplannerPage;
   const validIndex=value=>Number.isSafeInteger(value)&&value>=0;
   const allowed=view=>Object.hasOwn(pages,view)&&canAccess(view);
-  const title=view=>{if(win.document)win.document.title='WarPlanner — '+pages[view].label;};
+  const title=view=>{if(win.document)win.document.title='Learn Your Rules — '+pages[view].label;};
   function write(view,replace){
    const prior=win.history.state;
    const entry={...(prior&&typeof prior==='object'?prior:{}),warplannerPage:{view,index}};
