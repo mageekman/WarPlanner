@@ -732,3 +732,9 @@ test('learning explanations and key terms are grouped below all timing instructi
  const a=app(undefined,{setup:true});a.guideMode('learn');a.start();a.click({phase:'2'});
  const html=a.html(),bottom=html.indexOf('id="guide-phase-help"');assert.ok(bottom>0);assert.match(html.slice(0,bottom),/Core rules walkthrough/);assert.doesNotMatch(html.slice(0,bottom),/class="learn-support"/);assert.match(html.slice(bottom),/Key terms|Why this matters/);assert.equal((html.match(/id="guide-phase-help"/g)||[]).length,1);
 });
+
+test('dismissed homepage updates stay hidden through navigation, refresh and account changes',()=>{
+ const a=app();a.account({id:'one'});a.click({view:'overview'});assert.match(a.html(),/home-update-banner/);a.click({action:'dismiss-home-updates'});assert.doesNotMatch(a.html(),/home-update-banner/);a.click({view:'army'});a.click({view:'overview'});assert.doesNotMatch(a.html(),/home-update-banner/);
+ const reloaded=app([...a.store]);reloaded.account({id:'one'});reloaded.click({view:'overview'});assert.doesNotMatch(reloaded.html(),/home-update-banner/);
+ reloaded.account({id:'two'});reloaded.click({view:'overview'});assert.match(reloaded.html(),/home-update-banner/);reloaded.account({id:'one'});reloaded.click({view:'overview'});assert.doesNotMatch(reloaded.html(),/home-update-banner/);
+});
