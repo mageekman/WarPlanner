@@ -11,7 +11,7 @@
  function report(text){message.textContent=text;}
  function showView(view){screen.hidden=view==='app';app.hidden=view!=='app';loading.hidden=view!=='loading';entry.hidden=view!=='entry';}
  function showLoading(title,detail){document.querySelector('#auth-loading-title').textContent=title;document.querySelector('#auth-loading-message').textContent=detail;showView('loading');}
- function disposePending(){pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
+ function disposePending(){pendingAccount?.personal?.dispose();pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
  function setMode(value){
   mode=value; report('');
   confirmPassword.value='';confirmPassword.hidden=mode!=='signup';confirmPassword.disabled=mode!=='signup';confirmPassword.required=mode==='signup';
@@ -45,19 +45,20 @@
    showLoading('Loading your study space…','Your account is verified. Loading your lists and rules…');
    request.service=window.WarPlannerCloudLists.create(client,identity.user.id,{status:status=>window.setWarPlannerCloudStatus?.(status),saved:result=>window.applyWarPlannerCloudSave?.(result),deleted:id=>window.applyWarPlannerCloudDeletion?.(id)});
    if(window.WarPlannerContent)request.content=window.WarPlannerContent.create(client,identity.user.id,{runtime:true});
+   if(window.WarPlannerPersonalRules&&request.content)request.personal=window.WarPlannerPersonalRules.create(client,identity.user.id,request.content);
    const local=window.getWarPlannerLocalLists?.(identity.user)||[];
-   const [{lists,idMap}]=await Promise.all([request.service.load(local),request.content?.load()]);
-   if(!current()){request.service.dispose();request.content?.dispose();return;}
+   const [{lists,idMap}]=await Promise.all([request.service.load(local),request.content?.load(),request.personal?.load()]);
+   if(!current()){request.personal?.dispose();request.service.dispose();request.content?.dispose();return;}
    window.WarPlannerAccount?.setService(window.WarPlannerAccountService?.create({client,createClient:window.supabase.createClient,config,getAccountId:()=>accountId,onDeleted:async user=>{
     await client.auth.signOut({scope:'local'}).catch(()=>{});setMode('signin');showSession(null);
     try{const prefix='warplanner.account.'+user.id+'.';for(const key of Object.keys(localStorage))if(key.startsWith(prefix)||key==='warplanner.onboarding.'+user.id+'.v1')localStorage.removeItem(key);}catch{}
     await window.WarPlannerRuntimeCache?.remove('runtime-v1:'+config.supabaseUrl+':'+user.id).catch(()=>{});
     report('Your account has been deleted.');
    }}),identity.user);
-   window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content);
+   window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
    report('');
    accountId=identity.user.id;showView('app');
-  }catch(error){request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
+  }catch(error){request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
  }
  showLoading('Restoring your session…','Checking whether you are already signed in…');
  if(!config?.supabaseUrl||!window.supabase){showView('entry');report('Account service is unavailable. Please reload and try again.');submit.disabled=true;return;}
@@ -77,6 +78,7 @@
   if(toggle&&!busy){setMode(toggle.dataset.authMode);return;}
   if(event.target.closest('[data-auth-signout]')&&!busy){
    if(window.WarPlannerAccount?.busy){window.alert('Please wait for your account change to finish.');return;}
+   if(window.WarPlannerPersonalRules&&!window.WarPlannerPersonalRules.canLeave())return;
    if(window.hasUnsavedListDraft?.()){window.alert('Save or cancel your edits before signing out.');return;}
    busy=true;
    try{await window.flushWarPlannerLists?.();const {error}=await client.auth.signOut();if(error)throw error;setMode('signin');showSession(null);}

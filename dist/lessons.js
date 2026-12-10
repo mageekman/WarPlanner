@@ -3,6 +3,7 @@
  'use strict';
  const revision='11e-personal-2026-11-16.1';
  const sources={
+  personal:{name:"Your custom rules",version:"Account private",url:"",status:"custom"},
   core:{name:'11th-edition Core Rules',version:'June 2026 · checked 13 Nov 2026',url:'https://assets.warhammer-community.com/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.pdf',status:'official-checked'},
   pack:{name:'Aeldari Faction Pack',version:'14 Oct 2026 · v1.4',url:'https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_aeldari-seqmcs1mu0-g8gzewikcm.pdf',status:'official-checked'},
   community:{name:'Aeldari community reference',version:'Export 12 Nov 2026 · compared with 40kdc snapshot',url:'https://wahapedia.ru/wh40k11ed/factions/aeldari/',status:'community-checked'},

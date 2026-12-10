@@ -59,7 +59,7 @@
    error='';if(action==='preview'){busy=true;notice='Loading the latest catalog for this preview…';refresh();await current.reload();if(current!==service||generation!==version)return;review=I.plan(I.parse(files,{faction,group},current.records),current.records);notice='Preview ready. Existing entries keep your curated content by default.';finished=false;}
    if(action==='apply'){
     const selected=I.selected(review);busy=true;refresh();const saved=await current.saveBatch(selected);if(current!==service||generation!==version)return;
-    C.apply(current.records);for(const row of review.rows)if(selected.some(s=>s.key===row.key)){row.action='skip';row.before=saved.find(s=>s.key===row.key);row.proposed.revision=row.before.revision;if(row.source)row.sourceOnly=structuredClone(row.before);}
+    if(current.applyToLibrary)current.applyToLibrary();else C.apply(current.records);for(const row of review.rows)if(selected.some(s=>s.key===row.key)){row.action='skip';row.before=saved.find(s=>s.key===row.key);row.proposed.revision=row.before.revision;if(row.source)row.sourceOnly=structuredClone(row.before);}
     finished=true;notice='Imported '+saved.length+' entries. The guide and builder now use the updated catalog. Rebuild the preview to import more changes.';
    }
   }catch(e){if(current===service)error=e.message;}

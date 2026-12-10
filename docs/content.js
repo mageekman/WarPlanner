@@ -180,7 +180,7 @@
   const enabled=[...entries.values()].filter(r=>r.enabled&&!siteExcluded(r)&&!r.data.sharedRuleId&&!r.data.sharedUnitId),unitIds=new Map();
   for(const row of enabled.filter(r=>r.kind==='unit'))unitIds.set(row.data.id,new Map((row.data.unitMemberships||[{faction:row.faction,unitId:row.data.id}]).map(m=>[m.faction,m.unitId])));
   const select=kind=>enabled.filter(r=>r.kind===kind).flatMap(r=>{
-   const data=kind==='rule'?M.enrich(r.data):r.data;
+   const data=kind==='rule'&&!r.data.personalRule?M.enrich(r.data):r.data;
    if(kind==='unit'&&data.unitMemberships)return data.unitMemberships.map(m=>({...data,id:m.unitId,canonicalUnitId:data.id,faction:m.faction,keywords:[...new Set([...data.keywords,...m.keywordAdditions])],abilities:copy(m.abilities),bodyguardIds:data.bodyguardIds.map(id=>unitIds.get(id)?.get(m.faction)).filter(Boolean)}));
    return kind==='rule'&&data.memberships?data.memberships.map(m=>({...data,...(m.units!==undefined?{units:copy(m.units)}:{}),...(m.targetText!==undefined?{targetText:m.targetText}:{}),faction:m.faction,membershipFaction:m.faction})): [{...data,faction:r.faction}];
   });
@@ -223,7 +223,7 @@
   return records.filter(row=>!siteExcluded(row)&&(!kind||row.kind===kind)&&(kind!=='rule'||reference==='all'||(reference==='reference')===(row.data.referenceOnly===true))&&(!text||[row.name,row.faction,row.data.detachment,...(row.data.unitMemberships||[]).map(m=>m.faction),...(row.data.memberships||[]).flatMap(m=>[m.faction,...m.detachments]),row.data.summary,row.data.importSource?.text].filter(Boolean).join(' ').toLowerCase().includes(text))).sort((a,b)=>a.name.localeCompare(b.name));
  }
  function create(client,userId,{runtime=false,cache=root.WarPlannerRuntimeCache}={}){
-  let records=[],isAdmin=false,disposed=false,version=0,excludedKeys=[],workshopReady=!runtime,workshopJob=null;
+  let records=[],personalRecords=[],isAdmin=false,disposed=false,version=0,excludedKeys=[],workshopReady=!runtime,workshopJob=null;
   const cacheKey='runtime-v1:'+String(client.supabaseUrl||'default')+':'+userId;
   const cacheCall=async(method,...args)=>{try{return await cache?.[method]?.(...args);}catch{return null;}};
   const invalidateCache=()=>{if(runtime)void cacheCall('remove',cacheKey);};
@@ -283,7 +283,8 @@
   return {
    get isAdmin(){return isAdmin&&!disposed;},get records(){return copy(records);},get version(){return version;},get userId(){return userId;},
    get workshopReady(){return workshopReady&&!disposed;},
-   applyToLibrary(){check();apply(records,{excludedKeys});},
+   setPersonalRules(rows){check();for(const row of rows){validate(row);if(row.kind!=='rule'||!row.data.personalRule||!row.data.id.startsWith('personal-'))throw Error('Invalid private rule.');}personalRecords=copy(rows);version++;},
+   applyToLibrary(){check();apply([...records,...personalRecords],{excludedKeys});},
    ensureWorkshop,
    async load(){check();const [admin]=await Promise.all([client.from('site_admins').select('user_id').eq('user_id',userId).maybeSingle(),runtime?readRuntime():read()]);check();isAdmin=!!result(admin);return this;},
    async reload(){check();if(runtime&&!workshopReady)await readRuntime();else await read();invalidateCache();return copy(records);},
@@ -328,7 +329,7 @@
     const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode}}));check();return saved;
    },
    async history(key){check();if(!isAdmin)throw Error('Administrator access is required.');return result(await client.from('rules_catalog_history').select('*').eq('key',key).order('revision',{ascending:false}).limit(30))||[];},
-   dispose(){disposed=true;isAdmin=false;records=[];version++;}
+   dispose(){disposed=true;isAdmin=false;records=[];personalRecords=[];version++;}
   };
  }
  const api={get generation(){return generation;},filterRecords,siteExcluded,combatPatrolOnly,archiveCombatPatrol,kinds,windows,seed:()=>copy(defaults),validateTargeting,targetingReviewKey,captureTargeting,validateTimings,captureTimings,timingFields,editTimingRows,validate,apply,reset:()=>apply([]),create};

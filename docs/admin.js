@@ -260,7 +260,7 @@
   const current=service;
   try{
    if(action==='reload'){
-    if(!canLeave())return;root.WarPlannerReports?.clearEditing();busy=true;await current.reload();if(service!==current)return;C.apply(current.records);draft=null;parentKey=null;dirty=false;browserLevel=folder?'entries':factionScope?'groups':'factions';message='Catalog reloaded.';
+    if(!canLeave())return;root.WarPlannerReports?.clearEditing();busy=true;await current.reload();if(service!==current)return;if(current.applyToLibrary)current.applyToLibrary();else C.apply(current.records);draft=null;parentKey=null;dirty=false;browserLevel=folder?'entries':factionScope?'groups':'factions';message='Catalog reloaded.';
    }else if(action==='history'){
     draft=capture(document.querySelector('#admin-content-form'));busy=true;const versions=await current.history(draft.key);if(service!==current)return;history=versions;message=history.length?'Choose a revision to load into the editor.':'No earlier revisions yet.';
    }
@@ -274,7 +274,7 @@
   try{
    draft=capture(event.target,false);C.validate(draft);busy=true;failure='';refresh();
    const reviewing=!!root.WarPlannerReports?.editing;const saved=reviewing?await root.WarPlannerReports.approveEdited(draft):await current.save(draft);if(service!==current)return;
-   draft=reviewActive?null:saved;dirty=false;history=[];C.apply(records());message=reviewing?'Report approved. The previous revision is preserved.':'Saved to database. The guide and army builder now use this content.';
+   draft=reviewActive?null:saved;dirty=false;history=[];if(service.applyToLibrary)service.applyToLibrary();else C.apply(records());message=reviewing?'Report approved. The previous revision is preserved.':'Saved to database. The guide and army builder now use this content.';
    if(guideEditing){guideEditing=false;guideChoices=[];draft=null;guideSaved=true;}
   }catch(error){if(service===current)failure=error.message;}
   finally{if(service===current){busy=false;if(guideSaved){root.refreshWarPlannerGuideEditor?.();root.onWarPlannerGuideRuleSaved?.();}else refresh();if(reviewActive&&!draft)restoreReviewFocus();}}

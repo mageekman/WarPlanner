@@ -56,7 +56,7 @@
    const result=await current.reviewReport(report,decision,proposal,mode);if(session!==epoch)throw Error('This account session has ended.');
    pending=pending.filter(r=>r.id!==report.id);updateQueue();
    if(decision==='approve'){
-    try{await current.reload();if(session!==epoch)throw Error('This account session has ended.');C.apply(current.records);}
+    try{await current.reload();if(session!==epoch)throw Error('This account session has ended.');if(current.applyToLibrary)current.applyToLibrary();else C.apply(current.records);}
     catch(error){if(session!==epoch)throw error;queueError='Report approved, but the rules could not refresh. Refresh the page to load the saved change.';}
    }
    return result;
@@ -73,7 +73,7 @@
  document.addEventListener('click',async event=>{
   const button=event.target.closest?.('[data-report-action]');if(!button||!service?.isAdmin)return;const action=button.dataset.reportAction;
   if(action==='reload'){void reload();return;}const report=pending.find(r=>r.id===button.dataset.reportId);if(!report||queueBusy)return;
-  try{if(action==='edit'){const current=service,session=epoch;queueBusy=true;updateQueue();try{if(current.workshopReady===false&&current.ensureWorkshop)await current.ensureWorkshop();else await current.reload();if(session!==epoch)return;C.apply(current.records);if(root.WarPlannerAdminPage.openReport(report)){editing=report;root.refreshWarPlannerContent?.();}}finally{if(session===epoch){queueBusy=false;updateQueue();}}return;}
+  try{if(action==='edit'){const current=service,session=epoch;queueBusy=true;updateQueue();try{if(current.workshopReady===false&&current.ensureWorkshop)await current.ensureWorkshop();else await current.reload();if(session!==epoch)return;if(current.applyToLibrary)current.applyToLibrary();else C.apply(current.records);if(root.WarPlannerAdminPage.openReport(report)){editing=report;root.refreshWarPlannerContent?.();}}finally{if(session===epoch){queueBusy=false;updateQueue();}}return;}
    if(action==='approve'){const reason=R.directReviewReason(report,service.records);if(reason)throw Error(reason);await decide(report,'approve',R.proposal(report,service.records));}
    if(action==='reject'){await decide(report,'reject');if(editing?.id===report.id){root.WarPlannerAdminPage.discardReport();editing=null;root.refreshWarPlannerContent?.();}}
   }catch(error){queueError=error.message;updateQueue();}
@@ -83,7 +83,7 @@
  root.WarPlannerReports={get reportRecords(){return service?.records||[];},get canReport(){return !!service?.submitReport;},catalogForRule(row,faction){
    const rule=root.WarPlannerMechanics.enrich(row.data),timing=R.reportTiming(rule);
    return guideHTML({title:'Report this rule',defaultKey:row.key,defaultOpen:true,context:{origin:'catalog',faction:faction||row.faction,stepId:'catalog:'+row.key,stepTitle:'Rule search — '+row.name},options:[{key:row.key,name:row.name,kind:row.kind,group:'Rules',revision:row.revision,observed:{name:row.name,summary:rule.summary,targets:rule.targetText||'',phase:rule.phase,turn:rule.turn,window:rule.window,...(rule.timings?{timings:rule.timings}:{})},timing}]});
-  },practiceForQuestion(question){if(!service)return '';if(!practiceKeys.has(question))practiceKeys.set(question,uid());return guideHTML(R.practiceContext(question,service.records,practiceKeys.get(question)));},guideForStep(state,active,deck){return service?guideHTML(R.pageContext(state,active,deck,service.records)):'';},guideHTML,badgeHTML,queueHTML,count,reviewBanner,get editing(){return editing;},clearEditing(){editing=null;},async approveEdited(draft){if(!editing)throw Error('No report is being edited.');const result=await decide(editing,'approve',draft,'edited');editing=null;return result.entry;},
+  },practiceForQuestion(question){if(!service||question.review?.rule?.personalRule)return '';if(!practiceKeys.has(question))practiceKeys.set(question,uid());return guideHTML(R.practiceContext(question,service.records,practiceKeys.get(question)));},guideForStep(state,active,deck){return service?guideHTML(R.pageContext(state,active,deck,service.records)):'';},guideHTML,badgeHTML,queueHTML,count,reviewBanner,get editing(){return editing;},clearEditing(){editing=null;},async approveEdited(draft){if(!editing)throw Error('No report is being edited.');const result=await decide(editing,'approve',draft,'edited');editing=null;return result.entry;},
   setService(next){root.WarPlannerFeedback?.setService(next);root.WarPlannerReportPicker?.close();epoch++;if(timer)clearInterval(timer);timer=null;service=next;pending=[];drafts.clear();practiceKeys=new WeakMap();editing=null;queueError='';queueBusy=false;loading=false;queueOpen=false;if(next?.isAdmin&&next.listReports){void reload();timer=setInterval(()=>{if(!document.hidden)void reload();},30000);}},reload
  };
 })(window);
