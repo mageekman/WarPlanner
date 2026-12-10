@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {audit,notes,names}=require('../scripts/audit-marines.cjs'),before=require('./fixtures/marines-audit-before.json'),sources=require('./fixtures/marines-audit-sources.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),L=require('../dist/lessons.js'),Q=require('../dist/practice.js'),P=require('../dist/unit-profiles.js');
@@ -41,5 +42,5 @@ test('saved source corrections stay distinct from the pinned source and original
 });
 test('all factions have faction-scoped rule, stat and unit quiz material; unresolved effects never become answers',()=>{
  C.apply(after);
- for(const faction of Object.values(names)){const bank=Q.buildBank({faction,rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});for(const k of ['units','stats','abilities'])assert.ok(bank.counts[k]>0,faction+' '+k);for(const q of bank.questions){assert.equal(q.faction,faction);assert.ok(q.options.every(o=>o.faction===faction));if(q.review.rule)assert.equal(M.summaryState(q.review.rule),'available');}}
+ for(const faction of Object.values(names)){const bank=Q.buildBank({excludeReferenceOnly:false,faction,rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});for(const k of ['units','stats','abilities'])assert.ok(bank.counts[k]>0,faction+' '+k);for(const q of bank.questions){assert.equal(q.faction,faction);assert.ok(q.options.every(o=>o.faction===faction));if(q.review.rule)assert.equal(M.summaryState(q.review.rule),'available');}}
 });

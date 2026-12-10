@@ -60,7 +60,7 @@
    core('fight-start','Start of Fight','Both armies participate in this phase. Resolve start-of-Fight rules before the separate pile-in step.','The opponent’s turn does not mean your engaged units are inactive.','Are you only watching during the opponent’s Fight phase?','No. Both players resolve eligible units, subject to the current sequence and any relevant exceptions.','12.01','start'),
    core('fight-pile','Pile In','The active player resolves the optional pile-in moves they choose with eligible units, then the other player does so. A unit may make no more than one pile-in move in this step. Check the full target and positioning requirements.','Do not insert a routine pile-in before every selected unit fights: this edition has a separate pile-in step.','Can every model in an eligible unit freely move 3 inches?','No. Models in base contact cannot move, and the move has target, closer-to, engagement, and coherency conditions. Some abilities modify the distance but not every restriction.','12.02–12.03','pile'),
    core('fight-resolve','Fight','Begin Fights First selections with the active player and alternate eligible units. When that group is exhausted, the player who moves the sequence into Remaining Combats makes the next selection. Alternate until eligible fights are resolved; return to Fights First if an eligible Fights First unit appears.','Do not replace this with a blanket “the non-active player always picks first” rule.','Who gets the next remaining-combat choice?','It depends on who transitions the sequence out of Fights First. Follow section 12.04 rather than assuming a fixed player. Select a legal normal or overrun fight type for the chosen unit.','12.04–12.06','act'),
-   core('fight-consolidate','Consolidate','After the Fight step, the active player resolves their chosen eligible consolidation moves, then the opponent. Select the required consolidation mode based on engagement, nearby enemies, or objectives, and check its conditions.','An engaging consolidation can give an enemy that has not fought a new opportunity to fight.','Is consolidation always a free move toward an objective?','No. The applicable mode has priority and restrictions. If you engage an enemy that has not fought, follow the extra fight instructions before continuing.','12.07–12.08','consolidate'),
+   core('fight-consolidate','Consolidate','After the Fight step, the active player resolves their chosen eligible consolidation moves, then the opponent. Follow the required mode and keep coherency. In an Ongoing consolidation, each model that started engaged with an enemy unit must remain engaged with that enemy unit. Your opponent then selects each engaged enemy unit that has not been selected to fight this phase, one at a time; each becomes eligible and fights.','An engaging consolidation can give an enemy that has not fought a new opportunity to fight.','Is consolidation always a free move toward an objective?','No. The applicable mode has priority and restrictions. If you engage an enemy that has not fought, follow the extra fight instructions before continuing.','12.07–12.08','consolidate'),
    core('fight-end','End of Fight','Resolve the end-of-Fight window. Check remaining end-of-turn rules in their own window before passing the turn.','Some effects last a phase, others a turn or until a later Command phase.','Does every buff disappear at this point?','No. Read each effect’s duration. End of Fight and end of turn are distinct triggers; do not expire a longer effect early.','12.09; specific durations','end')
   ]}
  ];
@@ -261,7 +261,7 @@
   "intro": "A new battle round is starting. Before the first player begins their turn, check for rules that happen now.",
   "actions": [
    "Confirm who takes the first turn this round. The order normally stays the same throughout the game.",
-   "Use any “start of the battle round” rules, then begin that player’s turn."
+   "Use any “start of the battle round” rules, then begin that player’s turn. A destroyed Warlord does not generate CP from its Warlord ability."
   ],
   "why": "A battle round contains both players’ turns. An ability that happens once per round does not refresh at the start of each turn."
  },
@@ -330,7 +330,7 @@
    "Select a unit that has not been selected to move yet. Even units staying still, in reserve, or in a transport need a movement choice.",
    "For an unengaged unit, a Normal move is up to its Move (M) characteristic. To Advance, roll one D6 and add it to M. An Advance normally prevents charging and starting actions for the rest of the turn.",
    "An engaged unit can Fall Back up to M. Choose the appropriate fall-back mode; it normally cannot shoot, charge or start an action for the rest of that turn.",
-   "Measure each model’s path, follow terrain and engagement restrictions, and finish in coherency. Then choose another unit."
+   "During Normal and Advance moves, Monsters and Vehicles can pass through friendly models and enemy models other than enemy Monsters or Vehicles. Measure each path, follow other terrain and engagement restrictions, and finish in coherency."
   ],
   "why": "Moving farther can close off options later in the turn. Pick the move type before you move the models.",
   "example": "With M 6″ and an Advance roll of 4, the maximum move is 10″. That is a limit, not a requirement to move the full distance."
@@ -338,7 +338,7 @@
  "movement-arrivals": {
   "intro": "Passengers and reserves have their own movement choices. Check these before putting the models on the table.",
   "actions": [
-   "For a unit leaving a transport, check its disembark mode and whether the transport has already moved. That can change what the passengers can do afterward.",
+   "For a unit leaving a transport, check its disembark mode and whether the transport has already moved. A unit using rapid disembark cannot use Heroic Intervention that turn.",
    "For a unit arriving from reserves, check the allowed battle round and placement restrictions before setting up every model.",
    "Finish in coherency and follow the setup restrictions. Do not add another move unless a rule allows it."
   ],
@@ -365,14 +365,14 @@
   "actions": [
    "Check the shooting type your unit can use. Normal shooting requires it to be unengaged and not to have Advanced.",
    "An unengaged unit that Advanced can use Assault shooting if it has an Assault weapon; only its Assault weapons can fire. Falling Back normally prevents shooting unless a rule makes an exception.",
-   "For each weapon, check the target, range and visibility. Being able to shoot with the unit does not mean every model or weapon can reach the same target."
+   "For each weapon, check target, range and visibility. Blast weapons cannot target an engaged enemy Monster or Vehicle. Range and visibility may come from different models in the same target unit."
   ],
   "why": "Your earlier movement choices matter here. Engaged units and indirect attacks also have their own shooting rules."
  },
  "shooting-attacks": {
   "intro": "Work through one weapon profile at a time. Keep its characteristics and any weapon abilities beside your dice.",
   "actions": [
-   "Use the weapon’s Attacks (A) value to find how many attacks it makes. Keep different attack profiles separate.",
+   "Use the weapon’s Attacks (A) value to find its attack dice. Check cover for each attacking model and keep attacks facing cover separate. Ignores Cover has no effect against a unit with Stealth.",
    "Roll one D6 per attack to hit: an unmodified 1 fails and an unmodified 6 is a Critical Hit. Otherwise, match or beat Ballistic Skill (BS) for shooting, or Weapon Skill (WS) for melee, after modifiers. Apply any specific exception.",
    "Roll one D6 for each hit to wound: an unmodified 1 fails and an unmodified 6 is a Critical Wound. Otherwise, compare the weapon’s Strength (S) with the target’s Toughness (T) on the Wound-roll table, applying relevant modifiers and exceptions.",
    "The defender sets up their allocation groups and declares the order, then rolls one Save for each wound. AP affects armour saves; an invulnerable save can apply as described in the rules.",
@@ -394,7 +394,7 @@
   "intro": "Finished shooting? Check the end-of-phase abilities before moving on to charges.",
   "actions": [
    "Resolve effects that specifically happen at the end of the Shooting phase.",
-   "End effects whose duration finishes now. Keep longer-lasting effects in mind for the next phase."
+   "Resolve end-of-phase checks while until-end-of-phase effects still apply, then let those effects expire. Keep longer effects in mind for the next phase."
   ],
   "why": "A rule lasting until the end of the turn keeps working after Shooting ends."
  },
@@ -466,7 +466,7 @@
   "actions": [
    "The active player resolves their chosen consolidations, then the other player. A consolidation is normally up to 3″ for a unit that was eligible to fight.",
    "Choose the required mode in order: stay with an ongoing combat, engage a nearby enemy, or move toward a nearby objective if the earlier modes do not apply.",
-   "Follow the mode’s final-position rules and keep coherency. After an Ongoing or Engaging consolidation, your opponent must select engaged enemy units that have not yet been selected to fight, one at a time; those units become eligible and fight."
+   "In Ongoing consolidation, each model that started engaged with an enemy unit must stay engaged with that enemy unit. Keep coherency. Your opponent selects each engaged enemy unit that has not fought, one at a time; it becomes eligible and fights."
   ],
   "why": "Consolidation is not a free move in any direction. The required mode and destination depend on the unit’s position."
  },

@@ -35,3 +35,10 @@ test('ability descriptions render beneath the label as escaped text',()=>{
 });
 
 test('army practice defaults to rule text matched to units, with no rule-name matching option',()=>{const h=harness();const html=h.render();assert.match(html,/Match rule text to a unit/);assert.doesNotMatch(html,/value="rules"/);assert.match(html,/value="units" checked/);assert.match(html,/value="timing" checked/);assert.doesNotMatch(html,/value="abilities" checked/);});
+
+test('an open quiz returns to setup when catalog content changes, instead of showing an old answer',()=>{
+ for(const opponent of [false,true]){const h=harness();h.render();if(opponent){h.change({practice_goal:'opponent'});h.render();}h.start({...(opponent?{practice_goal:'opponent'}:{})});assert.match(h.render(),/class="practice-options"/);h.content.generation++;const html=h.render();assert.match(html,/The rules have changed.*Start a new set/);assert.match(html,/id="practice-setup"/);assert.doesNotMatch(html,/class="practice-options"/);h.start({...(opponent?{practice_goal:'opponent'}:{})});assert.match(h.render(),/class="practice-options"/);}
+});
+test('unchanged content preserves an active quiz, while replacement rule arrays invalidate it without a generation counter',()=>{
+ const h=harness(false);h.render();h.start({});assert.match(h.render(),/class="practice-options"/);assert.match(h.render(),/class="practice-options"/);h.context.rules=[];assert.match(h.render(),/The rules have changed/);
+});

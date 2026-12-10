@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict');
 const C=require('../dist/content.js'),L=require('../dist/lessons.js'),B=require('../dist/list-builder.js'),A=require('../dist/activations.js'),Q=require('../dist/practice.js'),R=require('../dist/rule-reports.js'),P=require('../dist/unit-profiles.js');
 const before=require('./fixtures/agents-audit-before.json'),hosts=require('./fixtures/agents-allies-hosts.json'),{audit}=require('../scripts/audit-agents.cjs'),changes=audit(before).changes,map=new Map(changes.map(r=>[r.key,r])),after=before.map(r=>map.get(r.key)||r);
@@ -48,8 +49,8 @@ test('Rites of Teleportation grants the attached Inquisitor Deep Strike, without
  apply();const a=army(),inq=add(a,'Inquisitor'),gk=add(a,'Grey Knights Terminator Squad');B.attach(a,inq.id,gk.id);assert.equal(L.unitHasRule(inq,'deep-strike',a.faction,a),true);inq.group='';assert.equal(L.unitHasRule(inq,'deep-strike',a.faction,a),false);
 });
 test('whole-faction practice stays native, while saved-list practice includes only its actual allied units',()=>{
- apply();const full=Q.buildBank({faction:'Adepta Sororitas',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(full.questions.every(q=>!q.review?.rule?.allied));
- const a=army();for(const name of ['Callidus Assassin','Culexus Assassin','Eversor Assassin','Vindicare Assassin','Inquisitor'])add(a,name);const bank=Q.buildBank({faction:a.faction,army:a,rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(bank.questions.some(q=>q.review?.rule?.allied));assert.ok(bank.questions.every(q=>q.options.every(o=>o.faction===a.faction)));assert.ok(!bank.questions.some(q=>q.review?.units.some(u=>u.name==='Sisters of Battle Squad')));
+ apply();const full=Q.buildBank({excludeReferenceOnly:false,faction:'Adepta Sororitas',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(full.questions.every(q=>!q.review?.rule?.allied));
+ const a=army();for(const name of ['Callidus Assassin','Culexus Assassin','Eversor Assassin','Vindicare Assassin','Inquisitor'])add(a,name);const bank=Q.buildBank({excludeReferenceOnly:false,faction:a.faction,army:a,rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(bank.questions.some(q=>q.review?.rule?.allied));assert.ok(bank.questions.every(q=>q.options.every(o=>o.faction===a.faction)));assert.ok(!bank.questions.some(q=>q.review?.units.some(u=>u.name==='Sisters of Battle Squad')));
  const q=bank.questions.find(q=>q.review?.rule?.allied),context=R.practiceContext(q,after);assert.ok(context.options.some(o=>o.key===q.review.rule.sourceCatalogKey));assert.equal(context.context.snapshotChanged,false);
 });
 test('allied correction reports point to the canonical Agents unit and rule',()=>{

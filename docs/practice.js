@@ -39,7 +39,7 @@
  function timingQuestions(material,{faction,random,opponent=false,evidence=material,review}={}){
   const turn=value=>opponent?(value==='you'?'opponent':value==='opponent'?'you':'either'):value;
   const single=r=>{
-   if(r.referenceOnly||r.sourceReview)return null;
+   if(r.referenceOnly||r.sourceReview||r.summaryAudit?.unresolved===true)return null;
    const unique=new Map(L.ruleTimings(r).map(t=>[JSON.stringify([t.phase,t.turn,t.window]),t]));if(unique.size!==1)return null;
    if(r.timingAudit&&(!r.timingAudit.quizEligible||JSON.stringify([...unique.keys()].sort())!==JSON.stringify(r.timingAudit.timingKeys)))return null;
    const t=[...unique.values()][0];
@@ -59,11 +59,12 @@
    return [{id:(opponent?'opponent-timing:':'timing:')+r.id,mode:'timing',category:r.category,faction,prompt:opponent?'When does your opponent’s '+r.name+' apply?':'When can you use '+r.name+'?',clue:[effect?'Effect: '+effect:'',r.detachment?(opponent?'Opponent detachment: ':'Detachment: ')+r.detachment:'',r.units?.length?'Applies to: '+r.units.join(' · '):'',opponent?'Recall its recorded phase, player turn and timing window. Turn labels are from your perspective.':'Choose the phase, player turn and trigger window recorded for this rule.'].filter(Boolean).join('\n'),correct:label,options,review:review(r),explanation:{summary:r.summary,conditions:r.conditions||[],sourceUrl:/^https?:\/\//i.test(r.sourceUrl||'')?r.sourceUrl:'',sourceLabel:r.sourceLabel||'Current catalog study summary',detachment:r.detachment||'',...(opponent?{opponentTiming:label}:{timing:label})}}];
   });
  }
- function buildBank({rules=[],units=[],faction,army=null,excludeReferenceOnly=false,detachments:catalogDetachments=[],random=Math.random}={}){
+ function buildBank({rules=[],units=[],faction,army=null,excludeReferenceOnly=true,detachments:catalogDetachments=[],random=Math.random}={}){
   // Catalog names and summaries recur in the choice/ownership loops. Keep this
   // cache local to one build so subsequent edits cannot retain stale values.
   const normalized=new Map(),norm=value=>{if(!normalized.has(value))normalized.set(value,String(value||'').toLowerCase().replace(/[^a-z0-9]/g,''));return normalized.get(value);};
-  const matches=r=>r.siteExcluded!=='combat-patrol'&&!r.sourceReview&&(army||!r.allied)&&r.enabled!==false&&!!norm(faction)&&!!norm(r.faction)&&norm(r.faction)===norm(faction);
+  const inScope=r=>r.siteExcluded!=='combat-patrol'&&(army||!r.allied)&&r.enabled!==false&&!!norm(faction)&&!!norm(r.faction)&&norm(r.faction)===norm(faction);
+  const reviewed=r=>!r.sourceReview&&r.summaryAudit?.unresolved!==true,matches=r=>inScope(r)&&reviewed(r);
   const roster=army&&Array.isArray(army.units)?army.units:[],rosterNames=new Set(roster.map(u=>norm(u.name)));
   const validArmy=!army||!!roster.length&&!!norm(army.faction)&&(norm(army.faction)===norm(faction)||L?.factionMatches(army.faction,faction));
   const factionUnits=units.filter(matches),listUnits=validArmy?factionUnits.filter(u=>!army||roster.some(entry=>{const choices=factionUnits.filter(v=>norm(v.name)===norm(entry.name));return entry.catalogUnitId?u.id===entry.catalogUnitId:choices.length===1&&choices[0]===u;})):[];
@@ -85,7 +86,7 @@
   }
   // A repeated name within a detachment represents one possible answer.
   const unique=new Map();
-  const scoped=rules.filter(matches).map(r=>({...(M?M.enrich(r):r),faction:r.faction})),eligible=scoped.filter(relevant).filter(r=>usable(r)&&(!excludeReferenceOnly||!r.referenceOnly));
+  const scoped=rules.filter(inScope).map(r=>({...(M?M.enrich(r):r),faction:r.faction})),eligible=scoped.filter(reviewed).filter(relevant).filter(r=>usable(r)&&(!excludeReferenceOnly||!r.referenceOnly));
   for(const r of eligible){const key=[r.category,norm(r.name),norm(r.detachment)].join(':');if(!unique.has(key))unique.set(key,r);}
   const all=[...unique.values()],questions=[];
   const choices=(correct,others)=>shuffle([correct,...shuffle(others,random).slice(0,3)],random).map(option=>({...option,faction}));
@@ -125,7 +126,7 @@
    const description=clueFor(r);
    questions.push({id:'ability-unit:'+r.id,mode:'units',category:r.category,prompt:'Which of these units has this rule?',clue:description,correct:owner.id,options:choices({id:owner.id,label:owner.name},others.map(u=>({id:u.id,label:u.name}))),review:{kind:'ability',rule:ruleView(r),units:[unitView(owner)]},explanation:{...explain(r),summary:owner.name+' — '+r.name+'\n'+r.summary}});
   }
-  const timingEvidence=scoped.filter(relevant).map(r=>Object.fromEntries(['name','detachment','referenceOnly','sourceReview','timingAudit','phase','turn','window','timings'].filter(k=>r[k]!==undefined).map(k=>[k,copy(r[k])])));
+  const timingEvidence=scoped.filter(relevant).map(r=>Object.fromEntries(['name','detachment','referenceOnly','sourceReview','summaryAudit','timingAudit','phase','turn','window','timings'].filter(k=>r[k]!==undefined).map(k=>[k,copy(r[k])])));
   questions.push(...timingQuestions(all,{faction,random,evidence:timingEvidence,review:r=>({kind:'rule',rule:ruleView(r),units:selectedUnits.filter(u=>hasRule(u,r)).map(unitView)})}));
   const profiles=[];
   for(const u of selectedUnits){const read=P?P.read(u):[],names=new Map();for(const p of read){const key=norm(p.name||u.name);names.set(key,(names.get(key)||0)+1);}for(const p of read){if(names.get(norm(p.name||u.name))>1)continue;for(const f of P.fields)if(known(p[f.key],f.key))profiles.push({unit:u,profile:p,field:f,value:format(p[f.key],f.key)});}}

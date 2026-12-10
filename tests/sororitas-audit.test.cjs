@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict'),{isDeepStrictEqual:eq}=require('node:util');
 const {audit,notes,digest,reviewedDifferences}=require('../scripts/audit-sororitas.cjs'),before=require('./fixtures/sororitas-audit-before.json'),sources=require('./fixtures/sororitas-audit-sources.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),P=require('../dist/unit-profiles.js'),Q=require('../dist/practice.js'),L=require('../dist/lessons.js'),A=require('../dist/activations.js'),T=require('../dist/timeline.js'),B=require('../dist/list-builder.js');
@@ -104,7 +105,7 @@ test('stale saved wording, bearer edits, source changes, profiles and native add
  for(const edit of [r=>r[0].revision++,r=>r.find(x=>x.kind==='rule').data.summary='Saved wording',r=>r.find(x=>x.kind==='rule').data.phase=[3],r=>r.find(x=>x.kind==='unit').data.profiles=[],r=>r.find(x=>x.kind==='rule').data.importSource.record.effect={type:'changed'},r=>r.find(x=>x.kind==='rule'&&x.data.category==='enhancement').data.bearerRestrictions=[{unit_id:'saved'}],r=>r.push({...r[0],key:'new'}),r=>r.pop()]){const snapshot=structuredClone(before);edit(snapshot);assert.throws(()=>audit(snapshot),/changed|Missing entry/i);}
 });
 test('all 79 unresolved records are excluded from practice answers and distractors',()=>{
- C.apply(after);const bank=Q.buildBank({faction:'Adepta Sororitas',units:L.catalog.units,rules:L.abilities,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);const unavailable=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(unavailable.size,79);
+ C.apply(after);const bank=Q.buildBank({excludeReferenceOnly:false,faction:'Adepta Sororitas',units:L.catalog.units,rules:L.abilities,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);const unavailable=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(unavailable.size,79);
  for(const q of bank.questions){assert.ok(!unavailable.has(q.review?.rule?.id));for(const o of q.options)assert.ok(!unavailable.has(o.id));}
 });
 test('timeline retains 148 rules and actual Guide decks reach all 144 rules with known phase metadata',()=>{

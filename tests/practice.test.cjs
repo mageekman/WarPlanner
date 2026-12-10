@@ -179,3 +179,17 @@ test('opponent timing checks retain unverified duplicate evidence just like own-
  const data=timedSource();data.rules.push({...data.rules[0],id:'reference-copy',referenceOnly:true,phase:[3]});
  for(const build of [Q.buildBank,Q.buildOpponentBank]){const bank=build(data);assert.ok(bank.counts.timing>0);assert.ok(!bank.questions.some(q=>q.mode==='timing'&&q.review.rule.id==='r0'));assert.ok(bank.timingEvidence.some(r=>r.name===data.rules[0].name&&r.referenceOnly));}
 });
+
+test('own-army quizzes skip weapon/update reference cards in questions and answer choices while retaining ownership evidence',()=>{
+ const data=source();data.rules.push(rule('weapon-update','ability',{name:'Weapon correction',summary:'Bolt pistol Strength 5, AP-1; other characteristics unchanged.',referenceOnly:true,units:['Unit 0']}));
+ for(const build of [Q.buildBank,Q.buildOpponentBank]){const bank=build(data);assert.ok(bank.questions.length);assert.ok(!bank.studyRules.some(r=>r.id==='weapon-update'));assert.ok(!bank.questions.some(q=>q.review?.rule?.id==='weapon-update'||q.options.some(o=>o.id==='weapon-update')));}
+});
+test('unresolved summary audits are excluded from both practice modes without needing a separate sourceReview flag',()=>{
+ const data=source();data.rules[0].summaryAudit={unresolved:true};
+ for(const build of [Q.buildBank,Q.buildOpponentBank]){const bank=build(data);assert.ok(bank.questions.length);assert.ok(!bank.studyRules.some(r=>r.id==='r0'));assert.ok(!bank.questions.some(q=>q.review?.rule?.id==='r0'||q.options.some(o=>o.id==='r0')));}
+});
+
+test('uncertain equivalent ownership remains evidence, not a false incorrect unit option or confident timing answer',()=>{
+ const data=timedSource();data.rules.push({...data.rules[0],id:'unresolved-alias',units:['Unit 1'],phase:[3],summaryAudit:{unresolved:true}});
+ for(const build of [Q.buildBank,Q.buildOpponentBank]){const bank=build(data);const q=bank.questions.find(q=>q.id==='ability-unit:r0');if(q)assert.ok(!q.options.some(o=>o.id==='u1'));assert.ok(!bank.questions.some(q=>q.mode==='timing'&&q.review.rule.id==='r0'));assert.ok(bank.timingEvidence.some(r=>r.summaryAudit?.unresolved));}
+});

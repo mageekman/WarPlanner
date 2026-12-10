@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict'),{isDeepStrictEqual:eq}=require('node:util');
 const {audit,notes,digest}=require('../scripts/audit-drukhari.cjs'),before=require('./fixtures/drukhari-audit-before.json'),sources=require('./fixtures/drukhari-audit-sources.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),P=require('../dist/unit-profiles.js'),Q=require('../dist/practice.js'),L=require('../dist/lessons.js'),A=require('../dist/activations.js'),T=require('../dist/timeline.js');
@@ -46,7 +47,7 @@ test('concurrent edits, missing/added rows and an already-created missing datash
  for(const edit of [r=>r[0].revision++,r=>r.find(x=>x.kind==='rule').data.summary='My saved wording',r=>r.find(x=>x.kind==='unit').data.profiles=[],r=>r.find(x=>x.kind==='rule').data.importSource.record.effect={type:'changed'},r=>r.push({...r[0],key:'new'}),r=>r.pop(),r=>r.push(result.changes.find(x=>x.kind==='unit'))]){const snapshot=structuredClone(before);edit(snapshot);assert.throws(()=>audit(snapshot),/changed|Missing entry/i);}
 });
 test('all 62 unresolved records are excluded from practice answers and distractors',()=>{
- C.apply(after);const bank=Q.buildBank({faction:'Drukhari',units:L.catalog.units,rules:L.abilities,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);
+ C.apply(after);const bank=Q.buildBank({excludeReferenceOnly:false,faction:'Drukhari',units:L.catalog.units,rules:L.abilities,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);
  const unavailable=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(unavailable.size,62);for(const q of bank.questions){assert.ok(!unavailable.has(q.review?.rule?.id));for(const o of q.options)assert.ok(!unavailable.has(o.id));}
 });
 test('restored units and audited abilities work in the real guide and detachment-filtered timeline',()=>{

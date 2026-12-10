@@ -46,3 +46,13 @@ test('maintained step edits take priority over built-in friendly rewrites and wo
  const step=A.steps(s).find(x=>x.id==='shooting-attacks'),lesson=L.learningStep(step,s);
  assert.equal(lesson.intro,step.body);assert.equal(lesson.why,step.why);assert.equal(lesson.example,'');assert.ok(!lesson.actions.some(a=>a.includes('Ballistic Skill')));
 });
+
+test('December lessons teach current CP, movement, shooting and consolidation exceptions',()=>{
+ const actions=(phase,id)=>{const s=state(phase),step=A.steps(s).find(x=>x.id===id);return L.learningStep(step,s).actions.join(' ');};
+ assert.match(actions(0,'round-start'),/destroyed Warlord does not generate CP/);
+ assert.match(actions(1,'movement-select'),/enemy models other than enemy Monsters or Vehicles/);
+ assert.match(actions(1,'movement-arrivals'),/rapid disembark cannot use Heroic Intervention/);
+ assert.match(actions(2,'shooting-select'),/Blast weapons cannot target an engaged enemy Monster or Vehicle/);
+ assert.match(actions(2,'shooting-attacks'),/Ignores Cover has no effect against a unit with Stealth/);
+ const s=state(4),step=A.steps(s).find(x=>x.id==='fight-consolidate');assert.match(step.body,/each model that started engaged.*must remain engaged with that enemy unit/);assert.match(step.body,/one at a time.*eligible and fights/);
+});

@@ -47,3 +47,11 @@ test('disabled, incomplete and unsupported matchups never invent mission instruc
  assert.equal(D.matchup('', 'Disruption'),null);assert.equal(D.matchup('Priority Assets',''),null);
  assert.deepEqual(at({...s,round:6},'shooting-activations'),[]);
 });
+
+test('December Determined Acquisition excludes home and awards its new-objective condition once',()=>{
+ const mission=D.matchup('Take and Hold','Disruption');assert.equal(mission.name,'Determined Acquisition');assert.equal(mission.turn,'2VP if you control one or more non-home objectives you did not control at turn start.');assert.match(mission.command,/3VP per controlled non-home objective.*plus 3VP.*enemy territory/);
+ const s=state('Take and Hold','Disruption',{round:5,phase:4}),cards=at(s,'turn-end');assert.ok(cards.some(r=>r.text.includes(mission.command)));assert.ok(cards.some(r=>r.text.includes(mission.turn)));assert.ok(cards.every(r=>r.sourceUrl==='https://40k-rules.warhammer-community.com/en/update-log'));
+});
+test('December Punishment permits condemning Aircraft without changing the matchup',()=>{
+ assert.match(D.matchup('Purge the Foe','Disruption').start,/Enemy Aircraft can be condemned/);
+});

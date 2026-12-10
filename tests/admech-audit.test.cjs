@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {audit,notes,digest,reviewedDifferences}=require('../scripts/audit-admech.cjs'),before=require('./fixtures/admech-audit-before.json'),sources=require('./fixtures/admech-audit-sources.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),P=require('../dist/unit-profiles.js'),L=require('../dist/lessons.js'),A=require('../dist/activations.js'),B=require('../dist/list-builder.js'),Q=require('../dist/practice.js'),T=require('../dist/timeline.js');
@@ -86,7 +87,7 @@ test('normal and Combat Patrol variants retain their scopes, equipment and disti
  assert.equal(M.summaryState(get('omnispex-purge-corps-skitarii-vanguard')),'needs-summary');
 });
 test('43 unresolved rules stay outside practice and official dash stats are not fabricated quiz answers',()=>{
- C.apply(after);const bad=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(bad.size,43);const bank=Q.buildBank({faction:'Adeptus Mechanicus',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);
+ C.apply(after);const bad=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(bad.size,43);const bank=Q.buildBank({excludeReferenceOnly:false,faction:'Adeptus Mechanicus',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);
  for(const q of bank.questions){assert.ok(!bad.has(q.review?.rule?.id));for(const choice of q.options)assert.ok(!bad.has(choice.id));if(q.review?.kind==='stats')assert.ok(!q.options.some(o=>o.label==='-'));}
  const aircraft=new Set(['archaeopter-fusilave','archaeopter-stratoraptor']);assert.ok(!bank.questions.some(q=>q.review?.kind==='stats'&&aircraft.has(q.review.units[0]?.id)&&['M','OC'].includes(q.review.stat)));assert.ok(bank.questions.some(q=>q.review?.kind==='stats'&&aircraft.has(q.review.units[0]?.id)&&q.review.stat==='T'));
 });

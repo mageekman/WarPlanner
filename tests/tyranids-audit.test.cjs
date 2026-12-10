@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {audit,notes}=require('../scripts/audit-tyranids.cjs'),before=require('./fixtures/tyranids-audit-before.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),Q=require('../dist/practice.js'),L=require('../dist/lessons.js'),A=require('../dist/activations.js');
@@ -22,7 +23,7 @@ test('normal and Combat Patrol variants retain different effects, targets and du
 test('source issues identify the exact missing condition and cannot become quiz answers',()=>{
  assert.match(get('synapse').summary,/SYNAPSE anchor and TYRANIDS restriction/);assert.match(get('shadow-in-the-warp').summary,/origin, activation timing/);assert.match(get('pheromone-trail').summary,/never names the Stratagem/);assert.match(get('death-blow').summary,/destroys the bearer/);assert.match(get('psychic-terror').summary,/unspecified ability/);
  for(const n of notes.filter(n=>n.state!=='structured'))assert.notEqual(M.summaryState(native.find(r=>r.data.id===n.id).data),'available');
- C.apply(after);const bank=Q.buildBank({faction:'Tyranids',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments}),blocked=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.ok(bank.studyRules.length>100);assert.equal(bank.counts.stats,290);for(const q of bank.questions){assert.equal(q.faction,'Tyranids');assert.ok(q.options.every(o=>o.faction==='Tyranids'));assert.ok(!blocked.has(q.review.rule?.id));}
+ C.apply(after);const bank=Q.buildBank({excludeReferenceOnly:false,faction:'Tyranids',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments}),blocked=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.ok(bank.studyRules.length>100);assert.equal(bank.counts.stats,290);for(const q of bank.questions){assert.equal(q.faction,'Tyranids');assert.ok(q.options.every(o=>o.faction==='Tyranids'));assert.ok(!blocked.has(q.review.rule?.id));}
 });
 test('multi-target stratagems preserve alternative modes, proximity, faction and selected-unit limits',()=>{
  assert.match(get('endless-swarm-invasion-fleet').targetText,/up to two.*Synapse range, or one/);assert.match(get('endless-swarm-invasion-fleet').summary,/D3\+3/);

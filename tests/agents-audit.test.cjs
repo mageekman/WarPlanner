@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {audit,notes,digest}=require('../scripts/audit-agents.cjs'),before=require('./fixtures/agents-audit-before.json'),sources=require('./fixtures/agents-audit-sources.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),P=require('../dist/unit-profiles.js'),L=require('../dist/lessons.js'),Q=require('../dist/practice.js'),A=require('../dist/activations.js'),T=require('../dist/timeline.js');
@@ -42,7 +43,7 @@ test('equipment, attached providers and bodyguard recipient gates remain explici
  assert.ok(get('ancients-banner').conditions.some(c=>c.includes('Equipment gate')));assert.ok(get('narthecium').conditions.some(c=>c.includes('Equipment gate')));assert.equal(get('holy-hatred').leadingUnitRequired,true);assert.deepEqual(get('loyal-henchmen').requiredLeaderKeywords,['Inquisitor']);assert.deepEqual(get('ministorum-sermon').requiredLeaderKeywords,['Ministorum Priest']);assert.match(get('authority-of-the-inquisition').summary,/Bodyguard.*not let arbitrary Agents/s);
 });
 test('all 15 unresolved records stay outside quiz answers and distractors',()=>{
- C.apply(after);const bad=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(bad.size,15);const bank=Q.buildBank({faction:'Imperial Agents',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>50);assert.ok(bank.counts.stats>0);for(const q of bank.questions){assert.ok(!bad.has(q.review?.rule?.id));q.options.forEach(o=>assert.ok(!bad.has(o.id)));}
+ C.apply(after);const bad=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));assert.equal(bad.size,15);const bank=Q.buildBank({excludeReferenceOnly:false,faction:'Imperial Agents',rules:L.abilities,units:L.catalog.units,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>50);assert.ok(bank.counts.stats>0);for(const q of bank.questions){assert.ok(!bad.has(q.review?.rule?.id));q.options.forEach(o=>assert.ok(!bad.has(o.id)));}
 });
 test('the timeline preserves distinct pickup/phase-end triggers and source-review entries',()=>{
  C.apply(after);const model=T.build(after,{faction:'Imperial Agents'});assert.ok(model.phases.length);assert.equal(get('acrobatic-escape').timings.length,2);assert.deepEqual(get('rapid-tactical-relocation-ordo-xenos-alien-hunters').phase,[4]);assert.equal(get('rapid-tactical-relocation-ordo-xenos-alien-hunters').turn,'opponent');assert.equal(M.summaryState(get('intraneural-biotech-veiled-blade-elimination-force')),'needs-summary');

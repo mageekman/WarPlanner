@@ -1,3 +1,4 @@
+// Catalog/audit checks explicitly include reference material; default player quiz filtering is tested in practice.test.cjs.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {audit,notes,digest}=require('../scripts/audit-custodes.cjs'),before=require('./fixtures/custodes-audit-before.json'),sources=require('./fixtures/custodes-audit-sources.json');
 const C=require('../dist/content.js'),M=require('../dist/mechanics.js'),P=require('../dist/unit-profiles.js'),Q=require('../dist/practice.js'),L=require('../dist/lessons.js'),A=require('../dist/activations.js'),T=require('../dist/timeline.js');
@@ -36,7 +37,7 @@ test('stance readiness, weapon scope, defensive comparisons and limits remain ex
 test('conflicting records and the empty detachment remain identifiable and out of practice pools',()=>{
  for(const prefix of ['castellans-mark-guardians-of-the-throne','huntress-eye-null-maiden-vigil','inspirational-exemplar-auric-champions','vigil-unending-lions-of-the-emperor','swift-as-the-eagle-guardians-of-the-throne'])assert.equal(M.summaryState(get(prefix)),'needs-summary',prefix);
  assert.equal(M.summaryState(get('fearless-and-unrelenting')),'missing');C.apply(after);
- const bank=Q.buildBank({faction:'Adeptus Custodes',units:L.catalog.units,rules:L.abilities,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);
+ const bank=Q.buildBank({excludeReferenceOnly:false,faction:'Adeptus Custodes',units:L.catalog.units,rules:L.abilities,detachments:L.catalog.detachments});assert.ok(bank.studyRules.length>0);assert.ok(bank.counts.stats>0);
  const unavailable=new Set(notes.filter(n=>n.state!=='structured').map(n=>n.id));for(const q of bank.questions||[])assert.ok(!unavailable.has(q.review?.rule?.id));
 });
 test('same-name shield and reserve abilities retain their distinct mechanics and datasheet scope',()=>{
