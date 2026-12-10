@@ -1,0 +1,22 @@
+{
+  "url": "https://40k-rules.warhammer-community.com/en/adepta-sororitas/updates",
+  "version": "1.7",
+  "publishedAt": "2026-12-09",
+  "reviewedAt": "2026-12-10",
+  "provenance": "User-supplied official changelog transcript; direct access returned HTTP 403.",
+  "strategic": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+  "recipients": [
+    "Canoness",
+    "Canoness with Jump Pack",
+    "Intranzia Fraye",
+    "Junith Eruita",
+    "Morvenn Vahl"
+  ],
+  "tactical": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+  "interventionFAQ": "When using the Divine Intervention stratagem, can I use any of the Miracle dice that were generated when that CHARACTER was destroyed as part of the Miracle dice I can discard to set that CHARACTER back up? Yes.",
+  "blinding": "TARGET: One ADEPTA SORORITAS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks, or one friendly ADEPTA SORORITAS JUMP PACK unit within 3 inches of such a unit. EFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll. If you targeted an ADEPTA SORORITAS JUMP PACK unit from your army with this Stratagem, then until the end of the phase, while a friendly ADEPTA SORORITAS INFANTRY unit is within 3 inches of your unit, each time an attack targets that unit, subtract 1 from the Hit roll.",
+  "miracle": "If your Army Faction is ADEPTA SORORITAS, you gain 1 Miracle dice at the start of each turn and each time an ADEPTA SORORITAS unit from your army is destroyed. Roll one D6 for its value; it cannot be changed or re-rolled unless a rule specifically states otherwise.",
+  "attackFAQ": "An attacking unit can substitute before rolling hit rolls, wound rolls, or a single damage roll. A target unit can substitute before rolling saves. A Miracle dice can be used as part of a re-roll, but a previously spent Miracle dice is lost and the Act still counts as used.",
+  "relicFAQ": "Can the Triumph of Saint Katherine’s Simulacrum of the Ebon Chalice Relics of the Matriarchs ability be used to substitute two dice in a single roll? No.",
+  "immolator": "At the start of the Declare Battle Formations step, you can select one Battle Sisters Squad, Dominion Squad or Sisters Novitiate Squad from your army. That unit is split into two units, each containing as equal a number of models as possible. Make a note of which models form each new unit. If splitting a unit with Cherub, only one new unit can use it during the battle; note which. One unit must start embarked within this TRANSPORT. The other can start embarked within another TRANSPORT or be deployed as a separate unit."
+}
