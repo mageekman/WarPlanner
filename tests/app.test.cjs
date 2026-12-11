@@ -740,3 +740,8 @@ test('dismissed homepage updates stay hidden through navigation, refresh and acc
 });
 
 test('rebrand announcement thanks Molly and appears after the previous update was dismissed',()=>{const a=app();a.run("state.dismissedHomeUpdate='2026-12-10';state.view='overview';render();");assert.match(a.html(),/WarPlanner is now Learn Your Rules/);assert.match(a.html(),/Molly/);assert.match(a.html(),/src="lyr-logo.svg"/);a.click({action:'dismiss-home-updates'});assert.doesNotMatch(a.html(),/home-update-banner/);});
+
+test('homepage reset ends the guide, hides its card and persists setup-only navigation without deleting lists',()=>{
+ const a=app();a.run("state.round=3;state.phase=2;state.reviewedReminders={example:true};state.guideAnyTimeOpen=true;render();");a.click({view:'overview'});assert.match(a.html(),/class="home-current"/);assert.match(a.html(),/View list[\s\S]*Reset guide/);const before=savedState(a.store,'warplan.prototype.v1');a.click({action:'reset-home-guide'});assert.doesNotMatch(a.html(),/class="home-current"/);const reset=savedState(a.store,'warplan.prototype.v1');assert.equal(reset.view,'overview');assert.equal(reset.guideStarted,false);assert.equal(reset.round,1);assert.equal(reset.phase,0);assert.deepEqual(reset.reviewedReminders,{});assert.deepEqual(reset.army,before.army);assert.deepEqual(reset.savedLists,before.savedLists);
+ const restored=app([...a.store],{setup:true});restored.click({view:'overview'});assert.doesNotMatch(restored.html(),/class="home-current"/);restored.click({view:'guide'});assert.match(restored.html(),/Start your guide/);restored.start();restored.click({view:'overview'});assert.match(restored.html(),/class="home-current"/);assert.match(restored.html(),/Round 1/);
+});
