@@ -1,7 +1,7 @@
 /* Public release notes, shared by signed-in and signed-out visitors. */
 (function(root){
  'use strict';
- const version='0.29.0';
+ const version='1.0.0';
  const entries=[{date:'2026-12-10',label:'December 10, 2026',version,title:'Learn Your Rules: new name, more ways to learn',items:[
   ['December Rules Update','Faction and core rules are up to date with the December update, with practice quiz content and timing aligned to the revised rules.'],
   ['Learn Your Rules (LYR)','WarPlanner is now Learn Your Rules, with a new lyre-and-sword logo, favicon, and learnyourrules.com address. A big thank-you to Molly for helping with the name!'],
@@ -9,7 +9,7 @@
   ['Private Homebrew Content','Create custom rules, units, and detachments that belong only to your account. Use custom units and detachments in lists, assign rules to them, and optionally include custom rules in practice quizzes.'],
   ['Guided Play Settings','Show or hide custom rulesets alongside the existing rule-type filters. Settings now open in a scrollable dialog that fits mobile screens, with changes applied through Reload Guide.'],
   ['Clearer Printable Guides','Printer-friendly guide checklists include unit names, rule names, and rule types such as abilities, stratagems, and enhancements.'],
-  ['Expanded Getting Started','An eight-topic walkthrough covers army setup, guide modes and settings, practice, custom content, printing, and support, with topic shortcuts and unnumbered titles.']
+  ['Expanded Getting Started','An eight-topic walkthrough covers army setup, guide modes and settings, practice, custom content, printing, and support, with topic shortcuts.']
  ]},{date:'2026-11-17',label:'November 16–17, 2026',title:'Learn Your Rules feature updates',items:[
   ['Learn to Play','Step-by-step core rules alongside your army’s abilities, with examples, quick questions, and collapsible explanations.'],
   ['Smoother Game Guide','Faster loading and swiping, optional empty-step skipping, an “Any time” rules section, and improved progress saving.'],
