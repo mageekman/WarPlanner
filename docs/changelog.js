@@ -1,7 +1,16 @@
 /* Public release notes, shared by signed-in and signed-out visitors. */
 (function(root){
  'use strict';
- const entries=[{date:'2026-11-17',label:'November 16–17, 2026',title:'Learn Your Rules feature updates',items:[
+ const version='0.29.0';
+ const entries=[{date:'2026-12-10',label:'December 10, 2026',version,title:'Learn Your Rules: new name, more ways to learn',items:[
+  ['December Rules Update','Faction and core rules are up to date with the December update, with practice quiz content and timing aligned to the revised rules.'],
+  ['Learn Your Rules (LYR)','WarPlanner is now Learn Your Rules, with a new lyre-and-sword logo, favicon, and learnyourrules.com address. A big thank-you to Molly for helping with the name!'],
+  ['Simpler Homepage & Navigation','Large shortcuts for Guided Play, My Army Lists, Practice Quiz, and My Rules; Getting Started above the shortcuts; dismissible update announcements; and a cleaner sidebar. The header now shows the supported 40K rules edition.'],
+  ['Private Homebrew Content','Create custom rules, units, and detachments that belong only to your account. Use custom units and detachments in lists, assign rules to them, and optionally include custom rules in practice quizzes.'],
+  ['Guided Play Settings','Show or hide custom rulesets alongside the existing rule-type filters. Settings now open in a scrollable dialog that fits mobile screens, with changes applied through Reload Guide.'],
+  ['Clearer Printable Guides','Printer-friendly guide checklists include unit names, rule names, and rule types such as abilities, stratagems, and enhancements.'],
+  ['Expanded Getting Started','An eight-topic walkthrough covers army setup, guide modes and settings, practice, custom content, printing, and support, with topic shortcuts and unnumbered titles.']
+ ]},{date:'2026-11-17',label:'November 16–17, 2026',title:'Learn Your Rules feature updates',items:[
   ['Learn to Play','Step-by-step core rules alongside your army’s abilities, with examples, quick questions, and collapsible explanations.'],
   ['Smoother Game Guide','Faster loading and swiping, optional empty-step skipping, an “Any time” rules section, and improved progress saving.'],
   ['More Guide Control','Settings before starting, rule-type filters, a collapsible phase overview, and optional disposition matchup reminders.'],
@@ -13,8 +22,8 @@
   ['Visual Polish','Updated logo and favicon, simpler rule cards, aligned controls, and the restored dark theme.']
  ]}];
  const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- function render(){return `<header class="changelog-header"><h2 id="changelog-title">Changelog</h2><button type="button" class="icon-button" data-close-changelog aria-label="Close changelog" autofocus>×</button></header>${entries.map(entry=>`<article class="changelog-entry"><time datetime="${e(entry.date)}">${e(entry.label)}</time><h3>${e(entry.title)}</h3><ul>${entry.items.map(([name,description])=>`<li><strong>${e(name)}:</strong> ${e(description)}</li>`).join('')}</ul></article>`).join('')}`;}
- if(typeof module!=='undefined'&&module.exports){module.exports={entries,render};return;}
+ function render(){return `<header class="changelog-header"><div><h2 id="changelog-title">Changelog</h2><p class="changelog-current-version">Current version: v${e(version)}</p></div><button type="button" class="icon-button" data-close-changelog aria-label="Close changelog" autofocus>×</button></header>${entries.map(entry=>`<article class="changelog-entry"><time datetime="${e(entry.date)}">${e(entry.label)}</time>${entry.version?`<span class="changelog-version">v${e(entry.version)}</span>`:''}<h3>${e(entry.title)}</h3><ul>${entry.items.map(([name,description])=>`<li><strong>${e(name)}:</strong> ${e(description)}</li>`).join('')}</ul></article>`).join('')}`;}
+ if(typeof module!=='undefined'&&module.exports){module.exports={entries,render,version};return;}
  let dialog=null;
  function open(){if(!dialog){dialog=document.createElement('dialog');dialog.className='changelog-dialog';dialog.setAttribute('aria-labelledby','changelog-title');dialog.innerHTML=render();document.body.append(dialog);}if(!dialog.open)dialog.showModal();}
  document.addEventListener('click',event=>{if(event.target.closest?.('[data-open-changelog]'))open();else if(event.target.closest?.('[data-close-changelog]'))dialog?.close();});

@@ -327,7 +327,7 @@ test('account storage loads server lists over a stale cache and submits changes 
  const a=app([['warplanner.account.owner.v1',JSON.stringify(cached)]],{hosted:true,setup:true});
  const calls=[],service={schedule:lists=>calls.push(structuredClone(lists)),dispose(){},flush:()=>Promise.resolve()};
  a.cloudAccount({id:'owner'},[{id:'a',army:{...army,name:'Account version'},warnings:[],renames:{},cloudRevision:2}],service);
- a.click({view:'army'});assert.match(a.html(),/Account version/);assert.doesNotMatch(a.html(),/Old device copy/);assert.match(a.html(),/Lists saved to account/);assert.ok(calls.length>0);
+ a.click({view:'army'});assert.match(a.html(),/Account version/);assert.doesNotMatch(a.html(),/Old device copy/);assert.match(a.html(),/40K · 11th Edition/);assert.ok(calls.length>0);
  a.cloudStatus('error');a.click({view:'army'});assert.match(a.html(),/Your lists have not saved to your account yet/);assert.match(a.html(),/data-action="retry-list-save"/);
 });
 test('migration reads only the authenticated account cache and retains all its local lists',()=>{
