@@ -1,0 +1,18 @@
+/* Load the study tools only after account verification. Scripts download together and execute in dependency order. */
+(function(root){
+ 'use strict';
+ const scripts=["core.js", "aeldari-data.js", "allies.js", "lessons.js", "activations.js", "list-builder.js", "admech-notes.js", "rule-notes.js", "rule-summaries.js", "aeldari-audit.js", "mechanics.js", "unit-profiles.js", "runtime-cache.js", "content.js", "personal-rules.js", "rule-reports.js", "report-ui.js", "report-picker.js", "study-cards.js", "practice.js", "practice-ui.js", "navigation.js", "dispositions.js", "workshop-loader.js", "onboarding.js", "import-review.js", "guide-print.js", "account-service.js", "account.js", "app.js", "cloud-lists.js"];
+ let pending;
+ root.loadWarPlannerApp=()=>{
+  if(!pending)pending=new Promise((resolve,reject)=>{
+   let remaining=scripts.length;
+   for(const src of scripts){
+    const script=document.createElement('script');script.src=src;script.async=false;
+    script.onload=()=>{if(--remaining===0)resolve();};
+    script.onerror=()=>reject(Error('Could not load the app. Please reload the page and try again.'));
+    document.head.append(script);
+   }
+  });
+  return pending;
+ };
+})(window);

@@ -225,7 +225,7 @@
  function create(client,userId,{runtime=false,cache=root.WarPlannerRuntimeCache}={}){
   let records=[],personalRecords=[],isAdmin=false,disposed=false,version=0,excludedKeys=[],workshopReady=!runtime,workshopJob=null;
   const cacheKey='runtime-v1:'+String(client.supabaseUrl||'default')+':'+userId;
-  const cacheCall=async(method,...args)=>{try{return await cache?.[method]?.(...args);}catch{return null;}};
+  const cacheCall=async(method,...args)=>{let timer;try{return await Promise.race([Promise.resolve().then(()=>cache?.[method]?.(...args)),new Promise(resolve=>{timer=setTimeout(()=>resolve(null),1000);})]);}catch{return null;}finally{clearTimeout(timer);}};
   const invalidateCache=()=>{if(runtime)void cacheCall('remove',cacheKey);};
   const check=()=>{if(disposed)throw Error('This account session has ended.');};
   const result=r=>{if(r.error){const e=Error(r.error.message||'The content database could not be reached.');e.code=r.error.code;throw e;}return r.data;};
@@ -250,9 +250,9 @@
   }
   async function readRuntime(){
    for(let attempt=0;attempt<2;attempt++){
-    check();const manifest=result(await client.rpc('runtime_catalog_manifest'));check();
+    check();const [response,cached]=await Promise.all([client.rpc('runtime_catalog_manifest'),cacheCall('get',cacheKey)]);const manifest=result(response);check();
     if(manifest?.format!==1||typeof manifest.version!=='string'||!Number.isInteger(manifest.count)||manifest.count<0||!Array.isArray(manifest.excludedKeys)||manifest.excludedKeys.some(k=>typeof k!=='string'))throw Error('Invalid runtime catalog manifest.');
-    const cached=await cacheCall('get',cacheKey);check();let all;
+    let all;
     if(cached?.format===1&&cached.version===manifest.version&&Array.isArray(cached.rows)&&cached.rows.length===manifest.count){
      try{validateRuntime(cached.rows,manifest);all=cached.rows;}catch{await cacheCall('remove',cacheKey);}
     }

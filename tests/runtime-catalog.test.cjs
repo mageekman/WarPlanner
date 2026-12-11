@@ -44,3 +44,4 @@ test('catalog publication waits for required compatibility data, including cache
   global.WarPlannerAeldariAudit.ensure=async()=>{throw Error('Compatibility download failed')};h.change();await assert.rejects(h.service.load(),/Compatibility/);assert.equal(h.service.records[0].data.id,'runtime-test');
  }finally{if(prior===undefined)delete global.WarPlannerAeldariAudit;else global.WarPlannerAeldariAudit=prior;}
 });
+test('an unresponsive cache cannot hang account loading',async()=>{const h=setup();const service=C.create(h.client,'timeout',{runtime:true,cache:{get:()=>new Promise(()=>{}),put:async()=>{}}});await service.load();assert.equal(service.records.length,1);assert.ok(h.calls.includes('runtime_catalog_page'));service.dispose();});
