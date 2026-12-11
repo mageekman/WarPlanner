@@ -687,3 +687,13 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 .site-footer-info a{color:var(--teal)}
 .site-footer .site-footer-actions{position:static;align-self:flex-end;justify-content:flex-end;max-width:100%;flex-wrap:wrap}
 @media(max-width:500px){.site-footer{padding:22px 18px;gap:15px}}
+/* Compact mobile branding and a readable, right-aligned rules version. */
+@media(max-width:700px){
+ .brand:after{display:none}
+ .topbar>.page-breadcrumb{display:none}
+ .topbar{justify-content:flex-end;padding-bottom:12px}
+ .topbar>.top-status{margin-left:auto;text-align:right;justify-content:flex-end;font-size:10px;line-height:1.5}
+ .top-status>.dot{display:none}
+ .rules-edition>span{display:block}
+ .rules-edition>.edition-separator{display:none}
+}
