@@ -211,7 +211,18 @@
   const timings=[{phase,turn,window}];
   return {...rule,phase,turn,window,timings,timingOverride:true,triggerText:timings.map(timingLabel).join('; ')};
  }
- function forStep(state,step,candidates=abilities,armyMatched=false){return candidates.map(a=>guideRule(a,state)).filter(Boolean).filter(a=>{
+ // One reference plus action-specific reminders; canonical Workshop data and
+ // quiz timings remain intact. Synthetic cards always edit the source rule.
+ function guideReminders(rules){return rules.flatMap(rule=>{
+  if(rule.guidePresentation||rule.id!=='cult-ambush-genestealer-cults'||rule.personalRule||rule.allied)return [rule];
+  const sourceCatalogKey=rule.sourceCatalogKey||'rule:'+rule.id,base={...rule,sourceCatalogKey,guidePresentation:true,guideShared:true};
+  const reminder=(suffix,name,turn,window,summary,triggerText)=>({...base,id:rule.id+'-guide-'+suffix,name,summary,targetText:suffix==='protect'?'Your Cult Ambush markers':suffix==='return'?'Units in Cult Ambush and surviving markers':'Units in Cult Ambush eligible for Strategic Reserves arrival',conditions:[],triggerText,phase:[1],turn,window,timings:[{phase:[1],turn,window}],timingOverride:true,guide:{...rule.guide,anyTime:false,order:'normal'}});
+  return [{...base,name:'Cult Ambush — replace a destroyed unit',triggerText:'When an eligible unit is destroyed · optional Resurgence point spend',phase:[0,1,2,3,4],turn:'either',window:'react',timings:[{phase:[0,1,2,3,4],turn:'either',window:'react'}],guide:{...rule.guide,anyTime:true}},
+   reminder('arrive','Bring in Cult Ambush reserves','you','arrivals','Choose whether to bring units in Cult Ambush onto the battlefield using the normal Strategic Reserves rules in a subsequent turn, including your first turn. Follow the normal placement restrictions. Rapid Ingress cannot target these units.','Your Movement phase · resolve eligible Strategic Reserves arrivals'),
+   reminder('protect','Check your Cult Ambush markers','opponent','start','Keep an eye on your markers as your opponent moves: remove a marker when an enemy model (excluding AIRCRAFT) ends any kind of move within 8 inches of it.','Before your opponent moves · remember to check each completed enemy move'),
+   reminder('return','Return units through surviving Cult Ambush markers','opponent','end','For each marker remaining at the end of your opponent’s next Movement phase, you can select one unit in Cult Ambush to make an ingress move. Set up at least one model touching the marker and every other model wholly within 3 inches of it, then remove that marker. This is allowed in battle round 1; enemy reserve-denial restrictions still apply.','End of your opponent’s next Movement phase · resolve surviving markers')];
+ });}
+ function forStep(state,step,candidates=abilities,armyMatched=false){return guideReminders(candidates).map(a=>guideRule(a,state)).filter(Boolean).filter(a=>{
   return timingMatches(a,state,step)&&(armyMatched||matches(a,state.army));
  }).map(a=>!a.adminManaged&&sequencing[a.id]&&sequencing[a.id].steps.includes(step.id)?{...a,sequencePreview:true,sequence:sequencing[a.id]}:a)
  .sort((a,b)=>(sequencing[a.id]?.priority??100)-(sequencing[b.id]?.priority??100));}
@@ -589,6 +600,6 @@
 
  const stepOverrides=new Map();
  const applyStep=step=>{const data=stepOverrides.get(step.id);if(!data)return step;const result={...step};for(const key of ['title','body','why','question','answer','section','sourceIds','status','sourceUrl','sourceLabel'])if(data[key]!==undefined)result[key]=data[key];return result;};
- const api={learningStep,isDeepStrike,guideRule,guideSettings,guideMeta,ruleGuideMeta,stepOverrides,applyStep,timingWindows,ruleTimings,timingsFor,ruleMatchesContext,timingLabel,ruleTimingLabel,timingMatches,fightMovementWindows,ruleMemberships,ruleFactions,ruleDetachments,ruleInFaction,ruleInArmy,factionMatches,armyDetachments,enhancementEquipped,catalog,aliases,unitInfo,unitInRule,unitHasRule,revision,sources,categories,phases,abilities,prebattle,getSteps,forStep,matches,isAeldari};
+ const api={learningStep,isDeepStrike,guideReminders,guideRule,guideSettings,guideMeta,ruleGuideMeta,stepOverrides,applyStep,timingWindows,ruleTimings,timingsFor,ruleMatchesContext,timingLabel,ruleTimingLabel,timingMatches,fightMovementWindows,ruleMemberships,ruleFactions,ruleDetachments,ruleInFaction,ruleInArmy,factionMatches,armyDetachments,enhancementEquipped,catalog,aliases,unitInfo,unitInRule,unitHasRule,revision,sources,categories,phases,abilities,prebattle,getSteps,forStep,matches,isAeldari};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WarPlanLessons=api;
 })(typeof window!=='undefined'?window:globalThis);

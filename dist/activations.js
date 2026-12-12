@@ -151,7 +151,7 @@
   }
   return [];
  }
- function activationCandidates(state,rules=L.abilities,armyMatched=false){return rules.map(a=>L.guideRule(a,state)).filter(Boolean).filter(a=>a.expanded&&L.ruleMatchesContext(a,state)&&(armyMatched||L.matches(a,state.army))).flatMap(a=>L.timingsFor(a,state).filter(t=>['act','select','before','react','after','arrivals'].includes(t.window)).map(t=>a.timings?{...a,window:t.window}:a));}
+ function activationCandidates(state,rules=L.abilities,armyMatched=false){return L.guideReminders(rules).map(a=>L.guideRule(a,state)).filter(Boolean).filter(a=>a.expanded&&L.ruleMatchesContext(a,state)&&(armyMatched||L.matches(a,state.army))).flatMap(a=>L.timingsFor(a,state).filter(t=>['act','select','before','react','after','arrivals'].includes(t.window)).map(t=>a.timings?{...a,window:t.window}:a));}
  function stages(state,unit,mode,candidates){
   const rows=baseStages(state,unit,mode);
   if(!unit||!rows.length)return rows;
@@ -178,7 +178,7 @@
  function flashcards(state,step,prepared=null){
   const sharedMap=new Map(),types=new Map();
   const candidates=step.activationMode?(prepared?.activation||activationCandidates(state)):null;
-  const stepCards=step.activationMode?null:step.anyTime?(prepared?.rules||L.abilities).map(a=>L.guideRule(a,state)).filter(a=>a&&isAnyTimeRule(a,state)&&L.ruleMatchesContext(a,state)&&(prepared||L.matches(a,state.army))):L.forStep(state,step,prepared?.rules,!!prepared).filter(a=>!a.sequencePreview);
+  const stepCards=step.activationMode?null:step.anyTime?L.guideReminders(prepared?.rules||L.abilities).map(a=>L.guideRule(a,state)).filter(a=>a&&isAnyTimeRule(a,state)&&L.ruleMatchesContext(a,state)&&(prepared||L.matches(a,state.army))):L.forStep(state,step,prepared?.rules,!!prepared).filter(a=>!a.sequencePreview);
   const ruleKey=a=>JSON.stringify([a.id,a.name,a.summary,a.conditions,a.sourceIds]);
   function typeFor(member){
    const key=norm(member.name)+(member.catalogUnitId?'|'+member.catalogUnitId:'');
@@ -250,7 +250,7 @@
   function prepare(state){
    const generation=root.WarPlannerContent?.generation;
    const next=JSON.stringify([generation??null,state.army,state.firstPlayer,state.guideMode,state.guideShowCoreStratagems===true,state.guideShowDeepStrike!==false,state.guideRuleTypes]);
-   if(context!==next){reset();context=next;armyRules=L.abilities.filter(a=>L.matches(a,state.army));}
+   if(context!==next){reset();context=next;armyRules=L.guideReminders(L.abilities.filter(a=>L.matches(a,state.army)));}
   }
   function deck(state,step,skipAnyTime=false){
    prepare(state);

@@ -2,7 +2,10 @@
 (function(root){
  'use strict';
  const version='1.0.0';
- const entries=[{date:'2026-12-10',label:'December 10, 2026',version,title:'Learn Your Rules: new name, more ways to learn',items:[
+ const entries=[{date:'2026-12-11',label:'December 11, 2026',version,title:'Chaos allies and clearer Cult Ambush reminders',items:[
+  ['Chaos Space Marines','Add allied Chaos Daemons through unit search or list import. Allies use their Daemons datasheets and abilities, with Daemonic Pact reminders for points, Battleline requirements, Warlord restrictions, and enhancements.'],
+  ['Genestealer Cults','Cult Ambush now has one full reference under Any time this phase, with short, action-based Movement reminders for reserves arrivals, checking markers, and returning units through surviving markers.']
+ ]},{date:'2026-12-10',label:'December 10, 2026',version,title:'Learn Your Rules: new name, more ways to learn',items:[
   ['December Rules Update','Faction and core rules are up to date with the December update, with practice quiz content and timing aligned to the revised rules.'],
   ['Learn Your Rules (LYR)','WarPlanner is now Learn Your Rules, with a new lyre-and-sword logo, favicon, and learnyourrules.com address. A big thank-you to Molly for helping with the name!'],
   ['Simpler Homepage & Navigation','Large shortcuts for Guided Play, My Army Lists, Practice Quiz, and My Rules; Getting Started above the shortcuts; dismissible update announcements; and a cleaner sidebar. The header now shows the supported 40K rules edition.'],
