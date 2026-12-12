@@ -6,14 +6,35 @@
  const confirmPassword=document.querySelector('#auth-password-confirm');
  const message=document.querySelector('#auth-message'), submit=document.querySelector('#auth-submit');
  const loading=document.querySelector('#auth-loading'),entry=document.querySelector('#auth-entry');
+ const confirmation=document.querySelector('#auth-confirmation'),resend=document.querySelector('#auth-resend'),confirmationMessage=document.querySelector('#auth-confirmation-message');
+ const confirmationKey='lyr.signup-confirmation.v1';let confirmationEmail='',resendAt=0,confirmationTimer=null;
+ const cooldowns=new Map();
+ try{const saved=JSON.parse(window.sessionStorage?.getItem(confirmationKey)||'null');if(saved&&typeof saved.email==='string'&&saved.email.length<=254&&saved.email.includes('@')&&Number.isFinite(saved.createdAt)&&Date.now()-saved.createdAt<86400000&&Number.isFinite(saved.resendAt)){confirmationEmail=saved.email;resendAt=Math.min(saved.resendAt,Date.now()+3600000);cooldowns.set(saved.email.toLowerCase(),resendAt);}}catch{}
  let mode='signin',busy=false,accountId=null,sessionRevision=0,pendingAccount=null,authEventVersion=0,latestAuthUser;
  const config=window.WARPLANNER_CONFIG;
  function report(text){message.textContent=text;}
- function showView(view){screen.hidden=view==='app';app.hidden=view!=='app';loading.hidden=view!=='loading';entry.hidden=view!=='entry';}
+ function showView(view){screen.hidden=view==='app';app.hidden=view!=='app';loading.hidden=view!=='loading';entry.hidden=view!=='entry';confirmation.hidden=view!=='confirmation';if(view==='confirmation'){document.querySelector('#auth-confirmation-email').textContent=confirmationEmail;updateConfirmation();}else if(confirmationTimer){clearTimeout(confirmationTimer);confirmationTimer=null;}}
+ function updateConfirmation(){
+  if(confirmationTimer){clearTimeout(confirmationTimer);confirmationTimer=null;}
+  const remaining=Math.max(0,Math.ceil((resendAt-Date.now())/1000));resend.disabled=busy||remaining>0;resend.textContent=busy?'Sending…':remaining?'Resend confirmation in '+remaining+'s':'Resend confirmation email';
+  if(remaining&&!confirmation.hidden){confirmationTimer=setTimeout(updateConfirmation,1000);confirmationTimer?.unref?.();}
+ }
+ function rememberConfirmation(){try{window.sessionStorage?.setItem(confirmationKey,JSON.stringify({email:confirmationEmail,resendAt,createdAt:Date.now()}));}catch{}}
+ function clearConfirmation(){confirmationEmail='';resendAt=0;try{window.sessionStorage?.removeItem(confirmationKey);}catch{}if(confirmationTimer){clearTimeout(confirmationTimer);confirmationTimer=null;}}
+ function pendingConfirmation(address,seconds=60,text=''){
+  confirmationEmail=address;resendAt=Math.max(Date.now()+seconds*1000,cooldowns.get(address.toLowerCase())||0);cooldowns.set(address.toLowerCase(),resendAt);password.value='';confirmPassword.value='';confirmationMessage.textContent=text;rememberConfirmation();showView('confirmation');document.querySelector('#auth-confirmation-title').focus();
+ }
+ function retrySeconds(error){const match=String(error?.message||'').match(/(?:after|in)\s+(\d+)\s+seconds?/i);return match?Math.min(3600,Math.max(1,Number(match[1]))):null;}
+ async function resendConfirmation(){
+  if(busy||!confirmationEmail||Date.now()<resendAt)return;const address=confirmationEmail;busy=true;confirmationMessage.textContent='';updateConfirmation();
+  try{const result=await client.auth.resend({type:'signup',email:address,options:{emailRedirectTo:redirectTo}});if(result.error)throw result.error;if(!accountId&&!pendingAccount&&confirmationEmail===address)pendingConfirmation(address,60,'Confirmation email requested. Please check your inbox and spam folder.');}
+  catch(error){if(!accountId&&!pendingAccount&&confirmationEmail===address){const seconds=retrySeconds(error);if(seconds||error.status===429){resendAt=Date.now()+(seconds||60)*1000;cooldowns.set(address.toLowerCase(),resendAt);rememberConfirmation();}confirmationMessage.textContent=seconds?'A confirmation email was requested recently. Please wait for the countdown before trying again.':error.message||'Could not resend the confirmation email. Please try again.';}}
+  finally{busy=false;updateConfirmation();}
+ }
  function showLoading(title,detail){document.querySelector('#auth-loading-title').textContent=title;document.querySelector('#auth-loading-message').textContent=detail;showView('loading');}
  function disposePending(){pendingAccount?.personal?.dispose();pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
  function setMode(value){
-  mode=value; report('');
+  clearConfirmation();mode=value;showView('entry');report('');
   confirmPassword.value='';confirmPassword.hidden=mode!=='signup';confirmPassword.disabled=mode!=='signup';confirmPassword.required=mode==='signup';
   document.querySelector('label[for="auth-password-confirm"]').hidden=mode!=='signup';
   confirmPassword.removeAttribute('aria-invalid');
@@ -26,7 +47,7 @@
   password.autocomplete=mode==='signup'||mode==='update'?'new-password':'current-password';
  }
  function showSession(session){
-  if(!session){window.WarPlannerAccount?.setService(null);const hadAccount=!!accountId||!!pendingAccount;++sessionRevision;disposePending();accountId=null;if(hadAccount)window.clearWarPlannerAccount?.();showView('entry');return Promise.resolve();}
+  if(!session){window.WarPlannerAccount?.setService(null);const hadAccount=!!accountId||!!pendingAccount;++sessionRevision;disposePending();accountId=null;if(hadAccount){clearConfirmation();window.clearWarPlannerAccount?.();}showView(confirmationEmail?'confirmation':'entry');return Promise.resolve();}
   if(accountId===session.user.id){window.WarPlannerAccount?.setUser(session.user);showView('app');return Promise.resolve();}
   // INITIAL_SESSION, SIGNED_IN and the password response can describe the same
   // login. They share one verified load instead of cancelling each other.
@@ -59,7 +80,7 @@
    }}),identity.user);
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
    report('');
-   accountId=identity.user.id;showView('app');
+   clearConfirmation();accountId=identity.user.id;showView('app');
   }catch(error){request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
  }
  showLoading('Restoring your session…','Checking whether you are already signed in…');
@@ -76,6 +97,8 @@
  const initialVersion=authEventVersion;
  client.auth.getSession().then(({data,error})=>{if(initialVersion!==authEventVersion||mode==='update')return;if(error)throw error;return showSession(data.session);}).catch(()=>{if(initialVersion===authEventVersion&&mode!=='update'){showSession(null);report('Could not restore your session. Please sign in again.');}});
  document.addEventListener('click',async event=>{
+  const action=event.target.closest('[data-auth-confirmation]')?.dataset.authConfirmation;
+  if(action&&!busy){if(action==='resend')await resendConfirmation();else if(action==='signin'){email.value=confirmationEmail;setMode('signin');password.focus();}else if(action==='change-email'){setMode('signup');email.focus();}return;}
   const toggle=event.target.closest('[data-auth-mode]');
   if(toggle&&!busy){setMode(toggle.dataset.authMode);return;}
   if(event.target.closest('[data-auth-signout]')&&!busy){
@@ -90,7 +113,8 @@
  });
  for(const field of [password,confirmPassword])field.addEventListener('input',()=>{if(mode==='signup'){confirmPassword.removeAttribute('aria-invalid');report('');}});
  form.addEventListener('submit',async event=>{
-  event.preventDefault();if(busy)return;
+  event.preventDefault();if(busy||!confirmation.hidden)return;
+  if(mode==='signup'&&(cooldowns.get(email.value.trim().toLowerCase())||0)>Date.now()){pendingConfirmation(email.value.trim(),Math.ceil((cooldowns.get(email.value.trim().toLowerCase())-Date.now())/1000));return;}
   if(mode==='signup'&&(!confirmPassword.value||confirmPassword.value!==password.value)){report(confirmPassword.value?"Passwords don’t match. Please enter the same password in both fields.":'Please confirm your password.');confirmPassword.setAttribute('aria-invalid','true');confirmPassword.focus();return;}
   busy=true;submit.disabled=true;report('');
   const operationVersion=authEventVersion;
@@ -104,11 +128,11 @@
    else result=await client.auth.signInWithPassword(credentials);
    if(result.error)throw result.error;
    password.value='';confirmPassword.value='';confirmPassword.removeAttribute('aria-invalid');
-   if(mode==='signup'&&!result.data.session){showView('entry');report('Check your email to confirm your account, then sign in.');}
+   if(mode==='signup'&&!result.data.session){pendingConfirmation(credentials.email);}
    else if(mode==='reset'){showView('entry');report('If an account exists for that email, you will receive a password reset link.');}
    else if(mode==='update'){setMode('signin');await showSession((await client.auth.getSession()).data.session);}
    else if(operationVersion===authEventVersion||latestAuthUser===result.data.session?.user.id)await showSession(result.data.session);
-  }catch(error){if(!accountId&&!pendingAccount){showView('entry');report(error.message||'Unable to complete that request. Please try again.');}}
-  finally{busy=false;submit.disabled=false;}
+  }catch(error){if(!accountId&&!pendingAccount){const seconds=mode==='signup'?retrySeconds(error):null;if(seconds)pendingConfirmation(email.value.trim(),seconds,'A confirmation email was requested recently. Please check your inbox or wait for the countdown.');else{showView('entry');report(error.message||'Unable to complete that request. Please try again.');}}}
+  finally{busy=false;submit.disabled=false;if(!confirmation.hidden)updateConfirmation();}
  });
 })();

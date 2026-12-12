@@ -712,3 +712,8 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 
 .my-report-status.status-backlogged,.my-report-status.status-in-progress{border-color:#c5ad74;color:#e2cb95}
 .report-card select,.report-queue-toolbar select{display:block;max-width:100%;padding:8px 10px;margin:6px 0;background:#101e27;color:#e2e9eb;border:1px solid #3c515c;border-radius:6px;font:inherit}
+
+#auth-confirmation-email{overflow-wrap:anywhere}
+#auth-resend{width:100%;margin:12px 0 0}
+#auth-resend:disabled{cursor:default;opacity:.65}
+#auth-confirmation-message{min-height:20px;color:#e8bf7b}
