@@ -1,0 +1,275 @@
+{
+  "totals": {
+    "catalog": 9931,
+    "enabled": 5914,
+    "import_source": 9626,
+    "summary_audit": 7259,
+    "import_text_nonempty": 0
+  },
+  "by_kind": [
+    {
+      "kind": "detachment",
+      "total": 469,
+      "enabled": 432
+    },
+    {
+      "kind": "faction",
+      "total": 34,
+      "enabled": 34
+    },
+    {
+      "kind": "rule",
+      "total": 7374,
+      "enabled": 4415
+    },
+    {
+      "kind": "step",
+      "total": 33,
+      "enabled": 33
+    },
+    {
+      "kind": "unit",
+      "total": 2021,
+      "enabled": 1000
+    }
+  ],
+  "runtime": {
+    "included": 5914,
+    "with_import_source": 5610,
+    "with_summary_audit": 0
+  },
+  "by_faction": [
+    {
+      "total": 34,
+      "faction": "",
+      "runtime": 34
+    },
+    {
+      "total": 92,
+      "faction": "*",
+      "runtime": 91
+    },
+    {
+      "total": 197,
+      "faction": "Adepta Sororitas",
+      "runtime": 175
+    },
+    {
+      "total": 213,
+      "faction": "Adeptus Custodes",
+      "runtime": 169
+    },
+    {
+      "total": 223,
+      "faction": "Adeptus Mechanicus",
+      "runtime": 205
+    },
+    {
+      "total": 424,
+      "faction": "Aeldari",
+      "runtime": 398
+    },
+    {
+      "total": 355,
+      "faction": "astra militarum",
+      "runtime": 333
+    },
+    {
+      "total": 367,
+      "faction": "Black Templars",
+      "runtime": 49
+    },
+    {
+      "total": 377,
+      "faction": "Blood Angels",
+      "runtime": 43
+    },
+    {
+      "total": 259,
+      "faction": "Chaos Daemons",
+      "runtime": 258
+    },
+    {
+      "total": 149,
+      "faction": "Chaos Knights",
+      "runtime": 149
+    },
+    {
+      "total": 396,
+      "faction": "Chaos Space Marines",
+      "runtime": 369
+    },
+    {
+      "total": 396,
+      "faction": "Dark Angels",
+      "runtime": 44
+    },
+    {
+      "total": 226,
+      "faction": "Death Guard",
+      "runtime": 207
+    },
+    {
+      "total": 341,
+      "faction": "Deathwatch",
+      "runtime": 32
+    },
+    {
+      "total": 208,
+      "faction": "Drukhari",
+      "runtime": 183
+    },
+    {
+      "total": 196,
+      "faction": "Emperor's Children",
+      "runtime": 182
+    },
+    {
+      "total": 198,
+      "faction": "Genestealer Cults",
+      "runtime": 179
+    },
+    {
+      "total": 180,
+      "faction": "Grey Knights",
+      "runtime": 161
+    },
+    {
+      "total": 183,
+      "faction": "Imperial Agents",
+      "runtime": 164
+    },
+    {
+      "total": 316,
+      "faction": "Imperial Fists",
+      "runtime": 28
+    },
+    {
+      "total": 161,
+      "faction": "Imperial Knights",
+      "runtime": 160
+    },
+    {
+      "total": 317,
+      "faction": "Iron Hands",
+      "runtime": 28
+    },
+    {
+      "total": 196,
+      "faction": "Leagues of Votann",
+      "runtime": 178
+    },
+    {
+      "total": 304,
+      "faction": "Necrons",
+      "runtime": 284
+    },
+    {
+      "total": 285,
+      "faction": "Orks",
+      "runtime": 267
+    },
+    {
+      "total": 316,
+      "faction": "Raven Guard",
+      "runtime": 28
+    },
+    {
+      "total": 316,
+      "faction": "Salamanders",
+      "runtime": 28
+    },
+    {
+      "total": 643,
+      "faction": "Space Marines",
+      "runtime": 561
+    },
+    {
+      "total": 412,
+      "faction": "Space Wolves",
+      "runtime": 44
+    },
+    {
+      "total": 224,
+      "faction": "T'au Empire",
+      "runtime": 203
+    },
+    {
+      "total": 218,
+      "faction": "Thousand Sons",
+      "runtime": 199
+    },
+    {
+      "total": 354,
+      "faction": "Tyranids",
+      "runtime": 246
+    },
+    {
+      "total": 339,
+      "faction": "Ultramarines",
+      "runtime": 27
+    },
+    {
+      "total": 316,
+      "faction": "White Scars",
+      "runtime": 28
+    },
+    {
+      "total": 200,
+      "faction": "World Eaters",
+      "runtime": 180
+    }
+  ],
+  "import_keys": [
+    {
+      "k": "record",
+      "total": 9626
+    },
+    {
+      "k": "file",
+      "total": 9626
+    },
+    {
+      "k": "name",
+      "total": 9626
+    },
+    {
+      "k": "sourceId",
+      "total": 9626
+    },
+    {
+      "k": "text",
+      "total": 9430
+    },
+    {
+      "k": "commit",
+      "total": 454
+    },
+    {
+      "k": "stratagem",
+      "total": 10
+    }
+  ],
+  "source_hosts": [
+    {
+      "host": "wahapedia.ru",
+      "total": 3968
+    },
+    {
+      "host": "github.com",
+      "total": 2916
+    },
+    {
+      "host": null,
+      "total": 2324
+    },
+    {
+      "host": "40k-rules.warhammer-community.com",
+      "total": 718
+    },
+    {
+      "host": "assets.warhammer-community.com",
+      "total": 5
+    }
+  ]
+}

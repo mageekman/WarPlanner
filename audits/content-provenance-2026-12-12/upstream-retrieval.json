@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/wn-mitch/40kdc-data/6ea813f7706bc9a492026d8b4403af99a965162b/README.md",
+    "sha256": "4b5a8bec9b3a9284988f2a9a623b6d7fe4e3716fabe21d6197892fbbd393875d",
+    "bytes": 12952,
+    "status": "retrieved"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wn-mitch/40kdc-data/6ea813f7706bc9a492026d8b4403af99a965162b/LICENSE-DATA",
+    "sha256": "b13bbaaee85cfcc42b2ee76cb9bdffdb312c8f71be8601df6b1016fb8b34b829",
+    "bytes": 859,
+    "status": "retrieved"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wn-mitch/40kdc-data/6ea813f7706bc9a492026d8b4403af99a965162b/LICENSE-SCHEMAS",
+    "sha256": "89996beebe608db4bf2f475c85885c1a2d0c549ba19f3610759c1f38459d3dbe",
+    "bytes": 6556,
+    "status": "retrieved"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/wn-mitch/40kdc-data/6ea813f7706bc9a492026d8b4403af99a965162b/LICENSE-TOOLS",
+    "sha256": "9cd8ec5d2975ed7f0ced5960e1cbe62ed8fc84b874c777cba3baacdd183121f4",
+    "bytes": 1818,
+    "status": "retrieved"
+  }
+]

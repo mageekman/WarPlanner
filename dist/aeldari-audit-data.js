@@ -1,4 +1,4 @@
-/* Aeldari presentation audit: source-derived study notes, CC BY 4.0; see CREDITS.md.
+/* Aeldari presentation audit: source-derived study notes, CC BY 4.0 for covered enrichment; core-data scope unresolved; see CREDITS.md.
  * Pinned mechanics and original bundled payloads bind each replacement.
  * Every saved change to the original payload, including admin text and guide hints, wins. */
 (function(root){

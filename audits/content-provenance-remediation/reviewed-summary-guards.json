@@ -1,0 +1,13 @@
+{
+  "expanded-adrenal-infusions-eldritch-raiders-aeldari": "ANHRATHE INFANTRY unit enhancement: this unit may perform Fade Back without spending a Battle Focus token, even if another unit has already used it in the phase. This use does not prevent other units from using Fade Back in that phase.",
+  "expanded-exotic-munitions-eldritch-raiders-aeldari": "This unit’s ranged weapons gain Anti-MONSTER 5+ and Anti-VEHICLE 5+.",
+  "expanded-impeding-fire-eldritch-raiders-aeldari": "One enemy unit that is visible and within 36\" of this unit. That unit gets -2 to their charge roll this phase.",
+  "expanded-no-prey-too-big-eldritch-raiders-aeldari": "For this phase, this unit gets +1 to Wound when the attack’s Strength is below the target's Toughness.",
+  "expanded-nomads-of-the-hidden-way-path-of-the-outcast-aeldari": "After a friendly RANGERS or SHROUD RUNNERS unit shoots, it makes a D6″ Normal move. It cannot charge or embark for the rest of that turn.",
+  "expanded-ruthless-killers-eldritch-raiders-aeldari": "Add 1 to this unit’s Damage.\nLasts for this phase.",
+  "expanded-veterans-of-the-void-eldritch-raiders-aeldari": "Anhrathe units can have enhancements added to their unit. Only 1 enhancement per unit.",
+  "expanded-yriels-own-aeldari": "Friendly AELDARI units can charge after Advancing. Friendly ANHRATHE, RANGERS and SHROUD RUNNERS units may re-roll their Advance rolls when selected to Advance.",
+  "psychic-dominion-grand-coven-thousand-sons": "Enemy weapons with Psychic get Hazardous, and your unit gets a 4+ Feel No Pain to Psychic attacks.",
+  "regenerating-monstrosities-thousand-sons": "At the start of the phase, if it is the Command phase.\nOne model in this unit regains 3 lost wounds.",
+  "walker": "After the Walkers shoot, choose an enemy they hit. Friendly Aeldari attacks against it improve AP by 1 until this phase ends."
+}

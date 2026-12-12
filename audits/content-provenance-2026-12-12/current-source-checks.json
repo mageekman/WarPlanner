@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://wahapedia.ru/wh40k11ed/the-rules/data-export/",
+    "status": 200,
+    "bytes": 62344,
+    "sha256": "a837b23a7e94f926be867be9e966f37c2ef48b431349a72b0b1df00f05ae91c8",
+    "has_license_word": false
+  },
+  {
+    "url": "https://www.warhammer.com/en-US/legal",
+    "status": 200,
+    "bytes": 999515,
+    "sha256": "ffda38edbe0d8880148fc889748091c55bcbf13fb27f51afa8ae6bf68d63baf9",
+    "has_license_word": true
+  },
+  {
+    "url": "https://learnyourrules.com/aeldari-source.json",
+    "status": 200,
+    "bytes": 1058,
+    "sha256": "18b842ba620a30fe043bff37e7374e6ffd0438dd10e07190574cb835e8cae786",
+    "has_license_word": true
+  }
+]

@@ -10,6 +10,17 @@
     "data/core/aeldari/leader-attachments.json": "c3734497918e5b0b92f65f405986457a98fb2865d188f2ce180f3f0405229161",
     "data/core/aeldari/unit-compositions.json": "d674457ba15e4c6a2646afe1296e7692887c06e98e4031fcac9bdb9cbc1eefef"
   },
-  "license": "CC BY 4.0",
-  "upstream": "https://github.com/wn-mitch/40kdc-data"
+  "license": "Mixed source scope; see licenses",
+  "upstream": "https://github.com/wn-mitch/40kdc-data",
+  "licenses": {
+    "data/enrichment/": {
+      "license": "CC BY 4.0",
+      "notice": "LICENSE-40KDC-DATA.txt"
+    },
+    "data/core/": {
+      "license": null,
+      "status": "Unresolved: pinned upstream README does not explicitly assign a licence"
+    }
+  },
+  "rightsNote": "Upstream contribution licences do not independently clear underlying third-party rights."
 }

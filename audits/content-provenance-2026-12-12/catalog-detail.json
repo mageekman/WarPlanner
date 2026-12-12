@@ -1,0 +1,627 @@
+{
+  "missing_pin_examples": [
+    {
+      "key": "faction:adepta-sororitas",
+      "file": "adepta-sororitas/factions.json",
+      "name": "Adepta Sororitas",
+      "faction": ""
+    },
+    {
+      "key": "faction:adeptus-custodes",
+      "file": "adeptus-custodes/factions.json",
+      "name": "Adeptus Custodes",
+      "faction": ""
+    },
+    {
+      "key": "faction:adeptus-mechanicus",
+      "file": "adeptus-mechanicus/factions.json",
+      "name": "Adeptus Mechanicus",
+      "faction": ""
+    },
+    {
+      "key": "faction:astra-militarum",
+      "file": "astra-militarum/factions.json",
+      "name": "Astra Militarum",
+      "faction": ""
+    },
+    {
+      "key": "faction:blood-angels",
+      "file": "blood-angels/factions.json",
+      "name": "Blood Angels",
+      "faction": ""
+    },
+    {
+      "key": "faction:chaos-daemons",
+      "file": "chaos-daemons/factions.json",
+      "name": "Chaos Daemons",
+      "faction": ""
+    },
+    {
+      "key": "faction:chaos-knights",
+      "file": "chaos-knights/factions.json",
+      "name": "Chaos Knights",
+      "faction": ""
+    },
+    {
+      "key": "faction:chaos-space-marines",
+      "file": "chaos-space-marines/factions.json",
+      "name": "Chaos Space Marines",
+      "faction": ""
+    },
+    {
+      "key": "faction:dark-angels",
+      "file": "dark-angels/factions.json",
+      "name": "Dark Angels",
+      "faction": ""
+    },
+    {
+      "key": "faction:death-guard",
+      "file": "death-guard/factions.json",
+      "name": "Death Guard",
+      "faction": ""
+    },
+    {
+      "key": "faction:deathwatch",
+      "file": "deathwatch/factions.json",
+      "name": "Deathwatch",
+      "faction": ""
+    },
+    {
+      "key": "faction:drukhari",
+      "file": "drukhari/factions.json",
+      "name": "Drukhari",
+      "faction": ""
+    },
+    {
+      "key": "faction:emperor-s-children",
+      "file": "emperors-children/factions.json",
+      "name": "Emperor's Children",
+      "faction": ""
+    },
+    {
+      "key": "faction:genestealer-cults",
+      "file": "genestealer-cults/factions.json",
+      "name": "Genestealer Cults",
+      "faction": ""
+    },
+    {
+      "key": "faction:grey-knights",
+      "file": "grey-knights/factions.json",
+      "name": "Grey Knights",
+      "faction": ""
+    },
+    {
+      "key": "faction:imperial-agents",
+      "file": "agents-of-the-imperium/factions.json",
+      "name": "Imperial Agents",
+      "faction": ""
+    },
+    {
+      "key": "faction:imperial-knights",
+      "file": "imperial-knights/factions.json",
+      "name": "Imperial Knights",
+      "faction": ""
+    },
+    {
+      "key": "faction:leagues-of-votann",
+      "file": "leagues-of-votann/factions.json",
+      "name": "Leagues of Votann",
+      "faction": ""
+    },
+    {
+      "key": "faction:necrons",
+      "file": "necrons/factions.json",
+      "name": "Necrons",
+      "faction": ""
+    },
+    {
+      "key": "faction:orks",
+      "file": "orks/factions.json",
+      "name": "Orks",
+      "faction": ""
+    },
+    {
+      "key": "faction:space-marines",
+      "file": "adeptus-astartes/factions.json",
+      "name": "Space Marines",
+      "faction": ""
+    },
+    {
+      "key": "faction:t-au-empire",
+      "file": "tau-empire/factions.json",
+      "name": "T'au Empire",
+      "faction": ""
+    },
+    {
+      "key": "faction:thousand-sons",
+      "file": "thousand-sons/factions.json",
+      "name": "Thousand Sons",
+      "faction": ""
+    },
+    {
+      "key": "faction:world-eaters",
+      "file": "world-eaters/factions.json",
+      "name": "World Eaters",
+      "faction": ""
+    },
+    {
+      "key": "detachment:army-of-faith",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Army of Faith",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:bringers-of-flame",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Bringers of Flame",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:champions-of-faith",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Champions of Faith",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:chorus-of-condemnation",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Chorus of Condemnation",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:hallowed-martyrs",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Hallowed Martyrs",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:penitent-host",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Penitent Host",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:sacred-champions",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Sacred Champions",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "detachment:sanctified-orators",
+      "file": "adepta-sororitas/detachments.json",
+      "name": "Sanctified Orators",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:aestred-thurga-and-agathae-dolan",
+      "file": "adepta-sororitas/units.json",
+      "name": "Aestred Thurga and Agathae Dolan",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:arco-flagellants",
+      "file": "adepta-sororitas/units.json",
+      "name": "Arco-flagellants",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:battle-sisters-squad",
+      "file": "adepta-sororitas/units.json",
+      "name": "Battle Sisters Squad",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:canoness",
+      "file": "adepta-sororitas/units.json",
+      "name": "Canoness",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:canoness-with-jump-pack",
+      "file": "adepta-sororitas/units.json",
+      "name": "Canoness with Jump Pack",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:castigator",
+      "file": "adepta-sororitas/units.json",
+      "name": "Castigator",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:celestian-insidiants",
+      "file": "adepta-sororitas/units.json",
+      "name": "Celestian Insidiants",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:celestian-sacresants",
+      "file": "adepta-sororitas/units.json",
+      "name": "Celestian Sacresants",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:daemonifuge",
+      "file": "adepta-sororitas/units.json",
+      "name": "Daemonifuge",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:dialogus",
+      "file": "adepta-sororitas/units.json",
+      "name": "Dialogus",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:dogmata",
+      "file": "adepta-sororitas/units.json",
+      "name": "Dogmata",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:dominion-squad",
+      "file": "adepta-sororitas/units.json",
+      "name": "Dominion Squad",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:exorcist",
+      "file": "adepta-sororitas/units.json",
+      "name": "Exorcist",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:hospitaller",
+      "file": "adepta-sororitas/units.json",
+      "name": "Hospitaller",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:imagifier",
+      "file": "adepta-sororitas/units.json",
+      "name": "Imagifier",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:immolator",
+      "file": "adepta-sororitas/units.json",
+      "name": "Immolator",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:intranzia-fraye",
+      "file": "adepta-sororitas/units.json",
+      "name": "Intranzia Fraye",
+      "faction": "Adepta Sororitas"
+    },
+    {
+      "key": "unit:junith-eruita",
+      "file": "adepta-sororitas/units.json",
+      "name": "Junith Eruita",
+      "faction": "Adepta Sororitas"
+    }
+  ],
+  "license_metadata_fields": null,
+  "runtime_full_import_rules": [
+    {
+      "key": "rule:expanded-adrenal-infusions-eldritch-raiders-aeldari",
+      "name": "Adrenal Infusions",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-exotic-munitions-eldritch-raiders-aeldari",
+      "name": "Exotic Munitions",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-impeding-fire-eldritch-raiders-aeldari",
+      "name": "Impeding Fire",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-no-prey-too-big-eldritch-raiders-aeldari",
+      "name": "No Prey too Big",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-nomads-of-the-hidden-way-path-of-the-outcast-aeldari",
+      "name": "Nomads of the Hidden Way",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-ruthless-killers-eldritch-raiders-aeldari",
+      "name": "Ruthless Killers",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-veterans-of-the-void-eldritch-raiders-aeldari",
+      "name": "Veterans of the Void",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:expanded-yriels-own-aeldari",
+      "name": "Yriel’s Own",
+      "faction": "Aeldari",
+      "source_url": ""
+    },
+    {
+      "key": "rule:psychic-dominion-grand-coven-thousand-sons",
+      "name": "Psychic Dominion",
+      "faction": "Thousand Sons",
+      "source_url": "https://github.com/wn-mitch/40kdc-data"
+    },
+    {
+      "key": "rule:regenerating-monstrosities-thousand-sons",
+      "name": "Regenerating Monstrosities",
+      "faction": "Thousand Sons",
+      "source_url": "https://github.com/wn-mitch/40kdc-data"
+    },
+    {
+      "key": "rule:walker",
+      "name": "Crystalline Targeting",
+      "faction": "Aeldari",
+      "source_url": ""
+    }
+  ],
+  "live_provenance_by_faction": [
+    {
+      "total": 34,
+      "faction": "",
+      "imported": 33,
+      "audit_marked": 0,
+      "no_source_url": 34
+    },
+    {
+      "total": 91,
+      "faction": "*",
+      "imported": 25,
+      "audit_marked": 58,
+      "no_source_url": 32
+    },
+    {
+      "total": 175,
+      "faction": "Adepta Sororitas",
+      "imported": 172,
+      "audit_marked": 134,
+      "no_source_url": 41
+    },
+    {
+      "total": 169,
+      "faction": "Adeptus Custodes",
+      "imported": 169,
+      "audit_marked": 127,
+      "no_source_url": 42
+    },
+    {
+      "total": 205,
+      "faction": "Adeptus Mechanicus",
+      "imported": 198,
+      "audit_marked": 161,
+      "no_source_url": 41
+    },
+    {
+      "total": 398,
+      "faction": "Aeldari",
+      "imported": 370,
+      "audit_marked": 297,
+      "no_source_url": 191
+    },
+    {
+      "total": 333,
+      "faction": "astra militarum",
+      "imported": 316,
+      "audit_marked": 250,
+      "no_source_url": 62
+    },
+    {
+      "total": 49,
+      "faction": "Black Templars",
+      "imported": 49,
+      "audit_marked": 30,
+      "no_source_url": 19
+    },
+    {
+      "total": 43,
+      "faction": "Blood Angels",
+      "imported": 43,
+      "audit_marked": 24,
+      "no_source_url": 19
+    },
+    {
+      "total": 258,
+      "faction": "Chaos Daemons",
+      "imported": 256,
+      "audit_marked": 196,
+      "no_source_url": 52
+    },
+    {
+      "total": 149,
+      "faction": "Chaos Knights",
+      "imported": 138,
+      "audit_marked": 121,
+      "no_source_url": 12
+    },
+    {
+      "total": 369,
+      "faction": "Chaos Space Marines",
+      "imported": 335,
+      "audit_marked": 298,
+      "no_source_url": 33
+    },
+    {
+      "total": 44,
+      "faction": "Dark Angels",
+      "imported": 44,
+      "audit_marked": 25,
+      "no_source_url": 19
+    },
+    {
+      "total": 207,
+      "faction": "Death Guard",
+      "imported": 192,
+      "audit_marked": 162,
+      "no_source_url": 25
+    },
+    {
+      "total": 32,
+      "faction": "Deathwatch",
+      "imported": 32,
+      "audit_marked": 15,
+      "no_source_url": 17
+    },
+    {
+      "total": 183,
+      "faction": "Drukhari",
+      "imported": 176,
+      "audit_marked": 151,
+      "no_source_url": 25
+    },
+    {
+      "total": 182,
+      "faction": "Emperor's Children",
+      "imported": 171,
+      "audit_marked": 149,
+      "no_source_url": 19
+    },
+    {
+      "total": 179,
+      "faction": "Genestealer Cults",
+      "imported": 167,
+      "audit_marked": 146,
+      "no_source_url": 20
+    },
+    {
+      "total": 161,
+      "faction": "Grey Knights",
+      "imported": 155,
+      "audit_marked": 126,
+      "no_source_url": 9
+    },
+    {
+      "total": 164,
+      "faction": "Imperial Agents",
+      "imported": 158,
+      "audit_marked": 130,
+      "no_source_url": 24
+    },
+    {
+      "total": 28,
+      "faction": "Imperial Fists",
+      "imported": 28,
+      "audit_marked": 11,
+      "no_source_url": 17
+    },
+    {
+      "total": 160,
+      "faction": "Imperial Knights",
+      "imported": 148,
+      "audit_marked": 129,
+      "no_source_url": 13
+    },
+    {
+      "total": 28,
+      "faction": "Iron Hands",
+      "imported": 28,
+      "audit_marked": 11,
+      "no_source_url": 17
+    },
+    {
+      "total": 178,
+      "faction": "Leagues of Votann",
+      "imported": 174,
+      "audit_marked": 146,
+      "no_source_url": 26
+    },
+    {
+      "total": 284,
+      "faction": "Necrons",
+      "imported": 280,
+      "audit_marked": 220,
+      "no_source_url": 55
+    },
+    {
+      "total": 267,
+      "faction": "Orks",
+      "imported": 267,
+      "audit_marked": 197,
+      "no_source_url": 70
+    },
+    {
+      "total": 28,
+      "faction": "Raven Guard",
+      "imported": 28,
+      "audit_marked": 11,
+      "no_source_url": 17
+    },
+    {
+      "total": 28,
+      "faction": "Salamanders",
+      "imported": 28,
+      "audit_marked": 11,
+      "no_source_url": 17
+    },
+    {
+      "total": 561,
+      "faction": "Space Marines",
+      "imported": 548,
+      "audit_marked": 388,
+      "no_source_url": 154
+    },
+    {
+      "total": 44,
+      "faction": "Space Wolves",
+      "imported": 43,
+      "audit_marked": 25,
+      "no_source_url": 18
+    },
+    {
+      "total": 203,
+      "faction": "T'au Empire",
+      "imported": 200,
+      "audit_marked": 153,
+      "no_source_url": 38
+    },
+    {
+      "total": 199,
+      "faction": "Thousand Sons",
+      "imported": 183,
+      "audit_marked": 150,
+      "no_source_url": 24
+    },
+    {
+      "total": 246,
+      "faction": "Tyranids",
+      "imported": 231,
+      "audit_marked": 184,
+      "no_source_url": 0
+    },
+    {
+      "total": 27,
+      "faction": "Ultramarines",
+      "imported": 27,
+      "audit_marked": 10,
+      "no_source_url": 17
+    },
+    {
+      "total": 28,
+      "faction": "White Scars",
+      "imported": 28,
+      "audit_marked": 11,
+      "no_source_url": 17
+    },
+    {
+      "total": 180,
+      "faction": "World Eaters",
+      "imported": 170,
+      "audit_marked": 142,
+      "no_source_url": 25
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+Scope notice added December 12, 2026
+This notice applies to covered 40kdc enrichment contributions. The pinned upstream README does not explicitly assign a licence to data/core/. That scope and underlying third-party rights remain unresolved; this notice is not a blanket licence for all LYR content.
+
 Creative Commons Attribution 4.0 International
 
 Copyright (c) 2026 Alpaca Software

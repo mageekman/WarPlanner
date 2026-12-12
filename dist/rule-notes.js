@@ -1,4 +1,4 @@
-/* Independently written study notes derived from 40kdc community mechanics (CC BY 4.0).
+/* Independently written study notes derived from 40kdc community mechanics (CC BY 4.0 for covered enrichment; core-data scope unresolved).
  * Source attribution and limitations: CREDITS.md. These are not officially verified rules.
  * Each note applies only to its exact source mechanics, restrictions and timing. */
 (function(root){

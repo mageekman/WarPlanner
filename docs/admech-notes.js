@@ -1,5 +1,5 @@
 /* Independently written study notes derived from the user-imported 40kdc
- * Adeptus Mechanicus community mechanics (CC BY 4.0). See CREDITS.md.
+ * Adeptus Mechanicus community mechanics (CC BY 4.0 for covered enrichment; core-data scope unresolved). See CREDITS.md.
  * Reference material, not official verification. Exact source snapshots prevent stale notes. */
 (function(root){
  'use strict';
