@@ -134,3 +134,57 @@ test('ListForge supports multiple attachment groups and resets before standalone
  assert.equal(army.name,'My - Test army');assert.equal(army.units.length,5);assert.deepEqual(army.units.map(u=>u.group),['1','1','2','2','']);
  assert.deepEqual(army.detachments,['Known','unknown']);assert.ok(warnings.some(w=>w.includes('unknown')&&w.includes('not found')));
 });
+
+test('New Recruit-style text preserves character references, upgrades, model counts and repeated units',()=>{
+ const text=`+++++++++++++++++++++++++++++++++++++++++++++++
++ FACTION KEYWORD: Xenos - Aeldari
++ DETACHMENT: Battle Host
++ TOTAL ARMY POINTS: 280pts
++ WARLORD: Char1: Farseer
++ ENHANCEMENT: The Phoenix Gem (on Char1: Farseer)
++ NUMBER OF UNITS: 3
++++++++++++++++++++++++++++++++++++++++++++++++
+Char1: 1x Farseer (80 pts): Witchblade
+5x Dire Avengers (100 pts)
+• 1x Exarch (20 pts)
+5x Dire Avengers (100 pts)`;
+ const {army,warnings}=parseArmy(text);assert.equal(army.faction,'Aeldari');assert.deepEqual(army.detachments,['Battle Host']);assert.equal(army.points,280);assert.equal(army.units.length,3);assert.equal(army.units[0].name,'Farseer');assert.equal(army.units[0].modelCount,1);assert.ok(army.units[0].details.includes('Warlord'));assert.ok(army.units[0].details.includes('Enhancement: The Phoenix Gem'));assert.equal(army.units[1].modelCount,5);assert.equal(army.units[2].name,'Dire Avengers');assert.equal(army.originalExport,text);assert.equal(warnings.length,1);
+});
+test('BattleScribe-style brackets preserve faction, detachment, totals, details and enhancement',()=>{
+ const text=`++ Army Roster (Xenos - Aeldari) [280pts] ++
++ Configuration +
+Battle Size: Strike Force (2000 Point limit)
+Detachment: Battle Host
++ Character +
+Farseer [80pts]: Warlord, Enhancement: The Phoenix Gem, Witchblade
++ Infantry +
+Dire Avengers [5 PL, 100pts]: 5 models
+. Exarch [20pts]: Sword
+Dire Avengers [100pts]
+++ Total: [280pts] ++
+Created with BattleScribe`;
+ const {army,warnings}=parseArmy(text);assert.equal(army.units.length,3);assert.equal(army.limit,2000);assert.equal(army.faction,'Aeldari');assert.equal(army.detachment,'Battle Host');assert.equal(army.units[0].name,'Farseer');assert.ok(army.units[0].details.includes('Warlord'));assert.ok(army.units[0].details.includes('Enhancement: The Phoenix Gem'));assert.equal(army.originalExport,text);assert.equal(warnings.length,1);
+});
+test('generic points abbreviations and model details do not create phantom units',()=>{
+ const text='My roster (180pts)\nAeldari\nBattle Host\nCHARACTERS\nFarseer (80 pts.)\n• Witchblade (5 pts)\nBATTLELINE\nDire Avengers (100 points)';
+ const {army}=parseArmy(text);assert.equal(army.units.length,2);assert.equal(army.points,180);assert.equal(army.units[0].details[0],'Witchblade (5 points)');assert.equal(army.originalExport,text);
+});
+
+const battleBaseOptions={detachments:[{name:'Devoted of Ynnead',faction:'Aeldari'},{name:'Twilight Flickers',faction:'Aeldari'}]};
+for(const format of ['detailed','simple']){
+ const source=require('node:fs').readFileSync(require('node:path').join(__dirname,'fixtures/battlebase-aeldari-'+format+'.txt'),'utf8');
+ for(const [variant,text]of [['plain',source],['chat escaped',source.replace(/ /g,'&#x20;').replace(/\n/g,'\\\n')],['CRLF',source.replace(/\n/g,'\r\n')]])test('BattleBase '+format+' '+variant+' imports the supplied army without footer contamination',()=>{
+  const {army,warnings}=parseArmy(text,battleBaseOptions);assert.equal(army.name,'yneeeeeeed');assert.equal(army.points,830);assert.equal(army.limit,2000);assert.equal(army.faction,'Aeldari');assert.deepEqual(army.detachments,['Devoted of Ynnead','Twilight Flickers']);assert.equal(army.disposition,'Priority Assets');assert.equal(army.units.length,9);assert.equal(army.units.reduce((n,u)=>n+u.points,0),830);assert.equal(army.version,'BattleBase · Data Version: v20261210');assert.equal(army.originalExport,text);assert.equal(new Set(army.units.map(u=>u.id)).size,9);assert.equal(army.units.at(-1).name,'Dragon Knights');assert.ok(!army.units.some(u=>/Drakolithe|Dragon Knight Leader/.test(u.name)));assert.ok(army.units.every(u=>!u.details.some(d=>/BattleBase|rosters\//.test(d))));assert.equal(warnings.length,1);
+  if(format==='simple')assert.equal(army.units.at(-1).modelCount,3);else{assert.ok(army.units[0].details.includes('1x Bloody Twins'));assert.ok(army.units.at(-1).details.includes('0x Drakolithe (Once per battle, per token)'));assert.ok(army.units.at(-1).details.includes('2x Laser Lance'));}
+ });
+ test('BattleBase '+format+' preserves duplicate squads and optional character details',()=>{const text=source.replace('830 Points','915 Points').replace('Autarch (70 Points)','Autarch (70 Points)\n • Warlord\n • Enhancement: House upgrade').replace('Exported with BattleBase','Dragon Knights x3 (85 Points)\n\nExported with BattleBase');const {army}=parseArmy(text,battleBaseOptions);assert.equal(army.units.length,10);assert.equal(army.units.filter(u=>u.name==='Dragon Knights').length,2);assert.ok(army.units[1].details.includes('Warlord'));assert.ok(army.units[1].details.includes('Enhancement: House upgrade'));assert.equal(new Set(army.units.map(u=>u.id)).size,10);});
+}
+
+const nrShort=require('node:fs').readFileSync(require('node:path').join(__dirname,'fixtures/new-recruit-aeldari-short.txt'),'utf8');
+const nrOptions={detachments:[{name:'Eldritch Raiders',faction:'Aeldari'},{name:'Path of the Outcast',faction:'Aeldari'}],enhancements:[{name:'Alacritous Assault',faction:'Aeldari'},{name:"Assassin's Eye",faction:'Aeldari'}]};
+for(const [variant,text]of [['plain',nrShort],['chat escaped',nrShort.replace(/ /g,'&#x20;').replace(/\n/g,'\\\n')],['CRLF',nrShort.replace(/\n/g,'\r\n')]])test('New Recruit short '+variant+' calculates the total and retains all units and selections',()=>{
+ const {army,warnings}=parseArmy(text,nrOptions);assert.equal(army.name,'Aeldari imported list');assert.equal(army.faction,'Aeldari');assert.deepEqual(army.detachments,['Eldritch Raiders','Path of the Outcast']);assert.equal(army.disposition,'Reconnaissance');assert.equal(army.points,1965);assert.equal(army.limit,null);assert.equal(army.units.length,18);assert.equal(new Set(army.units.map(u=>u.id)).size,18);assert.equal(army.units.filter(u=>u.name==='Howling Banshees').length,2);assert.equal(army.units.filter(u=>u.name==='Shining Spears').length,2);assert.equal(army.units[8].name,'Corsair Voidscarred');assert.equal(army.units[8].modelCount,10);assert.equal(army.units[13].modelCount,6);assert.ok(army.units[3].details.includes('Warlord'));assert.ok(army.units[3].details.includes('Enhancement: Alacritous Assault'));assert.ok(army.units[16].details.includes("Enhancement: Assassin's Eye"));assert.equal(army.units[16].modelCount,6);assert.equal(army.originalExport,text);assert.equal(army.version,'New Recruit short text export');assert.ok(warnings.some(w=>/calculated/.test(w)));
+});
+test('short exports preserve unknown inline choices without inventing enhancements, and reject unreadable units',()=>{
+ const result=parseArmy(nrShort.replace('Alacritous Assault','Unidentified weapon'),nrOptions);assert.ok(result.army.units[3].details.includes('Unidentified weapon'));assert.ok(!result.army.units[3].details.includes('Enhancement: Unidentified weapon'));assert.ok(result.warnings.some(w=>/inline selections/.test(w)));assert.throws(()=>parseArmy(nrShort.replace('Starfangs (70pts)','Starfangs unknown points'),nrOptions),/Could not read a unit/);assert.throws(()=>parseArmy('Xenos - Aeldari - Eldritch Raiders\nReconnaissance',nrOptions),/No units/);
+});
