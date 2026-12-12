@@ -1,0 +1,1309 @@
+[
+  {
+    "key": "rule:acts-of-faith-adepta-sororitas",
+    "kind": "rule",
+    "faction": "Adepta Sororitas",
+    "name": "Acts of Faith",
+    "data": {
+      "id": "acts-of-faith-adepta-sororitas",
+      "name": "Acts of Faith",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Celestian Sacresants",
+        "Mortifiers",
+        "Canoness with Jump Pack",
+        "Palatine",
+        "Sanctifiers",
+        "Arco-flagellants",
+        "Celestian Insidiants",
+        "Imagifier",
+        "Triumph of Saint Katherine",
+        "Seraphim Squad",
+        "Repentia Squad",
+        "Dialogus",
+        "Dogmata",
+        "Immolator",
+        "Hospitaller",
+        "Morvenn Vahl",
+        "Retributor Squad",
+        "Sisters Novitiate Squad",
+        "Daemonifuge",
+        "Sororitas Rhino",
+        "Paragon Warsuits",
+        "Castigator",
+        "Exorcist",
+        "Penitent Engines",
+        "Junith Eruita",
+        "Ministorum Priest",
+        "Zephyrim Squad",
+        "Dominion Squad",
+        "Saint Celestine",
+        "Battle Sisters Squad",
+        "Canoness",
+        "Aestred Thurga and Agathae Dolan",
+        "Intranzia Fraye"
+      ],
+      "status": "admin-reviewed",
+      "window": "turn-start",
+      "summary": "For an ADEPTA SORORITAS army, each unit with Acts of Faith may perform one Act per phase unless another rule changes that limit. Gain one Miracle die at the start of each player’s turn and when a friendly ADEPTA SORORITAS unit is destroyed. Roll D6 when gaining it and keep that value in your pool; only a specific exception can alter or re-roll it. Before an eligible roll, spend one pooled die to replace one die with its stored value, treated as unmodified; roll the remaining dice normally. Eligible rolls: Advance, Battle-shock, Charge, Damage, Hit, Save and Wound. For a multi-die roll, replace only one die. Remove the spent die from the pool. It is not an automatic 6. If the roll is re-rolled, that spent die stays lost and the Act still counts as used.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "turn-start"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas/updates",
+      "conditions": [
+        "The current eligible-roll list includes Damage and Battle-shock; it does not add Hazardous, Desperate Escape or every Leadership test.",
+        "Choose the substitution before rolling. A Charge or Battle-shock test still rolls its other die; do not replace the entire 2D6 result.",
+        "The FAQ permits a Miracle die in a re-roll, subject to the unit’s remaining Act allowance or a specific exception. A spent die is never refunded by re-rolling.",
+        "Generation at each turn start includes the opponent’s turn; this is not once per round.",
+        "Checked 2026-11-15 against the linked references. The original import is retained for history; use this corrected summary and its restrictions.",
+        "Current Adepta Sororitas reference — Acts of Faith and FAQ: https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/#Acts-of-Faith",
+        "Official Adepta Sororitas faction pack v1.4 — generation and FAQ updates: https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_adepta_sororitas-kby0nywexj-dg7kvr3iiy.pdf",
+        "Attack-sequence FAQ: choose the substitution before rolling the relevant Hit, Wound or Save dice, or before a single Damage roll. The attacking unit uses it for Hit/Wound/Damage; the target unit uses it for Saves."
+      ],
+      "detachment": "",
+      "targetText": "Army Faction ADEPTA SORORITAS; the rolling model/unit must have Acts of Faith. One Act per unit per phase, subject to explicit exceptions. Ordinary faction version only; Sanctuary Guardians remains separate.",
+      "enhancement": null,
+      "sourceLabel": "GW Adepta Sororitas v1.6 · official changelog supplied by user",
+      "triggerText": "Each player’s turn start or friendly Sororitas unit destruction: gain a Miracle die. Before an eligible roll: optionally substitute one stored die.",
+      "adminManaged": true,
+      "sourceRuleId": "acts-of-faith-adepta-sororitas",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "mechanicsDetails": "Historical import (superseded for this rule by the checked summary and Conditions below):\nResource die\nTarget: This unit\nModifier:\n  Pool: Miracle dice pool\n  Rolls: Hit; Wound; Save; Advance; Charge; Desperate escape; Hazard; Leadership\n  Operation: Substitute\n\nScope / duration:\n  Duration: Phase\n\nCommunity notes:\n  Discard a Miracle die from the pool to substitute its value for a single roll/test. Modeled with the pooled-resource `replace-roll-from-pool` effect (the dice-substitution sub-shape); the cruncher leaves this unsupported (fail-safe) since pool state is not tracked by the buff layer. Previously punted as a roll-modifier guarantee-crit, which over-claimed a deterministic auto-6 per activation.",
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "mechanicsPresentation": "structured"
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:code-chivalric-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "Code Chivalric",
+    "data": {
+      "id": "code-chivalric-imperial-knights",
+      "name": "Code Chivalric",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Acastus Knight Asterius",
+        "Knight Defender",
+        "Cerastus Knight Acheron",
+        "Acastus Knight Porphyrion",
+        "Cerastus Knight Castigator",
+        "Knight Paladin",
+        "Knight Errant",
+        "Knight Crusader",
+        "Knight Warden",
+        "Knight Preceptor",
+        "Cerastus Knight Lancer",
+        "Armiger Moirax",
+        "Knight Gallant",
+        "Armiger Warglaive",
+        "Knight Valiant",
+        "Canis Rex",
+        "Knight Castellan",
+        "Armiger Helverin",
+        "Questoris Knight Magaera",
+        "Questoris Knight Styrix",
+        "Cerastus Knight Atrapos",
+        "Knight Destrier"
+      ],
+      "status": "admin-reviewed",
+      "window": "prebattle",
+      "summary": "For an IMPERIAL KNIGHTS army, after Read Mission Objectives choose or separately roll D6 for one Deed and one Quality. Each table uses 1–2 / 3–4 / 5–6 in the order below. Qualities benefit models with Code Chivalric throughout the battle. Deeds: Lay Low the Tyrant — nominate an enemy CHARACTER at battle start; check its destruction at turn end. Reclaim the Realm — at opponent turn end, control more objectives than the opponent. Reap a Great Tally — at round end, enemy units destroyed that round must exceed the round number, including those later returned. Qualities: Martial Valour — one Hit AND one Wound re-roll per shoot/fight selection; Eager for Challenge — +2″ Move AND +1 Advance/Charge; Legacy Unsullied — +2 OC AND improve Leadership by 1. First completion fulfils the Oath: become Honoured for the rest of the battle and gain 1CP, or 2CP if either part was random, exempt from the normal extra-CP cap.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [],
+          "window": "prebattle"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "turn-end"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "round-end"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights/updates",
+      "conditions": [
+        "A Quality’s listed bonuses apply together; they are not a menu of alternative sub-benefits. Martial Valour re-rolls one Hit and one Wound, not every roll of 1.",
+        "Improve Leadership means a better characteristic, not a worse test requirement. Keep the selected Quality after fulfilling the Oath.",
+        "The basic Oath pays its reward on first completion only. Additional Oaths and their rewards require a separate detachment rule.",
+        "Tally example: round 1 needs at least two enemy units destroyed; round 2 needs at least three."
+      ],
+      "detachment": "",
+      "targetText": "Army Faction IMPERIAL KNIGHTS. The selected Quality affects models with Code Chivalric. Lay Low the Tyrant nominates one enemy CHARACTER model, not necessarily the Warlord.",
+      "enhancement": null,
+      "sourceLabel": "GW Imperial Knights v1.7 · user-supplied official changelog",
+      "triggerText": "Prebattle: choose the Oath. Turn/round ends: check the selected Deed and first-completion reward.",
+      "adminManaged": true,
+      "sourceRuleId": "code-chivalric-imperial-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:dark-pacts-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "dark-pacts-chaos-space-marines",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "phase": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Heretic Astartes Daemon Prince",
+        "Heretic Astartes Daemon Prince with Wings",
+        "Sorcerer in Terminator Armour",
+        "Nemesis Claw",
+        "Sorcerer",
+        "Dark Commune",
+        "Master of Possession",
+        "Obliterators",
+        "Lord Discordant on Helstalker",
+        "Chaos Terminator Squad",
+        "Cultist Firebrand",
+        "Chaos Land Raider",
+        "Possessed",
+        "Traitor Enforcer",
+        "Dark Apostle",
+        "Chaos Spawn",
+        "Chaos Predator Annihilator",
+        "Venomcrawler",
+        "Havocs",
+        "Noctilith Crown",
+        "Raptors",
+        "Defiler",
+        "Chaos Predator Destructor",
+        "Chosen",
+        "Traitor Guardsmen Squad",
+        "Heldrake",
+        "Chaos Vindicator",
+        "Forgefiend",
+        "Warpsmith",
+        "Chaos Lord in Terminator Armour",
+        "Red Corsairs Raiders",
+        "Master of Executions",
+        "Accursed Cultists",
+        "Helbrute",
+        "Chaos Lord with Jump Pack",
+        "Cultist Mob",
+        "Chaos Lord",
+        "Chaos Bikers",
+        "Warp Talons",
+        "Fellgor Beastmen",
+        "Maulerfiend",
+        "Chaos Rhino",
+        "Legionaries",
+        "Red Corsairs Reave-Captain",
+        "Masters of the Maelstrom",
+        "Vashtorr the Arkifane",
+        "Huron Blackheart",
+        "Haarken Worldclaimer",
+        "Abaddon the Despoiler",
+        "Fabius Bile",
+        "Cypher",
+        "Khorne Lord of Skulls",
+        "Mutilators",
+        "Kravek Morne",
+        "Aranis Zarkan",
+        "Zarkan's Daemonkin Cultist Mob",
+        "Zarkan's Daemonkin Legionaries",
+        "Zarkan's Daemonkin Possessed"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "If your Army Faction is HERETIC ASTARTES, a unit with Dark Pacts may use it when selected to shoot or fight. First take Leadership; failure causes D3 mortal wounds before pact effects. Then choose Lethal Hits or Sustained Hits 1 for its weapons through the phase. FAQ: Overwatch can trigger a pact, but a unit cannot be selected to shoot without eligible targets just to make one.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            1
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            3
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/#Dark-Pacts",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Friendly units with Dark Pacts when Army Faction is HERETIC ASTARTES.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:for-the-greater-good-tau-empire",
+    "kind": "rule",
+    "faction": "T'au Empire",
+    "name": "For the Greater Good",
+    "data": {
+      "id": "for-the-greater-good-tau-empire",
+      "name": "For the Greater Good",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Manta",
+        "Crisis Fireknife Battlesuits",
+        "Piranhas",
+        "Stealth Battlesuits",
+        "Sun Shark Bomber",
+        "Ta’unar Supremacy Armour",
+        "Pathfinder Team",
+        "Strike Team",
+        "The Twin Lance",
+        "Crisis Starscythe Battlesuits",
+        "Tiger Shark",
+        "Breacher Team",
+        "Stormsurge",
+        "Ethereal",
+        "Riptide Battlesuit",
+        "Commander Farsight",
+        "Commander Shadowsun",
+        "Ghostkeel Battlesuit",
+        "AX-1-0 Tiger Shark",
+        "Sky Ray Gunship",
+        "Commander in Coldstar Battlesuit",
+        "Broadside Battlesuits",
+        "Commander in Enforcer Battlesuit",
+        "Cadre Fireblade",
+        "Razorshark Strike Fighter",
+        "Devilfish",
+        "Darkstrider",
+        "Hammerhead Gunship",
+        "Crisis Sunforge Battlesuits",
+        "Firesight Team"
+      ],
+      "status": "admin-reviewed",
+      "window": "start",
+      "summary": "For a T’AU EMPIRE army, choose units with For the Greater Good as Observers at the start of your Shooting phase. During that phase, each Observer that is eligible to shoot and has not been selected to shoot may mark one visible enemy as Spotted; FORTIFICATION and Battle-shocked units cannot do this. Each enemy can be Spotted only once per phase. Non-Observer units with For the Greater Good count as Guided while targeting Spotted enemies. Their attacks against a Spotted enemy improve Ballistic Skill by 1 and gain Ignores Cover only if that enemy’s Observer has MARKERLIGHT. The mark and bonuses expire at phase end. This is not a one-Observer/one-shooter pairing and does not grant +1 to Hit rolls.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "start"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_tau_empire-sxhzmfrlud-mpzjzuhupn.pdf",
+      "conditions": [
+        "An Observer cannot also be Guided. The army rule does not say Observing forfeits shooting; spot while still eligible and before selecting that Observer to shoot.",
+        "There is no army-rule penalty for attacking an unspotted target; those attacks simply lack this rule’s Guided benefit.",
+        "A MARKERLIGHT Observer grants Ignores Cover against the enemy it marked; a non-MARKERLIGHT Observer does not.",
+        "This correction covers the ordinary army rule, not Sudden Dawn Cadre’s separate Combat Patrol version.",
+        "Checked 2026-11-15 against the linked references. The original import is retained for history; use this corrected summary and its restrictions.",
+        "Official T’au Empire faction pack v1.2 — replacement army rule: https://assets.warhammer-community.com/eng_wh40k_faction_pack_tau_empire-sxhzmfrlud-mpzjzuhupn.pdf"
+      ],
+      "detachment": "",
+      "targetText": "Observers and Guided units must have For the Greater Good. Spot an enemy visible to the Observer; exclude FORTIFICATION/Battle-shocked Observers and Observers already selected to shoot or otherwise ineligible. Apply bonuses only against Spotted enemies.",
+      "enhancement": null,
+      "sourceLabel": "Official T’au Empire faction pack v1.2 — replacement army rule",
+      "triggerText": "Your Shooting start: designate Observers. Before an Observer shoots: mark its visible enemy. Guided attacks use the resulting Spotted marks.",
+      "adminManaged": true,
+      "sourceRuleId": "for-the-greater-good-tau-empire",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "mechanicsDetails": "Historical import (superseded for this rule by the checked summary and Conditions below):\nIf (Phase is Shooting) AND (Defender matches Designated: SPOTTED):\n  1. This unit: Add 1 to Hit rolls.\n  2. This unit: Specified weapons gain Ignores cover.\n\nScope / duration:\n  Duration: Phase\n\nCommunity notes:\n  Assumes targets are SPOTTED (observer unit sacrifices shooting). +1 BS is the primary offensive benefit; Ignores Cover is kept for completeness but has no effect in the current damage engine (cover not simulated).",
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "mechanicsPresentation": "structured"
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:gate-of-infinity-grey-knights",
+    "kind": "rule",
+    "faction": "Grey Knights",
+    "name": "Gate of Infinity",
+    "data": {
+      "id": "gate-of-infinity-grey-knights",
+      "name": "Gate of Infinity",
+      "turn": "either",
+      "phase": [
+        1,
+        4
+      ],
+      "units": [
+        "Grand Master in Nemesis Dreadknight",
+        "Grand Master",
+        "Purifier Squad",
+        "Nemesis Dreadknight",
+        "Brother-Captain",
+        "Venerable Dreadnought",
+        "Castellan Crowe",
+        "Strike Squad",
+        "Brotherhood Techmarine",
+        "Brotherhood Librarian",
+        "Brotherhood Champion",
+        "Purgation Squad",
+        "Interceptor Squad",
+        "Brotherhood Chaplain",
+        "Paladin Squad",
+        "Grand Master Voldus",
+        "Brotherhood Terminator Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "end",
+      "summary": "For a GREY KNIGHTS army, at the end of your opponent’s Fight phase select up to 2 units in Incursion, 3 in Strike Force or 4 in Onslaught. Each must be on the battlefield, outside Engagement Range of every enemy, and have Gate of Infinity on every model. Put them in Strategic Reserves. They may make an ingress move in your next Movement phase, including your first turn. Eligibility uses the ordinary Gate of Infinity ability, not the Crowe’s Sanctifiers replacement.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            4
+          ],
+          "window": "end"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "arrivals"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/#Gate-of-Infinity",
+      "conditions": [
+        "The first-turn permission does not waive the ingress move’s other placement restrictions.",
+        "Check every model, including attached models; a GREY KNIGHTS keyword alone does not replace the ability requirement.",
+        "The separate Crowe’s Sanctifiers Combat Patrol record and its unit pool are unchanged.",
+        "Checked 2026-11-15 against the linked references. The original import is retained for history; use this corrected summary and its restrictions.",
+        "Current Grey Knights reference — Gate of Infinity: https://wahapedia.ru/wh40k11ed/factions/grey-knights/#Gate-of-Infinity",
+        "Official Grey Knights faction pack v1.1 — ingress and first-turn erratum: https://assets.warhammer-community.com/eng_22-07_warhammer_40%2C000_faction_pack_grey_knights-dlzvusufhy-uialb3pko4.pdf"
+      ],
+      "detachment": "",
+      "targetText": "Friendly on-battlefield units with ordinary Gate of Infinity on every model, outside enemy Engagement Range. Base maximum 2/3/4 for Incursion/Strike Force/Onslaught; apply any valid modifier separately.",
+      "enhancement": null,
+      "sourceLabel": "Current Grey Knights reference — Gate of Infinity",
+      "triggerText": "Opponent Fight end: select eligible units for Strategic Reserves. Your next Movement: ingress, including your first turn.",
+      "adminManaged": true,
+      "sourceRuleId": "gate-of-infinity-grey-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "mechanicsDetails": "Historical import (superseded for this rule by the checked summary and Conditions below):\nTrigger:\n  Event: Phase ends\n  Optional: Yes\n  Condition:\n    Operands:\n      1. Phase is\n      Parameters:\n        Phase: Fight\n      2. Player turn is\n      Parameters:\n        Turn: Opponent turn\n    Operator: And\n\nIf Type: Army faction; Parameters: Faction: Grey knights:\n  Select units\n  Effect:\n    Set up\n    Target: Selected unit\n    Modifier:\n      To: Strategic reserves\n      Arrives: Next movement phase\n      Allow first round: Yes\n  Selector:\n    Count:\n      Max:\n        Incursion: 2\n        Onslaught: 4\n        Strike force: 3\n      Min: 0\n    Filter:\n      Owner: Friendly\n    Eligibility:\n      Operands:\n        1. Matches\n        Parameters:\n          Filter:\n            State: On battlefield\n          Subject: Selected unit\n        2. Operands:\n          1. Matches\n          Parameters:\n            Filter:\n              State: Engaged\n            Subject: Selected unit\n        Operator: Not\n        3. Matches\n        Parameters:\n          Filter:\n            Has ability: Gate of infinity crowes sanctifiers grey knights\n          Subject: Selected unit\n      Operator: And\n\nScope / duration:\n  Duration: Permanent\n\nCommunity notes:\n  community-authored from 10e source (provisional 11e); see #21",
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "mechanicsPresentation": "structured"
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:harbingers-of-dread-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Harbingers of Dread",
+    "data": {
+      "id": "harbingers-of-dread-chaos-knights",
+      "name": "Harbingers of Dread",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "War Dog Huntsman",
+        "War Dog Brigand",
+        "War Dog Executioner",
+        "War Dog Stalker",
+        "War Dog Moirax",
+        "War Dog Karnivore",
+        "Knight Despoiler",
+        "Chaos Cerastus Knight Acheron",
+        "Knight Ruinator",
+        "Knight Desecrator",
+        "Chaos Acastus Knight Porphyrion",
+        "Chaos Cerastus Knight Atrapos",
+        "Chaos Acastus Knight Asterius",
+        "Chaos Cerastus Knight Castigator",
+        "Chaos Cerastus Knight Lancer",
+        "Knight Rampager",
+        "Chaos Questoris Knight Magaera",
+        "Knight Tyrant",
+        "Knight Abominant",
+        "Chaos Questoris Knight Styrix"
+      ],
+      "status": "admin-reviewed",
+      "window": "round",
+      "summary": "If your Army Faction is CHAOS KNIGHTS, units with this ability have the active Dread abilities. Deathly Terror is active from battle start. At the start of battle rounds 1, 2 and 4, choose one other Dread ability or roll two D6 to randomly select two of the numbered abilities, re-rolling duplicate results. Selected abilities remain active until battle end; the same Dread ability cannot be selected more than once per battle.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "round"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            0
+          ],
+          "window": "shock"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights/updates",
+      "conditions": [
+        "Deathly Terror (Aura): enemy units within 9 inches of this unit worsen their models’ Leadership by 1.",
+        "D6 1 — Despair: in your Command phase, select one enemy unit within 12 inches of a friendly CHARACTER unit with this ability; that enemy makes a Battle-shock roll.",
+        "D6 2 — Doom: this unit’s attacks targeting a Battle-shocked unit gain +1 to Wound.",
+        "D6 3 — Darkness: in your opponent’s Shooting phase, when an enemy is selected to shoot, friendly CHAOS KNIGHTS units more than 12 inches from that enemy have Stealth until that enemy has shot. Exactly 12 inches does not qualify.",
+        "D6 4 — Dismay (Aura): in the Battle-shock step of the opponent’s Command phase, each enemy below Starting Strength within 9 inches of this model must take a Battle-shock test.",
+        "D6 5 — Delirium (Aura): whenever an enemy unit within 9 inches of this model fails a Battle-shock test, it suffers D3 mortal wounds. There is no Below Half-strength requirement.",
+        "D6 6 — Dominion: add 3 inches to this model’s Aura ranges. The named effects apply only while active; Despair is not an Aura."
+      ],
+      "detachment": "",
+      "targetText": "All friendly units with Harbingers of Dread, if Army Faction is Chaos Knights.",
+      "enhancement": null,
+      "sourceLabel": "GW Chaos Knights v1.7 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "harbingers-of-dread-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:martial-katah-adeptus-custodes",
+    "kind": "rule",
+    "faction": "Adeptus Custodes",
+    "name": "Martial Ka’tah",
+    "data": {
+      "id": "martial-katah-adeptus-custodes",
+      "name": "Martial Ka’tah",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "units": [
+        "Telemon Heavy Dreadnought",
+        "Contemptor-Achillus Dreadnought",
+        "Contemptor-Galatus Dreadnought",
+        "Blade Champion",
+        "Allarus Custodians",
+        "Shield-Captain on Dawneagle Jetbike",
+        "Custodian Guard Sodality",
+        "Gyrfalcon Jetbike Sodality",
+        "Custodian Wardens",
+        "Vertus Praetors",
+        "Venatari with Verutum Lances",
+        "Shield-Captain in Allarus Terminator Armour",
+        "Aquilon Terminators with Solarite Power Gauntlets",
+        "Shield-Captain",
+        "Trajann Valoris",
+        "Aquilan Talon Contemptor-Achillus Dreadnought",
+        "Aquilan Talon Sentinel Guard Sodality",
+        "Aquilan Talon Shield-Captain",
+        "Aquilan Wing Sentinel Guard Sodality",
+        "Aquilan Wing Shield-Captain",
+        "Aquilan Wing Venatari with Kinetic Destroyers",
+        "Aquilon Terminators with Solarite Power Talons",
+        "Sentinel Guard Sodality",
+        "Venatari with Kinetic Destroyers"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "At your Command-phase start, friendly ADEPTUS CUSTODES units with this ability become readied. Spend a unit’s readied state to use one Ka’tah at its specified timing; a Unique: Shield Host detachment adds its favoured Ka’tah bonus. Conservai retains its explicit end-of-turn duration. Calistus lasts until that Movement phase ends; Salvus until that Shooting phase ends; Dacatarai, Kaptaris and Rendax until that Fight phase ends.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "start"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "start"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "select"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes/updates",
+      "conditions": [
+        "Conservai, your Command phase: through this turn, engagement or Battle-shock does not stop starting actions, and starting an action does not stop shooting.",
+        "Calistus, when selected to move in your Movement phase: Normal, Advance or Fall Back moves can pass through all model types.",
+        "Salvus, when selected to shoot in your Shooting phase: ignore BS, Hit-roll and Wound-roll modifiers.",
+        "Dacatarai, either Fight-phase start: melee attacks against non-MONSTER/non-VEHICLE units re-roll Hit rolls of 1.",
+        "Kaptaris, either Fight-phase start: incoming melee attacks take -1 to Hit.",
+        "Rendax, when selected to fight: melee attacks gain Lethal Hits against MONSTERS and VEHICLES.",
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Effects without an expiry last for their specified triggering period, or the phase in which granted. Separately printed durations and permanent benefits are unchanged.",
+        "FAQ: Being readied does not allow a unit without the Martial Ka’tah army rule to use Ka’tah abilities."
+      ],
+      "detachment": "",
+      "targetText": "Friendly ADEPTUS CUSTODES units with Martial Ka’tah.",
+      "enhancement": null,
+      "sourceLabel": "GW Adeptus Custodes v1.7 · official changelog supplied by user",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "martial-katah-adeptus-custodes",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:power-from-pain-drukhari",
+    "kind": "rule",
+    "faction": "Drukhari",
+    "name": "Power From Pain",
+    "data": {
+      "id": "power-from-pain-drukhari",
+      "name": "Power From Pain",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 20,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "answer": "",
+      "status": "admin-reviewed",
+      "window": "start",
+      "faction": "Drukhari",
+      "summary": "For a DRUKHARI army, gain 2 Pain tokens at the start of the battle. Also add 1 Pain token at the start of your Command phase, whenever an enemy unit is destroyed, and whenever an enemy unit fails a Battle-shock test. Keep these in your pool and deduct tokens when spent. Pay a Pain ability’s stated cost at its stated timing to Empower its unit until the phase ends. All of that unit’s Pain abilities then apply. An Attached unit activates both its Leader and Bodyguard Pain abilities together without paying separately for each. Other rules can also spend tokens; apply their own costs and restrictions.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "start"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "either",
+          "phase": [],
+          "window": "prebattle"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "question": "",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari/updates",
+      "conditions": [
+        "Start with 2 Pain tokens. Apply any additional starting-token rule separately.",
+        "Gain 1 token at each own Command-phase start, each enemy unit destruction and each enemy failed Battle-shock test.",
+        "Empowered expires at phase end. It grants the unit’s own Pain abilities, not a universal re-roll or weapon bonus."
+      ],
+      "detachment": "",
+      "targetText": "Army Faction DRUKHARI. Empower only an eligible unit with a Pain ability, at that ability’s stated timing and cost.",
+      "enhancement": "",
+      "sourceLabel": "GW Drukhari v1.7 · user-supplied official changelog",
+      "triggerText": "Battle start: gain 2 Pain tokens. Own Command start, enemy destruction or enemy failed Battle-shock: gain 1 token. Spend at the relevant ability’s timing.",
+      "adminManaged": true,
+      "sourceRuleId": "power-from-pain-drukhari",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "leadingBodyguard": "",
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:the-shadow-of-chaos-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "The Shadow of Chaos",
+    "data": {
+      "id": "the-shadow-of-chaos-chaos-daemons",
+      "name": "The Shadow of Chaos",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 20,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "answer": "",
+      "status": "admin-reviewed",
+      "window": "start",
+      "faction": "Chaos Daemons",
+      "summary": "For a Chaos Daemons army, your deployment zone is always Shadow of Chaos. At each phase start, take a snapshot of objectives you control: at least half in No Man’s Land adds that whole territory for this phase; at least half in the enemy deployment zone adds that territory separately. \n\nFriendly LEGIONES DAEMONICA making Battle-shock tests in the Shadow add 1 to the roll; on success, non-BATTLELINE units heal D3 wounds to one model, while BATTLELINE instead return D3 destroyed non-CHARACTER models. \n\nEnemies testing in the Shadow, or within 6″ of a friendly Greater Daemon subtract 1 and suffer D3 mortal wounds on failure.",
+      "category": "army",
+      "expanded": true,
+      "question": "",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+      "conditions": [
+        "If No Man’s Land or the opponent’s deployment zone has no objective markers, Shadow of Chaos does not extend into that area through the objective-control condition.",
+        "Using Insane Bravery on a LEGIONES DAEMONICA unit counts as making a successful Battle-shock roll."
+      ],
+      "detachment": "",
+      "targetText": "",
+      "enhancement": "",
+      "sourceLabel": "GW Chaos Daemons v1.6 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "the-shadow-of-chaos-chaos-daemons",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "leadingBodyguard": "",
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:thrill-seekers-emperors-children",
+    "kind": "rule",
+    "faction": "Emperor's Children",
+    "name": "Thrill Seekers",
+    "data": {
+      "id": "thrill-seekers-emperors-children",
+      "name": "Thrill Seekers",
+      "turn": "you",
+      "phase": [
+        1,
+        2,
+        3
+      ],
+      "units": [
+        "Chaos Land Raider",
+        "Chaos Terminators",
+        "Sorcerer",
+        "Lord Exultant",
+        "Lord Kakophonist",
+        "Chaos Spawn",
+        "Daemon Prince of Slaanesh",
+        "Noise Marines",
+        "Tormentors",
+        "Chaos Rhino",
+        "Daemon Prince of Slaanesh with Wings",
+        "Fulgrim",
+        "Lucius the Eternal",
+        "Heldrake",
+        "Infractors",
+        "Maulerfiend",
+        "Flawless Blades",
+        "Callous Blades Flawless Blades",
+        "Callous Blades Infractors",
+        "Lord Kaphrael of the Callous Blades",
+        "Defiler"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "If your Army Faction is Emperor’s Children, units with this ability can shoot and charge in a turn when they Advanced or Fell Back, subject to the target restrictions below.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            1,
+            2,
+            3
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/emperor-s-children/#Thrill-Seekers",
+      "conditions": [
+        "When using this permission, do not target an enemy the unit engaged at the start of the turn.",
+        "When using this permission, do not target an enemy already targeted by another unit’s charge or attack this phase."
+      ],
+      "detachment": "",
+      "targetText": "Units with Thrill Seekers when your Army Faction is Emperor’s Children.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "thrill-seekers-emperors-children",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:unstable-energies-orks",
+    "kind": "rule",
+    "faction": "Orks",
+    "name": "Unstable energies",
+    "data": {
+      "id": "unstable-energies-orks",
+      "name": "Unstable energies",
+      "turn": "either",
+      "phase": [
+        1,
+        4
+      ],
+      "units": [
+        "Weirdboy",
+        "Kill Rig"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Each ORKS PSYKER unit has a psyker level. Each battle round, the combined psychic levels of abilities it uses cannot exceed its psyker level. A level-3 unit could use three level-1 abilities, a level-1 plus a level-2, or one level-3.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/#Unstable-Energies",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Friendly ORKS PSYKER units with Unstable Energies.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "unstable-energies-orks",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:voice-of-command-astra-militarum",
+    "kind": "rule",
+    "faction": "astra militarum",
+    "name": "Voice of Command",
+    "data": {
+      "id": "voice-of-command-astra-militarum",
+      "name": "Voice of Command",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Cadian Castellan",
+        "Gaunt’s Ghosts",
+        "Militarum Tempestus Command Squad",
+        "Lord Solar Leontus",
+        "Rogal Dorn Commander",
+        "Commissar",
+        "Cadian Command Squad",
+        "Catachan Command Squad",
+        "Krieg Command Squad",
+        "Lord Marshal Dreir",
+        "Leman Russ Commander",
+        "Ursula Creed",
+        "Commissar Graves",
+        "Commissar Graves on Foot",
+        "Commissar Yarrick",
+        "Drayden's Lance Attilan Rough Riders",
+        "Drayden's Lance Command Squad",
+        "Drayden's Lance Kasrkin"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "If your Army Faction is Astra Militarum, Officers with Voice of Command can issue Orders to eligible friendly units within 6 inches, using their datasheet’s recipient restrictions and battle-round allowance. Orders affect their unit until the start of your next Command phase. Unless otherwise stated, only one Order applies at a time; a later Order replaces the current one. Orders cannot be issued to Battle-shocked units, but becoming Battle-shocked does not remove an existing Order.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "end"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum/updates",
+      "conditions": [
+        "Issue Orders in your Command phase, or at the end of a phase when the Officer disembarked or was set up on the battlefield.",
+        "Orders last until your next Command phase starts. A new Order replaces the current Order unless a rule permits multiple different Orders; identical Orders never stack.",
+        "Do not issue Orders to Battle-shocked units. Becoming Battle-shocked does not remove an Order already affecting the unit. Only Astra Militarum models benefit.",
+        "Move! Move! Move!: +3 Move. Fix Bayonets!: improve melee WS by 1. Take Aim!: improve ranged BS by 1.",
+        "First Rank, Fire! Second Rank, Fire!: +1 Attack to Rapid Fire weapons only. Take Cover!: improve armour Save by 1, never better than 3+. Duty and Honour!: improve Leadership and OC by 1."
+      ],
+      "detachment": "",
+      "targetText": "Eligible friendly Astra Militarum units; see each Officer’s datasheet.",
+      "enhancement": null,
+      "finishAudit": {
+        "id": "astra-finish-2026-11-16",
+        "check": {
+          "matches": [
+            {
+              "kind": "army",
+              "name": "Voice of Command",
+              "unit": ""
+            }
+          ],
+          "contextHash": "ee4eb4300378dad8633e099513727b76bca08052ce9c191d4b62343a40a67109",
+          "supplementalContext": false
+        },
+        "official": {
+          "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40000_faction_pack_astra_militarum-y4301esy7a-bsy7fkb1gw.pdf",
+          "legal": "2026-07-22",
+          "sha256": "0746e92260f17d00fa6dfd0471d65f7d0736a0419e4a6482814db9b8d4cb20ac",
+          "version": "1.1"
+        },
+        "reference": {
+          "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+          "sha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb"
+        },
+        "datasheets": {
+          "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/datasheets.html",
+          "sha256": "03786f2c326e2dd99a3e638be950d1014903b7801b941162dc60aec757398809"
+        },
+        "sourceHash": "7a37d49a3eb682f0b27922834a880e740dd534baaf41ae389e3d95dee54f240e",
+        "summaryHash": "ea9cf59c02ee1641aea0938f741dddce13242364f24c746dd2f50e1a7da36e1e",
+        "previousHash": "7a839b43891a75ec2832e4fb0b3f53cdb3557c3bd0ae03de0410bb0fd4da4015"
+      },
+      "sourceLabel": "GW Astra Militarum v1.7 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "voice-of-command-astra-militarum",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:waaagh-orks",
+    "kind": "rule",
+    "faction": "Orks",
+    "name": "Waaagh!",
+    "data": {
+      "id": "waaagh-orks",
+      "name": "Waaagh!",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "units": [
+        "Gargantuan Squiggoth",
+        "Weirdboy",
+        "Warbikers",
+        "Deffkoptas",
+        "Painboy",
+        "Killa Kans",
+        "Big Mek",
+        "Squighog Boyz",
+        "Warboss in Mega Armour",
+        "Wazbom Blastajet",
+        "Battlewagon",
+        "Boss Snikrot",
+        "Morkanaut",
+        "Ghazghkull Thraka",
+        "Breaka Boyz",
+        "Stompa",
+        "Big’ed Bossbunka",
+        "Tankbustas",
+        "Kommandos",
+        "Boyz",
+        "Trukk",
+        "Painboss",
+        "Gorkanaut",
+        "Mek Gunz",
+        "Stormboyz",
+        "Flash Gitz",
+        "Blitza-bommer",
+        "Deff Dread",
+        "Beastboss",
+        "Dakkajet",
+        "Big Mek in Mega Armour",
+        "Beast Snagga Boyz",
+        "Deffkilla Wartrike",
+        "Mek",
+        "Mozrog Skragbad",
+        "Zodgrod Wortsnagga",
+        "Gretchin",
+        "Big Mek with Shokk Attack Gun",
+        "Kill Rig",
+        "Nobz",
+        "Beastboss on Squigosaur",
+        "Meganobz",
+        "Burna-bommer",
+        "Hunta Rig",
+        "Warboss",
+        "Bannernob",
+        "Big Mek Dakkarig",
+        "Bigboss",
+        "Wazdakka Gutsmek",
+        "Gunwagon",
+        "Nazdreg",
+        "Rukkatrukk Squigbuggies",
+        "Runtherd",
+        "Warbuggies",
+        "Wartrakks"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Units with Waaagh! may re-roll Advance rolls. While riled up they gain a 5+ invulnerable save, Assault on ranged attacks and permission to charge after Advancing. Once per battle per army, at either Command-phase start, War Cry makes friendly ORKS with Waaagh! riled up until the end of the next turn.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "start"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            3
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/#Waaagh-",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Friendly ORKS units with Waaagh!; riled up units receive the listed benefits.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "waaagh-orks",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  }
+]
