@@ -1,0 +1,2935 @@
+[
+  {
+    "key": "rule:bane-of-cowards-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Bane of Cowards",
+    "data": {
+      "id": "bane-of-cowards-chaos-daemons",
+      "name": "Bane of Cowards",
+      "turn": "opponent",
+      "phase": [
+        1
+      ],
+      "units": [
+        "Bloodletters"
+      ],
+      "status": "admin-reviewed",
+      "window": "before",
+      "summary": "An enemy other than a MONSTER or VEHICLE that Falls Back while engaging your Bane of Cowards unit must take Desperate Escape tests. If that enemy is Battle-shocked, subtract 1 from each test.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Bloodletters",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+            "sha256": "0c96e05078226df56aa2bf5f672ecbb88e0704e4dfdb87755775d6c8f6f61a65"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodletters",
+            "sha256": "0c96e05078226df56aa2bf5f672ecbb88e0704e4dfdb87755775d6c8f6f61a65"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[1],\"opponent\",\"before\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Bane of Cowards",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "conditional",
+            "effect": {
+              "type": "sequence",
+              "steps": [
+                {
+                  "type": "conditional",
+                  "effect": {
+                    "type": "test",
+                    "target": "event-subject",
+                    "modifier": {
+                      "test": "desperate-escape",
+                      "modifier": -1
+                    }
+                  },
+                  "condition": {
+                    "type": "matches",
+                    "parameters": {
+                      "filter": {
+                        "state": "battle-shocked"
+                      },
+                      "subject": "event-subject"
+                    }
+                  }
+                },
+                {
+                  "type": "conditional",
+                  "effect": {
+                    "type": "test",
+                    "target": "event-subject",
+                    "modifier": {
+                      "test": "desperate-escape"
+                    }
+                  },
+                  "condition": {
+                    "operands": [
+                      {
+                        "type": "matches",
+                        "parameters": {
+                          "filter": {
+                            "state": "battle-shocked"
+                          },
+                          "subject": "event-subject"
+                        }
+                      }
+                    ],
+                    "operator": "not"
+                  }
+                }
+              ]
+            },
+            "condition": {
+              "type": "matches",
+              "parameters": {
+                "filter": {
+                  "engaged_with": {
+                    "owner": "friendly",
+                    "has_ability": [
+                      "bane-of-cowards-chaos-daemons"
+                    ]
+                  }
+                },
+                "subject": "event-subject"
+              }
+            }
+          },
+          "trigger": {
+            "event": "move-started",
+            "filter": {
+              "move_types": [
+                "fall-back"
+              ]
+            },
+            "subject": {
+              "owner": "enemy",
+              "none_of": [
+                "MONSTER",
+                "VEHICLE"
+              ]
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "reactive",
+          "unit_ids": [
+            "bloodletters"
+          ],
+          "ability_id": "bane-of-cowards-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "bdaaf07c02364cb5148ecadee1d26ab373f66c72643177d137c8127881b6494e"
+        },
+        "sourceId": "bane-of-cowards-chaos-daemons"
+      },
+      "sourceRuleId": "bane-of-cowards-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+            "sha256": "0c96e05078226df56aa2bf5f672ecbb88e0704e4dfdb87755775d6c8f6f61a65"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "d3589f82a5486b279ada25d25105a85d141f96c2bac4b65dbefa988303b820ba",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:daemon-lord-of-khorne-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Daemon Lord of Khorne (Aura)",
+    "data": {
+      "id": "daemon-lord-of-khorne-chaos-daemons",
+      "name": "Daemon Lord of Khorne (Aura)",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Bloodthirster"
+      ],
+      "status": "admin-reviewed",
+      "window": "select",
+      "summary": "Friendly KHORNE LEGIONES DAEMONICA units within 6 inches of the Bloodthirster get +1 to melee Hit rolls.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Bloodthirster",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+            "sha256": "85ee5dd0ef938aa1b8ffb487c8880d428460e285d60b5bd8c95021c0d6afbfdb"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodthirster",
+            "sha256": "e5f46c30acc8c94707141e12993ca945ee89a9a1257ee17bf936f8eced18e589"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[4],\"either\",\"select\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Daemon Lord of Khorne (Aura)",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "conditional",
+            "effect": {
+              "type": "aura",
+              "target": "friendly-within-aura",
+              "modifier": {
+                "range": {
+                  "inches": 6
+                },
+                "effect": {
+                  "type": "roll-modifier",
+                  "target": "recipient",
+                  "modifier": {
+                    "roll": "hit",
+                    "value": 1,
+                    "operation": "add"
+                  }
+                },
+                "eligible": {
+                  "owner": "friendly",
+                  "all_of": [
+                    "KHORNE",
+                    "LEGIONES DAEMONICA"
+                  ]
+                }
+              }
+            },
+            "condition": {
+              "type": "attack-is",
+              "parameters": {
+                "attack_type": "melee"
+              }
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "aura",
+          "unit_ids": [
+            "bloodthirster"
+          ],
+          "ability_id": "daemon-lord-of-khorne-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "1e75d330f8ac16c0696e67afb037d6bd74a0b876875dff5a3f509b02b541a61b"
+        },
+        "sourceId": "daemon-lord-of-khorne-chaos-daemons"
+      },
+      "sourceRuleId": "daemon-lord-of-khorne-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+            "sha256": "85ee5dd0ef938aa1b8ffb487c8880d428460e285d60b5bd8c95021c0d6afbfdb"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "49e210748c35ec776b0f107a45bc3bc59131d424afbfe4cf528be495d1ef8e5a",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:daemonic-icon-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Daemonic Icon",
+    "data": {
+      "id": "daemonic-icon-chaos-daemons",
+      "name": "Daemonic Icon",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Daemonettes",
+        "Pink Horrors",
+        "Plaguebearers",
+        "Seekers",
+        "Bloodletters",
+        "Bloodcrushers",
+        "Plague Drones"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Models in the equipped bearer\u2019s unit have a Leadership characteristic of 6+.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Daemonettes / Pink Horrors / Plaguebearers / Seekers / Bloodletters / Bloodcrushers / Plague Drones",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Daemonettes",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plague-Drones",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Pink-Horrors",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plaguebearers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Seekers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Plague-Drones",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Plaguebearers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/emperor-s-children/Daemonettes",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/emperor-s-children/Seekers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/thousand-sons/Pink-Horrors",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodcrushers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodletters",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[0,1,2,3,4],\"either\",\"act\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Daemonic Icon",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "stat-modifier",
+            "target": "this-unit",
+            "modifier": {
+              "stat": "Ld",
+              "value": 6,
+              "operation": "set"
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "passive",
+          "unit_ids": [
+            "bloodcrushers",
+            "bloodletters",
+            "daemonettes",
+            "pink-horrors",
+            "plague-drones",
+            "plaguebearers",
+            "seekers"
+          ],
+          "ability_id": "daemonic-icon-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "742a04c9bba508336767522f5b6531d8704505034086cfeb92814a2bd27b8d59"
+        },
+        "sourceId": "daemonic-icon-chaos-daemons"
+      },
+      "sourceRuleId": "daemonic-icon-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Daemonettes",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Pink-Horrors",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plague-Drones",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plaguebearers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Seekers",
+            "sha256": "ad1b9cb27f510cbb52d934e1121b09d39bdef3bdfe71e0910d2d3d6cabe9c082"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "193602562d0e5d701027f9575f4d66864a94abcb0c2fe05bb74262207b7ebe87",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:daemonic-pact-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Daemonic Pact",
+    "data": {
+      "id": "daemonic-pact-chaos-daemons",
+      "name": "Daemonic Pact",
+      "turn": "either",
+      "phase": [],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "prebattle",
+      "summary": "Armies whose models all have CHAOS KNIGHTS or HERETIC ASTARTES may add LEGIONES DAEMONICA: up to 250 points in Incursion, 500 in Strike Force or 750 in Onslaught. Per god, non-BATTLELINE units cannot outnumber BATTLELINE units. These allies cannot be Warlord, take Enhancements, or activate Shadow of Chaos.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [],
+          "window": "prebattle"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/#Daemonic-Pact",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/#Daemonic-Pact",
+            "sha256": "5a4367f7326b20d95539e602ea6b7254dbe6cc3f3dec6576f4fc82e603db4b3d"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[],\"either\",\"prebattle\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Daemonic Pact",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "sequence",
+            "steps": [
+              {
+                "type": "army-rule",
+                "target": {
+                  "owner": "friendly",
+                  "all_of": [
+                    "LEGIONES DAEMONICA"
+                  ]
+                },
+                "modifier": {
+                  "rule": "composition",
+                  "with": {
+                    "all_of": [
+                      "LEGIONES DAEMONICA"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "army-rule",
+                "target": {
+                  "owner": "friendly",
+                  "all_of": [
+                    "LEGIONES DAEMONICA"
+                  ]
+                },
+                "modifier": {
+                  "rule": "warlord-forbidden"
+                }
+              },
+              {
+                "type": "army-rule",
+                "target": {
+                  "owner": "friendly",
+                  "all_of": [
+                    "LEGIONES DAEMONICA"
+                  ]
+                },
+                "modifier": {
+                  "rule": "enhancement-forbidden"
+                }
+              }
+            ]
+          },
+          "version": "2025-q3",
+          "behavior": "passive",
+          "unit_ids": [],
+          "ability_id": "daemonic-pact-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "faction",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "pre-launch-provisional"
+          },
+          "source_digest": "8aeed154ae775aa86100268c03584519bc48e568ac1ffc2e67192c7837319c1e"
+        },
+        "sourceId": "daemonic-pact-chaos-daemons"
+      },
+      "sourceRuleId": "daemonic-pact-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/#Daemonic-Pact",
+            "sha256": "5a4367f7326b20d95539e602ea6b7254dbe6cc3f3dec6576f4fc82e603db4b3d"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/#Daemonic-Pact",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "4c9efec476fd7b41bff215017495a77a86833463ef28ee48fd2c3fec1ed632bf",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:greater-daemon-of-khorne-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Greater Daemon of Khorne (Aura)",
+    "data": {
+      "id": "greater-daemon-of-khorne-chaos-daemons",
+      "name": "Greater Daemon of Khorne (Aura)",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Skarbrand",
+        "Bloodthirster"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Friendly KHORNE LEGIONES DAEMONICA units within 6 inches of this Greater Daemon are within your army\u2019s Shadow of Chaos.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skarbrand / Bloodthirster",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+            "sha256": "68bfd89271f3b8955ffcfd464c323ed5c60cb21ca021e0ec423d9220da2fbddc"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Skarbrand",
+            "sha256": "68bfd89271f3b8955ffcfd464c323ed5c60cb21ca021e0ec423d9220da2fbddc"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[0,1,2,3,4],\"either\",\"act\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Greater Daemon of Khorne (Aura)",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "aura",
+            "target": "friendly-within-aura",
+            "modifier": {
+              "range": {
+                "inches": 6
+              },
+              "effect": {
+                "type": "counts-as",
+                "target": "recipient",
+                "modifier": {
+                  "in_region": {
+                    "rule_region": {
+                      "region_id": "the-shadow-of-chaos",
+                      "owner_faction": "chaos-daemons"
+                    }
+                  }
+                }
+              },
+              "eligible": {
+                "owner": "friendly",
+                "all_of": [
+                  "KHORNE",
+                  "LEGIONES DAEMONICA"
+                ]
+              }
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "aura",
+          "unit_ids": [
+            "bloodthirster",
+            "skarbrand"
+          ],
+          "ability_id": "greater-daemon-of-khorne-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "f03f3e264eaf639f5e442310e80d683f93cd59874f1a1a5625f8fe106c60ba04",
+          "community_notes": "community-authored from 10e source (provisional 11e); see #21"
+        },
+        "sourceId": "greater-daemon-of-khorne-chaos-daemons"
+      },
+      "sourceRuleId": "greater-daemon-of-khorne-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+            "sha256": "68bfd89271f3b8955ffcfd464c323ed5c60cb21ca021e0ec423d9220da2fbddc"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Skarbrand",
+            "sha256": "68bfd89271f3b8955ffcfd464c323ed5c60cb21ca021e0ec423d9220da2fbddc"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "a2d5f0e02684d8092dc38f6badd62750417e906b37272e3fe4792b3f37a2f6b4",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:instrument-of-chaos-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Instrument of Chaos",
+    "data": {
+      "id": "instrument-of-chaos-chaos-daemons",
+      "name": "Instrument of Chaos",
+      "turn": "you",
+      "phase": [
+        3
+      ],
+      "units": [
+        "Daemonettes",
+        "Pink Horrors",
+        "Plaguebearers",
+        "Seekers",
+        "Bloodletters",
+        "Bloodcrushers",
+        "Plague Drones"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "The equipped bearer\u2019s unit gets +1 to Charge rolls.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Daemonettes / Pink Horrors / Plaguebearers / Seekers / Bloodletters / Bloodcrushers / Plague Drones",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Daemonettes",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plague-Drones",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Pink-Horrors",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plaguebearers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Seekers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Plague-Drones",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Plaguebearers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/emperor-s-children/Daemonettes",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/emperor-s-children/Seekers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/thousand-sons/Pink-Horrors",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodcrushers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodletters",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[3],\"you\",\"act\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Instrument of Chaos",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "roll-modifier",
+            "target": "this-unit",
+            "modifier": {
+              "roll": "charge",
+              "value": 1,
+              "operation": "add"
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "passive",
+          "unit_ids": [
+            "bloodcrushers",
+            "bloodletters",
+            "daemonettes",
+            "pink-horrors",
+            "plague-drones",
+            "plaguebearers",
+            "seekers"
+          ],
+          "ability_id": "instrument-of-chaos-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "a581bda712edfe217730544bf3ce4270c112b027be005142846807b56d373c3a",
+          "community_notes": "community-authored from 10e source (provisional 11e); see #21"
+        },
+        "sourceId": "instrument-of-chaos-chaos-daemons"
+      },
+      "sourceRuleId": "instrument-of-chaos-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodletters",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Daemonettes",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Pink-Horrors",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plague-Drones",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plaguebearers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Seekers",
+            "sha256": "9c67caeb04d271a399eaf0c053797025d8b93ecd7a8a7d4ff0f1606445750107"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "e270eadd19f19ea90281e04b5d9e1eb66139783ceed8cba967151ba309e034b8",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:mischief-makers-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Mischief Makers",
+    "data": {
+      "id": "mischief-makers-chaos-daemons",
+      "name": "Mischief Makers",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Nurglings"
+      ],
+      "status": "admin-reviewed",
+      "window": "select",
+      "summary": "When a non-TITANIC enemy engaging at least 1 Mischief Makers unit is selected to fight, its melee attacks get -1 to Hit for the rest of the phase.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Nurglings",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Nurglings",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Nurglings",
+            "sha256": "788150a192630601df8a355ce58f40cb4b30d66a3537726c4659b555d3bb81d9"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Nurglings",
+            "sha256": "788150a192630601df8a355ce58f40cb4b30d66a3537726c4659b555d3bb81d9"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[4],\"either\",\"select\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Mischief Makers",
+          "scope": {
+            "duration": "phase"
+          },
+          "effect": {
+            "type": "conditional",
+            "effect": {
+              "type": "roll-modifier",
+              "target": "event-subject",
+              "modifier": {
+                "roll": "hit",
+                "value": 1,
+                "operation": "subtract"
+              }
+            },
+            "condition": {
+              "operands": [
+                {
+                  "type": "matches",
+                  "parameters": {
+                    "filter": {
+                      "engaged_with": {
+                        "owner": "friendly",
+                        "has_ability": [
+                          "mischief-makers-chaos-daemons"
+                        ]
+                      }
+                    },
+                    "subject": "event-subject"
+                  }
+                },
+                {
+                  "type": "attack-is",
+                  "parameters": {
+                    "attack_type": "melee"
+                  }
+                }
+              ],
+              "operator": "and"
+            }
+          },
+          "trigger": {
+            "event": "selected",
+            "filter": {
+              "to": "fight"
+            },
+            "subject": {
+              "owner": "enemy",
+              "none_of": [
+                "TITANIC"
+              ]
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "reactive",
+          "unit_ids": [
+            "nurglings"
+          ],
+          "ability_id": "mischief-makers-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "cf76db05db0c1d9972844b9c85eddade32acf11be27560e0adbe4984577edc68"
+        },
+        "sourceId": "mischief-makers-chaos-daemons"
+      },
+      "sourceRuleId": "mischief-makers-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Nurglings",
+            "sha256": "788150a192630601df8a355ce58f40cb4b30d66a3537726c4659b555d3bb81d9"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Nurglings",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "9f9d16dffb10309d1f3c64ee17b63b5acf34dd540d01cdc7566b1ab802f05098",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:relentless-carnage-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Relentless Carnage",
+    "data": {
+      "id": "relentless-carnage-chaos-daemons",
+      "name": "Relentless Carnage",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Bloodthirster"
+      ],
+      "status": "admin-reviewed",
+      "window": "end",
+      "summary": "At Fight-phase end, Bloodthirster may select an enemy it engages. Roll 8D6; each 4+ inflicts 1 mortal wound on that enemy.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Bloodthirster",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "Source activation clause verified; normal conditions and limits still apply.",
+        "status": "activation",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+            "sha256": "18997569259ae48cfa6aa0744dbd5070b65a1922b5dc31031f2858b17fa9e6f0"
+          },
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Bloodthirster",
+            "sha256": "18997569259ae48cfa6aa0744dbd5070b65a1922b5dc31031f2858b17fa9e6f0"
+          }
+        ],
+        "trigger": "At the end of the Fight phase ,",
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[4],\"either\",\"end\"]"
+        ],
+        "quizEligible": true,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Relentless Carnage",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "select-units",
+            "effect": {
+              "type": "mortal-wounds",
+              "target": "selected-unit",
+              "modifier": {
+                "per": "success",
+                "roll": {
+                  "dice": 8,
+                  "threshold": 4
+                },
+                "count": 1
+              }
+            },
+            "selector": {
+              "count": {
+                "max": 1,
+                "min": 1
+              },
+              "filter": {
+                "owner": "enemy"
+              },
+              "eligibility": {
+                "type": "matches",
+                "parameters": {
+                  "filter": {
+                    "engaged_with": "this-model"
+                  },
+                  "subject": "selected-unit"
+                }
+              }
+            }
+          },
+          "trigger": {
+            "event": "phase-ended",
+            "optional": true,
+            "condition": {
+              "type": "phase-is",
+              "parameters": {
+                "phase": "fight"
+              }
+            }
+          },
+          "version": "2025-q3",
+          "behavior": "reactive",
+          "unit_ids": [
+            "bloodthirster"
+          ],
+          "ability_id": "relentless-carnage-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "unit",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "ed7171ea801208f7e3303111af3fc93c8ba6d3f6f6cefa725c7046874ddbaa21"
+        },
+        "sourceId": "relentless-carnage-chaos-daemons"
+      },
+      "sourceRuleId": "relentless-carnage-chaos-daemons",
+      "summaryAudit": {
+        "id": "daemons-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+            "sha256": "18997569259ae48cfa6aa0744dbd5070b65a1922b5dc31031f2858b17fa9e6f0"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "2a0503482af157db09a8ccf12f445dbd2dd370cb00134ce44a02040c0368d21a",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:strategic-commander-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "Strategic Commander",
+    "data": {
+      "id": "strategic-commander-chaos-daemons",
+      "name": "Strategic Commander",
+      "turn": "either",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Be\u2019lakor",
+        "Bloodthirster",
+        "Great Unclean One",
+        "Kairos Fateweaver",
+        "Keeper of Secrets",
+        "Lord of Change",
+        "Rotigus",
+        "Shalaxi Helbane",
+        "Skarbrand"
+      ],
+      "status": "admin-reviewed",
+      "window": "round",
+      "faction": "Chaos Daemons",
+      "summary": "At the start of the battle round, if a model with this ability is your Warlord, gain 1CP.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "round"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+      "conditions": [
+        "The model must be your Warlord. This triggers once at battle-round start, not at the start of each player\u2019s turn."
+      ],
+      "detachment": "",
+      "enhancement": null,
+      "sourceLabel": "GW Chaos Daemons v1.7 \u00b7 user-supplied official changelog",
+      "timingAudit": {
+        "id": "daemons-gw-december-2026",
+        "reason": "Round boundary, passive aura, or a core-Stratagem selection event without a unique phase/turn activation.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+            "sha256": "3657cd10abf5fe20e381085aa8545b29df2b31d6e6ef985ac9e2bd4d83bafd33"
+          }
+        ],
+        "reviewedAt": "2026-12-09",
+        "timingKeys": [
+          "[[0],\"either\",\"round\"]"
+        ],
+        "quizEligible": false
+      },
+      "adminManaged": true,
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+        "section": "Army Rules / Strategic Commander",
+        "version": "1.7",
+        "provenance": "Official changelog uploaded by the user; transcript retained locally, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "3657cd10abf5fe20e381085aa8545b29df2b31d6e6ef985ac9e2bd4d83bafd33"
+      },
+      "summaryAudit": {
+        "id": "daemons-gw-december-2026",
+        "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+        "reviewedAt": "2026-12-09",
+        "sourceHash": "3657cd10abf5fe20e381085aa8545b29df2b31d6e6ef985ac9e2bd4d83bafd33",
+        "unresolved": false,
+        "summaryHash": "213d717d60b1f2cc7d22508d9a757431557838a2e5ede8a4ae69b1aa86123606",
+        "previousRevision": 0
+      },
+      "referenceOnly": false,
+      "timingOverride": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:the-shadow-of-chaos-chaos-daemons",
+    "kind": "rule",
+    "faction": "Chaos Daemons",
+    "name": "The Shadow of Chaos",
+    "data": {
+      "id": "the-shadow-of-chaos-chaos-daemons",
+      "name": "The Shadow of Chaos",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 20,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "answer": "",
+      "status": "admin-reviewed",
+      "window": "start",
+      "faction": "Chaos Daemons",
+      "summary": "For a Chaos Daemons army, your deployment zone is always Shadow of Chaos. At each phase start, take a snapshot of objectives you control: at least half in No Man\u2019s Land adds that whole territory for this phase; at least half in the enemy deployment zone adds that territory separately. \n\nFriendly LEGIONES DAEMONICA making Battle-shock tests in the Shadow add 1 to the roll; on success, non-BATTLELINE units heal D3 wounds to one model, while BATTLELINE instead return D3 destroyed non-CHARACTER models. \n\nEnemies testing in the Shadow, or within 6\u2033 of a friendly Greater Daemon subtract 1 and suffer D3 mortal wounds on failure.",
+      "category": "army",
+      "expanded": true,
+      "question": "",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+      "conditions": [
+        "If No Man\u2019s Land or the opponent\u2019s deployment zone has no objective markers, Shadow of Chaos does not extend into that area through the objective-control condition.",
+        "Using Insane Bravery on a LEGIONES DAEMONICA unit counts as making a successful Battle-shock roll."
+      ],
+      "detachment": "",
+      "targetText": "",
+      "enhancement": "",
+      "sourceLabel": "GW Chaos Daemons v1.6 \u00b7 user-supplied official changelog",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/#The-Shadow-of-Chaos",
+            "sha256": "5b3338a3b147477effb2df8670150a9d1c9d814df59a7541deef4bd97d7467b6"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[0,1,2,3,4],\"either\",\"start\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-daemons/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "The Shadow of Chaos",
+          "scope": {
+            "duration": "permanent"
+          },
+          "effect": {
+            "type": "sequence",
+            "steps": [
+              {
+                "type": "conditional",
+                "effect": {
+                  "type": "named-region-state",
+                  "target": {
+                    "owner": "friendly"
+                  },
+                  "modifier": {
+                    "producer": {
+                      "mode": "complete",
+                      "baseline": [
+                        {
+                          "region": {
+                            "territory": "your-deployment-zone"
+                          },
+                          "duration": "permanent"
+                        }
+                      ],
+                      "parent_ref": null,
+                      "region_ref": {
+                        "region_id": "the-shadow-of-chaos",
+                        "owner_faction": "chaos-daemons"
+                      },
+                      "phase_extensions": [
+                        {
+                          "region": {
+                            "territory": "no-mans-land"
+                          },
+                          "trigger": {
+                            "event": "phase-started"
+                          },
+                          "duration": "phase",
+                          "condition": {
+                            "type": "controls",
+                            "parameters": {
+                              "by": "friendly",
+                              "objective": {
+                                "territory": "no-mans-land"
+                              },
+                              "proportion": {
+                                "fraction": 0.5,
+                                "comparison": "gte"
+                              }
+                            }
+                          },
+                          "evaluation": "snapshot-once"
+                        },
+                        {
+                          "region": {
+                            "territory": "enemy-deployment-zone"
+                          },
+                          "trigger": {
+                            "event": "phase-started"
+                          },
+                          "duration": "phase",
+                          "condition": {
+                            "type": "controls",
+                            "parameters": {
+                              "by": "friendly",
+                              "objective": {
+                                "territory": "enemy-deployment-zone"
+                              },
+                              "proportion": {
+                                "fraction": 0.5,
+                                "comparison": "gte"
+                              }
+                            }
+                          },
+                          "evaluation": "snapshot-once"
+                        }
+                      ],
+                      "additive_extensions": []
+                    },
+                    "region_ref": {
+                      "region_id": "the-shadow-of-chaos",
+                      "owner_faction": "chaos-daemons"
+                    }
+                  }
+                },
+                "condition": {
+                  "type": "army-faction",
+                  "parameters": {
+                    "faction": "chaos-daemons"
+                  }
+                }
+              },
+              {
+                "type": "ability-part",
+                "effect": {
+                  "type": "conditional",
+                  "effect": {
+                    "type": "sequence",
+                    "steps": [
+                      {
+                        "type": "roll-modifier",
+                        "target": "event-subject",
+                        "modifier": {
+                          "roll": "battle-shock",
+                          "value": 1,
+                          "operation": "add"
+                        }
+                      },
+                      {
+                        "type": "conditional",
+                        "effect": {
+                          "type": "heal",
+                          "target": "event-subject",
+                          "modifier": {
+                            "per": "one-model",
+                            "amount": "D3"
+                          }
+                        },
+                        "condition": {
+                          "operands": [
+                            {
+                              "type": "roll-result",
+                              "parameters": {
+                                "roll": "battle-shock",
+                                "result": "success"
+                              }
+                            },
+                            {
+                              "operands": [
+                                {
+                                  "operands": [
+                                    {
+                                      "type": "matches",
+                                      "parameters": {
+                                        "filter": {
+                                          "all_of": [
+                                            "BATTLELINE"
+                                          ]
+                                        },
+                                        "subject": "event-subject"
+                                      }
+                                    },
+                                    {
+                                      "type": "roll-result",
+                                      "parameters": {
+                                        "roll": "battle-shock",
+                                        "result": "success"
+                                      }
+                                    }
+                                  ],
+                                  "operator": "and"
+                                }
+                              ],
+                              "operator": "not"
+                            }
+                          ],
+                          "operator": "and"
+                        }
+                      },
+                      {
+                        "type": "conditional",
+                        "effect": {
+                          "type": "return-models",
+                          "target": {
+                            "level": "model",
+                            "none_of": [
+                              "CHARACTER"
+                            ],
+                            "member_of": "event-subject"
+                          },
+                          "modifier": {
+                            "count": "D3"
+                          }
+                        },
+                        "condition": {
+                          "operands": [
+                            {
+                              "type": "matches",
+                              "parameters": {
+                                "filter": {
+                                  "all_of": [
+                                    "BATTLELINE"
+                                  ]
+                                },
+                                "subject": "event-subject"
+                              }
+                            },
+                            {
+                              "type": "roll-result",
+                              "parameters": {
+                                "roll": "battle-shock",
+                                "result": "success"
+                              }
+                            }
+                          ],
+                          "operator": "and"
+                        }
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "operands": [
+                      {
+                        "type": "army-faction",
+                        "parameters": {
+                          "faction": "chaos-daemons"
+                        }
+                      },
+                      {
+                        "type": "in-region",
+                        "parameters": {
+                          "region": {
+                            "rule_region": {
+                              "region_id": "the-shadow-of-chaos",
+                              "owner_faction": "chaos-daemons"
+                            }
+                          },
+                          "subject": "event-subject"
+                        }
+                      }
+                    ],
+                    "operator": "and"
+                  }
+                },
+                "trigger": {
+                  "event": "before-roll",
+                  "filter": {
+                    "roll": "battle-shock"
+                  },
+                  "subject": {
+                    "owner": "friendly",
+                    "all_of": [
+                      "LEGIONES DAEMONICA"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "ability-part",
+                "effect": {
+                  "type": "conditional",
+                  "effect": {
+                    "type": "sequence",
+                    "steps": [
+                      {
+                        "type": "roll-modifier",
+                        "target": "event-subject",
+                        "modifier": {
+                          "roll": "battle-shock",
+                          "value": 1,
+                          "operation": "subtract"
+                        }
+                      },
+                      {
+                        "type": "conditional",
+                        "effect": {
+                          "type": "mortal-wounds",
+                          "target": "event-subject",
+                          "modifier": {
+                            "count": "D3"
+                          }
+                        },
+                        "condition": {
+                          "type": "roll-result",
+                          "parameters": {
+                            "roll": "battle-shock",
+                            "result": "failure"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "condition": {
+                    "operands": [
+                      {
+                        "type": "army-faction",
+                        "parameters": {
+                          "faction": "chaos-daemons"
+                        }
+                      },
+                      {
+                        "operands": [
+                          {
+                            "type": "in-region",
+                            "parameters": {
+                              "region": {
+                                "rule_region": {
+                                  "region_id": "the-shadow-of-chaos",
+                                  "owner_faction": "chaos-daemons"
+                                }
+                              },
+                              "subject": "event-subject"
+                            }
+                          },
+                          {
+                            "type": "matches",
+                            "parameters": {
+                              "filter": {
+                                "within": {
+                                  "of": {
+                                    "owner": "friendly",
+                                    "any_of": [
+                                      "BLOODTHIRSTER",
+                                      "GREAT UNCLEAN ONE",
+                                      "KAIROS FATEWEAVER",
+                                      "KEEPER OF SECRETS",
+                                      "LORD OF CHANGE",
+                                      "ROTIGUS",
+                                      "SHALAXI HELBANE",
+                                      "SKARBRAND"
+                                    ]
+                                  },
+                                  "range": {
+                                    "inches": 6
+                                  }
+                                }
+                              },
+                              "subject": "event-subject"
+                            }
+                          }
+                        ],
+                        "operator": "or"
+                      }
+                    ],
+                    "operator": "and"
+                  }
+                },
+                "trigger": {
+                  "event": "before-roll",
+                  "filter": {
+                    "roll": "battle-shock"
+                  },
+                  "subject": {
+                    "owner": "enemy"
+                  }
+                }
+              }
+            ]
+          },
+          "version": "2025-q3",
+          "behavior": "reactive",
+          "unit_ids": [
+            "beasts-of-nurgle",
+            "belakor",
+            "bloodcrushers",
+            "bloodletters",
+            "bloodmaster",
+            "bloodthirster",
+            "blue-horrors",
+            "burning-chariot",
+            "changecaster",
+            "contorted-epitome",
+            "daemon-prince-of-chaos",
+            "daemon-prince-of-chaos-with-wings",
+            "daemonettes",
+            "epidemius",
+            "exalted-flamer",
+            "fateskimmer",
+            "feculent-gnarlmaw",
+            "fiends",
+            "flamers",
+            "flesh-hounds",
+            "fluxmaster",
+            "great-unclean-one",
+            "hellflayers",
+            "horticulous-slimux",
+            "infernal-enrapturess",
+            "kairos-fateweaver",
+            "karanak",
+            "keeper-of-secrets",
+            "lord-of-change",
+            "nurglings",
+            "pink-horrors",
+            "plague-drones",
+            "plaguebearers",
+            "rendmaster-on-blood-throne",
+            "rotigus",
+            "screamers",
+            "seekers",
+            "shalaxi-helbane",
+            "skarbrand",
+            "skull-altar",
+            "skull-cannon",
+            "skullmaster",
+            "skulltaker",
+            "sloppity-bilepiper",
+            "soul-grinder",
+            "spoilpox-scrivener",
+            "syllesske",
+            "the-blue-scribes",
+            "the-changeling",
+            "the-masque-of-slaanesh",
+            "tormentbringer",
+            "tranceweaver"
+          ],
+          "ability_id": "the-shadow-of-chaos-chaos-daemons",
+          "faction_id": "chaos-daemons",
+          "authored_by": "40kdc-community",
+          "ability_type": "faction",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "c1fe5f04f71204cf59d7051660f6d8da1089e1a114dcfbe793fc53d23c5ef3b7"
+        },
+        "sourceId": "the-shadow-of-chaos-chaos-daemons"
+      },
+      "sourceRuleId": "the-shadow-of-chaos-chaos-daemons",
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+        "section": "FAQs / empty objective regions and Insane Bravery",
+        "version": "1.6",
+        "provenance": "Official changelog uploaded by the user; transcript retained locally, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-10-23",
+        "transcriptHash": "3657cd10abf5fe20e381085aa8545b29df2b31d6e6ef985ac9e2bd4d83bafd33"
+      },
+      "summaryAudit": {
+        "id": "daemons-gw-december-2026",
+        "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+        "reviewedAt": "2026-12-09",
+        "sourceHash": "3657cd10abf5fe20e381085aa8545b29df2b31d6e6ef985ac9e2bd4d83bafd33",
+        "unresolved": false,
+        "summaryHash": "b9f12eb7420438a78487f904b000e498f4693c36b79aae48be057a3ca574e76c",
+        "previousRevision": 4
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "leadingBodyguard": "",
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "unit:bloodletters",
+    "kind": "unit",
+    "faction": "Chaos Daemons",
+    "name": "Bloodletters",
+    "data": {
+      "id": "bloodletters",
+      "name": "Bloodletters",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Chaos",
+        "Daemon",
+        "Khorne",
+        "Bloodletters",
+        "Legiones Daemonica"
+      ],
+      "abilities": [
+        {
+          "id": "bane-of-cowards-chaos-daemons"
+        },
+        {
+          "id": "deep-strike"
+        },
+        {
+          "id": "daemonic-icon-chaos-daemons",
+          "wargear": "daemonic-icon"
+        },
+        {
+          "id": "instrument-of-chaos-chaos-daemons",
+          "wargear": "instrument-of-chaos"
+        },
+        {
+          "id": "the-shadow-of-chaos-chaos-daemons"
+        }
+      ],
+      "modelCounts": [
+        10
+      ],
+      "bodyguardIds": [],
+      "importSource": {
+        "file": "chaos-daemons/units.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "id": "bloodletters",
+          "name": "Bloodletters",
+          "role": "battleline",
+          "points": [
+            {
+              "cost": 110,
+              "models": 10
+            }
+          ],
+          "keywords": [
+            "Infantry",
+            "Battleline",
+            "Chaos",
+            "Daemon",
+            "Khorne",
+            "Bloodletters"
+          ],
+          "profiles": [
+            {
+              "M": 8,
+              "T": 4,
+              "W": 1,
+              "Ld": 7,
+              "OC": 2,
+              "Sv": 7,
+              "name": "Bloodletter",
+              "invuln_sv": 5
+            }
+          ],
+          "is_legend": false,
+          "faction_id": "chaos-daemons",
+          "weapon_ids": [
+            "hellblade"
+          ],
+          "ability_ids": [
+            "bane-of-cowards-chaos-daemons",
+            "deep-strike",
+            {
+              "id": "daemonic-icon-chaos-daemons",
+              "wargear": "daemonic-icon"
+            },
+            {
+              "id": "instrument-of-chaos-chaos-daemons",
+              "wargear": "instrument-of-chaos"
+            },
+            "the-shadow-of-chaos-chaos-daemons"
+          ],
+          "model_count": {
+            "max": 10,
+            "min": 10
+          },
+          "base_size_mm": {
+            "shape": "round",
+            "diameter": 32
+          },
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "external_refs": [
+            {
+              "id": "4ecc-6aa5-da28-2c57",
+              "namespace": "bsdata"
+            },
+            {
+              "id": "25ab9e93-fc0c-52b2-b6a7-5ca993d15f1b",
+              "namespace": "game-datacards"
+            },
+            {
+              "id": "b7860901-6ec9-419d-989a-575fd0d55779",
+              "namespace": "mfm"
+            }
+          ],
+          "wargear_budgets": [
+            {
+              "count": 1,
+              "items": [
+                "instrument-of-chaos"
+              ],
+              "per_models": 0
+            },
+            {
+              "count": 1,
+              "items": [
+                "daemonic-icon"
+              ],
+              "per_models": 0
+            }
+          ],
+          "faction_keywords": [
+            "Legiones Daemonica"
+          ],
+          "points_provisional": false
+        },
+        "sourceId": "bloodletters"
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:bloodthirster",
+    "kind": "unit",
+    "faction": "Chaos Daemons",
+    "name": "Bloodthirster",
+    "data": {
+      "id": "bloodthirster",
+      "name": "Bloodthirster",
+      "legend": false,
+      "keywords": [
+        "Monster",
+        "Character",
+        "Fly",
+        "Chaos",
+        "Daemon",
+        "Khorne",
+        "Bloodthirster",
+        "Legiones Daemonica"
+      ],
+      "abilities": [
+        {
+          "id": "daemon-lord-of-khorne-chaos-daemons"
+        },
+        {
+          "id": "relentless-carnage-chaos-daemons"
+        },
+        {
+          "id": "deep-strike"
+        },
+        {
+          "id": "deadly-demise",
+          "value": "D6"
+        },
+        {
+          "id": "damaged",
+          "value": 6
+        },
+        {
+          "id": "greater-daemon-of-khorne-chaos-daemons"
+        },
+        {
+          "id": "the-shadow-of-chaos-chaos-daemons"
+        },
+        {
+          "id": "strategic-commander-chaos-daemons"
+        }
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+      "modelCounts": [
+        1
+      ],
+      "sourceLabel": "GW Chaos Daemons v1.7 \u00b7 user-supplied official changelog",
+      "bodyguardIds": [],
+      "importSource": {
+        "file": "chaos-daemons/units.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "id": "bloodthirster",
+          "name": "Bloodthirster",
+          "role": "character",
+          "points": [
+            {
+              "cost": 320,
+              "models": 1,
+              "unit_count_max": 2,
+              "unit_count_min": 1
+            },
+            {
+              "cost": 335,
+              "models": 1,
+              "unit_count_max": null,
+              "unit_count_min": 3
+            }
+          ],
+          "keywords": [
+            "Monster",
+            "Character",
+            "Fly",
+            "Chaos",
+            "Daemon",
+            "Khorne",
+            "Bloodthirster"
+          ],
+          "profiles": [
+            {
+              "M": 12,
+              "T": 11,
+              "W": 18,
+              "Ld": 6,
+              "OC": 5,
+              "Sv": 3,
+              "name": "Bloodthirster",
+              "invuln_sv": 4
+            }
+          ],
+          "is_legend": false,
+          "faction_id": "chaos-daemons",
+          "weapon_ids": [
+            "axe-of-khorne",
+            "bloodflail",
+            "great-axe-of-khorne",
+            "hellfire-breath",
+            "lash-of-khorne"
+          ],
+          "ability_ids": [
+            "daemon-lord-of-khorne-chaos-daemons",
+            "relentless-carnage-chaos-daemons",
+            "deep-strike",
+            {
+              "id": "deadly-demise",
+              "value": "D6"
+            },
+            {
+              "id": "damaged",
+              "value": 6
+            },
+            "greater-daemon-of-khorne-chaos-daemons",
+            "the-shadow-of-chaos-chaos-daemons"
+          ],
+          "model_count": {
+            "max": 1,
+            "min": 1
+          },
+          "base_size_mm": {
+            "shape": "oval",
+            "width": 120,
+            "length": 92
+          },
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "external_refs": [
+            {
+              "id": "a018-ca33-afd0-be83",
+              "namespace": "bsdata"
+            },
+            {
+              "id": "7d466720-589e-54d0-abb0-1bd094a28515",
+              "namespace": "game-datacards"
+            },
+            {
+              "id": "ffe69f08-0df8-48ae-a590-470233040666",
+              "namespace": "mfm"
+            }
+          ],
+          "faction_keywords": [
+            "Legiones Daemonica"
+          ],
+          "points_provisional": false,
+          "conditional_keywords": [
+            {
+              "keyword": "Shadow Legion",
+              "required_detachment_id": "shadow-legion"
+            }
+          ]
+        },
+        "sourceId": "bloodthirster"
+      },
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons/updates",
+        "section": "Faction Abilities / Strategic Commander",
+        "version": "1.7",
+        "provenance": "Official changelog uploaded by the user; transcript retained locally, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "3657cd10abf5fe20e381085aa8545b29df2b31d6e6ef985ac9e2bd4d83bafd33"
+      }
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:nurglings",
+    "kind": "unit",
+    "faction": "Chaos Daemons",
+    "name": "Nurglings",
+    "data": {
+      "id": "nurglings",
+      "name": "Nurglings",
+      "legend": false,
+      "keywords": [
+        "Swarm",
+        "Battleline",
+        "Chaos",
+        "Daemon",
+        "Nurgle",
+        "Nurglings",
+        "Legiones Daemonica"
+      ],
+      "abilities": [
+        {
+          "id": "infiltrators"
+        },
+        {
+          "id": "mischief-makers-chaos-daemons"
+        },
+        {
+          "id": "deep-strike"
+        },
+        {
+          "id": "the-shadow-of-chaos-chaos-daemons"
+        }
+      ],
+      "modelCounts": [
+        3,
+        4,
+        6
+      ],
+      "bodyguardIds": [],
+      "importSource": {
+        "file": "chaos-daemons/units.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "id": "nurglings",
+          "name": "Nurglings",
+          "role": "battleline",
+          "points": [
+            {
+              "cost": 45,
+              "models": 3
+            },
+            {
+              "cost": 90,
+              "models": 4,
+              "models_max": 6
+            }
+          ],
+          "keywords": [
+            "Swarm",
+            "Battleline",
+            "Chaos",
+            "Daemon",
+            "Nurgle",
+            "Nurglings"
+          ],
+          "profiles": [
+            {
+              "M": 5,
+              "T": 3,
+              "W": 4,
+              "Ld": 8,
+              "OC": 0,
+              "Sv": 7,
+              "name": "Nurglings",
+              "invuln_sv": 5
+            }
+          ],
+          "is_legend": false,
+          "faction_id": "chaos-daemons",
+          "weapon_ids": [
+            "diseased-claws-and-teeth"
+          ],
+          "ability_ids": [
+            "infiltrators",
+            "mischief-makers-chaos-daemons",
+            "deep-strike",
+            "the-shadow-of-chaos-chaos-daemons"
+          ],
+          "model_count": {
+            "max": 6,
+            "min": 3
+          },
+          "base_size_mm": {
+            "shape": "round",
+            "diameter": 40
+          },
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "external_refs": [
+            {
+              "id": "e403-3a9-279e-41b7",
+              "namespace": "bsdata"
+            },
+            {
+              "id": "7b434980-9618-5566-b4e6-3c3f59bdcfd0",
+              "namespace": "game-datacards"
+            },
+            {
+              "id": "4abe6b0d-7155-48e3-b228-23055a6c8cbb",
+              "namespace": "mfm"
+            }
+          ],
+          "faction_keywords": [
+            "Legiones Daemonica"
+          ],
+          "points_provisional": false
+        },
+        "sourceId": "nurglings"
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:dark-pacts-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "dark-pacts-chaos-space-marines",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "phase": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Heretic Astartes Daemon Prince",
+        "Heretic Astartes Daemon Prince with Wings",
+        "Sorcerer in Terminator Armour",
+        "Nemesis Claw",
+        "Sorcerer",
+        "Dark Commune",
+        "Master of Possession",
+        "Obliterators",
+        "Lord Discordant on Helstalker",
+        "Chaos Terminator Squad",
+        "Cultist Firebrand",
+        "Chaos Land Raider",
+        "Possessed",
+        "Traitor Enforcer",
+        "Dark Apostle",
+        "Chaos Spawn",
+        "Chaos Predator Annihilator",
+        "Venomcrawler",
+        "Havocs",
+        "Noctilith Crown",
+        "Raptors",
+        "Defiler",
+        "Chaos Predator Destructor",
+        "Chosen",
+        "Traitor Guardsmen Squad",
+        "Heldrake",
+        "Chaos Vindicator",
+        "Forgefiend",
+        "Warpsmith",
+        "Chaos Lord in Terminator Armour",
+        "Red Corsairs Raiders",
+        "Master of Executions",
+        "Accursed Cultists",
+        "Helbrute",
+        "Chaos Lord with Jump Pack",
+        "Cultist Mob",
+        "Chaos Lord",
+        "Chaos Bikers",
+        "Warp Talons",
+        "Fellgor Beastmen",
+        "Maulerfiend",
+        "Chaos Rhino",
+        "Legionaries",
+        "Red Corsairs Reave-Captain",
+        "Masters of the Maelstrom",
+        "Vashtorr the Arkifane",
+        "Huron Blackheart",
+        "Haarken Worldclaimer",
+        "Abaddon the Despoiler",
+        "Fabius Bile",
+        "Cypher",
+        "Khorne Lord of Skulls",
+        "Mutilators",
+        "Kravek Morne",
+        "Aranis Zarkan",
+        "Zarkan's Daemonkin Cultist Mob",
+        "Zarkan's Daemonkin Legionaries",
+        "Zarkan's Daemonkin Possessed"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "If your Army Faction is HERETIC ASTARTES, a unit with Dark Pacts may use it when selected to shoot or fight. First take Leadership; failure causes D3 mortal wounds before pact effects. Then choose Lethal Hits or Sustained Hits 1 for its weapons through the phase. FAQ: Overwatch can trigger a pact, but a unit cannot be selected to shoot without eligible targets just to make one.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            1
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            3
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/#Dark-Pacts",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Friendly units with Dark Pacts when Army Faction is HERETIC ASTARTES.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition \u00b7 reviewed 16 November 2026",
+      "timingAudit": {
+        "id": "remaining-practice-timing-wahapedia-2026-11-18",
+        "reason": "No unique freely activated phase/turn window is established; do not infer one from the guide slot.",
+        "status": "event-or-passive",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/#Dark-Pacts",
+            "sha256": "bb50289acad42a8ce99c1987fd5bde320839f4f5f2820db6f305de6f4c41b9ba"
+          }
+        ],
+        "reviewedAt": "2026-11-18",
+        "timingKeys": [
+          "[[1],\"opponent\",\"react\"]",
+          "[[2],\"you\",\"select\"]",
+          "[[3],\"opponent\",\"react\"]",
+          "[[4],\"either\",\"select\"]"
+        ],
+        "quizEligible": false,
+        "previousRevision": 3
+      },
+      "triggerText": "",
+      "adminManaged": true,
+      "importSource": {
+        "file": "chaos-space-marines/abilities.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "name": "Dark Pacts",
+          "scope": {
+            "duration": "phase"
+          },
+          "effect": {
+            "type": "conditional",
+            "effect": {
+              "type": "sequence",
+              "steps": [
+                {
+                  "type": "test",
+                  "target": "this-unit",
+                  "modifier": {
+                    "test": "leadership"
+                  }
+                },
+                {
+                  "type": "conditional",
+                  "effect": {
+                    "type": "mortal-wounds",
+                    "target": "event-subject",
+                    "modifier": {
+                      "count": "D3"
+                    }
+                  },
+                  "condition": {
+                    "type": "roll-result",
+                    "parameters": {
+                      "roll": "leadership",
+                      "result": "failure"
+                    }
+                  }
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "type": "weapon-ability-grant",
+                      "target": "event-subject",
+                      "modifier": {
+                        "keywords": [
+                          {
+                            "keyword_id": "lethal-hits"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "weapon-ability-grant",
+                      "target": "event-subject",
+                      "modifier": {
+                        "keywords": [
+                          {
+                            "keyword_id": "sustained-hits",
+                            "parameters": {
+                              "value": 1
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "condition": {
+              "operands": [
+                {
+                  "type": "army-faction",
+                  "parameters": {
+                    "faction": "chaos-space-marines"
+                  }
+                },
+                {
+                  "type": "matches",
+                  "parameters": {
+                    "filter": {
+                      "has_ability": [
+                        "dark-pacts-chaos-space-marines"
+                      ]
+                    },
+                    "subject": "event-subject"
+                  }
+                }
+              ],
+              "operator": "and"
+            }
+          },
+          "trigger": [
+            {
+              "event": "selected",
+              "filter": {
+                "to": "shoot"
+              },
+              "optional": true
+            },
+            {
+              "event": "selected",
+              "filter": {
+                "to": "fight"
+              },
+              "optional": true
+            }
+          ],
+          "version": "2025-q3",
+          "behavior": "reactive",
+          "unit_ids": [
+            "abaddon-the-despoiler",
+            "accursed-cultists",
+            "aranis-zarkan",
+            "chaos-bikers",
+            "chaos-land-raider",
+            "chaos-lord",
+            "chaos-lord-in-terminator-armour",
+            "chaos-lord-with-jump-pack",
+            "chaos-predator-annihilator",
+            "chaos-predator-destructor",
+            "chaos-rhino",
+            "chaos-spawn",
+            "chaos-terminator-squad",
+            "chaos-vindicator",
+            "chosen",
+            "cultist-firebrand",
+            "cultist-mob",
+            "cypher",
+            "dark-apostle",
+            "dark-commune",
+            "defiler",
+            "fabius-bile",
+            "fellgor-beastmen",
+            "forgefiend",
+            "haarken-worldclaimer",
+            "havocs",
+            "helbrute",
+            "heldrake",
+            "heretic-astartes-daemon-prince",
+            "heretic-astartes-daemon-prince-with-wings",
+            "huron-blackheart",
+            "khorne-lord-of-skulls",
+            "kravek-morne",
+            "legionaries",
+            "lord-discordant-on-helstalker",
+            "master-of-executions",
+            "master-of-possession",
+            "masters-of-the-maelstrom",
+            "maulerfiend",
+            "mutilators",
+            "nemesis-claw",
+            "noctilith-crown",
+            "obliterators",
+            "possessed",
+            "raptors",
+            "red-corsairs-raiders",
+            "red-corsairs-reave-captain",
+            "sorcerer",
+            "sorcerer-in-terminator-armour",
+            "traitor-enforcer",
+            "traitor-guardsmen-squad",
+            "vashtorr-the-arkifane",
+            "venomcrawler",
+            "warp-talons",
+            "warpsmith",
+            "zarkans-daemonkin-cultist-mob",
+            "zarkans-daemonkin-legionaries",
+            "zarkans-daemonkin-possessed"
+          ],
+          "ability_id": "dark-pacts-chaos-space-marines",
+          "faction_id": "chaos-space-marines",
+          "authored_by": "40kdc-community",
+          "ability_type": "faction",
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "source_digest": "325de55fb7c967fb3e3db0e9713b6b9bfb24cabc988b4eda41036ce2b0b601fe"
+        },
+        "sourceId": "dark-pacts-chaos-space-marines"
+      },
+      "summaryAudit": {
+        "id": "csm-wahapedia-2026-11-16",
+        "sources": [
+          {
+            "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/#Dark-Pacts",
+            "sha256": "bb50289acad42a8ce99c1987fd5bde320839f4f5f2820db6f305de6f4c41b9ba"
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/#Dark-Pacts",
+        "reviewedAt": "2026-11-16",
+        "unresolved": false,
+        "summaryHash": "1425676386fbb1a4302bcceec9f045abc176fa0764130bc9ac113c26517f12a3",
+        "previousRevision": 2
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "unit:legionaries",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Legionaries",
+    "data": {
+      "id": "legionaries",
+      "name": "Legionaries",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Chaos",
+        "Grenades",
+        "Legionaries",
+        "Heretic Astartes"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 5,
+          "W": 2,
+          "Ld": 6,
+          "OC": 2,
+          "Sv": 3,
+          "name": "Legionary",
+          "invuln_sv": null
+        }
+      ],
+      "abilities": [
+        {
+          "id": "veterans-of-the-long-war-chaos-space-marines"
+        },
+        {
+          "id": "chaos-icon-chaos-space-marines",
+          "wargear": "chaos-icon"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        },
+        {
+          "id": "legionaries-weapon-updates-v16"
+        }
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines/updates",
+      "modelCounts": [
+        5,
+        6,
+        10
+      ],
+      "sourceLabel": "GW Chaos Space Marines v1.6 \u00b7 user-supplied official changelog",
+      "bodyguardIds": [],
+      "importSource": {
+        "file": "chaos-space-marines/units.json",
+        "name": "40kdc-data",
+        "text": "",
+        "record": {
+          "id": "legionaries",
+          "name": "Legionaries",
+          "role": "battleline",
+          "points": [
+            {
+              "cost": 95,
+              "models": 5
+            },
+            {
+              "cost": 180,
+              "models": 6,
+              "models_max": 10
+            }
+          ],
+          "keywords": [
+            "Infantry",
+            "Battleline",
+            "Chaos",
+            "Grenades",
+            "Legionaries"
+          ],
+          "profiles": [
+            {
+              "M": 6,
+              "T": 4,
+              "W": 2,
+              "Ld": 6,
+              "OC": 2,
+              "Sv": 3,
+              "name": "Legionary",
+              "invuln_sv": null
+            }
+          ],
+          "is_legend": false,
+          "faction_id": "chaos-space-marines",
+          "weapon_ids": [
+            "accursed-weapon",
+            "astartes-chainsword",
+            "balefire-tome",
+            "bolt-pistol-legionaries",
+            "boltgun-legionaries",
+            "close-combat-weapon-legionaries",
+            "flamer",
+            "havoc-autocannon-legionaries",
+            "heavy-bolter",
+            "heavy-melee-weapon",
+            "lascannon-legionaries",
+            "meltagun",
+            "missile-launcher",
+            "plasma-gun",
+            "plasma-pistol",
+            "reaper-chaincannon"
+          ],
+          "ability_ids": [
+            "veterans-of-the-long-war-chaos-space-marines",
+            {
+              "id": "chaos-icon-chaos-space-marines",
+              "wargear": "chaos-icon"
+            },
+            "dark-pacts-chaos-space-marines"
+          ],
+          "model_count": {
+            "max": 10,
+            "min": 5
+          },
+          "base_size_mm": {
+            "shape": "round",
+            "diameter": 32
+          },
+          "game_version": {
+            "edition": "11th",
+            "dataslate": "2026-10-14"
+          },
+          "external_refs": [
+            {
+              "id": "615-e6bf-cfd2-9384",
+              "namespace": "bsdata"
+            },
+            {
+              "id": "25074d9b-39cf-598a-bd2a-c018e975b3f5",
+              "namespace": "game-datacards"
+            },
+            {
+              "id": "0536bb6c-1638-41bb-a99c-9ec05c4135e8",
+              "namespace": "mfm"
+            }
+          ],
+          "wargear_budgets": [
+            {
+              "count": 1,
+              "items": [
+                "chaos-icon"
+              ],
+              "per_models": 0
+            },
+            {
+              "count": 2,
+              "items": [
+                "flamer",
+                "havoc-autocannon-legionaries",
+                "heavy-bolter",
+                "lascannon-legionaries",
+                "meltagun",
+                "missile-launcher",
+                "plasma-gun",
+                "reaper-chaincannon"
+              ],
+              "per_models": 10
+            },
+            {
+              "count": 1,
+              "items": [
+                "balefire-tome"
+              ],
+              "per_models": 0
+            }
+          ],
+          "faction_keywords": [
+            "Heretic Astartes"
+          ],
+          "points_provisional": false
+        },
+        "sourceId": "legionaries"
+      },
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/chaos-space-marines/updates",
+        "section": "Datasheets / weapon references",
+        "version": "1.6",
+        "sections": [
+          {
+            "section": "Datasheets / Toughness 5",
+            "version": "1.6"
+          },
+          {
+            "section": "Datasheets / weapon references",
+            "version": "1.6"
+          }
+        ],
+        "provenance": "Official faction changelog uploaded by the user; transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-10-23",
+        "transcriptHash": "d3364862832aa23f4a1e87170d445aa461a5246e55d2ee88d40b575a69e75e08"
+      }
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "faction:chaos-space-marines",
+    "kind": "faction",
+    "faction": "",
+    "name": "Chaos Space Marines",
+    "data": {
+      "id": "chaos-space-marines",
+      "name": "Chaos Space Marines",
+      "group": "Chaos",
+      "aliases": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "faction:chaos-daemons",
+    "kind": "faction",
+    "faction": "",
+    "name": "Chaos Daemons",
+    "data": {
+      "id": "chaos-daemons",
+      "name": "Chaos Daemons",
+      "group": "Chaos",
+      "aliases": []
+    },
+    "enabled": true,
+    "revision": 1
+  }
+]

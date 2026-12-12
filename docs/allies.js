@@ -76,7 +76,28 @@
    for(const u of views)u.abilities=u.abilities.map(a=>ruleMap.has(a.id)?{...a,id:ruleMap.get(a.id)}:a);catalog.units.push(...views);
   }
  }
- function project(catalog,rules){projectAgents(catalog,rules);projectGsc(catalog,rules);}
+ const csm=f=>norm(f)==='chaosspacemarines',daemon=f=>['chaosdaemons','legionesdaemonica'].includes(norm(f));
+ function projectDaemons(catalog,rules){
+  const host=catalog.factions.find(f=>csm(f.name));if(!host)return;
+  const sourceRules=rules.filter(r=>daemon(r.faction)&&!r.allied),blocked=new Set(sourceRules.filter(r=>r.category==='army').flatMap(r=>[r.id,r.sourceRuleId].filter(Boolean)));
+  const native=catalog.units.filter(u=>!u.allied&&daemon(u.faction)&&has(u,'Legiones Daemonica')&&!u.legend&&!((u.importSource?.record?.game_modes||[]).length&&u.importSource.record.game_modes.every(m=>m==='combat-patrol'))),ids=new Set(native.map(u=>u.id)),id=x=>'csm-daemon-'+x;
+  const views=native.map(u=>({...u,id:id(u.id),faction:host.name,originFaction:u.faction,sourceUnitId:u.id,sourceCatalogKey:u.sourceCatalogKey||'unit:'+u.id,allied:true,alliedKind:'daemons',bodyguardIds:(u.bodyguardIds||[]).filter(b=>ids.has(b)).map(id),abilities:u.abilities.filter(a=>!blocked.has(a.id)).map(a=>({...a}))}));
+  const map=new Map();for(const r of sourceRules){if(r.detachment||r.enhancement||!['ability','core'].includes(r.category)||blocked.has(r.id)||blocked.has(r.sourceRuleId))continue;
+   const owners=views.filter(u=>u.abilities.some(a=>a.id===r.id||a.id===r.sourceRuleId));if(!owners.length)continue;
+   const view={...r,id:id(r.id),sourceRuleId:r.sourceRuleId||r.id,sourceCatalogKey:r.sourceCatalogKey||'rule:'+r.id,faction:host.name,originFaction:r.faction,allied:true,alliedKind:'daemons',alliedUnitIds:owners.map(u=>u.id),units:owners.map(u=>u.name),detachment:'',memberships:undefined,membershipFaction:undefined};map.set(r.id,view.id);if(r.sourceRuleId)map.set(r.sourceRuleId,view.id);rules.push(view);catalog.rules.push({...view});
+  }
+  for(const u of views)u.abilities=u.abilities.map(a=>map.has(a.id)?{...a,id:map.get(a.id)}:a);catalog.units.push(...views);
+ }
+ function assessDaemons(army,catalog){if(!csm(army.faction))return null;
+  const entries=army.units.map(entry=>({entry,source:resolve(catalog,entry,army.faction)})),allies=entries.filter(x=>x.source?.alliedKind==='daemons'),limit=Number(army.limit)||2000,cap=limit<=1000?250:limit<=2000?500:750,notes=[],known=allies.filter(x=>Number(x.entry.points)>0),points=known.reduce((n,x)=>n+Number(x.entry.points),0),gods={};
+  if(points>cap)notes.push('Allied Daemons exceed the '+cap+'-point allowance.');
+  if(known.length<allies.length)notes.push('Enter current points for every allied Daemon; the points allowance is not yet verified.');
+  for(const god of ['Khorne','Tzeentch','Nurgle','Slaanesh']){const members=allies.filter(x=>has(x.source,god)),battleline=members.filter(x=>has(x.source,'Battleline')).length;gods[god]={battleline,other:members.length-battleline};if(gods[god].other>battleline)notes.push(god+' non-Battleline Daemon units cannot outnumber allied '+god+' Battleline units.');}
+  if(allies.length)for(const {entry,source} of entries){if(!source)notes.push('Confirm the datasheet source of '+entry.name+'.');else if(!source.allied&&!has(source,'Heretic Astartes'))notes.push('Check Daemonic Pact army eligibility for '+entry.name+'; the host army must have HERETIC ASTARTES.');}
+  for(const {entry,source} of allies){if(entry.warlord||(entry.details||[]).some(d=>/^warlord$/i.test(d)))notes.push(source.name+' cannot be your Warlord.');if(entry.enhancementId||(entry.details||[]).some(d=>/^enhancement\s*:/i.test(d)))notes.push(source.name+' cannot take enhancements as an allied Daemon.');}
+  return {kind:'daemons',alliedCount:allies.length,points,cap,unknown:allies.length-known.length,gods,notes:[...new Set(notes)]};
+ }
+ function project(catalog,rules){projectAgents(catalog,rules);projectGsc(catalog,rules);projectDaemons(catalog,rules);}
  function hostTarget(rule,source){const id=rule.sourceRuleId||rule.id,keys=ks=>ks.every(k=>has(source,k));
   if(id==='a-dark-network-brood-brothers-auxilia-genestealer-cults')return (has(source,'Astra Militarum')||has(source,'Genestealer Cults'))&&!has(source,'Monster')&&!has(source,'Vehicle');
   if(id==='regimental-reinforcements-brood-brothers-auxilia-genestealer-cults')return keys(['Astra Militarum','Infantry','Regiment'])&&!has(source,'Artillery')&&!has(source,'Character');
@@ -104,7 +125,7 @@
   for(const {entry,source} of entries)if(!source)notes.push('Confirm the datasheet source and allied eligibility of '+entry.name+'.');
   return {kind:'gsc',title:'GSC allied units',totals,cap,notes:[...new Set(notes)],alliedCount:allies.length};
  }
- function assess(army,catalog){return assessGsc(army,catalog)||assessAgents(army,catalog);}
+ function assess(army,catalog){return assessDaemons(army,catalog)||assessGsc(army,catalog)||assessAgents(army,catalog);}
  function grantsDeepStrike(catalog,army,member){if(!member.group||!['leader','support'].includes(member.role))return false;const source=resolve(catalog,member,army.faction);if(!has(source,'Inquisitor'))return false;return army.units.some(b=>b.group===member.group&&b.role==='bodyguard'&&(resolve(catalog,b,army.faction)?.abilities||[]).some(a=>a.id.endsWith('rites-of-teleportation-agents-of-the-imperium')));}
  const api={bearerRestrictionMatches,invalidate,grantsDeepStrike,policy,imperial,resolve,project,assess,eligible,allowsRule,allowsEnhancement,gscModes};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WarPlannerAllies=api;
 })(typeof window!=='undefined'?window:globalThis);
