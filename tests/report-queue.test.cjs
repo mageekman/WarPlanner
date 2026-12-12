@@ -2,13 +2,13 @@ const test=require('node:test'),assert=require('node:assert/strict'),vm=require(
 const code=fs.readFileSync(require.resolve('../dist/report-ui.js'),'utf8'),flush=()=>new Promise(resolve=>setImmediate(resolve));
 const report=(id,status='pending')=>({id,status,entity_name:'Report '+id,issue_type:'summary',faction:'Aeldari',created_at:'2026-11-14T12:00:00Z',context:{},change_text:'Replacement '+id});
 function harness(reports){
- const listeners={},calls=[],saved={entry:{key:'rule:example',revision:2}},service={isAdmin:true,records:[],async listReports(status){calls.push(['list',status]);return structuredClone(reports);},async reload(){calls.push(['reload']);},async reviewReport(r,decision,proposal,mode){calls.push(['review',r.id,decision,mode]);r=reports.find(x=>x.id===r.id);r.status=decision==='approve'?'approved':'rejected';return {...saved,report:structuredClone(r)};}};
+ const listeners={},calls=[],saved={entry:{key:'rule:example',revision:2}},service={isAdmin:true,records:[],async listReports(status){calls.push(['list',status]);return structuredClone(reports);},async reload(){calls.push(['reload']);},async reviewReport(r,decision,proposal,mode,reply){calls.push(['review',r.id,decision,mode,reply]);r=reports.find(x=>x.id===r.id);r.status=decision==='approve'?'approved':'rejected';return {...saved,report:structuredClone(r)};}};
  const document={hidden:false,querySelectorAll:()=>[],querySelector:()=>null,addEventListener:(name,handler)=>(listeners[name]??=[]).push(handler)};
  const window={WarPlannerRuleReports:{types:{summary:'Rules Summary'},windows:{},directReviewReason:()=>'',proposal:()=>({key:'rule:example'})},WarPlannerContent:{apply:()=>calls.push(['apply'])},WarPlannerAdminPage:{openReport:()=>true,discardReport(){}},refreshWarPlannerContent(){},addEventListener(){}};
  vm.runInNewContext(code,{window,document,setInterval:()=>1,clearInterval(){},structuredClone,Date,Map,WeakMap});
  const ui=window.WarPlannerReports;ui.setService(service);
  async function click(action,id){for(const handler of listeners.click||[])await handler({target:{closest:()=>({dataset:{reportAction:action,reportId:id}})}});}
- return {ui,service,calls,click};
+ return {ui,service,calls,click,input(id,value){for(const handler of listeners.input||[])handler({target:{dataset:{ruleReply:id},value,closest:()=>null}});}};
 }
 test('the workshop displays only pending reports and never offers a reviewed-history view',async()=>{
  const h=harness([report('pending'),report('accepted','approved'),report('rejected','rejected')]);await flush();assert.equal(h.ui.count(),1);assert.match(h.ui.queueHTML(),/Report pending/);assert.doesNotMatch(h.ui.queueHTML(),/Report accepted|Report rejected|data-report-queue-mode|report-resolution/);assert.deepEqual(h.calls.filter(c=>c[0]==='list'),[['list','pending']]);
@@ -29,4 +29,8 @@ test('stale polling cannot put a resolved report back and no new poll starts dur
  const rows=[report('raced')],h=harness(rows);await flush();let finishPoll,finishReview,polls=0;
  h.service.listReports=()=>{polls++;return new Promise(resolve=>finishPoll=resolve);};const poll=h.ui.reload();
  h.service.reviewReport=()=>new Promise(resolve=>finishReview=()=>{rows[0].status='approved';resolve({report:structuredClone(rows[0]),entry:{key:'rule:x'}});});const review=h.click('approve','raced');await flush();await h.ui.reload();assert.equal(polls,1);finishReview();await review;assert.equal(h.ui.count(),0);finishPoll([report('raced')]);await poll;assert.equal(h.ui.count(),0);
+});
+
+test('review replies survive opening the editor and are sent with approvals and rejections',async()=>{
+ const h=harness([report('reply'),report('reject-reply')]);await flush();h.input('reply','Fixed the timing.');await h.click('edit','reply');assert.match(h.ui.reviewBanner(),/Fixed the timing/);await h.ui.approveEdited({key:'rule:example'});assert.equal(h.calls.find(c=>c[0]==='review')[4],'Fixed the timing.');h.input('reject-reply','The current wording matches the source.');await h.click('reject','reject-reply');assert.equal(h.calls.filter(c=>c[0]==='review')[1][4],'The current wording matches the source.');
 });

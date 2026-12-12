@@ -319,15 +319,23 @@
     if(error)throw Error(error.message||'Could not send feedback.');return data;
    },
    async listFeedback(filter='open'){check();if(!isAdmin)throw Error('Administrator access is required.');let query=client.from('user_feedback').select('*').order('created_at',{ascending:false}).order('id');if(filter==='open')query=query.in('status',['new','in-progress']);else if(filter==='resolved')query=query.eq('status','resolved');else if(filter!=='all')throw Error('Choose a valid feedback view.');const rows=result(await query.limit(100))||[];check();return rows;},
-   async setFeedbackStatus(id,status){check();if(!isAdmin)throw Error('Administrator access is required.');if(!['new','in-progress','resolved'].includes(status))throw Error('Choose a valid feedback status.');const saved=result(await client.from('user_feedback').update({status}).eq('id',id).select('*').single());check();return saved;},
+   async setFeedbackStatus(id,status,reply=undefined){check();if(!isAdmin)throw Error('Administrator access is required.');if(!['new','in-progress','resolved'].includes(status))throw Error('Choose a valid feedback status.');if(reply!==undefined&&(typeof reply!=='string'||reply.length>3000))throw Error('Keep your reply within 3,000 characters.');const saved=result(await client.from('user_feedback').update({status,...(reply===undefined?{}:{admin_reply:reply.trim()}),reviewed_at:new Date().toISOString()}).eq('id',id).select('*').single());check();return saved;},
    async submitReport(payload){check();const saved=result(await client.rpc('submit_rule_report',{payload:copy(payload)}));check();return saved;},
+   async listMyReports(offset=0){
+    check();if(!Number.isInteger(offset)||offset<0)throw Error('Invalid report page.');
+    const fields={rule_reports:'id,created_at,entity_name,missing_name,faction,issue_type,change_text,status,reviewed_at,admin_reply',user_feedback:'id,created_at,title,kind,description,status,reviewed_at,admin_reply'};
+    const pages=await Promise.all(Object.entries(fields).map(async([table,columns])=>{
+     const rows=result(await client.from(table).select(columns).eq('reporter_id',userId).order('created_at',{ascending:false}).order('id').range(offset,offset+19))||[];check();
+     return {rows:rows.map(r=>({...r,reportKind:table==='rule_reports'?'rule':'feedback'})),more:rows.length===20};
+    }));check();return {rows:pages.flatMap(p=>p.rows).sort((a,b)=>b.created_at.localeCompare(a.created_at)),more:pages.some(p=>p.more)};
+   },
    async listReports(status='pending'){
     check();if(!isAdmin)throw Error('Administrator access is required.');const all=[];
     for(let start=0;;start+=500){let query=client.from('rule_reports').select('*').order('created_at',{ascending:false}).order('id');query=status==='pending'?query.eq('status','pending'):query.neq('status','pending');const page=result(await query.range(start,start+499))||[];check();all.push(...page);if(page.length<500)break;}return all;
    },
-   async reviewReport(report,decision,proposal=null,mode='direct'){
-    check();if(!isAdmin)throw Error('Administrator access is required.');if(proposal)validate(proposal);
-    const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode}}));check();return saved;
+   async reviewReport(report,decision,proposal=null,mode='direct',reply=''){
+    check();if(!isAdmin)throw Error('Administrator access is required.');if(typeof reply!=='string'||reply.length>3000)throw Error('Keep your reply within 3,000 characters.');if(proposal)validate(proposal);
+    const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode,reply:reply.trim()}}));check();return saved;
    },
    async history(key){check();if(!isAdmin)throw Error('Administrator access is required.');return result(await client.from('rules_catalog_history').select('*').eq('key',key).order('revision',{ascending:false}).limit(30))||[];},
    dispose(){disposed=true;isAdmin=false;records=[];personalRecords=[];version++;}
