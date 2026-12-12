@@ -3,7 +3,7 @@
  'use strict';
  const kinds={bug:'Report a bug',suggestion:'Suggest an improvement',question:'Ask a question'},areas={signin:'Sign-in / Signup',import:'Importing a list',builder:'Creating / Editing a list',practice:'Practice quizzes',guide:'Game guide / Learn to play',rules:'Rules / Workshop',account:'My Account',printing:'Printing / Saving a guide',other:'Something else'},statuses={new:'Submitted','in-progress':'Backlogged',resolved:'Resolved',rejected:'Rejected'};
  const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const empty=()=>({kind:'bug',area:'other',title:'',description:'',steps:'',expected:'',frequency:'unsure',impact:'minor',contact_email:'',attachment_url:'',includeDiagnostics:true});
+ const empty=()=>({kind:'bug',area:'other',title:'',description:'',steps:'',expected:'',frequency:'unsure',impact:'minor',contact_email:'',attachment_url:'',includeDiagnostics:false});
  function validate(data){
   if(!Object.hasOwn(kinds,data.kind)||!Object.hasOwn(areas,data.area))throw Error('Choose the feedback type and app area.');
   for(const [field,max,label] of [['title',160,'summary'],['description',5000,'details']])if(typeof data[field]!=='string'||!data[field].trim()||data[field].length>max)throw Error('Enter '+label+' (up to '+max+' characters).');

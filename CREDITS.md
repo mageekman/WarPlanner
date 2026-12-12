@@ -140,3 +140,7 @@ Original concise study wording derived from preserved uploaded mechanics and the
 
 
 Licensing audit (December 11, 2026): pinned enrichment licence verified at `LICENSE-DATA` and code attribution conditions at `LICENSE-TOOLS`. These notices apply only to the rights covered by the upstream licences; they do not clear third-party trademarks or protected rules prose. The pinned README does not explicitly list a separate licence scope for `data/core/`, so core-data redistribution scope remains a review item. Wahapedia export guidance permits research/interface use but is not treated as a blanket underlying-rights licence. See `audits/privacy-and-content-2026-12-11/REPORT.md` for scope and unresolved items.
+
+### Locally hosted fonts
+
+DM Sans and Manrope are distributed unmodified under the SIL Open Font License 1.1. Full copyright and licence notices are included in `dist/fonts/DM-Sans-OFL.txt` and `dist/fonts/Manrope-OFL.txt` and copied into the published site. Font source URLs and fingerprints are recorded in `audits/local-fonts-and-diagnostics/font-sources.json`.

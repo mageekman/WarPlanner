@@ -1,0 +1,66 @@
+[
+  {
+    "family": "DM Sans",
+    "subset": "latin-ext",
+    "file": "fonts/dm-sans-latin-ext.woff2",
+    "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2",
+    "sha256": "a5d38fe99f930275684999b462c7123faa063d9e44e73b4b241723d884aa0f49",
+    "bytes": 18228
+  },
+  {
+    "family": "DM Sans",
+    "subset": "latin",
+    "file": "fonts/dm-sans-latin.woff2",
+    "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+    "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+    "bytes": 36932
+  },
+  {
+    "family": "Manrope",
+    "subset": "cyrillic-ext",
+    "file": "fonts/manrope-cyrillic-ext.woff2",
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2",
+    "sha256": "3c09135e88bbfcd848e99be137710afbb615a8d9a73c5c48e6cb0245a162af1d",
+    "bytes": 2588
+  },
+  {
+    "family": "Manrope",
+    "subset": "cyrillic",
+    "file": "fonts/manrope-cyrillic.woff2",
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+    "sha256": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
+    "bytes": 14352
+  },
+  {
+    "family": "Manrope",
+    "subset": "greek",
+    "file": "fonts/manrope-greek.woff2",
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2",
+    "sha256": "e507c109c31789b33994646b457ee288639324516357250607c9b1398186e069",
+    "bytes": 9268
+  },
+  {
+    "family": "Manrope",
+    "subset": "vietnamese",
+    "file": "fonts/manrope-vietnamese.woff2",
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2",
+    "sha256": "dbf64d973b3987844df30992c93f47d24ac8935ee8c9b1e320942aeb1b367703",
+    "bytes": 8388
+  },
+  {
+    "family": "Manrope",
+    "subset": "latin-ext",
+    "file": "fonts/manrope-latin-ext.woff2",
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2",
+    "sha256": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
+    "bytes": 15160
+  },
+  {
+    "family": "Manrope",
+    "subset": "latin",
+    "file": "fonts/manrope-latin.woff2",
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+    "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+    "bytes": 24532
+  }
+]

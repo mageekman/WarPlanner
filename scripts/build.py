@@ -6,6 +6,7 @@ site=root/'docs'
 site.mkdir(exist_ok=True)
 for path in (root/'dist').iterdir():
     if path.is_file(): shutil.copy2(path,site/path.name)
+shutil.copytree(root/'dist/fonts',site/'fonts',dirs_exist_ok=True)
 (site/'vendor').mkdir(exist_ok=True)
 shutil.copy2(root/'node_modules/@supabase/supabase-js/dist/umd/supabase.js',site/'vendor/supabase.js')
 shutil.copy2(root/'node_modules/@supabase/supabase-js/LICENSE',site/'vendor/SUPABASE-LICENSE')

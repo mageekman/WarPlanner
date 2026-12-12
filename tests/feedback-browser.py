@@ -24,12 +24,12 @@ with sync_playwright() as p:
   page.locator('[name=area]').select_option('guide');page.locator('[name=title]').fill('Guide swipe bug <script>bad</script>')
   page.locator('textarea[name=description]').fill('Swiping quickly stopped the guide moving.');page.locator('[name=steps]').fill('Start a guide and swipe twice.');page.locator('[name=expected]').fill('The next step should open.');page.locator('[name=frequency]').select_option('sometimes');page.locator('[name=impact]').select_option('blocked');page.locator('[name=contact_email]').fill('tester@example.com')
   assert 'originalExport' not in page.locator('.feedback-context pre').inner_text()
-  page.locator('[name=includeDiagnostics]').uncheck();page.locator('[data-feedback-form] button[type=submit]').click()
+  assert not page.locator('[name=includeDiagnostics]').is_checked();page.locator('[data-feedback-form] button[type=submit]').click()
   assert 'Offline' in dialog.locator('[role=alert]').inner_text();assert page.locator('[name=title]').input_value().startswith('Guide swipe bug')
   page.locator('[data-feedback-form] button[type=submit]').click();assert dialog.locator('.feedback-receipt').is_visible()
   assert page.evaluate('feedbackTest.calls[0].id===feedbackTest.calls[1].id');assert page.evaluate('Object.keys(feedbackTest.calls[1].context).length')==0
   page.locator('[data-feedback-action=another]').click();page.locator('[name=kind]').select_option('suggestion');assert page.locator('[name=steps]').count()==0
-  page.locator('[name=title]').fill('An improvement');page.locator('textarea[name=description]').fill('Please add a useful shortcut.');page.locator('[data-feedback-form] button[type=submit]').click();assert dialog.locator('.feedback-receipt').is_visible()
+  assert not page.locator('[name=includeDiagnostics]').is_checked();page.locator('[name=includeDiagnostics]').check();page.locator('[name=title]').fill('An improvement');page.locator('textarea[name=description]').fill('Please add a useful shortcut.');page.locator('[data-feedback-form] button[type=submit]').click();assert dialog.locator('.feedback-receipt').is_visible()
   assert page.evaluate('feedbackTest.calls[2].context.page')=='overview'
   assert dialog.evaluate('(d)=>d.scrollWidth<=d.clientWidth');page.keyboard.press('Escape');assert not dialog.is_visible()
   page.evaluate("""() => {
