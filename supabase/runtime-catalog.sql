@@ -1,3 +1,7 @@
+-- Historical bootstrap projection. For the prepared server cache, apply
+-- migrations/20261212025841_prepared_runtime_catalog.sql after this script.
+-- Do not reapply this bootstrap over the prepared functions; use
+-- rebuild-prepared-runtime-catalog.sql when changing projection logic.
 -- Read-only gameplay projection. Full editing records remain behind the existing catalog policies.
 -- Apply with the database owner; no table data, RLS policies or write functions are changed.
 create or replace function public.runtime_catalog_data(entry_data jsonb, entry_kind text)
