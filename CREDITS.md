@@ -64,7 +64,7 @@ Community mechanics by Alpaca Software and the 40kdc community contributors were
 
 Official references: [Core Rules](https://assets.warhammer-community.com/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.pdf) and [Aeldari Faction Pack](https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_aeldari-seqmcs1mu0-g8gzewikcm.pdf). These PDFs are not distributed with the app. Referencing a source does not imply endorsement or permission from all underlying rights holders.
 
-WarPlanner is an independent, unofficial personal study companion. It is not affiliated with, endorsed by, or sponsored by Games Workshop. Referenced trademarks belong to their owners. No trademark clearance of “WarPlanner” is claimed.
+Learn Your Rules (formerly WarPlanner) is an independent, unofficial personal study companion. It is not affiliated with, endorsed by, or sponsored by Games Workshop. Referenced trademarks belong to their owners. No trademark clearance of “Learn Your Rules” is claimed.
 
 Supabase JavaScript SDK 2.119.0 is distributed in the hosted site under the MIT license; see `docs/vendor/SUPABASE-LICENSE`.
 
@@ -137,3 +137,6 @@ Original concise study wording derived from preserved uploaded mechanics and the
 ### Genestealer Cults study audit (2026-11-16)
 
 Original concise study wording derived from preserved uploaded mechanics and the [pinned 40kdc GSC source](https://github.com/wn-mitch/40kdc-data/tree/6ea813f7706bc9a492026d8b4403af99a965162b/data/core/genestealer-cults), Alpaca Software and the 40kdc community contributors, CC BY 4.0. Selected corrections were checked against the [official v1.1 faction pack](https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_genestealer_cults-vmkwgeydbr-sh7picbeqo.pdf), the [current faction reference](https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/) and 24 ordinary unit pages. Adaptations include complete Cult Ambush/ally restrictions, recovered effects, exact timing and recipient gates, composition choices and explicit Combat Patrol gaps. Original imports, profiles and source fingerprints are retained. Points, weapons, allied runtime integration and full army legality are not certified. See `AUDIT-GENESTEALER-CULTS.md` and `docs/LICENSE-40KDC-DATA.txt`.
+
+
+Licensing audit (December 11, 2026): pinned enrichment licence verified at `LICENSE-DATA` and code attribution conditions at `LICENSE-TOOLS`. These notices apply only to the rights covered by the upstream licences; they do not clear third-party trademarks or protected rules prose. The pinned README does not explicitly list a separate licence scope for `data/core/`, so core-data redistribution scope remains a review item. Wahapedia export guidance permits research/interface use but is not treated as a blanket underlying-rights licence. See `audits/privacy-and-content-2026-12-11/REPORT.md` for scope and unresolved items.

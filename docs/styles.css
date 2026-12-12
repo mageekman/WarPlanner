@@ -717,3 +717,21 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 #auth-resend{width:100%;margin:12px 0 0}
 #auth-resend:disabled{cursor:default;opacity:.65}
 #auth-confirmation-message{min-height:20px;color:#e8bf7b}
+
+/* Public legal notices are readable without signing in or loading the app. */
+.site-footer-actions a{display:inline-flex;align-items:center;min-height:44px;padding:10px 4px;color:var(--teal);font-size:12px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.site-footer-actions a:hover{color:#b2e9d6}
+.legal-header{max-width:980px;margin:0 auto;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.legal-brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:700 22px 'Manrope',sans-serif}
+.legal-brand img{width:44px;height:44px;object-fit:contain}
+.legal-content{max-width:840px;margin:12px auto 64px;padding:0 24px;font-size:16px;line-height:1.75;overflow-wrap:anywhere}
+.legal-content h1{font:750 clamp(30px,6vw,44px) 'Manrope',sans-serif;margin:12px 0}
+.legal-updated{color:var(--muted);font-size:13px}
+.legal-content section{margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+.legal-content h2{font-size:22px;line-height:1.35;margin:0 0 14px}
+.legal-data-list dt{font-weight:700;margin-top:20px;color:var(--ink)}
+.legal-data-list dd{margin:4px 0 0;color:var(--muted)}
+.legal-content li{margin:12px 0}
+.legal-content p{margin:12px 0}
+.legal-footer .site-footer-actions{align-self:center;justify-content:center}
+@media(max-width:500px){.legal-header{padding:20px;gap:16px}.legal-content{padding:0 20px;font-size:15px}.legal-content h2{font-size:20px}}
