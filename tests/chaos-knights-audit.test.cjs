@@ -76,7 +76,7 @@ test('movement, detection, suppression and shooting conflicts remain visible sou
  assert.match(get('pitiless-focus-bastions-of-tyranny').summary,/only the Movement phase.*persistence into Shooting/);
 });
 test('actual Guide uses round opening, start/end-of-phase and opponent turn-end windows correctly',()=>{
- C.apply(after);let s=state(roster('Traitoris Lance',['War Dog Brigand']));s.firstPlayer='opponent';s.turn='opponent';assert.ok(cards(s,A.steps(s).find(x=>x.id==='round-start')).some(c=>c.id==='harbingers-of-dread-chaos-knights'));s.turn='you';assert.ok(!A.steps(s).some(x=>x.id==='round-start'));
+ C.apply(after);let s=state(roster('Traitoris Lance',['War Dog Brigand']));s.firstPlayer='opponent';s.turn='opponent';const roundDeck=A.createSession().stepDeck(s,A.steps(s).find(x=>x.id==='round-start'));const opening=[...roundDeck.shared,...roundDeck.unitCards.flatMap(r=>r.items)].filter(c=>c.sourceCatalogKey==='rule:harbingers-of-dread-chaos-knights');assert.deepEqual(opening.map(c=>c.name),['Choose your next Dread abilities']);assert.ok(opening.every(c=>c.id!=='harbingers-of-dread-chaos-knights'));s.turn='you';assert.ok(!A.steps(s).some(x=>x.id==='round-start'));
  s=state(roster('Infernal Lance',['Knight Abominant']),2);assert.ok(cards(s,A.steps(s)[0]).some(c=>c.id==='vortex-terrors-chaos-knights'));assert.ok(!cards(s,A.steps(s)[1]).some(c=>c.id==='vortex-terrors-chaos-knights'));
  s.phase=1;assert.ok(cards(s,A.steps(s).at(-1)).some(c=>c.id==='warp-storms-chaos-knights'));assert.ok(!cards(s,A.steps(s)[0]).some(c=>c.id==='warp-storms-chaos-knights'));
  s=state(roster('Lords of Dread',['Chaos Questoris Knight Magaera']));assert.ok(cards(s,A.steps(s).at(-1)).some(c=>c.id==='repair-auto-simulacra-chaos-knights'));

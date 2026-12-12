@@ -69,7 +69,7 @@ This is personal-use software, not a cleared public product. The earlier source/
 
 ## Checks
 
-`npm run check` checks syntax. `npm test` checks imports, attachment preservation, point totals, source-aware reminder selection, corrected token scope, edition-specific sequencing, round transitions, flashcard grouping, leader-bound effects, navigation, persistence, safe rendering, and progress migration. App interaction tests use a minimal DOM adapter, not a browser.
+`npm run check` checks syntax. `npm test` automatically discovers every `tests/*.test.cjs` file and runs the files in isolated Node test processes, with concurrency limited to two. Add new regression files there; the test command does not need a manual filename update. Python/browser and SQL integration checks remain separate. `npm test` checks imports, attachment preservation, point totals, source-aware reminder selection, corrected token scope, edition-specific sequencing, round transitions, flashcard grouping, leader-bound effects, navigation, persistence, safe rendering, and progress migration. App interaction tests use a minimal DOM adapter, not a browser.
 
 `npm run bundle` rebuilds `warplanner.html` and `warplanner-source.zip`. Chromium checks cover the account gate, signup/reset modes, failed-login feedback and mobile width. Successful confirmation and recovery emails still require a real inbox check. Review real-device layout and source-linked community cards before relying on the app during a game.
 

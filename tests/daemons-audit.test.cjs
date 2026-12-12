@@ -20,10 +20,12 @@ test('Shadow retains phase snapshots, separate territories and exclusive recover
  assert.deepEqual(d.phase,[0,1,2,3,4]);assert.equal(d.window,'start');assert.equal(M.summaryState(d),'needs-summary');assert.match(d.summary,/pinned per-unit.*before-roll/);
  assert.deepEqual(d.units,[]);assert.match(d.targetText,/all eligible friendly LEGIONES DAEMONICA.*Poxbringer/);assert.ok(d.conditions.some(c=>c.includes('Army guide scope repaired')));
 });
-test('the Shadow scope repair restores the actual Poxbringer-only guide card without changing its unit record',()=>{
+test('Shadow scope repair reaches Poxbringer through one phase action and one Any time reference',()=>{
  const s={phase:0,turn:'you',round:1,firstPlayer:'you',army:{faction:'Chaos Daemons',detachments:['Daemonic Incursion'],units:[{id:'pox',name:'Poxbringer',models:1,details:[]}]}};
- C.apply(before);assert.ok(!A.flashcards(s,A.steps(s).find(s=>s.id==='command-start')).shared.some(c=>c.id==='the-shadow-of-chaos-chaos-daemons'));
- C.apply(after);assert.ok(A.flashcards(s,A.steps(s).find(s=>s.id==='command-start')).shared.some(c=>c.id==='the-shadow-of-chaos-chaos-daemons'));
+ const source='rule:the-shadow-of-chaos-chaos-daemons',read=d=>[...d.shared,...d.unitCards.flatMap(c=>c.items)].filter(c=>c.sourceCatalogKey===source),session=A.createSession();
+ C.apply(before);assert.equal(read(session.stepDeck(s,A.steps(s).find(x=>x.id==='command-start'))).length,0);assert.equal(read(session.anyTime(s)).length,0);
+ C.apply(after);session.reset();const action=read(session.stepDeck(s,A.steps(s).find(x=>x.id==='command-start')));assert.deepEqual(action.map(c=>c.name),['Check which territories are in your Shadow']);assert.equal(read(session.anyTime(s)).length,1);
+ assert.ok(action.every(c=>c.id!=='the-shadow-of-chaos-chaos-daemons'));
 });
 test('all 17 no-effect records remain missing and Fates in Flux explains its wrong mechanic and omitted economy',()=>{
  const missing=before.filter(r=>r.kind==='rule'&&r.data.importSource.record.effect.type==='no-effect');assert.equal(missing.length,17);for(const r of missing){const d=updated.get(r.key).data;assert.equal(M.summaryState(d),'missing');assert.match(d.summary,/Missing source mechanics.*no-effect/);}

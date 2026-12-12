@@ -54,21 +54,25 @@ test('Grey Knights teleports have ordinary all-model eligibility, optional first
  assert.match(get('prescient-redeployment-grey-knights').summary,/round 2.*fewer than your maximum.*one extra pickup, not one per unused slot/s);
  assert.match(get('tome-of-forbidden-ways-brotherhood-strike-grey-knights').summary,/battlefield or in Strategic Reserves.*3\/4\/5.*not unit eligibility/s);
 });
-test('actual Guide places corrected cards at start, turn boundaries and arrivals without wrong-turn activations',()=>{
- C.apply(after);
+test('Guide uses action reminders at their timing windows and keeps full rules in Any time',()=>{
+ C.apply(after);const session=A.createSession();
+ const extract=deck=>[...deck.shared,...deck.unitCards.flatMap(c=>c.items)];
+ const at=(s,step,id)=>extract(session.stepDeck(s,step)).filter(c=>c.sourceCatalogKey==='rule:'+id);
+ const any=(s,id)=>extract(session.anyTime(s)).filter(c=>c.sourceCatalogKey==='rule:'+id);
  const pain=get('power-from-pain-drukhari').id,tau=get('for-the-greater-good-tau-empire').id,gate=get('gate-of-infinity-grey-knights').id;
  const d=army('Drukhari',['Kabalite Warriors']),t=army('T’au Empire',['Strike Team']),g=army('Grey Knights',['Strike Squad']);
- assert.ok(cards(state(d,0),{id:'command-start',window:'start'}).some(c=>c.id===pain));
- assert.ok(!cards(state(d,0,'opponent'),{id:'command-start',window:'start'}).some(c=>c.id===pain));
- assert.ok(cards(state(t,2),{id:'shooting-start',window:'start'}).some(c=>c.id===tau));
- assert.ok(!cards(state(t,2,'opponent'),{id:'shooting-start',window:'start'}).some(c=>c.id===tau));
- assert.ok(cards(state(g,4,'opponent'),{id:'fight-end',window:'end'}).some(c=>c.id===gate));
- assert.ok(cards(state(g,1),{id:'movement-arrivals',window:'arrivals'}).some(c=>c.id===gate));
- assert.ok(!cards(state(g,4),{id:'fight-end',window:'end'}).some(c=>c.id===gate));
- const knights=army('Imperial Knights',['Knight Paladin']);
- for(const phase of [1,2,4])assert.ok(cards(state(knights,phase),{id:'phase-act',window:'act'}).some(c=>c.id==='code-chivalric-imperial-knights'));
+ assert.deepEqual(at(state(d,0),{id:'command-start',window:'start'},pain).map(c=>c.name),['Gain your Command-phase Pain token']);
+ assert.equal(at(state(d,0,'opponent'),{id:'command-start',window:'start'},pain).length,0);
+ assert.deepEqual(at(state(t,2),{id:'shooting-start',window:'start'},tau).map(c=>c.name),['Choose your Observer units']);
+ assert.deepEqual(at(state(t,2),{id:'shooting-act',window:'act'},tau).map(c=>c.name),['Mark Spotted targets before Guided attacks']);
+ assert.equal(at(state(t,2,'opponent'),{id:'shooting-start',window:'start'},tau).length,0);
+ assert.deepEqual(at(state(g,4,'opponent'),{id:'fight-end',window:'end'},gate).map(c=>c.name),['Select units for Gate of Infinity']);
+ assert.deepEqual(at(state(g,1),{id:'movement-arrivals',window:'arrivals'},gate).map(c=>c.name),['Bring back your Gate of Infinity units']);
+ assert.equal(at(state(g,4),{id:'fight-end',window:'end'},gate).length,0);
+ const knights=army('Imperial Knights',['Knight Paladin']),oath='code-chivalric-imperial-knights';
+ for(const phase of [1,2,4]){const s=state(knights,phase);assert.equal(any(s,oath).length,1);assert.equal(at(s,{id:'phase-act',window:'act'},oath).length,0);}
  const acts=get('acts-of-faith-adepta-sororitas'),s=army('Adepta Sororitas',['Battle Sisters Squad']);
- for(const turn of ['you','opponent'])assert.ok(cards(state(s,0,turn),{id:'turn-start',window:'turn-start'}).some(c=>c.id===acts.id));
+ for(const turn of ['you','opponent']){const current=state(s,0,turn);assert.deepEqual(at(current,{id:'turn-start',window:'turn-start'},acts.id).map(c=>c.name),['Gain your start-of-turn Miracle die']);assert.equal(any(current,acts.id).length,1);}
 });
 test('only reviewed ordinary variants enter practice; missing Combat Patrol versions remain excluded',()=>{
  const full=[...require('../scripts/audit-sororitas.cjs').audit(require('./fixtures/sororitas-audit-before.json')).changes,...require('../scripts/audit-tau.cjs').audit(require('./fixtures/tau-audit-before.json')).changes];
