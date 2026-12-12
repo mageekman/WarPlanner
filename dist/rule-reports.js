@@ -57,7 +57,7 @@
   C.validate(row);return row;
  }
  function directReviewReason(report,records){
-  if(report.status!=='pending')return 'Already reviewed.';
+  if(!['pending','backlogged'].includes(report.status))return 'Already reviewed.';
   if(report.context?.snapshotChanged)return 'The catalog changed since this quiz question. Use Edit to compare the current rule.';
   try{validateSubmission(report);}catch(error){return 'Invalid report: '+error.message;}
   if(report.issue_type==='missing')return 'Use Edit to choose the new rule’s units, detachment and timing.';

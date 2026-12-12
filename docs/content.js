@@ -318,8 +318,8 @@
     }
     if(error)throw Error(error.message||'Could not send feedback.');return data;
    },
-   async listFeedback(filter='open'){check();if(!isAdmin)throw Error('Administrator access is required.');let query=client.from('user_feedback').select('*').order('created_at',{ascending:false}).order('id');if(filter==='open')query=query.in('status',['new','in-progress']);else if(filter==='resolved')query=query.eq('status','resolved');else if(filter!=='all')throw Error('Choose a valid feedback view.');const rows=result(await query.limit(100))||[];check();return rows;},
-   async setFeedbackStatus(id,status,reply=undefined){check();if(!isAdmin)throw Error('Administrator access is required.');if(!['new','in-progress','resolved'].includes(status))throw Error('Choose a valid feedback status.');if(reply!==undefined&&(typeof reply!=='string'||reply.length>3000))throw Error('Keep your reply within 3,000 characters.');const saved=result(await client.from('user_feedback').update({status,...(reply===undefined?{}:{admin_reply:reply.trim()}),reviewed_at:new Date().toISOString()}).eq('id',id).select('*').single());check();return saved;},
+   async listFeedback(filter='open'){check();if(!isAdmin)throw Error('Administrator access is required.');let query=client.from('user_feedback').select('*').order('created_at',{ascending:false}).order('id');if(filter==='open')query=query.in('status',['new','in-progress']);else if(['new','in-progress','resolved','rejected'].includes(filter))query=query.eq('status',filter);else if(filter!=='all')throw Error('Choose a valid feedback view.');const rows=result(await query.limit(100))||[];check();return rows;},
+   async setFeedbackStatus(id,status,reply=undefined){check();if(!isAdmin)throw Error('Administrator access is required.');if(!['new','in-progress','resolved','rejected'].includes(status))throw Error('Choose a valid feedback status.');if(reply!==undefined&&(typeof reply!=='string'||reply.length>3000))throw Error('Keep your reply within 3,000 characters.');const saved=result(await client.from('user_feedback').update({status,...(reply===undefined?{}:{admin_reply:reply.trim()}),reviewed_at:status==='new'?null:new Date().toISOString()}).eq('id',id).select('*').single());check();return saved;},
    async submitReport(payload){check();const saved=result(await client.rpc('submit_rule_report',{payload:copy(payload)}));check();return saved;},
    async listMyReports(offset=0){
     check();if(!Number.isInteger(offset)||offset<0)throw Error('Invalid report page.');
@@ -331,11 +331,11 @@
    },
    async listReports(status='pending'){
     check();if(!isAdmin)throw Error('Administrator access is required.');const all=[];
-    for(let start=0;;start+=500){let query=client.from('rule_reports').select('*').order('created_at',{ascending:false}).order('id');query=status==='pending'?query.eq('status','pending'):query.neq('status','pending');const page=result(await query.range(start,start+499))||[];check();all.push(...page);if(page.length<500)break;}return all;
+    for(let start=0;;start+=500){let query=client.from('rule_reports').select('*').order('created_at',{ascending:false}).order('id');if(status==='open')query=query.in('status',['pending','backlogged']);else if(['pending','backlogged','approved','rejected'].includes(status))query=query.eq('status',status);else if(status!=='all')throw Error('Choose a valid report view.');const page=result(await query.range(start,start+499))||[];check();all.push(...page);if(page.length<500)break;}return all;
    },
    async reviewReport(report,decision,proposal=null,mode='direct',reply=''){
     check();if(!isAdmin)throw Error('Administrator access is required.');if(typeof reply!=='string'||reply.length>3000)throw Error('Keep your reply within 3,000 characters.');if(proposal)validate(proposal);
-    const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode,reply:reply.trim()}}));check();return saved;
+    const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,expected_status:report.status,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode,reply:reply.trim()}}));check();return saved;
    },
    async history(key){check();if(!isAdmin)throw Error('Administrator access is required.');return result(await client.from('rules_catalog_history').select('*').eq('key',key).order('revision',{ascending:false}).limit(30))||[];},
    dispose(){disposed=true;isAdmin=false;records=[];personalRecords=[];version++;}

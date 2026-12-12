@@ -42,3 +42,4 @@ test('legacy faction aliases use the canonical faction for guide unit reports',(
 test('a corrected summary report clears the prior missing-summary marker',()=>{
  const current=structuredClone(records),row=current.find(r=>r.key==='rule:walker');row.data.mechanicsPresentation='needs-summary';const fixed=R.proposal(report({change_text:'A checked replacement summary.'}),current);assert.equal(require('../dist/mechanics.js').summaryState(fixed.data),'available');assert.equal(fixed.data.mechanicsPresentation,undefined);
 });
+test('backlogged reports retain correction review eligibility; closed reports must be reopened',()=>{assert.equal(R.directReviewReason(report({status:'backlogged'}),records),'');for(const status of ['approved','rejected'])assert.equal(R.directReviewReason(report({status}),records),'Already reviewed.');});
