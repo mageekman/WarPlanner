@@ -1,0 +1,48 @@
+Termi (2,000 Points)
+
+Space Marines
+Ultramarines
+Assault Brethren, Ironclad Champions, and Terminator Storm Force (3 Detachment Points)
+Priority Assets
+Strike Force (2,000 Points)
+
+Char2: 1x Ancient in Terminator Armour (120 pts): Master-crafted power weapon, Storm bolter
+Enhancement: Corporeum Reliquary (+25 pts)
+Supporting Terminator Assault Squad
+Char3: 1x Chaplain in Terminator Armour (105 pts): Imperium's Sword, Crozius arcanum, Storm bolter
+Leading Terminator Squad[1]
+Char4: 1x Librarian in Phobos Armour (85 pts): Bolt pistol, Force weapon, Smite
+Leading Infiltrator Squad
+Char5: 1x Librarian in Terminator Armour (80 pts): Force weapon, Smite, Storm bolter
+Leading Terminator Squad[2]
+Char1: 1x Marneus Calgar (200 pts): Warlord, Gauntlets of Ultramar
+Leading Terminator Assault Squad
+
+1x Ballistus Dreadnought (150 pts): Armoured Feet, Ballistus Lascannon, Ballistus Missile Launcher, Storm Bolters
+1x Ballistus Dreadnought (150 pts): Armoured Feet, Ballistus Lascannon, Ballistus Missile Launcher, Storm Bolters
+1x Brutalis Dreadnought (160 pts): Twin Icarus ironhail heavy stubber, Bolt Rifles, Brutalis Fists, Twin Multi-melta
+5x Infiltrator Squad (85 pts)
+• 4x Infiltrator
+    3 with Bolt pistol, Ceramite Fists, Marksman Bolt Carbine
+    1 with Helix Gauntlet, Bolt pistol, Ceramite Fists, Marksman Bolt Carbine
+• 1x Infiltrator Sergeant: Bolt pistol, Ceramite Fists, Marksman Bolt Carbine
+  Attached to Librarian in Phobos Armour
+10x Terminator Assault Squad (460 pts)
+• 1x Assault Terminator Sergeant: Storm Shield, Thunder Hammer
+• 9x Assault Terminator: 9 with Storm Shield, Thunder Hammer
+  Attached to Marneus Calgar
+  Attached to Ancient in Terminator Armour
+5x Terminator Squad (190 pts)
+• 4x Terminator
+    1 with Power fist, Assault Cannon
+    3 with Power fist, Storm bolter
+• 1x Terminator Sergeant: Storm bolter, Power weapon
+  Attached to Chaplain in Terminator Armour
+5x Terminator Squad (215 pts)
+• 4x Terminator
+    3 with Chainfist, Storm bolter
+    1 with Power fist, Cyclone missile launcher, Storm bolter
+• 1x Terminator Sergeant: Storm bolter, Power fist
+  Attached to Librarian in Terminator Armour
+
+Created with newrecruit.eu v39.17

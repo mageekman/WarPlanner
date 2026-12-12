@@ -1,0 +1,17 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),C=require('../dist/core.js');
+const source=fs.readFileSync(__dirname+'/fixtures/new-recruit-terminators.txt','utf8');
+const detachments=['Assault Brethren','Ironclad Champions','Terminator Storm Force'].map(name=>({name,faction:'Ultramarines'}));
+for(const [label,text] of [['plain',source],['CRLF',source.replace(/\n/g,'\r\n')],['chat escaped',source.replace(/ /g,'&#x20;').replace(/\n/g,'\\\n')]])test('New Recruit inline '+label+' preserves the supplied roster and attachments',()=>{
+ const {army:a,warnings}=C.parseArmy(text,{detachments});assert.equal(a.name,'Termi');assert.equal(a.points,2000);assert.equal(a.limit,2000);assert.equal(a.faction,'Ultramarines');assert.equal(a.disposition,'Priority Assets');assert.deepEqual(a.detachments,detachments.map(d=>d.name));assert.equal(a.units.length,12);assert.equal(a.units.reduce((n,u)=>n+u.points,0),2000);assert.equal(a.version,'newrecruit.eu v39.17');assert.equal(a.originalExport,text);assert.equal(warnings.length,1);
+ const [ancient,chaplain,phobos,librarian,calgar,,,,infiltrators,assault,first,second]=a.units;
+ assert.equal(ancient.role,'support');assert.equal(ancient.group,assault.group);assert.equal(calgar.group,assault.group);assert.equal(calgar.role,'leader');assert.equal(assault.role,'bodyguard');assert.equal(assault.modelCount,10);assert.equal(chaplain.group,first.group);assert.equal(librarian.group,second.group);assert.notEqual(first.group,second.group);assert.equal(phobos.group,infiltrators.group);
+ assert.ok(ancient.details.includes('Enhancement: Corporeum Reliquary'));assert.ok(calgar.details.includes('Warlord'));assert.ok(chaplain.details.includes("Imperium's Sword, Crozius arcanum, Storm bolter"));assert.equal(a.units.filter(u=>u.name==='Ballistus Dreadnought').length,2);assert.ok(a.units.slice(5,8).every(u=>u.group===''));assert.ok(!a.units.at(-1).details.some(d=>d.includes('Created with')));assert.ok(infiltrators.details.some(d=>d.includes('Helix Gauntlet')));
+});
+test('reciprocal attachment lines resolve repeated squads without numbered hints',()=>{const {army}=C.parseArmy(source.replace(/Terminator Squad\[[12]\]/g,'Terminator Squad'));assert.equal(army.units[1].group,army.units[10].group);assert.equal(army.units[3].group,army.units[11].group);});
+test('ambiguous and contradictory attachments warn rather than guessing',()=>{
+ const ambiguous=source.replace(/Terminator Squad\[[12]\]/g,'Terminator Squad').replace(/  Attached to (?:Chaplain|Librarian) in Terminator Armour\n/g,'');const r=C.parseArmy(ambiguous);assert.equal(r.army.units[1].group,'');assert.equal(r.army.units[3].group,'');assert.ok(r.warnings.some(w=>w.includes('attachment')));
+ const conflict=C.parseArmy(source.replace('Leading Terminator Squad[1]','Leading Terminator Squad[2]'));assert.equal(conflict.army.units[1].group,'');assert.ok(conflict.warnings.some(w=>w.includes('Chaplain')));
+});
+test('a comma before and is not part of a detachment name',()=>{assert.deepEqual(C.resolveDetachmentNames(['Assault Brethren, Ironclad Champions, and Terminator Storm Force']),detachments.map(d=>d.name));});
+
+test('inline enhancements use the faction catalog without misclassifying weapons',()=>{const {army}=C.parseArmy(source,{enhancements:[{name:"Imperium's Sword",faction:'Ultramarines'}]});assert.ok(army.units[1].details.includes("Enhancement: Imperium's Sword"));assert.ok(!army.units[1].details.includes('Enhancement: Storm bolter'));});
