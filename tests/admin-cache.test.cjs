@@ -4,7 +4,7 @@ function harness(){
  const handlers={},window={WarPlannerContent:{...C,apply(){},reset(){}},WarPlannerWorkshopBrowser:W,WarPlanLessons:L,WarPlanActivations:require('../dist/activations.js'),WarPlannerUnitProfiles:require('../dist/unit-profiles.js'),WarPlannerMechanics:require('../dist/mechanics.js')};
  vm.runInNewContext(fs.readFileSync(require.resolve('../dist/admin.js'),'utf8'),{window,structuredClone,queueMicrotask:()=>{},document:{addEventListener:(type,fn)=>handlers[type]=fn,querySelector:()=>null}});
  let reads=0,rows=C.seed();const service={isAdmin:true,version:1,get records(){reads++;return structuredClone(rows)},dispose(){this.isAdmin=false;this.version++;}};
- return {replaceRows(next){rows=next;service.version++;},api:window.WarPlannerAdminPage,service,get reads(){return reads},input(target){handlers.input({target})},update(){rows[0].name='Changed faction';service.version++;},click:dataset=>handlers.click({target:{closest:()=>({dataset})}})};
+ return {replaceRows(next){rows=next;service.version++;},api:window.WarPlannerAdminPage,service,get reads(){return reads},change(target){handlers.change({target})},input(target){handlers.input({target})},update(){rows[0].name='Changed faction';service.version++;},click:dataset=>handlers.click({target:{closest:()=>({dataset})}})};
 }
 test('Workshop navigation reuses a snapshot and reflects saved catalog revisions',async()=>{
  const h=harness();h.api.setService(h.service);h.api.render();await h.click({adminScope:'Aeldari'});h.api.render();await h.click({adminFolder:'rule'});h.api.render();h.api.render();assert.equal(h.reads,1);
@@ -49,4 +49,14 @@ test('Workshop rule editor offers unverified targeting fields without changing r
  const h=harness(),one=h.service.records.find(r=>r.kind==='rule');h.api.setService(h.service);h.api.openGuideRules([{id:one.data.id}]);
  const html=h.api.renderGuideEditor();for(const name of ['side','scope','requiredKeywords','excludedKeywords','range','visibility','conditions','verified'])assert.ok(html.includes('name="targeting-'+name+'"'),name);
  assert.match(html,/Applies to these unit names/);assert.match(html,/Every keyword must match/);assert.doesNotMatch(html,/name="targeting-verified" checked/);
+});
+
+test('Workshop guide checkboxes reflect saved settings and synchronize priority controls',()=>{
+ const h=harness(),r=h.service.records.find(r=>r.kind==='rule');r.data.guide={anyTime:true,order:'early',rank:1,phases:[2],turn:'you',label:'',note:'',flags:[]};h.replaceRows([r]);h.api.setService(h.service);h.api.openGuideRules([{id:r.data.id}]);
+ const html=h.api.renderGuideEditor();assert.match(html,/name="guideAnyTime" checked/);assert.match(html,/name="guideConsiderEarly" checked/);
+ const order={value:'early'},checkbox={checked:true},form={querySelector:s=>s.includes('guideOrder')?order:checkbox};
+ h.change({name:'guideConsiderEarly',checked:false,form});assert.equal(order.value,'normal');
+ h.change({name:'guideConsiderEarly',checked:true,form});assert.equal(order.value,'early');
+ h.change({name:'guideOrder',value:'late',form});assert.equal(checkbox.checked,false);
+ h.change({name:'guideOrder',value:'early',form});assert.equal(checkbox.checked,true);
 });

@@ -110,6 +110,7 @@
   const d=row.data;
   if(d.guide!==undefined){
    const g=d.guide;
+   if(g?.anyTime!==undefined&&typeof g.anyTime!=='boolean')throw Error('Any time must be true or false.');
    if(!g||typeof g!=='object'||Array.isArray(g)||!['early','normal','late'].includes(g.order)||!['you','opponent','either'].includes(g.turn))throw Error('Choose a valid guide order and player turn.');
    if(!Number.isInteger(g.rank)||g.rank<1||g.rank>99)throw Error('Guide rank must be a whole number from 1 to 99.');
    if(!Array.isArray(g.phases)||g.phases.some(n=>!Number.isInteger(n)||n<0||n>4))throw Error('Choose valid guide hint phases.');

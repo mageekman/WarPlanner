@@ -174,11 +174,11 @@
   return [first,merged,last];
  }
  function steps(state){return baseSteps(state).map(step=>{const result=L.applyStep(step);return state.turn==='opponent'?{...result,body:result.body.replace(/your unit/g,'the active unit')}:result;});}
- function isAnyTimeRule(rule,state){const projected=L.guideRule(rule,state);return !!projected&&L.timingsFor(projected,state).some(t=>t.window==='react'||t.window==='act'&&(projected.category==='core'||[0,1,2,3,4].every(phase=>t.phase?.includes(phase))));}
+ function isAnyTimeRule(rule,state){const projected=L.guideRule(rule,state);return !!projected&&L.timingsFor(projected,state).some(t=>projected.guide?.anyTime===true||t.window==='react'||t.window==='act'&&(projected.category==='core'||[0,1,2,3,4].every(phase=>t.phase?.includes(phase))));}
  function flashcards(state,step,prepared=null){
   const sharedMap=new Map(),types=new Map();
   const candidates=step.activationMode?(prepared?.activation||activationCandidates(state)):null;
-  const stepCards=step.activationMode?null:L.forStep(state,step,prepared?.rules,!!prepared).filter(a=>!a.sequencePreview);
+  const stepCards=step.activationMode?null:step.anyTime?(prepared?.rules||L.abilities).map(a=>L.guideRule(a,state)).filter(a=>a&&isAnyTimeRule(a,state)&&L.ruleMatchesContext(a,state)&&(prepared||L.matches(a,state.army))):L.forStep(state,step,prepared?.rules,!!prepared).filter(a=>!a.sequencePreview);
   const ruleKey=a=>JSON.stringify([a.id,a.name,a.summary,a.conditions,a.sourceIds]);
   function typeFor(member){
    const key=norm(member.name)+(member.catalogUnitId?'|'+member.catalogUnitId:'');

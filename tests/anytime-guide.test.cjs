@@ -25,3 +25,16 @@ test('phase drawers are reused between steps and invalidate when the catalog cha
  C.apply(rows);const session=A.createSession(),s=state(),first=session.anyTime(s);session.stepDeck(s,{id:'select',window:'select'});assert.equal(session.anyTime(s),first);
  C.apply(rows.map(r=>({...r,data:{...r.data,summary:'Updated condition'}})));assert.notEqual(session.anyTime(s),first);
 });
+test('Workshop Any time override moves a start reminder without changing its actual trigger or scope',()=>{
+ const r=rule('manual-any-time',[2],'start','you');r.data.guide={anyTime:true,order:'early',rank:1,phases:[2],turn:'you',label:'',note:'',flags:[]};
+ C.validate(r);C.apply([r]);const session=A.createSession(),s=state();
+ assert.ok(ids(session.anyTime(s)).includes(r.data.id));
+ assert.ok(!ids(session.stepDeck(s,{id:'start',window:'start'})).includes(r.data.id));
+ assert.ok(!ids(session.anyTime(state('opponent'))).includes(r.data.id));
+ assert.ok(!ids(session.anyTime(state('you',1))).includes(r.data.id));
+ assert.ok(!ids(session.anyTime({...s,guideRuleTypes:{ability:false}})).includes(r.data.id));
+ assert.equal(require('../dist/lessons.js').abilities.find(a=>a.id===r.data.id).window,'start');
+ r.data.guide.anyTime=false;C.apply([r]);assert.ok(!ids(session.anyTime(s)).includes(r.data.id));
+ assert.ok(ids(session.stepDeck(s,{id:'start',window:'start'})).includes(r.data.id));
+ r.data.guide.anyTime='yes';assert.throws(()=>C.validate(r),/Any time/);
+});
