@@ -42,7 +42,7 @@ Checked all 1,265 enabled non-Custodes catalog unit entries across 22 faction gr
 
 Audited M, T, Sv, W, Ld, OC and invulnerable saves. Weapon profiles, abilities, points and army legality were not audited. Conditional equipment modifiers are not guessed or converted into unconditional base characteristics. Unit and model names may legitimately retain older Legends terminology.
 
-`changes.json` changes only canonical `profiles` and `profileAudit`. `apply.sql` is a single guarded transaction: every expected catalog revision must match, and unrelated data such as abilities, keywords, attachments, memberships and import history is preserved. The prepared catalog version is published once per statement. No SQL has been applied.
+`changes.json` changes only canonical `profiles` and `profileAudit`. `apply.sql` is a single guarded transaction: every expected catalog revision must match, and unrelated data such as abilities, keywords, attachments, memberships and import history is preserved. The prepared catalog version is published once per statement. Published December 13, 2026. All 205 expected revisions matched immediately before publication. The guarded transaction applied all 205 profile patches. Post-write checks confirmed matching runtime profiles, one revision increment per entry and unchanged non-profile data hashes.
 
 `before.json`, `review.json`, `summary.json` and export fingerprints preserve the comparison. HTML profile fragments and raw CSVs remain outside the repository; each checked fragment has a URL and SHA256 fingerprint. This is not a full-page or image archive.
 
@@ -53,4 +53,4 @@ Seven targeted test files passed, including all staged profile validation, all-f
 
 ## Final verification
 
-All 127 test files passed. The production build, complete JavaScript syntax checks, Python compilation and whitespace checks passed. No catalog updates or site changes have been published from this audit.
+All 127 test files passed. The production build, complete JavaScript syntax checks, Python compilation and whitespace checks passed. The site safeguards and catalog updates are published. Live frontend files were checked before data publication. `publish-before.json` and `live-after.json` preserve the release verification.

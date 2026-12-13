@@ -1,0 +1,9 @@
+{
+  "publishedAt": "2026-12-13",
+  "siteCommit": "86ea3bf",
+  "updatedEntries": 205,
+  "runtimeProfileMismatches": 0,
+  "nonProfileChanges": 0,
+  "revisionMismatches": 0,
+  "verification": "Compared every published profile with changes.json and the prepared runtime catalog, and checked preserved-field hashes."
+}

@@ -1,0 +1,7294 @@
+[
+  {
+    "key": "unit:acastus-knight-asterius",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Acastus Knight Asterius",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "f5b987a38aadb461a7ca27e14a300af9",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Acastus Knight Asterius",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:acastus-knight-porphyrion",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Acastus Knight Porphyrion",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "ba2d10710fcae143f4800888daa0407c",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Acastus Knight Porphyrion",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:adrax-agatone",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Adrax Agatone",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "9b6d84936379b14fcfe163cc77f29512",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Adrax Agatone",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:aegis-defence-line",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "W": 10,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 2,
+        "name": "Aegis Defence Line",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "8f12d017df1cc8781d54f53eb11e19ff",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "W": 10,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 2,
+        "name": "Aegis Defence Line",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:aethon-shaan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Aethon Shaan",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "58d2e5c11b8a7e659e6752d07b2224a1",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Aethon Shaan",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:aquila-kill-team",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Kill Team Sergeant, Deathwatch Veteran",
+        "invuln_sv": null
+      },
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Gravis Veteran",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "fb8814f51c3cfd40fbda7dc666479dfb",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Kill Team Sergeant, Deathwatch Veteran",
+        "invuln_sv": null
+      },
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Gravis Veteran",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:archon",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Archon",
+        "invuln_sv": 2,
+        "invuln_sv_condition": "* See Shadowfield ability (below)"
+      }
+    ],
+    "preserved_hash": "daf9812cd91d2f48f0c0195ac69ac7b9",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Archon",
+        "invuln_sv": 2,
+        "invuln_sv_condition": "* See Shadowfield ability (below)"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:arjac-rockfist",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Arjac Rockfist",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "3693460f058f36fd5ac2c46f23b909e2",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Arjac Rockfist",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:armiger-helverin",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "Armiger Helverin",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "9c6646a9e06de711e4910eed0bb6b43a",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "Armiger Helverin",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:armiger-moirax",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "Armiger Moirax",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "28da4e445734284189850bf61f140993",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "Armiger Moirax",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:armiger-warglaive",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "Armiger Warglaive",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "9b577dd3e7912d7595806c7cd380d4f2",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "Armiger Warglaive",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:asmodai",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Asmodai",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "771c898757241528bf78518363b633fa",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Asmodai",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:astorath",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 5,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Astorath",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "fe353d3e2ae558aa3e6c6fef90191b1b",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 5,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Astorath",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:astraeus",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 12,
+        "W": 24,
+        "Ld": 6,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Astraeus",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "0b1068995fbecc5a65ce1612dc160156",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 12,
+        "W": 24,
+        "Ld": 6,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Astraeus",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:avenger-strike-fighter",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "20+",
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Avenger Strike Fighter",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "edb7880b57498cedd1791899b67b0fe4",
+    "runtime_profiles": [
+      {
+        "M": "20+",
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Avenger Strike Fighter",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:azrael",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Azrael",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "f214fec2c647ebb4333e1494da74a2e8",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Azrael",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ballistus-dreadnought",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Ballistus Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "c4e03906638f14d51caadc3ebe0f51b8",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Ballistus Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:battlewagon",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Battlewagon",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "f0acf97ed44032297011400c894c946a",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Battlewagon",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:beast-snagga-boyz",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Beast Snagga Boy",
+        "invuln_sv": 6
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "58c8710e2f51e8e459f9086329da7798",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Beast Snagga Boy",
+        "invuln_sv": 6
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:belial",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Belial",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "bb5cdf4eb800760ce755d117f811c715",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Belial",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:biged-bossbunka",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 10,
+        "W": 12,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Big 'Ed Bossbunka",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "701ac6234bb17fb9df6f0761038e5265",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 10,
+        "W": 12,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Big 'Ed Bossbunka",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:bjorn-the-fell-handed",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "W": 8,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Bjorn the Fell-handed",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "b680f8441d544ed659dd8685d375d035",
+    "runtime_profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "W": 8,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Bjorn the Fell-handed",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:blitza-bommer",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Blitza-bommer",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "3d074cfd42f1990d2fa8029967f7c5ee",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Blitza-bommer",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:blood-angels-captain",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Blood Angels Captain",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "673a72fab0f13cb5a12d0d597d1c22b3",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Blood Angels Captain",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:blood-claws",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Blood Claw Pack Leader, Blood Claw",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "3e848de5ed3a146a3e046adaef3555cd",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Blood Claw Pack Leader, Blood Claw",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:boyz",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Boy",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "5fee322f8ca091540a10b822fe019e45",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Boy",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:breaka-boyz",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Breaka Boy",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "7921a84e562c530d4af5aeee6e20f105",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Breaka Boy",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:brutalis-dreadnought",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Brutalis Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "60f94ec4353ac6fa8b329ef227325fe6",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Brutalis Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:burna-bommer",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Burna-bommer",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "9a5bd87e30dc8355fec4228a0a3920a8",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Burna-bommer",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:caanok-var",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Caanok Var",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "d710bd33e9867f0c388b9ade1247f7f1",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Caanok Var",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:canis-rex",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Canis Rex",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "e9083549854bcef3f8649e9801f1b5a8",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Canis Rex",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:castellan",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Castellan",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "cb85a8813473c3fa256c4b2b61a891f6",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Castellan",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:cerastus-knight-acheron",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Cerastus Knight Acheron",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "32f2bf593f1b19469d069ad3a6010232",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Cerastus Knight Acheron",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:cerastus-knight-castigator",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Cerastus Knight Castigator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "6a3fdc1bda71bb1b90f772881caa400e",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Cerastus Knight Castigator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:chaos-acastus-knight-asterius",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Chaos Acastus Knight Asterius",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "c7765f774f06b57f87e1033903b16a03",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Chaos Acastus Knight Asterius",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:chaos-acastus-knight-porphyrion",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Chaos Acastus Knight Porphyrion",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "aa88c59f3db5d84cc492c2a87af68bc1",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 2,
+        "name": "Chaos Acastus Knight Porphyrion",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:chaos-cerastus-knight-acheron",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Chaos Cerastus Knight Acheron",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "944f37a29f5932964255ca9701ca2a49",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Chaos Cerastus Knight Acheron",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:chaos-cerastus-knight-castigator",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Chaos Cerastus Knight Castigator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "bf9537f18c0abd5fcaf4c7ae6b2af940",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Chaos Cerastus Knight Castigator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:chaplain-grimaldus",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Chaplain Grimaldus",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Cenobyte Servitor",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "6b41c6ea98d3d136c5fcb602ac652935",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Chaplain Grimaldus",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Cenobyte Servitor",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:chief-librarian-mephiston",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Chief Librarian Mephiston",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "2e1957a5274e501a03100dc92f62b7d2",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Chief Librarian Mephiston",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:commander-dante",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Commander Dante",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "836d988daae95e10161b827d8cc6653e",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Commander Dante",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:convergence-of-dominion",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 7,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Convergence Of Dominion",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "e2945dc483faad37bc5136e96370ef92",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 7,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Convergence Of Dominion",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:corvus-blackstar",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 10,
+        "W": 14,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Corvus Blackstar",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "3e7645e16edc6a10dd094a1507f97f54",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 10,
+        "W": 14,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Corvus Blackstar",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:crusade-ancient",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Crusade Ancient",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "fa8a78d884c32b51ac991f59d0ce9e0b",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Crusade Ancient",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:crusader-squad",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Neophyte",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Sword Brother, Initiate",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "9d53a50b293e07d549412a51698327a6",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Neophyte",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Sword Brother, Initiate",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:dakkajet",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Dakkajet",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "56156baaed7ee56fdbd8da86a6d0fa8d",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Dakkajet",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:dark-apostle",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "DARK APOSTLE",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "DARK DISCIPLE",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "9e4f2db115b98ff9793a068fa3a41f36",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "DARK APOSTLE",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "DARK DISCIPLE",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:dark-commune",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 6,
+        "name": "CULT DEMAGOGUE",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "OTHER MODELS",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "866e738825c7cb475efc44b25ef5d623",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 6,
+        "name": "CULT DEMAGOGUE",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "OTHER MODELS",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:dark-reapers",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "DARK REAPER",
+        "invuln_sv": 5
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "DARK REAPER EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "065e6ab4747c3b459988112c06333512",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "DARK REAPER",
+        "invuln_sv": 5
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "DARK REAPER EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:death-company-captain",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Captain",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "1e95d16af0455746cb38ee721e85f221",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Captain",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:death-company-captain-with-jump-pack",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Captain with Jump Pack",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "7069e90a6672e1831ad16ed1bf2b1b8a",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Captain with Jump Pack",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:death-company-dreadnought",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Death Company Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "b1affe97a98a7d3f04fb836767e3c04b",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Death Company Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:death-company-marines",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Marines",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "be92ff350f9e83f1f165b5247343d1aa",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Marines",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:death-company-marines-with-jump-packs",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Marines with Jump Packs",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "480cfa5d2d7c3cc890c9d32984c061fe",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Death Company Marines with Jump Packs",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:death-riders",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 4,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Death Riders",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "2c22129d054fa90bf2b46d1f8988605f",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 4,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Death Riders",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:deathwatch-kill-team",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Deathwatch Veterans",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "d0aa0ca4387a90f25f5768c265d17c1c",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Deathwatch Veterans",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:deathwatch-terminator-squad",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Deathwatch Terminator, Deathwatch Terminator Sergeant",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "4eea87b19246098ed57002cf8cf30917",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Deathwatch Terminator, Deathwatch Terminator Sergeant",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:deathwatch-veterans",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Watch Sergeant, Deathwatch Veteran",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "ffcda5fe0f9491b82cafd45182f5ba22",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Watch Sergeant, Deathwatch Veteran",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:deathwing-knights",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Deathwing Knights, Knight Master",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "de700d20d33fbc67e97287edb06edba3",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Deathwing Knights, Knight Master",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:deathwing-terminator-squad",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Deathwing Terminators, Deathwing Sergeant",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "00bb5cba28496cbf9e5164706d4af93e",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Deathwing Terminators, Deathwing Sergeant",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:decimus-kill-team",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Gravis Veteran",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Decimus Kill Team – shared profile 2",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "2641ebc79b80b64db6cd272727a7564b",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Gravis Veteran",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Decimus Kill Team – shared profile 2",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:defiler-emperor-s-children",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 18,
+        "Ld": 6,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Defiler",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "9e3f5b4fb0a700f3e30471d29cf02383",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 18,
+        "Ld": 6,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Defiler",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:dire-avengers",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "DIRE AVENGER",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "DIRE AVENGER EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "66405aadba6dea682b0304e9ff825401",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "DIRE AVENGER",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "DIRE AVENGER EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:dragon-knights",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 5,
+        "W": 4,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Dragon Knights",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "2146bb88501c88855beb554c32a274f0",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 5,
+        "W": 4,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Dragon Knights",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:drop-pod",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 7,
+        "W": 8,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Drop Pod",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "af4d6741a72c80ca5b0e6c9c4e2da9a0",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 7,
+        "W": 8,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Drop Pod",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:emperors-champion",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Emperor's Champion",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "b041ffddbd6e314aada7c32819ef2f43",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Emperor's Champion",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:execrator",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Execrator",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "7c96045a7f3dc6cbfd7e3466df4720f5",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Execrator",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ezekiel",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Ezekiel",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "8fe0c1c11ea644137d36518afcc6d18a",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Ezekiel",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:fabius-bile",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "FABIUS BILE",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "SURGEON ACOLYTE",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "94139544eb8cfb992c78dc52684f16bf",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "FABIUS BILE",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "SURGEON ACOLYTE",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:feculent-gnarlmaw",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 9,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 4,
+        "name": "Feculent Gnarlmaw",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "a8a8856f2f1ac4c3c4013cf4b6c5aeda",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 9,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 4,
+        "name": "Feculent Gnarlmaw",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:fire-dragons",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "FIRE DRAGON",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "FIRE DRAGON EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "337f4da04bbceaa192bf97e003ba219a",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "FIRE DRAGON",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "FIRE DRAGON EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:fortis-kill-team",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Fortis Kill Team – shared profile 1",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "16df6e6b6dc4828bca6a61878c242db6",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Fortis Kill Team – shared profile 1",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:gaunts-ghosts",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "IBRAM GAUNT",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Ibram Gaunt only."
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "TANITH GHOST",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "b6ff4750330a407057285bc47bb56bf6",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "IBRAM GAUNT",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Ibram Gaunt only."
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "TANITH GHOST",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:gorkanaut",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 9,
+        "T": 12,
+        "W": 20,
+        "Ld": 7,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Gorkanaut",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "a9b59f20ce34c2ff119a31e63de3430f",
+    "runtime_profiles": [
+      {
+        "M": 9,
+        "T": 12,
+        "W": 20,
+        "Ld": 7,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Gorkanaut",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:gretchin",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 2,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 6,
+        "name": "Gretchin",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "6feb807098b6030c395b658c06f067d2",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 2,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 6,
+        "name": "Gretchin",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:grey-hunters",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 3,
+        "name": "Grey Hunter, Grey Hunter Pack Leader",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "1181fb152e2e9ace089f069809705790",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 3,
+        "name": "Grey Hunter, Grey Hunter Pack Leader",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:gunwagon",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 12,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Gunwagon",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "41f4f656e21520bfd32391e721da730c",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 12,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Gunwagon",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:high-marshal-helbrecht",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 6,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "High Marshal Helbrecht",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "37a69ec5b3ffd6a029b5f84d4d980339",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 6,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "High Marshal Helbrecht",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:howling-banshees",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "HOWLING BANSHEE",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "This invulnerable save is improved to 4+ against melee attacks."
+      },
+      {
+        "M": 8,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "HOWLING BANSHEE EXARCH",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "This invulnerable save is improved to 4+ against melee attacks."
+      }
+    ],
+    "preserved_hash": "43fce76563df3263a3efc078b8db537a",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "HOWLING BANSHEE",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "This invulnerable save is improved to 4+ against melee attacks."
+      },
+      {
+        "M": 8,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "HOWLING BANSHEE EXARCH",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "This invulnerable save is improved to 4+ against melee attacks."
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:hunta-rig",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Hunta Rig",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "83265a0a171d69dcc76d66ec4b3ff06f",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Hunta Rig",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:incubi",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "INCUBI",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "KLAIVEX",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "69c230f4bd304ab05287974f704083c8",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "INCUBI",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "KLAIVEX",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:inner-circle-companions",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Inner Circle Companions",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "098fc2927f69ca85a6edcaeed407ff07",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Inner Circle Companions",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:iron-priest",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Iron Priest",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "2022e8dc20e989aae53caf726e253afb",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Iron Priest",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:judiciar",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Judiciar",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "Against melee attacks only"
+      }
+    ],
+    "preserved_hash": "94a83feb99aabedde0b7efaad88e5c9d",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Judiciar",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "Against melee attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:kill-rig",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Kill Rig",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "eb0fea81626f3f4b34dd8e2e8b9d0107",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 10,
+        "W": 16,
+        "Ld": 7,
+        "OC": 5,
+        "Sv": 3,
+        "name": "Kill Rig",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-abominant",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Abominant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "381f37dca31db33078c62a311742b43b",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Abominant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-castellan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 12,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Castellan",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "a8650dd58222733281646778aa02817c",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 12,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Castellan",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-crusader",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Crusader",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "7e77c82edb57544a0ec439036db6be21",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Crusader",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-defender",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Defender",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "383155093a457e05997856eca72a4b95",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Defender",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-desecrator",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Desecrator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "2505545d51a0a2058b717c23bbf08811",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Desecrator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-despoiler",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Despoiler",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "d5364dc8df5eaed99150952e266cdab8",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Despoiler",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-destrier",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 10,
+        "W": 18,
+        "Ld": 6,
+        "OC": 8,
+        "Sv": 3,
+        "name": "Knight Destrier",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "a4f9e6c6d27a33f85ce8e2a19a230793",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 10,
+        "W": 18,
+        "Ld": 6,
+        "OC": 8,
+        "Sv": 3,
+        "name": "Knight Destrier",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-errant",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Errant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "55cc97fb15c289bf71f78c0d39d6aaf1",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Errant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-gallant",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Gallant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "4b511d546583682b4560377ebe7685c9",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Gallant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-paladin",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Paladin",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "983ba63a0857179d093301c3a705ae0d",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Paladin",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-preceptor",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Preceptor",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "a6b7bd6ca51c34ddcff78d649b639aab",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Preceptor",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-rampager",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Rampager",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "06fa0c72dd582d8c0b59d89af0d171f5",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Rampager",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-ruinator",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Ruinator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "c14986561ae6d65abb8ad4b8b01ede1f",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Ruinator",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-tyrant",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 12,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Tyrant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "5e08c70020ef83c5345693eecf05f6be",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 12,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Tyrant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-valiant",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 12,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Valiant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "cdd06453fbe85f88675d3f82833815ae",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 12,
+        "W": 28,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Valiant",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:knight-warden",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Warden",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "d9f5545303908ccdfd43cf43765168ff",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 26,
+        "Ld": 6,
+        "OC": 10,
+        "Sv": 3,
+        "name": "Knight Warden",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:kommandos",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Kommando",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "a84579f6d240f6b4df6c77f622142644",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Kommando",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:korsarro-khan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Kor'sarro Khan",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "51aa5a5336e4fba529d60f249c5ef2d8",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Kor'sarro Khan",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:krieg-combat-engineers",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Krieg Combat Engineers",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "8713d52161774fae985899c6f94df1a2",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Krieg Combat Engineers",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:kroot-farstalkers",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "FARSTALKERS & KILL-BROKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 6,
+        "name": "KROOT HOUNDS",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "29e0456c5d35166c831c86759af73c7b",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "FARSTALKERS & KILL-BROKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 6,
+        "name": "KROOT HOUNDS",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:land-speeder-vengeance",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 9,
+        "W": 11,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 3,
+        "name": "Land Speeder Vengeance",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "35965e1e478e46d5ea73f99056707058",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 9,
+        "W": 11,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 3,
+        "name": "Land Speeder Vengeance",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:lazarus",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Lazarus",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "efaadc9aabda5024b047f08b800ae7b2",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Lazarus",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:lemartes",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 5,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Lemartes",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "7e39384e4d844164c1b665f68a3a130b",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 5,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Lemartes",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:lion-eljonson",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 16,
+        "Ld": 5,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Lion El'Jonson",
+        "invuln_sv": 3
+      }
+    ],
+    "preserved_hash": "513784278e3136cc061c1bc5f6cecb23",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 16,
+        "Ld": 5,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Lion El'Jonson",
+        "invuln_sv": 3
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:logan-grimnar",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 8,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Logan Grimnar",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "da8c305752c8c8d22ed2ad39306ac157",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 8,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Logan Grimnar",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:marneus-calgar",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Marneus Calgar",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "1b8c4c6881664b344e6fdb8e225e86f5",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Marneus Calgar",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:marshal",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Marshal",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "6e07619d2fadc59da719746984661052",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Marshal",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:masters-of-the-maelstrom",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "GARLON SOULEATER, GARREON THE CORPSEMASTER, KATAR GARRIX",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "CAPTAIN SARGOTTA, THE ENFORCER",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "49be944931ba2bcac777a5bd614d2ac6",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "GARLON SOULEATER, GARREON THE CORPSEMASTER, KATAR GARRIX",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "CAPTAIN SARGOTTA, THE ENFORCER",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:mek-gunz",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 6,
+        "Ld": 8,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Mek Gunz",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "f57a034d150debe5872a2cfd6f1cfd7d",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 6,
+        "Ld": 8,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Mek Gunz",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:miasmic-malignifier",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Miasmic Malignifier",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "d43306e6fce05afe8705f45c75d17cd9",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Miasmic Malignifier",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:morkanaut",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 9,
+        "T": 12,
+        "W": 20,
+        "Ld": 7,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Morkanaut",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "a47a99b93d3d5787614df12dca3841a4",
+    "runtime_profiles": [
+      {
+        "M": 9,
+        "T": 12,
+        "W": 20,
+        "Ld": 7,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Morkanaut",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:mutilators",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 5,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Mutilators",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "7db760ff7bea7f300f9956d866544395",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 5,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Mutilators",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:nephilim-jetfighter",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 8,
+        "W": 11,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Nephilim Jetfighter",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "281f3e20d922031956f0f4501901601e",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 8,
+        "W": 11,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Nephilim Jetfighter",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:njal-stormcaller",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Njal Stormcaller",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "1896f57f51d42894dd0caa36aa6b5073",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Njal Stormcaller",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:noctilith-crown",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 11,
+        "W": 14,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Noctilith Crown",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "6ddedbf836cecd058ab9737371809e47",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 11,
+        "W": 14,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Noctilith Crown",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:painboss",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Painboss",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "1e1ab7f80fe8b47000f50a37670c14f4",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Painboss",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:phantom-titan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 14,
+        "W": 55,
+        "Ld": 6,
+        "OC": 20,
+        "Sv": 2,
+        "name": "Phantom Titan",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "2e793b890add5e26017aba18b6a34b05",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 14,
+        "W": 55,
+        "Ld": 6,
+        "OC": 20,
+        "Sv": 2,
+        "name": "Phantom Titan",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:pink-horrors",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 7,
+        "name": "PINK HORROR",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 7,
+        "name": "BLUE HORROR/BRIMSTONE HORROR",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "797d0f18c1e6f40ca3a9a35ccb342e15",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 7,
+        "name": "PINK HORROR",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 7,
+        "name": "BLUE HORROR/BRIMSTONE HORROR",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:pink-horrors-chaos-daemons",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 7,
+        "name": "PINK HORROR",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 7,
+        "name": "BLUE HORROR/BRIMSTONE HORROR",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "62e956c39ed734a94648a8990d7ab541",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 7,
+        "name": "PINK HORROR",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 7,
+        "name": "BLUE HORROR/BRIMSTONE HORROR",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ragnar-blackmane",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Ragnar Blackmane",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "82dc9061b3ac571943601dd59b961a8f",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Ragnar Blackmane",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:rangers",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Rangers",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "8f6bf9574d2f3e71a511c9e4bef9521c",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Rangers",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ravenwing-black-knights",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Ravenwing Huntmaster, Ravenwing Black Knight",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "3c18f65128ef355db986a77cc3c59273",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Ravenwing Huntmaster, Ravenwing Black Knight",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ravenwing-command-squad",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Ravenwing Ancient, Ravenwing Apothecary, Ravenwing Champion",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "34602b46c1d8d9d8c80e719c9f2ddb9b",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Ravenwing Ancient, Ravenwing Apothecary, Ravenwing Champion",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ravenwing-dark-talon",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 8,
+        "W": 11,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Ravenwing Dark Talon",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "db345e83f5d5bd07a2484ca208d88544",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 8,
+        "W": 11,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Ravenwing Dark Talon",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:redemptor-dreadnought",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Redemptor Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "b7dc9512e7097a8ea530734bafc18fb9",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Redemptor Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:repentia-squad",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 3,
+        "name": "REPENTIA SUPERIOR",
+        "invuln_sv": 6
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 7,
+        "name": "SISTERS REPENTIA",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "711c2d3788fa451bd6201c8a4b0a64d4",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 3,
+        "name": "REPENTIA SUPERIOR",
+        "invuln_sv": 6
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 7,
+        "name": "SISTERS REPENTIA",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:revenant-titan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 16,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 16,
+        "Sv": 2,
+        "name": "Revenant Titan",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "045464d1f0ca7883c9cf423d6aa32071",
+    "runtime_profiles": [
+      {
+        "M": 16,
+        "T": 13,
+        "W": 30,
+        "Ld": 6,
+        "OC": 16,
+        "Sv": 2,
+        "name": "Revenant Titan",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:rogue-trader-entourage",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "ROGUE TRADER",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "OTHER MODELS",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "59fff6161b383e40514eb2b172a2887e",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "ROGUE TRADER",
+        "invuln_sv": 4
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "OTHER MODELS",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:rubric-marines",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Rubric Marine",
+        "invuln_sv": 5
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Aspiring Sorcerer",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "03e25ee09b4671d5ce4b09a424edab27",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Rubric Marine",
+        "invuln_sv": 5
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Aspiring Sorcerer",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:rukkatrukk-squigbuggies",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 9,
+        "Ld": 7,
+        "OC": 3,
+        "Sv": 4,
+        "name": "Rukkatrukk Squigbuggy",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "79ef57abcf34c654128fdee03b71b59e",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 9,
+        "Ld": 7,
+        "OC": 3,
+        "Sv": 4,
+        "name": "Rukkatrukk Squigbuggy",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:sammael",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 7,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Sammael",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "6fc343b5da58bb3b72f88666a9ef830b",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 7,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Sammael",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:sanctifiers",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "Sanctifiers",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "b1e56c698806934569413959a4726ae3",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "Sanctifiers",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:sanctifiers-imperial-agents",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "Sanctifiers",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "abeef31a39fe7bfb168666d28406a279",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 6,
+        "name": "Sanctifiers",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:sanguinary-guard",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Sanguinary Guard",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "ef6602542f9cd01d6f3e153ab1771a87",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Sanguinary Guard",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:sanguinary-priest",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Sanguinary Priest",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "c3cecb16b5bef6968937b0c543fecb0b",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Sanguinary Priest",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:scarab-occult-terminators",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Scarab Occult Terminator",
+        "invuln_sv": 4
+      },
+      {
+        "M": 5,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Scarab Occult Sorcerer",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "2f962eeef14db7398c6acd6930f01b93",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 6,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Scarab Occult Terminator",
+        "invuln_sv": 4
+      },
+      {
+        "M": 5,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Scarab Occult Sorcerer",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:servitor-battleclade",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Servitor Underseer",
+        "invuln_sv": 6
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Combat Servitors and Gun Servitors",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "fa7cba0db189133ff4b447253e9e9d75",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Servitor Underseer",
+        "invuln_sv": 6
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Combat Servitors and Gun Servitors",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:shining-spears",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "SHINING SPEAR",
+        "invuln_sv": 5
+      },
+      {
+        "M": 14,
+        "T": 4,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "SHINING SPEAR EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "b0aeb90a030a8020f44c08414d2ff281",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "SHINING SPEAR",
+        "invuln_sv": 5
+      },
+      {
+        "M": 14,
+        "T": 4,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "SHINING SPEAR EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:shroud-runners",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 4,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Shroud Runners",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "4a2eb3f56ec2a6361afeacecef04afd1",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 4,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 5,
+        "name": "Shroud Runners",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:skull-altar",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "W": 10,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Skull Altar",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "17e2bc233e4f9d7cfc6706744fc7f762",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "W": 10,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 3,
+        "name": "Skull Altar",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:spectrus-kill-team",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Spectrus Kill Team – shared profile 1",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "0ed20ec9d223dbe0d618ecf40c1f9fab",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Spectrus Kill Team – shared profile 1",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:squighog-boyz",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 6,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Squighog Boy",
+        "invuln_sv": 6
+      },
+      {
+        "M": 10,
+        "T": 6,
+        "W": 4,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Nob on Smasha Squig",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "8d1987a0d903da4385a1aeec447109c5",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 6,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Squighog Boy",
+        "invuln_sv": 6
+      },
+      {
+        "M": 10,
+        "T": 6,
+        "W": 4,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Nob on Smasha Squig",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:stompa",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 14,
+        "W": 30,
+        "Ld": 6,
+        "OC": 12,
+        "Sv": 2,
+        "name": "Stompa",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "fe4f234037c9aafe6bde3c30da05b729",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 14,
+        "W": 30,
+        "Ld": 6,
+        "OC": 12,
+        "Sv": 2,
+        "name": "Stompa",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:stormboyz",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Stormboy",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "d3df144ec7b906d8a6f86cf664cd16fd",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Stormboy",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:striking-scorpions",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "STRIKING SCORPION",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "STRIKING SCORPION EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "e6d064aef0fab255d5cdaf45ee37d56b",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "STRIKING SCORPION",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "STRIKING SCORPION EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:subductor-squad",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Subductor Squad",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "*Excluding the Cyber-mastiff."
+      }
+    ],
+    "preserved_hash": "9e01e13ca2ddb14579d90c40acdb142e",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Subductor Squad",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "*Excluding the Cyber-mastiff."
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:suboden-khan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 8,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Suboden Khan",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "71a9a96cdc2ec7427501a91badcd3d4e",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 8,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Suboden Khan",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:swooping-hawks",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "SWOOPING HAWK",
+        "invuln_sv": 5
+      },
+      {
+        "M": 14,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "SWOOPING HAWK EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "0e6f5a39ef10d8acf116cb0a001890e0",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "SWOOPING HAWK",
+        "invuln_sv": 5
+      },
+      {
+        "M": 14,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "SWOOPING HAWK EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:sword-brethren-squad",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Sword Brother",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "a7b4e448987d2f02dfa27bdf98806ce0",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Sword Brother",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:talonstrike-kill-team",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Kill Team Intercessor with Jump Pack, Kill Team Sergeant with Jump Pack",
+        "invuln_sv": null
+      },
+      {
+        "M": 10,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Kill Team Heavy Intercessor with Jump Pack",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "576ace79cfb91df629237671a75dc900",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Kill Team Intercessor with Jump Pack, Kill Team Sergeant with Jump Pack",
+        "invuln_sv": null
+      },
+      {
+        "M": 10,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Kill Team Heavy Intercessor with Jump Pack",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:tankbustas",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Tankbusta",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "8bcfd3baa992e66d95f9e0c5c5c5484c",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Tankbusta",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 3,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Nob",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:the-sanguinor",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 7,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "The Sanguinor",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "749a38244def7c5556074f7c8c8d7cea",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 7,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "The Sanguinor",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:thunderhawk-gunship",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 12,
+        "W": 30,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 2,
+        "name": "Thunderhawk Gunship",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "b55fbaa70cbb86bdaaa8bcd49027c827",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 12,
+        "W": 30,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 2,
+        "name": "Thunderhawk Gunship",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:traitor-enforcer",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 5,
+        "name": "TRAITOR ENFORCER",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Traitor Enforcer model only."
+      },
+      {
+        "M": 6,
+        "T": 6,
+        "W": 4,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "TRAITOR OGRYN",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "7cf6b144d7120219db8e212e16a8f5f8",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 5,
+        "name": "TRAITOR ENFORCER",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Traitor Enforcer model only."
+      },
+      {
+        "M": 6,
+        "T": 6,
+        "W": 4,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "TRAITOR OGRYN",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ulrik-the-slayer",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Ulrik the Slayer",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "f9ba86943c24073d8c91991e8a400edc",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 5,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Ulrik the Slayer",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:venerable-dreadnought-space-marines",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 9,
+        "W": 8,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Venerable Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "709505dd9ff08239e355f5dd3a1e9835",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 9,
+        "W": 8,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Venerable Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:vulkan-hestan",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Vulkan He'stan",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "2155a2a7cfee95a5edfdaaac8f57bc10",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Vulkan He'stan",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000019-orks",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Burna Boy, Spanner",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "526bd35b9b5fd82a0c0cc319ecc4fd37",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Burna Boy, Spanner",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000044-orks",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Spanner, Loota",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "50939c03590a14ca70b3f12a63b857ae",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Spanner, Loota",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000137-space-marines",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Scout Biker Sergeant, Scout Biker",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "860f7e2cbd8e64b440ce2ae2d2c01475",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Scout Biker Sergeant, Scout Biker",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000570-aeldari",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Illic Nightspear",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "*  This model has a 5+ invulnerable save against ranged attacks."
+      }
+    ],
+    "preserved_hash": "004a48a1523fa885cd62fffc8aae665e",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Illic Nightspear",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "*  This model has a 5+ invulnerable save against ranged attacks."
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000625-aeldari",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 12,
+        "W": 30,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Vampire Raider",
+        "invuln_sv": null,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "5d01cc81e313866c8201a6bda7de16c8",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 12,
+        "W": 30,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Vampire Raider",
+        "invuln_sv": null,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000626-aeldari",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "W": 30,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Vampire Hunter",
+        "invuln_sv": null,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "669a4b31256a6dfa529e0853b6d2dcc6",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "W": 30,
+        "Ld": 6,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Vampire Hunter",
+        "invuln_sv": null,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000000768-astra-militarum",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 9,
+        "T": 13,
+        "W": 20,
+        "Ld": 7,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Gorgon Heavy Transport",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "1ead91358967512e34555cc63a77c194",
+    "runtime_profiles": [
+      {
+        "M": 9,
+        "T": 13,
+        "W": 20,
+        "Ld": 7,
+        "OC": 8,
+        "Sv": 2,
+        "name": "Gorgon Heavy Transport",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000001154-space-marines",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Vanguard Veteran, Vanguard Veteran Sergeant",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "16e36c91992aa6b8f27570ccb9f0785d",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Vanguard Veteran, Vanguard Veteran Sergeant",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000001193-space-marines",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 4,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Devastator Centurion, Devastator Centurion Sergeant",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "9280e5f9738bc375a16dee98edeac8d9",
+    "runtime_profiles": [
+      {
+        "M": 4,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Devastator Centurion, Devastator Centurion Sergeant",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000001390-drukhari",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "20+",
+        "T": 8,
+        "W": 10,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 4,
+        "name": "Raven Strike Fighter",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "b83dc85642ab079bc2aa7c3c4741b064",
+    "runtime_profiles": [
+      {
+        "M": "20+",
+        "T": 8,
+        "W": 10,
+        "Ld": 7,
+        "OC": 0,
+        "Sv": 4,
+        "name": "Raven Strike Fighter",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000002703-space-marines",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 4,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Assault Centurion Sergeant, Assault Centurion",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "d37683ebd352516fe4863e087636acc1",
+    "runtime_profiles": [
+      {
+        "M": 4,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Assault Centurion Sergeant, Assault Centurion",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000003821-imperial-agents",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM VETERAN",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM BIKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 4,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 3,
+        "name": "CHAPLAIN CASSIUS",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      },
+      {
+        "M": 5,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "KILL TEAM TERMINATOR",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      }
+    ],
+    "preserved_hash": "38107d598a5abd0bf3c35be635be037e",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM VETERAN",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM BIKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 4,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 3,
+        "name": "CHAPLAIN CASSIUS",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      },
+      {
+        "M": 5,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "KILL TEAM TERMINATOR",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000003824-imperial-agents",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "KILL TEAM VETERANS",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM BIKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 5,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "KILL TEAM TERMINATOR",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Kill Team Terminator models only."
+      }
+    ],
+    "preserved_hash": "8620cb82cb9ef1d788ed93a07c1115c4",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "KILL TEAM VETERANS",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM BIKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 5,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "KILL TEAM TERMINATOR",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Kill Team Terminator models only."
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000003875-space-marines",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM VETERAN",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM BIKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 4,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 3,
+        "name": "CHAPLAIN CASSIUS",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      },
+      {
+        "M": 5,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "KILL TEAM TERMINATOR",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      }
+    ],
+    "preserved_hash": "8dcfa6202c24eedeae2d55134b435848",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM VETERAN",
+        "invuln_sv": null
+      },
+      {
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "KILL TEAM BIKER",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 4,
+        "W": 4,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 3,
+        "name": "CHAPLAIN CASSIUS",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      },
+      {
+        "M": 5,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "KILL TEAM TERMINATOR",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "* Chaplain Cassius and Kill Team Terminator models only."
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:waha-legends-000004173-imperial-agents",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "INQUISITOR OSTROMANDEUS",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Inquisitor Ostromandeus only."
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 4,
+        "name": "STENTOR-I-52",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "897a94b721816ca25013f1d1b38e9b34",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "INQUISITOR OSTROMANDEUS",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Inquisitor Ostromandeus only."
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 8,
+        "OC": 1,
+        "Sv": 4,
+        "name": "STENTOR-I-52",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:war-dog-brigand",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Brigand",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "6584fda090a50ad776e0ff520ebaa5b7",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Brigand",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:war-dog-executioner",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Executioner",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "93cc2a9a0f710c9e496c974c075b8c1c",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Executioner",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:war-dog-huntsman",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Huntsman",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "bcd00e8f7034247ae04dc0bd5c25a164",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Huntsman",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:war-dog-karnivore",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 14,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Karnivore",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "02faa701c88d981b89468b00d3c08441",
+    "runtime_profiles": [
+      {
+        "M": 14,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Karnivore",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:war-dog-moirax",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Moirax",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "c0781b5d1a014432b4ae20ef217fdb00",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Moirax",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:war-dog-stalker",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Stalker",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "preserved_hash": "8fe68a51c485c77b13b9b8ba42b3ffb1",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 14,
+        "Ld": 7,
+        "OC": 6,
+        "Sv": 3,
+        "name": "War Dog Stalker",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "* Against ranged attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:warbikers",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Warbiker",
+        "invuln_sv": 6
+      },
+      {
+        "M": 12,
+        "T": 6,
+        "W": 4,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Biker Nob",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "2a829e0f85c95a4f13b121a536f4146f",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 3,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Warbiker",
+        "invuln_sv": 6
+      },
+      {
+        "M": 12,
+        "T": 6,
+        "W": 4,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 4,
+        "name": "Biker Nob",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:warboss",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Warboss",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "bee2305caf9237f6790d5fe92959f9d3",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Warboss",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:warboss-in-mega-armour",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 7,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Warboss in Mega Armour",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "8fe0332b1144b63c6b31bf842931458b",
+    "runtime_profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 7,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Warboss in Mega Armour",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:warbuggies",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 9,
+        "Ld": 7,
+        "OC": 3,
+        "Sv": 4,
+        "name": "Warbuggy",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "7cbaba4286d2756bcaf9c30a552595c1",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 9,
+        "Ld": 7,
+        "OC": 3,
+        "Sv": 4,
+        "name": "Warbuggy",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wardens-of-ultramar",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Gaius Silva",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Gaius Silva only"
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Aemelia Minervas, Dainal Komelius, Lucia Vestha",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Veteran Sergeant Metaurus",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "Veteran Sergeant Metaurus only"
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Ancient Gadriel",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "549cabab0d0990a3da55e85b6f9dabe4",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Gaius Silva",
+        "invuln_sv": 5,
+        "invuln_sv_condition": "Gaius Silva only"
+      },
+      {
+        "M": 6,
+        "T": 3,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Aemelia Minervas, Dainal Komelius, Lucia Vestha",
+        "invuln_sv": null
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Veteran Sergeant Metaurus",
+        "invuln_sv": 4,
+        "invuln_sv_condition": "Veteran Sergeant Metaurus only"
+      },
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Ancient Gadriel",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:warp-spiders",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "WARP SPIDER",
+        "invuln_sv": 5
+      },
+      {
+        "M": 12,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "WARP SPIDER EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "50c748cb4b1b18f83f21aaa6ae7cdeee",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "WARP SPIDER",
+        "invuln_sv": 5
+      },
+      {
+        "M": 12,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "WARP SPIDER EXARCH",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wartrakks",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 7,
+        "Ld": 7,
+        "OC": 3,
+        "Sv": 4,
+        "name": "Wartrakk",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "a1da49d1f9cb09c3e4b180ddf30d3758",
+    "runtime_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 7,
+        "Ld": 7,
+        "OC": 3,
+        "Sv": 4,
+        "name": "Wartrakk",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:watch-captain-artemis",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Watch Captain Artemis",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "92614dcfe1832206ad2f04283f409d85",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Watch Captain Artemis",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:watch-captain-artemis-imperial-agents",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Watch Captain Artemis",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "b8992b773a8b4dc8824f7991feb1339d",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Watch Captain Artemis",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:watch-master",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Watch Master",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "4c35f4c9f5808fb9a7909fcd709f72f9",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Watch Master",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:watch-master-imperial-agents",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Watch Master",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "8459bc367f2c396f6876f0a0d649d48d",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Watch Master",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wazbom-blastajet",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Wazbom Blastajet",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "623936bd065f3d27299a97745517be1f",
+    "runtime_profiles": [
+      {
+        "M": "-",
+        "T": 9,
+        "W": 12,
+        "Ld": 7,
+        "OC": "-",
+        "Sv": 3,
+        "name": "Wazbom Blastajet",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wolf-guard-battle-leader",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Guard Battle Leader",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "1e2216d583f23d8110fd69c7b615e6ec",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 5,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Guard Battle Leader",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wolf-guard-headtakers",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Guard Headtaker",
+        "invuln_sv": null
+      },
+      {
+        "M": 10,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 6,
+        "name": "Hunting Wolf",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "b83949961d53f8736bcf4a88fae38c46",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Guard Headtaker",
+        "invuln_sv": null
+      },
+      {
+        "M": 10,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 6,
+        "name": "Hunting Wolf",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wolf-guard-terminators",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Wolf Guard Terminator, Wolf Guard Terminator Pack Leader",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "f1a43b312c916e068a7aa3a202746de2",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Wolf Guard Terminator, Wolf Guard Terminator Pack Leader",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wolf-priest",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Priest",
+        "invuln_sv": 4
+      }
+    ],
+    "preserved_hash": "6035ebf413481498cac7dfe8b9a4a74b",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 5,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Priest",
+        "invuln_sv": 4
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wolf-scouts",
+    "revision": 5,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 6,
+        "name": "Hunting Wolf",
+        "invuln_sv": null
+      },
+      {
+        "M": 8,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Scout, Wolf Scout Pack Leader",
+        "invuln_sv": null
+      }
+    ],
+    "preserved_hash": "73291845d66fff1baf50c7dea0f03b5f",
+    "runtime_profiles": [
+      {
+        "M": 10,
+        "T": 4,
+        "W": 1,
+        "Ld": 8,
+        "OC": 0,
+        "Sv": 6,
+        "name": "Hunting Wolf",
+        "invuln_sv": null
+      },
+      {
+        "M": 8,
+        "T": 4,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Wolf Scout, Wolf Scout Pack Leader",
+        "invuln_sv": null
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:wyches",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 6,
+        "name": "Wyches",
+        "invuln_sv": 6,
+        "invuln_sv_condition": "* 4+ against melee attacks"
+      }
+    ],
+    "preserved_hash": "365a5d0d17a020fa62cd86fde2ef1560",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 1,
+        "Ld": 7,
+        "OC": 2,
+        "Sv": 6,
+        "name": "Wyches",
+        "invuln_sv": 6,
+        "invuln_sv_condition": "* 4+ against melee attacks"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ynnari-archon",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Ynnari Archon",
+        "invuln_sv": 2,
+        "invuln_sv_condition": "* See Shadow Field ability (below)"
+      }
+    ],
+    "preserved_hash": "34f203e4aeb120155811c5a647febafc",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 4,
+        "name": "Ynnari Archon",
+        "invuln_sv": 2,
+        "invuln_sv_condition": "* See Shadow Field ability (below)"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ynnari-incubi",
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "INCUBI",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "KLAIVEX",
+        "invuln_sv": 5
+      }
+    ],
+    "preserved_hash": "d7d9c45794171afbb25784fddbc49285",
+    "runtime_profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "INCUBI",
+        "invuln_sv": 5
+      },
+      {
+        "M": 7,
+        "T": 3,
+        "W": 2,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "KLAIVEX",
+        "invuln_sv": 5
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:ynnari-wyches",
+    "revision": 3,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 6,
+        "name": "Ynnari Wyches",
+        "invuln_sv": 6,
+        "invuln_sv_condition": "* 4+ against melee attacks only"
+      }
+    ],
+    "preserved_hash": "5e673743ae03fb71aa149898db7805d1",
+    "runtime_profiles": [
+      {
+        "M": 8,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 6,
+        "name": "Ynnari Wyches",
+        "invuln_sv": 6,
+        "invuln_sv_condition": "* 4+ against melee attacks only"
+      }
+    ],
+    "included": true
+  },
+  {
+    "key": "unit:zodgrod-wortsnagga",
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Zodgrod Wortsnagga",
+        "invuln_sv": 6
+      }
+    ],
+    "preserved_hash": "c5b9e38a4f6621d30579aa7b94ca38c0",
+    "runtime_profiles": [
+      {
+        "M": 6,
+        "T": 5,
+        "W": 5,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 5,
+        "name": "Zodgrod Wortsnagga",
+        "invuln_sv": 6
+      }
+    ],
+    "included": true
+  }
+]
