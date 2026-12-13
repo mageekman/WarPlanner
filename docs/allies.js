@@ -25,7 +25,7 @@
   for(const f of factions){
    const prefix='assigned-'+f.id+'-',id=x=>prefix+x,projected=[];
    for(const u of native){const slot=has(u,'Dedicated Transport')?'transport':has(u,'Character')?'character':has(u,'Retinue')?'retinue':has(u,'Requisitioned')?'requisitioned':null;if(!slot)continue;
-    projected.push({...u,id:id(u.id),faction:f.name,originFaction:u.faction,sourceUnitId:u.id,sourceCatalogKey:u.sourceCatalogKey||'unit:'+u.id,allied:true,alliedSlot:slot,bodyguardIds:u.bodyguardIds.filter(b=>nativeIds.has(b)).map(id),abilities:u.abilities.map(a=>({...a}))});
+    projected.push({...u,id:id(u.id),faction:f.name,originFaction:u.faction,sourceUnitId:u.id,sourceCatalogKey:u.sourceCatalogKey||'unit:'+u.id,allied:true,alliedKind:'agents',alliedSlot:slot,bodyguardIds:u.bodyguardIds.filter(b=>nativeIds.has(b)).map(id),abilities:u.abilities.map(a=>({...a}))});
    }
    const ruleMap=new Map();
    for(const r of sources){if(r.detachment||r.enhancement||!['ability','core','army'].includes(r.category))continue;
@@ -41,7 +41,7 @@
   }
  }
  function assessAgents(army,catalog){const p=policy(catalog);if(!p?.enabled||!imperial(catalog,army.faction))return null;
-  const entries=army.units.map(entry=>({entry,source:resolve(catalog,entry,army.faction)})),allies=entries.filter(x=>x.source?.allied),counts={character:0,retinue:0,requisitioned:0,transport:0};
+  const entries=army.units.map(entry=>({entry,source:resolve(catalog,entry,army.faction)})),allies=entries.filter(x=>x.source?.alliedKind==='agents'),counts={character:0,retinue:0,requisitioned:0,transport:0};
   for(const x of allies)counts[x.source.alliedSlot]++;
   const size=Number(army.limit)||2000,tier=size<=1000?'incursion':size<=2000?'strike-force':'onslaught',limits=p.limits[tier],notes=[];
   const inquisitors=allies.filter(x=>has(x.source,'Inquisitor')).length,voidfarers=allies.filter(x=>has(x.source,'Voidfarers')&&has(x.source,'Character')).length;
@@ -97,7 +97,24 @@
   for(const {entry,source} of allies){if(entry.warlord||(entry.details||[]).some(d=>/^warlord$/i.test(d)))notes.push(source.name+' cannot be your Warlord.');if(entry.enhancementId||(entry.details||[]).some(d=>/^enhancement\s*:/i.test(d)))notes.push(source.name+' cannot take enhancements as an allied Daemon.');}
   return {kind:'daemons',alliedCount:allies.length,points,cap,unknown:allies.length-known.length,gods,notes:[...new Set(notes)]};
  }
- function project(catalog,rules){projectAgents(catalog,rules);projectGsc(catalog,rules);projectDaemons(catalog,rules);}
+ // Knight allies reference their native catalog records, with no copied Workshop entries.
+ function projectKnights(catalog,rules){
+  for(const mode of [{faction:'Imperial Knights',groups:['Imperium','Space Marines'],keyword:'Imperium',prefix:'imperial-knight'},{faction:'Chaos Knights',groups:['Chaos'],keyword:'Chaos',prefix:'chaos-knight'}]){
+   const native=catalog.units.filter(u=>!u.allied&&norm(u.faction)===norm(mode.faction)&&u.enabled!==false&&!u.legend&&has(u,mode.keyword)&&!((u.importSource?.record?.game_modes||[]).length&&u.importSource.record.game_modes.every(m=>m==='combat-patrol')));
+   const sources=rules.filter(r=>!r.allied&&norm(r.faction)===norm(mode.faction)&&r.enabled!==false&&!r.detachment&&!r.enhancement&&['ability','core'].includes(r.category));
+   for(const host of catalog.factions.filter(f=>mode.groups.includes(f.group)&&norm(f.name)!==norm(mode.faction))){
+    const id=x=>mode.prefix+'-'+(host.id||norm(host.name))+'-'+x;
+    const views=native.map(u=>({...u,id:id(u.id),faction:host.name,originFaction:u.faction,sourceUnitId:u.id,sourceCatalogKey:u.sourceCatalogKey||'unit:'+u.id,allied:true,alliedKind:'knights',bodyguardIds:[],abilities:(u.abilities||[]).map(a=>({...a}))}));
+    const map=new Map();for(const r of sources){const owners=views.filter(u=>u.abilities.some(a=>a.id===r.id||a.id===r.sourceRuleId));if(!owners.length)continue;
+     const view={...r,id:id(r.id),sourceRuleId:r.sourceRuleId||r.id,sourceCatalogKey:r.sourceCatalogKey||'rule:'+r.id,faction:host.name,originFaction:r.faction,allied:true,alliedKind:'knights',alliedUnitIds:owners.map(u=>u.id),units:owners.map(u=>u.name),detachment:'',memberships:undefined,membershipFaction:undefined};map.set(r.id,view.id);if(r.sourceRuleId)map.set(r.sourceRuleId,view.id);rules.push(view);catalog.rules.push({...view});
+    }
+    const blocked=new Set(rules.filter(r=>!r.allied&&norm(r.faction)===norm(mode.faction)&&r.category==='army').flatMap(r=>[r.id,r.sourceRuleId].filter(Boolean)));
+    for(const u of views)u.abilities=u.abilities.filter(a=>!blocked.has(a.id)).map(a=>map.has(a.id)?{...a,id:map.get(a.id)}:a);
+    catalog.units.push(...views);
+   }
+  }
+ }
+ function project(catalog,rules){projectAgents(catalog,rules);projectGsc(catalog,rules);projectDaemons(catalog,rules);projectKnights(catalog,rules);}
  function hostTarget(rule,source){const id=rule.sourceRuleId||rule.id,keys=ks=>ks.every(k=>has(source,k));
   if(id==='a-dark-network-brood-brothers-auxilia-genestealer-cults')return (has(source,'Astra Militarum')||has(source,'Genestealer Cults'))&&!has(source,'Monster')&&!has(source,'Vehicle');
   if(id==='regimental-reinforcements-brood-brothers-auxilia-genestealer-cults')return keys(['Astra Militarum','Infantry','Regiment'])&&!has(source,'Artillery')&&!has(source,'Character');
