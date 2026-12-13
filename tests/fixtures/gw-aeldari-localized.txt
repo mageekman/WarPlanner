@@ -1,0 +1,114 @@
+1500 - Wraiths and Clowns (1.500 Points)
+
+Aeldari
+Spirit Conclave and Twilight Flickers (3 Detachment Points)
+Take and Hold
+Strike Force (2.000 Points)
+
+ATTACHED UNITS
+
+Attached unit 1
+
+Eldrad Ulthran (110 Points)
+ • Attached as: Leader (Character)
+ • Warlord
+ • 1x Mind War
+ • 1x Shuriken pistol
+ • 1x The Staff of Ulthamar and witchblade
+
+Guardian Defenders (90 Points)
+ • Attached as: Bodyguard (Battleline)
+ • 10x Guardian Defender
+    ◦ 10x Close combat weapon
+    ◦ 10x Shuriken catapult
+ • 1x Heavy Weapon Platform
+    ◦ 1x Close combat weapon
+    ◦ 1x Shuriken cannon
+
+Attached unit 2
+
+Troupe Master (75 Points)
+ • Attached as: Leader (Character)
+ • 1x Flip Belt
+ • 1x Fusion pistol
+ • 1x Troupe Master’s blade
+
+Troupe (90 Points)
+ • Attached as: Bodyguard
+ • Enhancements: Shadowfall Masks (Upgrade)
+ • 1x Lead Player
+    ◦ 1x Flip Belt
+    ◦ 1x Fusion pistol
+    ◦ 1x Power sword
+ • 4x Player
+    ◦ 4x Flip Belt
+    ◦ 1x Fusion pistol
+    ◦ 4x Harlequin’s special weapon
+    ◦ 2x Neuro disruptor
+    ◦ 1x Shuriken pistol
+
+CHARACTERS
+
+Death Jester (80 Points)
+ • 1x Flip Belt
+ • 1x Jester’s blade
+ • 1x Shrieker cannon
+ • Enhancements: Prelude Performer
+
+Spiritseer (80 Points)
+ • 1x Shuriken pistol
+ • 1x Witch staff
+ • Enhancements: Light of Clarity
+
+Spiritseer (75 Points)
+ • 1x Shuriken pistol
+ • 1x Witch staff
+ • Enhancements: Higher Duty
+
+BATTLELINE
+
+Wraithblades (140 Points)
+ • 5x Wraithblade
+    ◦ 5x Forceshield
+    ◦ 5x Ghostaxe
+
+Wraithguard (145 Points)
+ • 5x Wraithguard
+    ◦ 5x Close combat weapon
+    ◦ 5x Wraithcannon
+
+Wraithguard (145 Points)
+ • 5x Wraithguard
+    ◦ 5x Close combat weapon
+    ◦ 5x D-scythe
+
+DEDICATED TRANSPORTS
+
+Starweaver (70 Points)
+ • 1x Close combat weapon
+ • 2x Shuriken cannon
+
+Wave Serpent (115 Points)
+ • 1x Twin bright lance
+ • 1x Twin shuriken catapult
+ • 1x Wraithbone hull
+
+OTHER DATASHEETS
+
+Skyweavers (80 Points)
+ • 2x Skyweaver
+    ◦ 2x Close combat weapon
+    ◦ 2x Skyweaver haywire cannon
+    ◦ 2x Zephyrglaive
+
+War Walkers (80 Points)
+ • 2x Shuriken cannon
+ • 1x War Walker feet
+
+Wraithlord (125 Points)
+ • 2x Bright lance
+ • 2x Flamer
+ • 1x Ghostglaive
+ • 1x Wraithbone fists
+
+Exported with App Version: v2.9.0 (7), Data Version: v1.008

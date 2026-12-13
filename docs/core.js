@@ -137,7 +137,10 @@
     return {text:out.join('\n'),version};
   }
   function parseArmy(text,options={}){
-    const originalExport=text;text=text.replace(/&#(?:x20|32);|&nbsp;/gi,' ').replace(/\\(?=\r?\n|$)/g,'');const battleBase=/^Exported with BattleBase\b/im.test(text),compatible=newRecruitText(text,options)||shortText(text,options)||compatibleText(text),listForge=compatible?null:listForgeText(text);if(compatible)text=compatible.text;else if(listForge)text=listForge;
+    const originalExport=text;
+    // GW exports localise thousands separators; normalize point values before format detection.
+    text=text.replace(/(\(\s*)(\d{1,3}(?:[., \u00a0\u202f]\d{3})+)(?=\s*(?:points?|pts\.?)\))/gi,(_match,start,value)=>start+value.replace(/[., \u00a0\u202f]/g,''));
+    text=text.replace(/&#(?:x20|32);|&nbsp;/gi,' ').replace(/\\(?=\r?\n|$)/g,'');const battleBase=/^Exported with BattleBase\b/im.test(text),compatible=newRecruitText(text,options)||shortText(text,options)||compatibleText(text),listForge=compatible?null:listForgeText(text);if(compatible)text=compatible.text;else if(listForge)text=listForge;
     text=text.replace(/\(([\d,]+)\s*(?:pts?\.?|points?)\)/gi,'($1 points)');
     const lines=text.replace(/\r/g,'').split('\n');const units=[];const warnings=[...(compatible?.warnings||[])];let current=null,group='';let first=-1,firstUnit=-1;
     for(let i=0;i<lines.length;i++){
@@ -152,7 +155,7 @@
         if(firstUnit<0)firstUnit=i;
         current={id:'import-'+units.length,name:m[1],points:Number(m[2].replace(/,/g,'')),group,role:'',details:[]};units.push(current);continue;
       }
-      if(current){const count=line.match(/^Model count:\s*(\d+)$/i);if(count)current.modelCount=Number(count[1]);const role=line.match(/Attached as:\s*(Leader|Bodyguard|Support)/i);if(role)current.role=role[1].toLowerCase();current.details.push(line.replace(/^[•●◦\s]+/,''));}
+      if(current){const count=line.match(/^Model count:\s*(\d+)$/i);if(count)current.modelCount=Number(count[1]);const role=line.match(/Attached as:\s*(Leader|Bodyguard|Support)/i);if(role)current.role=role[1].toLowerCase();current.details.push(line.replace(/^[•●◦\s]+/,'').replace(/^Enhancements\s*:\s*(.*?)(?:\s*\(Upgrade\))?$/i,'Enhancement: $1'));}
     }
     if(compatible?.entries)connectNewRecruit(units,compatible.entries,warnings);
     if(battleBase)for(const unit of units){const count=unit.name.match(/^(.+?)\s+x(\d+)$/i);if(count){unit.name=count[1];unit.modelCount=Number(count[2]);}}
