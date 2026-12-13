@@ -1,0 +1,94 @@
+{
+  "units": 1265,
+  "statuses": {
+    "matched": 1060,
+    "changed": 205
+  },
+  "numericFieldDifferences": 397,
+  "conditionalSaveProfiles": 61,
+  "byFaction": {
+    "Chaos Space Marines": {
+      "matched": 78,
+      "changed": 7
+    },
+    "Genestealer Cults": {
+      "matched": 25
+    },
+    "Imperial Knights": {
+      "changed": 18,
+      "matched": 5
+    },
+    "Space Marines": {
+      "changed": 81,
+      "matched": 104
+    },
+    "astra militarum": {
+      "changed": 6,
+      "matched": 129
+    },
+    "Adepta Sororitas": {
+      "matched": 36,
+      "changed": 2
+    },
+    "Thousand Sons": {
+      "matched": 35,
+      "changed": 3
+    },
+    "World Eaters": {
+      "matched": 36
+    },
+    "Necrons": {
+      "matched": 63,
+      "changed": 1
+    },
+    "Imperial Agents": {
+      "changed": 10,
+      "matched": 36
+    },
+    "Adeptus Mechanicus": {
+      "matched": 37,
+      "changed": 1
+    },
+    "Drukhari": {
+      "changed": 4,
+      "matched": 28
+    },
+    "Leagues of Votann": {
+      "matched": 22
+    },
+    "Aeldari": {
+      "matched": 80,
+      "changed": 19
+    },
+    "T'au Empire": {
+      "matched": 61,
+      "changed": 1
+    },
+    "Orks": {
+      "matched": 36,
+      "changed": 31
+    },
+    "Tyranids": {
+      "matched": 57
+    },
+    "Chaos Daemons": {
+      "matched": 77,
+      "changed": 3
+    },
+    "Death Guard": {
+      "matched": 48,
+      "changed": 1
+    },
+    "Grey Knights": {
+      "matched": 31
+    },
+    "Chaos Knights": {
+      "changed": 16,
+      "matched": 14
+    },
+    "Emperor's Children": {
+      "matched": 22,
+      "changed": 1
+    }
+  }
+}

@@ -21,3 +21,4 @@ test('source-only reimports preserve workshop stats while refreshing the immutab
  const plan=I.plan(I.parse([{name:'units.json',text:JSON.stringify([source])}],{faction:'Aeldari',group:'Xenos'},[unit]),[unit]),entry=plan.rows.find(r=>r.key===unit.key);
  assert.equal(entry.action,'source');assert.equal(P.read(entry.sourceOnly.data)[0].M,7);assert.equal(entry.sourceOnly.data.importSource.record.profiles[0].M,12);assert.deepEqual(unit.data.profiles,[{name:'Edited profile',M:7,T:4,Sv:3,W:1,Ld:6,OC:1,invuln_sv:null}]);
 });
+test('minimum-move notation is preserved rather than converted to an exact move',()=>{assert.equal(P.parse('20+"','M'),'20+');assert.equal(P.parse('20+','M'),'20+');assert.doesNotThrow(()=>P.validate([{name:'Aircraft',M:'20+'}]));assert.throws(()=>P.validate([{name:'Aircraft',T:'20+'}]));});
