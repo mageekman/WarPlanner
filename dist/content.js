@@ -334,9 +334,10 @@
     check();if(!isAdmin)throw Error('Administrator access is required.');const all=[];
     for(let start=0;;start+=500){let query=client.from('rule_reports').select('*').order('created_at',{ascending:false}).order('id');if(status==='open')query=query.in('status',['pending','backlogged']);else if(['pending','backlogged','approved','rejected'].includes(status))query=query.eq('status',status);else if(status!=='all')throw Error('Choose a valid report view.');const page=result(await query.range(start,start+499))||[];check();all.push(...page);if(page.length<500)break;}return all;
    },
+   reviewUpdatesCatalog:true,
    async reviewReport(report,decision,proposal=null,mode='direct',reply=''){
     check();if(!isAdmin)throw Error('Administrator access is required.');if(typeof reply!=='string'||reply.length>3000)throw Error('Keep your reply within 3,000 characters.');if(proposal)validate(proposal);
-    const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,expected_status:report.status,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode,reply:reply.trim()}}));check();return saved;
+    const saved=result(await client.rpc('review_rule_report',{payload:{id:report.id,decision,expected_status:report.status,proposal:proposal?copy(proposal):null,expected_revision:proposal?.revision||0,mode,reply:reply.trim()}}));check();if(saved?.entry){validate(saved.entry);records=records.filter(r=>r.key!==saved.entry.key).concat([copy(saved.entry)]);version++;invalidateCache();}return saved;
    },
    async history(key){check();if(!isAdmin)throw Error('Administrator access is required.');return result(await client.from('rules_catalog_history').select('*').eq('key',key).order('revision',{ascending:false}).limit(30))||[];},
    dispose(){disposed=true;isAdmin=false;records=[];personalRecords=[];version++;}
