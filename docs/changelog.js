@@ -2,7 +2,9 @@
 (function(root){
  'use strict';
  const version='1.0.1';
- const entries=[{date:'2026-12-13',label:'December 13, 2026',version,title:'Fewer giveaways and clearer PDFs',items:[
+ const entries=[{date:'2026-12-13',label:'December 13, 2026',version,title:'Updated stats, easier imports and quiz fixes',items:[
+  ['Updated unit stats','Checked unit profiles across every supported faction, starting with Custodes, and corrected older values used in practice quizzes. Saves that only work in certain situations and minimum movement values won’t show up as simple number questions.'],
+  ['GW app imports','Fixed GW app lists that use dots for thousands, like 1.500 points. Attached units, detachments and enhancements now come through correctly in that format too.'],
   ['Fewer quiz giveaways','Quiz clues now hide shortened unit names and aliases too, so a mention of “Stormhawk” won’t hand you the answer. The full wording is still there after you answer.'],
   ['Color-coded PDFs','Printed guides now use colored rule-type labels and borders, making abilities, stratagems and other rules easier to tell apart. White backgrounds keep things easy on the printer.']
  ]},{date:'2026-12-12',label:'December 12, 2026',version,title:'Knights, Legends and old favourites',items:[
