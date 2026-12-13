@@ -13,9 +13,21 @@
  function hideName(summary,name,replacement='this rule'){const escaped=name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return summary.replace(new RegExp('(^|[^a-z0-9])'+escaped+'(?=$|[^a-z0-9])','gi'),(_match,prefix)=>prefix+replacement);}
  // Redact quiz clues only; source records and answer reveals keep their wording.
  function clueRedactor(units,rules){
-  const names=[...new Set([...units.map(u=>u.name),...rules.flatMap(r=>r.units||[])].filter(Boolean))].sort((a,b)=>b.length-a.length);
+  const generic=new Set('a an the of in on with and or for this that unit units model models squad squads team teams squadron squadrons pack brood swarms swarm infantry vehicle vehicles monster monsters character characters leader leaders captain captains commander commanders lord lords master masters ancient sergeant lieutenant armour armor terminator terminators dreadnought dreadnoughts strike force royal prime phobos gravis jump bike bikes winged mounted interceptor gunship fighter bomber transport tank platform platforms battlesuit battlesuits warriors heavy assault tactical primaris chaos space marines adeptus astartes death guard imperial imperium necron necrons tau aeldari drukhari ork orks tyranid tyranids genestealer cults'.split(' '));
+  const originals=[...units.flatMap(u=>[u.name,...(Array.isArray(u.aliases)?u.aliases:[])]),...rules.flatMap(r=>r.units||[])].filter(name=>typeof name==='string'&&name.trim());
+  const aliases=originals.flatMap(name=>{
+   const parts=name.replace(/\([^)]*\)/g,'').trim().split(/\s+/),variants=[];
+   // Keep distinctive shortened names, not generic words like INFANTRY or VEHICLE.
+   while(parts.length>1&&generic.has(parts.at(-1).toLowerCase()))parts.pop();
+   if(parts.length&&parts.join(' ')!==name&&!generic.has(parts[0].toLowerCase()))variants.push(parts.join(' '));
+   const titled=[...parts];while(titled.length>1&&generic.has(titled[0].toLowerCase()))titled.shift();
+   if(titled.length&&titled.join(' ').length>=5&&!generic.has(titled[0].toLowerCase()))variants.push(titled.join(' '));
+   for(const part of name.split(/[\s‐‑–—-]+/)){const word=part.replace(/[^a-z0-9’']/gi,'');if(word.length>=6&&!generic.has(word.toLowerCase())){variants.push(word);if(/s$/i.test(word)&&!/ss$/i.test(word))variants.push(word.slice(0,-1));}}
+   return variants;
+  });
+  const names=[...new Set([...originals,...aliases])].sort((a,b)=>b.length-a.length);
   if(!names.length)return value=>value;
-  const pattern=new RegExp('(^|[^a-z0-9])(?:'+names.map(name=>name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?=$|[^a-z0-9])','gi');
+  const pattern=new RegExp('(^|[^a-z0-9])(?:'+names.map(name=>name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/[’']/g,"[’']").replace(/[\s‐‑–—-]+/g,'[\\s‐‑–—-]+')).join('|')+')(?=$|[^a-z0-9])','gi');
   return value=>String(value||'').replace(pattern,(_match,prefix)=>prefix+'[REDACTED]');
  }
  // Show only the effect before an answer. Trigger clauses, duration, frequency,
@@ -152,13 +164,14 @@
   const explanation=r=>({summary:r.summary,conditions:r.conditions||[],sourceUrl:/^https?:\/\//i.test(r.sourceUrl||'')?r.sourceUrl:'',sourceLabel:r.sourceLabel||'Current catalog study summary',detachment:r.detachment||''});
   const options=(correct,others)=>shuffle([correct,...shuffle(others,args.random).slice(0,3)],args.random).map(o=>({...o,faction:args.faction}));
   const review=r=>({kind:'rule',rule:copy(r),units:[]});
+  const effect=r=>redact(hideName(r.summary,r.name));
   for(const r of material){
-   const seen=new Set([norm(hideName(r.summary,r.name))]),others=material.filter(a=>{const key=norm(hideName(a.summary,a.name));if(a.category!==r.category||norm(a.name)===norm(r.name)||seen.has(key))return false;seen.add(key);return true;});
+   const seen=new Set([norm(effect(r))]),others=material.filter(a=>{const key=norm(effect(a));if(a.category!==r.category||norm(a.name)===norm(r.name)||seen.has(key))return false;seen.add(key);return true;});
    if(others.length<3)continue;
-   questions.push({id:'opponent-effect:'+r.id,mode:'effects',category:r.category,faction:args.faction,prompt:'What effect should you expect from your opponent’s '+r.name+'?',clue:[r.detachment?'Opponent detachment: '+r.detachment:'',r.units?.length?'Applies to: '+r.units.join(' · '):''].filter(Boolean).join('\n')||'Recall the effect; its targets and conditions still apply.',correct:r.id,options:options({id:r.id,label:hideName(r.summary,r.name)},others.map(a=>({id:a.id,label:hideName(a.summary,a.name)}))),review:review(r),explanation:explanation(r)});
+   questions.push({id:'opponent-effect:'+r.id,mode:'effects',category:r.category,faction:args.faction,prompt:'What effect should you expect from your opponent’s '+r.name+'?',clue:[r.detachment?'Opponent detachment: '+r.detachment:'',r.units?.length?'Applies to: '+r.units.join(' · '):''].filter(Boolean).join('\n')||'Recall the effect; its targets and conditions still apply.',correct:r.id,options:options({id:r.id,label:effect(r)},others.map(a=>({id:a.id,label:effect(a)}))),review:review(r),explanation:explanation(r)});
   }
   questions.push(...timingQuestions(material,{faction:args.faction,random:args.random,opponent:true,evidence:base.timingEvidence||material,review}));
-  for(const q of questions)q.clue=redact(q.clue);
+  for(const q of questions){q.clue=redact(q.clue);if(q.mode==='effects')q.options=q.options.map(o=>({...o,label:redact(o.label)}));}
   return {...base,perspective:'opponent',detachment:chosen?.name||'',invalidDetachment:!!detachment&&!chosen,questions,counts:Object.fromEntries(Object.keys(opponentModes).filter(m=>m!=='mixed').map(m=>[m,questions.filter(q=>q.mode===m).length]))};
  }
  function createSession(bank,{mode='mixed',types,count=10,random=Math.random}={}){
