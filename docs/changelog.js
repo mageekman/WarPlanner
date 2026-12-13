@@ -2,7 +2,11 @@
 (function(root){
  'use strict';
  const version='1.0.1';
- const entries=[{date:'2026-12-12',label:'December 12, 2026',version,title:'Knights, Legends and old favourites',items:[
+ const entries=[{date:'2026-12-13',label:'December 13, 2026',version,title:'Smoother reviews, fewer giveaways and clearer PDFs',items:[
+  ['Faster rule reports','Working through reports in the Rules Workshop should feel a lot quicker. Reports load in smaller groups, and background refreshes won’t interrupt you while you’re writing a reply or editing a rule.'],
+  ['Fewer quiz giveaways','Quiz clues now hide shortened unit names and aliases too, so a mention of “Stormhawk” won’t hand you the answer. The full wording is still there after you answer.'],
+  ['Color-coded PDFs','Printed guides now use colored rule-type labels and borders, making abilities, stratagems and other rules easier to tell apart. White backgrounds keep things easy on the printer.']
+ ]},{date:'2026-12-12',label:'December 12, 2026',version,title:'Knights, Legends and old favourites',items:[
   ['Legends units','Legends are here! Add old favourites to your lists and find their rules in Guided Play. They have a gold Legends tag so they’re easy to spot.'],
   ['Legends practice','Want to quiz yourself on Legends too? Tick Include Legends units in practice setup. It’s off by default and works for your lists, whole factions and opponent practice.'],
   ['A note on older rules','Some Legends wording hasn’t kept up with the main rules. We’ve checked the abilities and attachment options, added notes where the published wording is confusing, and left a few source gaps flagged rather than guessing.'],
