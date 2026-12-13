@@ -1,0 +1,1069 @@
+[
+  {
+    "key": "unit:waha-legends-000002088-adeptus-custodes",
+    "name": "Aleya",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Aleya",
+        "invuln_sv": 5
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Aleya"
+  },
+  {
+    "key": "unit:allarus-custodians",
+    "name": "Allarus Custodians",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 5,
+        "T": 8,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Allarus Custodians",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Allarus Custodians",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": ""
+  },
+  {
+    "key": "unit:anathema-psykana-rhino",
+    "name": "Anathema Psykana Rhino",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "W": 10,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Anathema Psykana Rhino",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilan-talon-contemptor-achillus-dreadnought",
+    "name": "Aquilan Talon Contemptor-Achillus Dreadnought",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "W": 12,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Contemptor-Achillus Dreadnought",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilan-talon-sentinel-guard-sodality",
+    "name": "Aquilan Talon Sentinel Guard Sodality",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Sentinel Guard",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilan-talon-shield-captain",
+    "name": "Aquilan Talon Shield-Captain",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 8,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Shield-Captain",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilan-wing-sentinel-guard-sodality",
+    "name": "Aquilan Wing Sentinel Guard Sodality",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Sentinel Guard",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilan-wing-shield-captain",
+    "name": "Aquilan Wing Shield-Captain",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 8,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Shield-Captain",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilan-wing-venatari-with-kinetic-destroyers",
+    "name": "Aquilan Wing Venatari with Kinetic Destroyers",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Venatari",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:aquilon-terminators-with-solarite-power-gauntlets",
+    "name": "Aquilon Terminators with Solarite Power Gauntlets",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 4,
+    "profiles": [
+      {
+        "M": 7,
+        "T": 8,
+        "W": 6,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Aquilon Custodians",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Aquilon Custodians",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": ""
+  },
+  {
+    "key": "unit:aquilon-terminators-with-solarite-power-talons",
+    "name": "Aquilon Terminators with Solarite Power Talons",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 7,
+        "T": 8,
+        "W": 6,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Aquilon Custodians",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:ares-gunship",
+    "name": "Ares Gunship",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 20,
+        "T": 12,
+        "W": 22,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 2,
+        "name": "Ares Gunship",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:blade-champion",
+    "name": "Blade Champion",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Blade Champion",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:caladius-annihilator-grav-tank",
+    "name": "Caladius Annihilator Grav‑Tank",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 14,
+        "Ld": 5,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Caladius Annihilator Grav Tank",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:caladius-grav-tank",
+    "name": "Caladius Grav-tank",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "W": 14,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Caladius Grav-tank",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:contemptor-achillus-dreadnought",
+    "name": "Contemptor-Achillus Dreadnought",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 9,
+        "W": 10,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Contemptor-Achillus Dreadnought",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:contemptor-galatus-dreadnought",
+    "name": "Contemptor-Galatus Dreadnought",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "W": 12,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Contemptor-Galatus Dreadnought",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 9,
+        "W": 10,
+        "Ld": 6,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Contemptor-Galatus Dreadnought",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": ""
+  },
+  {
+    "key": "unit:coronus-grav-carrier",
+    "name": "Coronus Grav-carrier",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 12,
+        "W": 16,
+        "Ld": 6,
+        "OC": 5,
+        "Sv": 2,
+        "name": "Coronus Grav-carrier",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:custodian-guard-sodality",
+    "name": "Custodian Guard Sodality",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Custodian Guard",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:waha-legends-000004250-adeptus-custodes",
+    "name": "Custodian Guard Sodality with Adrasite Spears",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Custodian Guard",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Adrasite-Spears"
+  },
+  {
+    "key": "unit:waha-legends-000004263-adeptus-custodes",
+    "name": "Custodian Guard Sodality with Pyrithite Spears",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Custodian Guard",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Pyrithite-Spears"
+  },
+  {
+    "key": "unit:custodian-wardens",
+    "name": "Custodian Wardens",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Custodian Wardens",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:gilded-blades-allarus-custodians",
+    "name": "Gilded Blades Allarus Custodians",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Allarus Custodian",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:gilded-blades-custodian-guard",
+    "name": "Gilded Blades Custodian Guard",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Custodian Guard",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:gilded-blades-custodian-wardens",
+    "name": "Gilded Blades Custodian Wardens",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Custodian Warden with Castellan Axe",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:gyrfalcon-jetbike-sodality",
+    "name": "Gyrfalcon Jetbike Sodality",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 6,
+        "W": 4,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Agamatus Custodians",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:knight-centura",
+    "name": "Knight-Centura",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Knight-Centura",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:orion-assault-dropship",
+    "name": "Orion Assault Dropship",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 20,
+        "T": 12,
+        "W": 22,
+        "Ld": 6,
+        "OC": 0,
+        "Sv": 2,
+        "name": "Orion Assault Dropship",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:pallas-grav-attack",
+    "name": "Pallas Grav-attack",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 8,
+        "W": 9,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Pallas Grav-attack",
+        "invuln_sv": 5
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:prosecutor-squad",
+    "name": "Prosecutor Squad",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 3,
+        "name": "Prosecutor",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:waha-legends-000004260-adeptus-custodes",
+    "name": "Sagittarum Custodians Sodality",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Sagittarum Custodian",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Sagittarum-Custodians-Sodality"
+  },
+  {
+    "key": "unit:sentinel-guard-sodality",
+    "name": "Sentinel Guard Sodality",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Custodian Guard",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:shield-captain",
+    "name": "Shield-Captain",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Shield-Captain",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:shield-captain-in-allarus-terminator-armour",
+    "name": "Shield-Captain in Allarus Terminator Armour",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 5,
+        "T": 7,
+        "W": 7,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Shield-Captain in Allarus Terminator Armour",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:shield-captain-on-dawneagle-jetbike",
+    "name": "Shield-Captain on Dawneagle Jetbike",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 8,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Shield-Captain on Dawneagle Jetbike",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:telemon-heavy-dreadnought",
+    "name": "Telemon Heavy Dreadnought",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 11,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Telemon Heavy Dreadnought",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": [
+      {
+        "M": 8,
+        "T": 10,
+        "W": 12,
+        "Ld": 6,
+        "OC": 4,
+        "Sv": 2,
+        "name": "Telemon Heavy Dreadnought",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": ""
+  },
+  {
+    "key": "unit:trajann-valoris",
+    "name": "Trajann Valoris",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 2,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 10,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Trajann Valoris",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 7,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Trajann Valoris",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": ""
+  },
+  {
+    "key": "unit:tristraen-of-the-gilded-blades",
+    "name": "Tristraen of the Gilded Blades",
+    "faction": "Adeptus Custodes",
+    "enabled": false,
+    "revision": 2,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 6,
+        "W": 6,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Tristraen",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:waha-legends-000002519-adeptus-custodes",
+    "name": "Valerian",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "W": 8,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Valerian",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Valerian"
+  },
+  {
+    "key": "unit:venatari-with-kinetic-destroyers",
+    "name": "Venatari with Kinetic Destroyers",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 5,
+        "Ld": 5,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Venatari",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:venatari-with-verutum-lances",
+    "name": "Venatari with Verutum Lances",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 10,
+        "T": 6,
+        "W": 3,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Venatari Custodians",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:waha-legends-000000883-adeptus-custodes",
+    "name": "Venerable Contemptor Dreadnought",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "W": 12,
+        "Ld": 5,
+        "OC": 3,
+        "Sv": 2,
+        "name": "Venerable Contemptor Dreadnought",
+        "invuln_sv": 4
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Venerable-Contemptor-Dreadnought"
+  },
+  {
+    "key": "unit:waha-legends-000000884-adeptus-custodes",
+    "name": "Venerable Land Raider",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": [
+      {
+        "M": 10,
+        "T": 12,
+        "W": 16,
+        "Ld": 7,
+        "OC": 1,
+        "Sv": 2,
+        "name": "Venerable Land Raider",
+        "invuln_sv": "-"
+      }
+    ],
+    "imported_profiles": null,
+    "legend": "true",
+    "source_url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Venerable-Land-Raider"
+  },
+  {
+    "key": "unit:vertus-praetors",
+    "name": "Vertus Praetors",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "W": 5,
+        "Ld": 6,
+        "OC": 2,
+        "Sv": 2,
+        "name": "Vertus Praetors",
+        "invuln_sv": 4
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:vigilator-squad",
+    "name": "Vigilator Squad",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Vigilator",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  },
+  {
+    "key": "unit:witchseeker-squad",
+    "name": "Witchseeker Squad",
+    "faction": "Adeptus Custodes",
+    "enabled": true,
+    "revision": 1,
+    "profiles": null,
+    "imported_profiles": [
+      {
+        "M": 6,
+        "T": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "Sv": 3,
+        "name": "Witchseeker",
+        "invuln_sv": null
+      }
+    ],
+    "legend": "false",
+    "source_url": null
+  }
+]

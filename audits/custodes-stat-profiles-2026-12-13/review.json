@@ -1,0 +1,1380 @@
+[
+  {
+    "key": "unit:waha-legends-000002088-adeptus-custodes",
+    "name": "Aleya",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Aleya",
+    "sourceSha256": "dc41c057526b6df5d6d14ebf32add350fe46218519cd50e4a150015c6052ffe5",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "Sv": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "invuln_sv": 5,
+        "name": "Aleya"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:allarus-custodians",
+    "name": "Allarus Custodians",
+    "revision": 2,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Allarus-Custodians",
+    "sourceSha256": "bdd16c6c6e2ac87c4f19393a26a42b10a2e022b50233f4c987b9045e6fc7f25c",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 8,
+        "Sv": 2,
+        "W": 6,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Allarus Custodians"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Allarus Custodians",
+        "field": "M",
+        "before": 5,
+        "after": 7
+      },
+      {
+        "profile": "Allarus Custodians",
+        "field": "W",
+        "before": 4,
+        "after": 6
+      },
+      {
+        "profile": "Allarus Custodians",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:anathema-psykana-rhino",
+    "name": "Anathema Psykana Rhino",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Anathema-Psykana-Rhino",
+    "sourceSha256": "a0a83f2c8e71387d06878e224c8c6a9e8368e9134298f80174cf9164085f1495",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "Sv": 3,
+        "W": 10,
+        "Ld": 6,
+        "OC": 2,
+        "invuln_sv": null,
+        "name": "Anathema Psykana Rhino"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:aquilan-talon-contemptor-achillus-dreadnought",
+    "name": "Aquilan Talon Contemptor-Achillus Dreadnought",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:aquilan-talon-sentinel-guard-sodality",
+    "name": "Aquilan Talon Sentinel Guard Sodality",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:aquilan-talon-shield-captain",
+    "name": "Aquilan Talon Shield-Captain",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:aquilan-wing-sentinel-guard-sodality",
+    "name": "Aquilan Wing Sentinel Guard Sodality",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:aquilan-wing-shield-captain",
+    "name": "Aquilan Wing Shield-Captain",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:aquilan-wing-venatari-with-kinetic-destroyers",
+    "name": "Aquilan Wing Venatari with Kinetic Destroyers",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:aquilon-terminators-with-solarite-power-gauntlets",
+    "name": "Aquilon Terminators with Solarite Power Gauntlets",
+    "revision": 4,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Aquilon-Terminators-with-Solarite-Power-Gauntlets",
+    "sourceSha256": "4af7252bbca8a2f58c2951f62284643c98c97822668a37e8e78e5a5d370e2197",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 8,
+        "Sv": 2,
+        "W": 6,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Aquilon Custodians"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Aquilon Custodians",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:aquilon-terminators-with-solarite-power-talons",
+    "name": "Aquilon Terminators with Solarite Power Talons",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Aquilon-Terminators-with-Solarite-Power-Talons",
+    "sourceSha256": "ee487aaaa7f249c29319f32c9809ee98ea541a1e88bf2504d0fc084469e0671c",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 8,
+        "Sv": 2,
+        "W": 6,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Aquilon Custodians"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Aquilon Custodians",
+        "field": "invuln_sv",
+        "before": null,
+        "after": 4
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:ares-gunship",
+    "name": "Ares Gunship",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Ares-Gunship",
+    "sourceSha256": "ee196366dadea4ebcabb04676bc9679ed48078b61d1779304b50d4333f113756",
+    "profiles": [
+      {
+        "M": "-",
+        "T": 12,
+        "Sv": 2,
+        "W": 22,
+        "Ld": 6,
+        "OC": "-",
+        "invuln_sv": 5,
+        "name": "Ares Gunship"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Ares Gunship",
+        "field": "M",
+        "before": 20,
+        "after": "-"
+      },
+      {
+        "profile": "Ares Gunship",
+        "field": "OC",
+        "before": 0,
+        "after": "-"
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:blade-champion",
+    "name": "Blade Champion",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Blade-Champion",
+    "sourceSha256": "c2b834897ce8ccf496849e472fe5dd97a11b757310bfb3ed9cce96c5b36d320f",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 7,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Blade Champion"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Blade Champion",
+        "field": "M",
+        "before": 6,
+        "after": 8
+      },
+      {
+        "profile": "Blade Champion",
+        "field": "T",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "profile": "Blade Champion",
+        "field": "W",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "profile": "Blade Champion",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:caladius-annihilator-grav-tank",
+    "name": "Caladius Annihilator Grav\u2011Tank",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Caladius-Annihilator-Grav-Tank",
+    "sourceSha256": "721ec16bb8e163405acc2f17e18787eb5647e624fc39a9257226edb359d9ce52",
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "Sv": 2,
+        "W": 14,
+        "Ld": 5,
+        "OC": 4,
+        "invuln_sv": 5,
+        "name": "Caladius Annihilator Grav Tank"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Caladius Annihilator Grav Tank",
+        "field": "invuln_sv",
+        "before": null,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:caladius-grav-tank",
+    "name": "Caladius Grav-tank",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Caladius-Grav-Tank",
+    "sourceSha256": "586dbeeb9135e58583705b8bdc4713182fcc34a9feab4eedd233849ef3584c40",
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "Sv": 2,
+        "W": 14,
+        "Ld": 5,
+        "OC": 4,
+        "invuln_sv": 5,
+        "name": "Caladius Grav-Tank"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Caladius Grav-Tank",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:contemptor-achillus-dreadnought",
+    "name": "Contemptor-Achillus Dreadnought",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Contemptor-Achillus-Dreadnought",
+    "sourceSha256": "cc1b11b822cbda39d2601c480035b3c2ca5d976196e149da673f60505f743d13",
+    "profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "Sv": 2,
+        "W": 12,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 5,
+        "name": "Contemptor-Achillus Dreadnought"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Contemptor-Achillus Dreadnought",
+        "field": "M",
+        "before": 6,
+        "after": 9
+      },
+      {
+        "profile": "Contemptor-Achillus Dreadnought",
+        "field": "T",
+        "before": 9,
+        "after": 10
+      },
+      {
+        "profile": "Contemptor-Achillus Dreadnought",
+        "field": "W",
+        "before": 10,
+        "after": 12
+      },
+      {
+        "profile": "Contemptor-Achillus Dreadnought",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:contemptor-galatus-dreadnought",
+    "name": "Contemptor-Galatus Dreadnought",
+    "revision": 2,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Contemptor-Galatus-Dreadnought",
+    "sourceSha256": "6c7ca7bd85fad7199d835fabd02c213e0b7c06779c7739e4f9b35fabbbb65394",
+    "profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "Sv": 2,
+        "W": 12,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Contemptor-Galatus Dreadnought"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:coronus-grav-carrier",
+    "name": "Coronus Grav-carrier",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Coronus-Grav-Carrier",
+    "sourceSha256": "545e0f58c35a2fd911d2abf0446507f1867237f998c3e3ea92e8890c3fc77347",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 12,
+        "Sv": 2,
+        "W": 16,
+        "Ld": 5,
+        "OC": 5,
+        "invuln_sv": 5,
+        "name": "Coronus Grav-Carrier"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Coronus Grav-Carrier",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:custodian-guard-sodality",
+    "name": "Custodian Guard Sodality",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality",
+    "sourceSha256": "d8680dd65a9234c6a9332a251df8349ab9bf8c396149514a63f266ba7c06be43",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Custodian Guard"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Custodian Guard",
+        "field": "M",
+        "before": 6,
+        "after": 8
+      },
+      {
+        "profile": "Custodian Guard",
+        "field": "T",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "profile": "Custodian Guard",
+        "field": "W",
+        "before": 3,
+        "after": 5
+      },
+      {
+        "profile": "Custodian Guard",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      },
+      {
+        "profile": "Custodian Guard",
+        "field": "OC",
+        "before": 2,
+        "after": 3
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:waha-legends-000004250-adeptus-custodes",
+    "name": "Custodian Guard Sodality with Adrasite Spears",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Adrasite-Spears",
+    "sourceSha256": "0ad082d2455643cc6c7577f2033400710e75de0f13982740bb1270c20045e061",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Custodian Guard"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:waha-legends-000004263-adeptus-custodes",
+    "name": "Custodian Guard Sodality with Pyrithite Spears",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Pyrithite-Spears",
+    "sourceSha256": "4ccbeef73c6b20f005b2e050424667bbdbf68ecf0f8aa8399a090a6ceebe93c0",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Custodian Guard"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:custodian-wardens",
+    "name": "Custodian Wardens",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Wardens",
+    "sourceSha256": "400fe3c7d76233695b5d5881488c961b3e8f93fb471c7a89c9264f53825bf302",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 6,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Custodian Wardens"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Custodian Wardens",
+        "field": "M",
+        "before": 6,
+        "after": 8
+      },
+      {
+        "profile": "Custodian Wardens",
+        "field": "T",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "profile": "Custodian Wardens",
+        "field": "W",
+        "before": 3,
+        "after": 6
+      },
+      {
+        "profile": "Custodian Wardens",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:gilded-blades-allarus-custodians",
+    "name": "Gilded Blades Allarus Custodians",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:gilded-blades-custodian-guard",
+    "name": "Gilded Blades Custodian Guard",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:gilded-blades-custodian-wardens",
+    "name": "Gilded Blades Custodian Wardens",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:gyrfalcon-jetbike-sodality",
+    "name": "Gyrfalcon Jetbike Sodality",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Gyrfalcon-Jetbike-Sodality",
+    "sourceSha256": "6f33114ddf3df08c1164eaf2ce4471997a338733c5daa6df9cd8f5b3cc97b16e",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 8,
+        "Sv": 2,
+        "W": 9,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Agamatus Custodians"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Agamatus Custodians",
+        "field": "T",
+        "before": 6,
+        "after": 8
+      },
+      {
+        "profile": "Agamatus Custodians",
+        "field": "W",
+        "before": 4,
+        "after": 9
+      },
+      {
+        "profile": "Agamatus Custodians",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:knight-centura",
+    "name": "Knight-Centura",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Knight-Centura",
+    "sourceSha256": "0dd6bcc19e851de0ea7b8858f756c072f18294476be3c3a9397768c5d2bfc572",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "Sv": 3,
+        "W": 4,
+        "Ld": 6,
+        "OC": 1,
+        "invuln_sv": 5,
+        "name": "Knight-Centura"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Knight-Centura",
+        "field": "M",
+        "before": 6,
+        "after": 7
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:orion-assault-dropship",
+    "name": "Orion Assault Dropship",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Orion-Assault-Dropship",
+    "sourceSha256": "7bfb5f385f44f6234d6289cfdacb10ab982fd3906a5ba279aefb60d10e19cdab",
+    "profiles": [
+      {
+        "M": 14,
+        "T": 12,
+        "Sv": 2,
+        "W": 22,
+        "Ld": 6,
+        "OC": 0,
+        "invuln_sv": 5,
+        "name": "Orion Assault Dropship"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Orion Assault Dropship",
+        "field": "M",
+        "before": 20,
+        "after": 14
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:pallas-grav-attack",
+    "name": "Pallas Grav-attack",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Pallas-Grav-Attack",
+    "sourceSha256": "7712c57a9b7dbb647fd4ca787ce78b7faa89872782f0e1e0a762fd21242a91ae",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 9,
+        "Sv": 2,
+        "W": 10,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 5,
+        "name": "Pallas Grav-attack"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Pallas Grav-attack",
+        "field": "T",
+        "before": 8,
+        "after": 9
+      },
+      {
+        "profile": "Pallas Grav-attack",
+        "field": "W",
+        "before": 9,
+        "after": 10
+      },
+      {
+        "profile": "Pallas Grav-attack",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:prosecutor-squad",
+    "name": "Prosecutor Squad",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Prosecutor-Squad",
+    "sourceSha256": "64f086f3a6fdeb02f25e77e9a8d05bf739feb5b151745e9cf11a743c2171d889",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "Sv": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 2,
+        "invuln_sv": null,
+        "name": "Prosecutors"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Prosecutors",
+        "field": "M",
+        "before": 6,
+        "after": 7
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:waha-legends-000004260-adeptus-custodes",
+    "name": "Sagittarum Custodians Sodality",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Sagittarum-Custodians-Sodality",
+    "sourceSha256": "c9c5e3f62d4690e7715f51906da8fed4260d92c4494d0f46a9dac61ef59b3247",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Sagittarum Custodian"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:sentinel-guard-sodality",
+    "name": "Sentinel Guard Sodality",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Sentinel-Guard-Sodality",
+    "sourceSha256": "bce1c080612460c10ff18621a1ae2e357d722ee3b9eaa6f795fad4552ef55e8c",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Custodian Guard"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Custodian Guard",
+        "field": "invuln_sv",
+        "before": null,
+        "after": 4
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:shield-captain",
+    "name": "Shield-Captain",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Shield-Captain",
+    "sourceSha256": "578947ca1a9b1798aa817d74db542dd068f84ee11068a3b41cdfa84a9fe3d790",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 8,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Shield-Captain"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Shield-Captain",
+        "field": "M",
+        "before": 6,
+        "after": 8
+      },
+      {
+        "profile": "Shield-Captain",
+        "field": "T",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "profile": "Shield-Captain",
+        "field": "W",
+        "before": 6,
+        "after": 8
+      },
+      {
+        "profile": "Shield-Captain",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:shield-captain-in-allarus-terminator-armour",
+    "name": "Shield-Captain in Allarus Terminator Armour",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Shield-Captain-in-Allarus-Terminator-Armour",
+    "sourceSha256": "9f70dc207761ddf31911440dde8679ccfe31e68adf85256b9f6ae441de78b9f4",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 8,
+        "Sv": 2,
+        "W": 9,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Shield-Captain in Allarus Terminator Armour"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Shield-Captain in Allarus Terminator Armour",
+        "field": "M",
+        "before": 5,
+        "after": 7
+      },
+      {
+        "profile": "Shield-Captain in Allarus Terminator Armour",
+        "field": "T",
+        "before": 7,
+        "after": 8
+      },
+      {
+        "profile": "Shield-Captain in Allarus Terminator Armour",
+        "field": "W",
+        "before": 7,
+        "after": 9
+      },
+      {
+        "profile": "Shield-Captain in Allarus Terminator Armour",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:shield-captain-on-dawneagle-jetbike",
+    "name": "Shield-Captain on Dawneagle Jetbike",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Shield-Captain-on-Dawneagle-Jetbike",
+    "sourceSha256": "fe76a71d45e0d1c45ac42befcb801ad9cf217b007a99acae01464ead4ffb43e0",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 8,
+        "Sv": 2,
+        "W": 10,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Shield-Captain on Dawneagle Jetbike"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Shield-Captain on Dawneagle Jetbike",
+        "field": "T",
+        "before": 7,
+        "after": 8
+      },
+      {
+        "profile": "Shield-Captain on Dawneagle Jetbike",
+        "field": "W",
+        "before": 8,
+        "after": 10
+      },
+      {
+        "profile": "Shield-Captain on Dawneagle Jetbike",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:telemon-heavy-dreadnought",
+    "name": "Telemon Heavy Dreadnought",
+    "revision": 2,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Telemon-Heavy-Dreadnought",
+    "sourceSha256": "a24a092cc78995d2f9981f99807e6eb73ab3a20ced3cea3284ed0f738b800699",
+    "profiles": [
+      {
+        "M": 10,
+        "T": 11,
+        "Sv": 2,
+        "W": 14,
+        "Ld": 5,
+        "OC": 4,
+        "invuln_sv": 4,
+        "name": "Telemon Dreadnought"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Telemon Dreadnought",
+        "field": "M",
+        "before": 8,
+        "after": 10
+      },
+      {
+        "profile": "Telemon Dreadnought",
+        "field": "W",
+        "before": 12,
+        "after": 14
+      },
+      {
+        "profile": "Telemon Dreadnought",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:trajann-valoris",
+    "name": "Trajann Valoris",
+    "revision": 2,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Trajann-Valoris",
+    "sourceSha256": "0cc52deb0913eeac8986e9c7234361d6373c20c84f92454927e0069b0607cdfd",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 10,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Trajann Valoris"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:tristraen-of-the-gilded-blades",
+    "name": "Tristraen of the Gilded Blades",
+    "status": "excluded-disabled"
+  },
+  {
+    "key": "unit:waha-legends-000002519-adeptus-custodes",
+    "name": "Valerian",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Valerian",
+    "sourceSha256": "c4b64581319a2306fadbee20d881307e079359bccd81fc5ae07f88ef3a38156f",
+    "profiles": [
+      {
+        "M": 8,
+        "T": 7,
+        "Sv": 2,
+        "W": 8,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Valerian"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:venatari-with-kinetic-destroyers",
+    "name": "Venatari with Kinetic Destroyers",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Venatari-with-Kinetic-Destroyers",
+    "sourceSha256": "007eba22141a63f22f6300ae0d1a31248d97dddcc0d466db094ee037724349f3",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Venatari"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Venatari",
+        "field": "invuln_sv",
+        "before": null,
+        "after": 4
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:venatari-with-verutum-lances",
+    "name": "Venatari with Verutum Lances",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Venatari-with-Verutum-Lances",
+    "sourceSha256": "562cd4da92f39216720178cc65438e6c37dbcd67435dd95e9aeaf86a18ac259e",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 7,
+        "Sv": 2,
+        "W": 5,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Venatari"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Venatari",
+        "field": "M",
+        "before": 10,
+        "after": 12
+      },
+      {
+        "profile": "Venatari",
+        "field": "T",
+        "before": 6,
+        "after": 7
+      },
+      {
+        "profile": "Venatari",
+        "field": "W",
+        "before": 3,
+        "after": 5
+      },
+      {
+        "profile": "Venatari",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:waha-legends-000000883-adeptus-custodes",
+    "name": "Venerable Contemptor Dreadnought",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Venerable-Contemptor-Dreadnought",
+    "sourceSha256": "b264caf2d5996c939fabeff334fa4fac4b92e9a68fbcd8d5ee6481510ae10193",
+    "profiles": [
+      {
+        "M": 9,
+        "T": 10,
+        "Sv": 2,
+        "W": 12,
+        "Ld": 5,
+        "OC": 3,
+        "invuln_sv": 4,
+        "name": "Venerable Contemptor Dreadnought"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:waha-legends-000000884-adeptus-custodes",
+    "name": "Venerable Land Raider",
+    "revision": 1,
+    "legend": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Venerable-Land-Raider",
+    "sourceSha256": "1d4d47ebc4a1a8ee1e2017d71489a2b13197ba0d2e65b6ce47128ffdd093b013",
+    "profiles": [
+      {
+        "M": 10,
+        "T": 12,
+        "Sv": 2,
+        "W": 16,
+        "Ld": 7,
+        "OC": 1,
+        "invuln_sv": null,
+        "name": "Venerable Land Raider"
+      }
+    ],
+    "changes": [],
+    "status": "matched",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:vertus-praetors",
+    "name": "Vertus Praetors",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Vertus-Praetors",
+    "sourceSha256": "62751e3ea1d91ecc1fe03b9ed53c262cac358991d1d08d8fac075bb775c1417c",
+    "profiles": [
+      {
+        "M": 12,
+        "T": 8,
+        "Sv": 2,
+        "W": 7,
+        "Ld": 5,
+        "OC": 2,
+        "invuln_sv": 4,
+        "name": "Vertus Praetors"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Vertus Praetors",
+        "field": "T",
+        "before": 7,
+        "after": 8
+      },
+      {
+        "profile": "Vertus Praetors",
+        "field": "W",
+        "before": 5,
+        "after": 7
+      },
+      {
+        "profile": "Vertus Praetors",
+        "field": "Ld",
+        "before": 6,
+        "after": 5
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:vigilator-squad",
+    "name": "Vigilator Squad",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Vigilator-Squad",
+    "sourceSha256": "b60926338c061063959bc32b85008b0a9737d8e995017106289feb7484b50d04",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "Sv": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "invuln_sv": null,
+        "name": "Vigilators"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Vigilators",
+        "field": "M",
+        "before": 6,
+        "after": 7
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  },
+  {
+    "key": "unit:witchseeker-squad",
+    "name": "Witchseeker Squad",
+    "revision": 1,
+    "legend": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Witchseeker-Squad",
+    "sourceSha256": "5580d6989f3fb120a444900fd2b768e5c7cbac83e9f32d53dae5b7863b10adc3",
+    "profiles": [
+      {
+        "M": 7,
+        "T": 3,
+        "Sv": 3,
+        "W": 1,
+        "Ld": 6,
+        "OC": 1,
+        "invuln_sv": null,
+        "name": "Witchseekers"
+      }
+    ],
+    "changes": [
+      {
+        "profile": "Witchseekers",
+        "field": "M",
+        "before": 6,
+        "after": 7
+      }
+    ],
+    "status": "changed",
+    "exportCorroboration": {
+      "profiles": 1,
+      "numericDifferences": []
+    }
+  }
+]
