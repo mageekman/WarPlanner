@@ -2,8 +2,7 @@
 (function(root){
  'use strict';
  const version='1.0.1';
- const entries=[{date:'2026-12-13',label:'December 13, 2026',version,title:'Smoother reviews, fewer giveaways and clearer PDFs',items:[
-  ['Faster rule reports','Working through reports in the Rules Workshop should feel a lot quicker. Reports load in smaller groups, and background refreshes won’t interrupt you while you’re writing a reply or editing a rule.'],
+ const entries=[{date:'2026-12-13',label:'December 13, 2026',version,title:'Fewer giveaways and clearer PDFs',items:[
   ['Fewer quiz giveaways','Quiz clues now hide shortened unit names and aliases too, so a mention of “Stormhawk” won’t hand you the answer. The full wording is still there after you answer.'],
   ['Color-coded PDFs','Printed guides now use colored rule-type labels and borders, making abilities, stratagems and other rules easier to tell apart. White backgrounds keep things easy on the printer.']
  ]},{date:'2026-12-12',label:'December 12, 2026',version,title:'Knights, Legends and old favourites',items:[
