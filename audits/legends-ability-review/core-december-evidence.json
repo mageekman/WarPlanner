@@ -1,0 +1,22 @@
+{
+  "source": {
+    "url": "https://40k-rules.warhammer-community.com/en/update-log",
+    "version": "1.7",
+    "publishedAt": "2026-12-09",
+    "reviewedAt": "2026-12-10",
+    "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved.",
+    "transcriptHash": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0"
+  },
+  "walker": {
+    "summary": "For Normal, Advance or Fall Back moves, models move through enemy models including Monsters/Vehicles but excluding Titanic, and horizontally through terrain sections up to 4 inches high. Before moving, optionally give all models Mobile until move end; if chosen, roll D6 at move end and on 1 suffer D3 mortal wounds. This replaces the older Battle-shock consequence.",
+    "sourceUpdate": {
+      "url": "https://40k-rules.warhammer-community.com/en/update-log",
+      "version": "1.7",
+      "publishedAt": "2026-12-09",
+      "reviewedAt": "2026-12-10",
+      "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved.",
+      "transcriptHash": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0",
+      "section": "24.35 / Super-heavy Walker"
+    }
+  }
+}

@@ -1,0 +1,1486 @@
+[
+  {
+    "index": 0,
+    "name": "Get Back in Da Race",
+    "effectSha256": "8ce824fd925ea988fb9d0aced1add6375e0ec69b16c09b121e2b6bf783bfb143",
+    "summary": "In your Movement phase, at the start or end of this unit’s move, choose friendly SPEED FREEKS within 6\". That unit and its passengers stop being Battle-shocked and become riled up until your next turn starts.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 1,
+    "name": "Speedboss",
+    "effectSha256": "ee8e2267d454fd088a1e6e8e646a70400758c593372dc6f7ef6b7adeca3f4a8d",
+    "summary": "Add 1 to this unit’s melee Hit rolls.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 2,
+    "name": "Flashiest Gitz",
+    "effectSha256": "2459eb9d753cbdee4a402129f05dd147b35f2fa330573d159789385eaf2035eb",
+    "summary": "Re-roll this unit’s ranged Hit rolls.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 3,
+    "name": "Ded Glowy Ammo",
+    "effectSha256": "d963883b612446c3c555196728a5090a3ec3bd581b671dd9e95548f60e934baf",
+    "summary": "Enemy units within 6\" of this model have their Toughness reduced by 1.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 4,
+    "name": "Drill Boss",
+    "effectSha256": "ee8e2267d454fd088a1e6e8e646a70400758c593372dc6f7ef6b7adeca3f4a8d",
+    "summary": "Add 1 to this unit’s melee Hit rolls.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 5,
+    "name": "Plummeting Descent",
+    "effectSha256": "78b4afa6aeba45c3745523e94de97c57115611b4dd583428b20b2702e0515451",
+    "summary": "If this unit made an ingress move this turn, it may re-roll Charge rolls.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 6,
+    "name": "One Scalpel Short of a Medpack",
+    "effectSha256": "18734ba33194a571ed912b6b7136a28198fcacbf9528a2d97ad724221318e40d",
+    "summary": "When this unit falls back, that move does not prevent it from declaring a charge later that turn.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 7,
+    "name": "Mad Dok",
+    "effectSha256": "03fe90c59fbd20c8212e38a9c8ea244f8b965d1c401c7675ef417ec3e18f626c",
+    "summary": "In your Command phase, choose friendly ORKS INFANTRY within 6\". Either heal that unit 3 wounds, or—if all its remaining models are at full wounds—revive one Character model in it using the core revival rules.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 8,
+    "name": "Pyromaniaks",
+    "effectSha256": "7a256145f053c18bb623372e8c0d314b55f003245e7d8ef90647b4a3eb861487",
+    "summary": "Re-roll Wound rolls of 1 for this unit’s attacks against a target within 6\" of it.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 9,
+    "name": "Dat's Our Loot",
+    "effectSha256": "0c53011638bae5737e3b8d6c8a70edb44e0bf3e88bf4edecaee61852c2e475d1",
+    "summary": "Re-roll this unit’s ranged Hit rolls of 1, or all ranged Hit rolls against an enemy within range of an objective.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 10,
+    "name": "Scatter! (Once per phase, per unit)",
+    "effectSha256": "1e64e67cf4f3cabe297cc1f9b268f09f78021c5a7f2ca305c7c7adf8def2eef6",
+    "summary": "Once per phase, in the opponent’s Movement phase, after an enemy ends a move within 8\", this unit may make a Normal move up to 6\" if unengaged.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 11,
+    "name": "Bizarrely Resilient",
+    "effectSha256": "ee2b08aa9ffc2b88adaba52e96a6f09348871d435f5cc9e23f65c41c2b4d93c4",
+    "summary": "Worsen the Armour Penetration of attacks targeting this unit by 1.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 12,
+    "name": "Da Bigger Dey Are, Da Better Dey Drop",
+    "effectSha256": "d012def72c403c99019c199ccc92ddd185b4a33dbace22e52fb119a6a767ea19",
+    "summary": "In your Shooting phase, when this unit’s Lifta-droppa destroys a MONSTER or VEHICLE model with Deadly Demise, that model’s explosion triggers on 3+ instead of only 6.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 13,
+    "name": "Spiked Ram",
+    "effectSha256": "92267c78407cb88b7089c60e343d336ac59d207d276738766df66b4aa5f772c5",
+    "summary": "After this unit charges, you may choose an enemy engaged with it and roll a die: 2–5 causes D3 mortal wounds; 6 causes 3. A 1 has no effect.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 14,
+    "name": "Rolling Fortress",
+    "effectSha256": "57d89c54d6391ba43a108b93462b69d292974dabc79dbcc69062c5da4627dbaf",
+    "summary": "If this unit prevents an attacking model from seeing a friendly ORKS target unit fully, that target benefits from cover against the attack.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 15,
+    "name": "Da Biggest Boom",
+    "effectSha256": "9fc216f9b6dde6f0df0c0afff6bfe8d817f0603c72ed2b12a8bedfc723ea481d",
+    "summary": "After this unit shoots in your Shooting phase, choose an enemy hit by its Tank Kannon. Each enemy unit within 3\" of that enemy, excluding MONSTERS and VEHICLES, takes a Battle-shock test.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 16,
+    "name": "Inspirational Defiance",
+    "effectSha256": "03936149d79838382a3e001415891711c16a2cf4dd1920571c0477b6d5c0a37d",
+    "summary": "While this model leads, add 1 to its unit’s models’ Objective Control.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 17,
+    "name": "Martial Warrior",
+    "effectSha256": "709f8fd1ecf454e85fcde25615dcf28e1b7af98493a14c8654c59ef0e541456b",
+    "summary": "When this model is selected to fight, choose one stance for those attacks: Fidelity gains PRECISION, DEVASTATING WOUNDS, or SUSTAINED HITS 2 in place of SUSTAINED HITS 1.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 18,
+    "name": "Duality Shield",
+    "effectSha256": "a4fbf85b4ac03083ba2fc8d4036756fe59f9d348b3c512ffdbea0791f062f1e1",
+    "summary": "Once per battle, when an attack targets this unit, you may give its models a 2+ invulnerable save for the rest of the phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 19,
+    "name": "Paradox of Duality",
+    "effectSha256": "634f482653dfabfa364987af56fe09282a4bc3bb4d24425e7468f7a91e23b2af",
+    "summary": "Attacks targeting this unit suffer -1 to hit and -1 to wound.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 20,
+    "name": "Supreme Loyalty (Aura)",
+    "effectSha256": "8cd4ec38f4b7affe76e290be197be28ed3d3eec46e11e42543ecef3e93b05c3b",
+    "summary": "Friendly T’AU EMPIRE units within 6\" of this unit add 1 to Battle-shock and Leadership tests.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 21,
+    "name": "Battlesuit Support System",
+    "effectSha256": "23ce272e31d91f4cf8b67192439bf0995af8ef4e64d15e54fc6530f27aeee0e0",
+    "summary": "After Falling Back, the bearer’s unit may shoot, but only models actually equipped with this support system can make ranged attacks.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 22,
+    "name": "Shield Generator",
+    "effectSha256": "63aef24e7fc3fbdc3f5cc9bd75f1aec14af3261cf71a69314e7a2c46d823b4c7",
+    "summary": "The bearer has a 4+ invulnerable save; this does not grant that save to every model in its unit.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 23,
+    "name": "Weapon Support System",
+    "effectSha256": "41d616e341c56b4edbcffeb2161e13acb086b93812d6789236e516945b1c58a7",
+    "summary": "For the bearer’s ranged attacks, you may ignore any or all Hit-roll modifiers.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 24,
+    "name": "Turbo-jets",
+    "effectSha256": "88ea68c0b95abb171a7583ecfa61b43979fd0df169eb4adae2dcbb710ed3bde4",
+    "summary": "When this unit Advances, replace the Advance die with a 6\" increase to its models’ Move for that phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 25,
+    "name": "Armour Hunter",
+    "effectSha256": "48403b5c8b91d5e35d22487d5f3a909d3d5d0566680d4d6eeea9f10c889f9e13",
+    "summary": "Add 1 to this model’s Hit rolls against MONSTERS or VEHICLES.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 26,
+    "name": "Targeting Array",
+    "effectSha256": "6b49266695a06f594fb72aead1c7575e13c03e66e1bd9451b86676505d7eea1b",
+    "summary": "Each time this model is selected to shoot, you may re-roll one Hit roll OR one Wound roll while resolving its attacks, not both from this ability.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 27,
+    "name": "XV02 Pilot Battlesuit",
+    "effectSha256": "da3d090efb350c894ffbc2f0c70e75cd3ed8e381af912608bb94ba0fe3019be8",
+    "summary": "In your Command phase, choose a friendly Hammerhead Gunship within 12\". Its models’ ranged weapons gain LETHAL HITS until your next Command phase starts.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 28,
+    "name": "One Shot",
+    "effectSha256": "a584d61871327a3c8b7adeb311ad753fbdef7427e382761bf39a1fa44ca5ba90",
+    "summary": "The equipped weapon can be fired only once during the battle. Track the use for that weapon, not for every weapon in the unit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 29,
+    "name": "Blacklight Marker Drones",
+    "effectSha256": "4b1ff62a3021dcfcad661f91a31b260fd1bfbecd26368514dec52bd739c0f9b5",
+    "summary": "Twice per battle, when this unit Observes, its Guided unit’s ranged attacks against the Spotted target may re-roll Wound rolls of 1 for that phase. Remove one Blacklight token per use.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 30,
+    "name": "Eclipse Field Generator",
+    "effectSha256": "454bcf70dcf8928cebd302d5db6aa07c2cbf1cf7763428a1b54fcce2acb9d04a",
+    "summary": "While this model leads, models in its unit have a 5+ invulnerable save.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 31,
+    "name": "Assassin",
+    "effectSha256": "6e6c9a2c52d513575856086b8f158378d1b2995f36fedeedd04d286575f4d2e3",
+    "summary": "Re-roll this model’s Hit rolls against CHARACTER units.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 32,
+    "name": "Photon Casters",
+    "effectSha256": "88e5f0b12fe32a6222b46eb7187af21b193ba0518ccd19db3ce9924a3e9b257b",
+    "summary": "After this unit shoots in your Shooting phase, an enemy INFANTRY unit hit by those attacks is stunned: reduce its Move by 2\" and its Advance and Charge rolls by 2 through the end of your opponent’s next turn.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 33,
+    "name": "Battlesuit Support System",
+    "effectSha256": "faa9d2be6a6a8796e965f866eeb5feebf8ce5fd66171dfbf55e5dcf93dcefc6e",
+    "summary": "This model may shoot during a turn in which it fell back.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 34,
+    "name": "Nova Burst",
+    "effectSha256": "99660888ac2898aabead2a919ebb5b894b2c74cdac583832d6d3b8b00d1fa0b1",
+    "summary": "Once per battle, before a Normal, Advance or Fall Back move, this model may set its Move to 18\" for that phase. This sets the value rather than adding 18\".",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 35,
+    "name": "Weapon Support System",
+    "effectSha256": "129b32df19f7e05fe495feebafd15cebe3edca8b25136d7c5d63f8d7513e0efe",
+    "summary": "For this model’s ranged attacks, you may ignore any or all Hit-roll modifiers.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 36,
+    "name": "Nova Shielding",
+    "effectSha256": "6408da27eaa288359f852b8f3c8fa07ae7df06728adf521d1674300e3e7a8019",
+    "summary": "Once per battle, when selected as a ranged-attack target, this model may activate its shield for the phase. Attacks with Strength greater than its Toughness then suffer -1 to wound.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 37,
+    "name": "High-intensity Markerlights",
+    "effectSha256": "8bc26d31d207795637557257055936debf7747b79ecee08df8431e4a7f3315da",
+    "summary": "When this unit Observes, models in its Guided unit may re-roll Hit rolls against the Spotted target for the rest of the phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 38,
+    "name": "Outflank",
+    "effectSha256": "f6fa2ac144fe0ae4d062233b261bad9c88932c3ececc823f4563f3a5a96cb575",
+    "summary": "This unit may arrive from Strategic Reserves inside your opponent’s deployment zone. Other arrival restrictions still apply.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 39,
+    "name": "Drone Escort",
+    "effectSha256": "8e57d55e66e96e28dcb33d539bd1d6eaa0764fdc2051eb005e72b7969063074f",
+    "summary": "Once per turn across your army, in the opponent’s Shooting phase, when a friendly T’AU EMPIRE unit within 6\" is targeted, one unit with this ability may return fire after the attacker finishes. It may shoot only that attacker, and only if the attacker is an eligible target.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 40,
+    "name": "Markerlight",
+    "effectSha256": "f3741fdf8c9a89de973319c9ae217552bb72be34371cfcf18fa3adaf9cc26101",
+    "summary": "The model equipped with this item gains MARKERLIGHT.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 41,
+    "name": "Aerial Disengagement",
+    "effectSha256": "06452e8b1378a5cb7678c550c11147d3d5fd5e2fd92b1730c9e2929f8bd262d8",
+    "summary": "In the opponent’s Movement phase, after an enemy ends a Normal, Advance or Fall Back move within 8\", this unit may make a Normal move up to 6\" if unengaged.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 42,
+    "name": "Agile Dogfighter",
+    "effectSha256": "ebad3eb65ce2539c1348d4495a9f566de3b94e948975bb8308b6f3a3bcec71eb",
+    "summary": "Attacks targeting this model suffer -1 to hit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 43,
+    "name": "Jet Pack Insertion",
+    "effectSha256": "02859a3fa60d7be82bccfc5d14010f541c968d759a588cabc6e3a743547e22e4",
+    "summary": "At the end of the opponent’s Movement phase, passengers may disembark from this transport if every model in each disembarking unit has Deep Strike.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 44,
+    "name": "Orbital Comms Array (Aura)",
+    "effectSha256": "d606a84da6e7b097724d313375f63a8dc85accb323bfd7510e496a881e27da12",
+    "summary": "When a Stratagem targets a friendly T’AU EMPIRE unit within 6\" of this Fortification, roll a die. On 5+, gain 1CP.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 45,
+    "name": "Reinforced Cover",
+    "effectSha256": "cc9dd5a40b12543d6620406e0399ccd393c5cbe9e7b440098f4a265414757a63",
+    "summary": "A model receiving a ranged attack gains cover if this Fortification prevents every model in the attacking unit from seeing it fully.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 46,
+    "name": "Fortification",
+    "effectSha256": "ac6c9bed6d1cb07b2171ca70b24038778c0a8eddab837eefd3fd259d32d74b8d",
+    "summary": "REVIEW: This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 47,
+    "name": "Sentinel Protocols",
+    "effectSha256": "a0d6f8295a691e90c041303e3dd4ed2a615ba43957c6725db3a0a7974eab3b10",
+    "summary": "When Fire Overwatch targets this Fortification, unmodified Hit rolls of 5+ score hits during that use.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 48,
+    "name": "Chitinous Horrors",
+    "effectSha256": "dc0a04dcc591beb040197232952b17469961eec29de814f59a3bee29289d1ed7",
+    "summary": "Enemy units within Engagement Range of one or more units with this ability halve their models’ Objective Control. Multiple instances do not imply repeated halving.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 49,
+    "name": "Enhanced Toxic Miasma",
+    "effectSha256": "7b8140d9ae2524136166c82ac1e22e6a035d7761fb9cd43ae7b4a13dd2e8ff7d",
+    "summary": "While leading, this model increases its unit’s Foul Spores aura range to 9\". Use the current Foul Spores effect rather than an older blanket Stealth wording.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 50,
+    "name": "Prey Adaptation",
+    "effectSha256": "87b7236a60caa0b62ffdf5662f2c292d7db64c37d00b24cd96628b47a4d4063f",
+    "summary": "When this model’s unit is selected to fight, choose SUSTAINED HITS 1, LANCE or LETHAL HITS for all its models’ melee weapons through phase end.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 51,
+    "name": "Digestion Spine",
+    "effectSha256": "980ca1d69cf347f64fb481310d1e203459cc067fae02c970ce46a3e117daa328",
+    "summary": "After this model finishes its fight attacks, heal up to D3 wounds if those attacks destroyed at least one enemy model other than a VEHICLE model.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 52,
+    "name": "Overgrown Barbs",
+    "effectSha256": "232e7997ca9d780b19ecabcb26df8f04385177eccb02787d90138ca02c5badc0",
+    "summary": "After this model shoots in your Shooting phase, choose a non-TITANIC enemy unit it hit. While this model stays on the battlefield, that enemy’s attacks suffer -1 to hit until your next turn starts.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 53,
+    "name": "Irresistible Force",
+    "effectSha256": "239f8e3a371935ddbdba7fe9342fab94f94527ce9f2b8f8adc21e98662e279d2",
+    "summary": "This model may declare a charge during a turn in which it fell back.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 54,
+    "name": "Resurrection Orb",
+    "effectSha256": "c916e712b5a1d1d0d47235abacf0940ba19f96cddd2782cdbbc659b2f3a10a63",
+    "summary": "Once per battle, while the bearer leads and its unit is on the battlefield, activate that unit’s Reanimation Protocols at any phase’s end, using D6 wounds instead of D3. This does not return a destroyed unit; at most one unit may be resurrected this way per turn.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 55,
+    "name": "Relentless March",
+    "effectSha256": "862cabae3899518b4e861cd88d5d07ecd5df2cfbffe95e052c299088a2a1e51b",
+    "summary": "While this model leads, add 1\" to its unit’s models’ Move.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 56,
+    "name": "The Lord’s Will",
+    "effectSha256": "beaeeeda0a016d43a24a889412d2b3989e1dd936f996e173682abb1014ab5c20",
+    "summary": "While this model leads, its unit may be targeted by Stratagems even while Battle-shocked.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 57,
+    "name": "Transient Madness",
+    "effectSha256": "e95a146736dbf6278adf0f7244ca8c574c2790b81ac72b82fb65cc637d89c51b",
+    "summary": "While leading, roll a die at your Command phase’s start. Until your next Command phase starts, the unit’s weapons gain SUSTAINED HITS 1 on 1–2, LETHAL HITS on 3–4, or DEVASTATING WOUNDS on 5–6.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 58,
+    "name": "Counter-tactics",
+    "effectSha256": "a2eadcd2a201e8518b3e003bbf62633baf8a8105588b5e9471c2a87e3d0e27e8",
+    "summary": "Once per battle, after the opponent uses a Stratagem, this model may increase that Stratagem’s cost for the opponent by 1CP for the rest of the battle. The model must be on the battlefield when using the ability.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 59,
+    "name": "Ghostwalk Mantle",
+    "effectSha256": "178b0310a512a8386dfe1246ca66339545c3906abe6950c0e39314db4e5103fa",
+    "summary": "While this model leads, models in its unit gain Fights First. This does not give an unled unit an unconditional Fights First benefit.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 60,
+    "name": "The Vargard’s Duty",
+    "effectSha256": "33488abb11d9704401600f560e6d97d3905b20ce63c6e47de8aedc9f7145ca0a",
+    "summary": "While this model shares a unit with Nemesor Zahndrekh, CHARACTER models in that unit have Feel No Pain 4+.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 61,
+    "name": "Lord of the Pyrrhian Eternals",
+    "effectSha256": "c53d6e87372646b567c4bbb8aa96065f5d745c866f516eb8c41f2684ef598d9f",
+    "summary": "While leading, this model gives its unit’s models +1 to Wound rolls for their attacks.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 62,
+    "name": "Mind in the Machine",
+    "effectSha256": "dd2a8e01f970b3b280a56134a73de1545de706891410ade6508aa40dddc871cf",
+    "summary": "At the start of the opponent’s Shooting phase, choose a visible enemy VEHICLE within 12\". It takes a Leadership test: passing gives its attacks -1 to hit for the phase; failing makes it ineligible to shoot that phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 63,
+    "name": "Gloom Prism (Aura)",
+    "effectSha256": "bed8dec5f81a5699b5eae7ab04a2c965a326810457958c4b5e20a578ae245f72",
+    "summary": "Friendly NECRONS units within 6\" of the bearer have Feel No Pain 4+ against Psychic attacks.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 64,
+    "name": "Snaking Ambush",
+    "effectSha256": "4617aaadadcf27c3f8d6560942f61a2672683c930ba3200b0fe6668da91f4e69",
+    "summary": "This unit may receive Heroic Intervention despite an earlier use that phase, with a 1CP discount. This use does not prevent further uses on other units that phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 65,
+    "name": "Damaged Armour",
+    "effectSha256": "a2d602484fa739a804cf24bf50fc4b6416d9d97fca787c439307e033d93b2e15",
+    "summary": "After this unit shoots in your Shooting phase, choose an enemy it hit. Until phase end, friendly NECRONS attacks against that enemy improve AP by 1 on a Critical Wound.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 66,
+    "name": "Aggressor Guardian",
+    "effectSha256": "50ac7a466e3ae39ece7f2b4be784db05341cbb46bc9965100e3763f1f2a0935d",
+    "summary": "While this model is in range of an objective, attacks targeting it have AP worsened by 1. Its own attacks improve AP by 1 against enemies within range of an objective.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 67,
+    "name": "Death Sphere Bombardment",
+    "effectSha256": "ec41e101d3e2a9f79a729e878949ffd721a8b5523d6a67d0f569d3c44a4497af",
+    "summary": "After this model ends a Normal move, choose an enemy it moved over. Roll six dice; each 3+ causes one mortal wound.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 68,
+    "name": "Teleportation Matrix",
+    "effectSha256": "a71758155f4b39e9f33460ad34b4bbbe9d9962bdc35004f386b36b0fe0d68596",
+    "summary": "Once per battle, at the opponent’s turn end, an unengaged Fortification may leave the battlefield. Return it in your next Movement phase’s Reinforcements step more than 8\" horizontally from every enemy model. If the battle ends before it returns, it is destroyed.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 69,
+    "name": "Phase-shifted Cover",
+    "effectSha256": "cc9dd5a40b12543d6620406e0399ccd393c5cbe9e7b440098f4a265414757a63",
+    "summary": "A model receiving a ranged attack gains cover if this Fortification prevents every model in the attacking unit from seeing it fully.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 70,
+    "name": "FORTIFICATION",
+    "effectSha256": "ac6c9bed6d1cb07b2171ca70b24038778c0a8eddab837eefd3fd259d32d74b8d",
+    "summary": "REVIEW: This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 71,
+    "name": "Gravitational Field",
+    "effectSha256": "5799e0db0490aa339855dda652be8a9e66776f6f0f87151e94daea7a27d3e7a0",
+    "summary": "Subtract 2 from an enemy’s Charge roll when it selects this model as a target. This reduction does not stack with any other Charge-roll reduction.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 72,
+    "name": "Phase Shift Generator (Aura)",
+    "effectSha256": "2da66d9b9349bd42a2c15fa7ea7a23cbf3989784e406815a7a31d33a5efbb3cf",
+    "summary": "Friendly NECRONS units within 3\" of this Fortification have a 5+ invulnerable save against ranged attacks only.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 73,
+    "name": "FORTIFICATION",
+    "effectSha256": "1bd072eaf5319c2f8a7f219d6989f08c5de883b6386730bbf187bdc326348c2e",
+    "summary": "REVIEW: This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 74,
+    "name": "Bringer of the True Death",
+    "effectSha256": "3718b353250a798ef0a55bd98cee63cd26b0e69bb80bd567effed89f92d2ec58",
+    "summary": "While leading, this model lets its unit’s models re-roll Wound rolls for their attacks.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 75,
+    "name": "Hunter Unseen",
+    "effectSha256": "77fc138aa49467981690cb100cbd48f7351864c1e709a36689d4b552ee0c2165",
+    "summary": "Only attacking models within 12\" may select this model’s unit as a ranged-attack target.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 76,
+    "name": "The Scorpion’s Bite",
+    "effectSha256": "6b4c8200a184828a63764db5dcbfc3a87afa6697be32907512831115ad0ca5c5",
+    "summary": "The bearer’s melee weapons gain DEVASTATING WOUNDS against units without TITANIC.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 77,
+    "name": "Shadow Hunter",
+    "effectSha256": "b9fa1cbf41a372ad279f77580ff356f78d4b5a3271f9bb2306f06f30b97cfad6",
+    "summary": "While leading, this model gives its unit’s models +1 to Hit rolls for their attacks.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 78,
+    "name": "Sustained Assault",
+    "effectSha256": "ec52d5c8ad65b0734fcd65495d659da7ff77c33bd6621198236cdeb0b7d4a4a0",
+    "summary": "If this model charged this turn, a successful unmodified melee Hit roll of 4+ becomes a Critical Hit. The roll must still succeed.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 79,
+    "name": "Ride the Wind",
+    "effectSha256": "3d0a54301b4c808046d891b43143fa9216f80a9049420bdecec6033df4573cd0",
+    "summary": "While leading a unit, replace its Advance roll with a 6\" increase to the models’ Move characteristic for that phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 80,
+    "name": "Path of Command",
+    "effectSha256": "a1885dda43588e06e9bbde5918c9220fa86c8fe26b73b12b6021467d1514822b",
+    "summary": "When this model’s unit is targeted with a Stratagem, you may reduce that use’s CP cost by 1. Across your army, only one model with Path of Command may do this each battle round.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 81,
+    "name": "Shade of Twilight",
+    "effectSha256": "4cb493e8dd9c0b23ca6ab89c027b33f7283a024fdaaa682c7fc7b7b1e8574a09",
+    "summary": "After shooting in your Shooting phase, this unit may move up to D6\" using a Normal move. It must be outside Engagement Range to do so, and taking the move prevents it from charging that turn.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 82,
+    "name": "Cloudbreakers",
+    "effectSha256": "f33ee3478a1da6b80613b99637ab3821b69a9ec57c26a477f48ba241ae6946e7",
+    "summary": "For this model’s Advance, use a 6\" increase to its Move characteristic instead of rolling an Advance die. The increase lasts for the phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 83,
+    "name": "Horrify (Psychic)",
+    "effectSha256": "dfcb7d06eda99d41da255624caba59ee08315d864670632806956c8fe78f78da",
+    "summary": "After shooting in your Shooting phase, pick an enemy unit hit by this model. That unit must take a Battle-shock test.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 84,
+    "name": "Lightning Assault",
+    "effectSha256": "81dbb3314638d89478e787003995628f33e812ab2bbc3e4814bf1a1ae76fa21c",
+    "summary": "After this model finishes a Normal move, choose one enemy unit it moved over, excluding Monsters and Vehicles. Roll six dice; each result of 4+ inflicts one mortal wound on that unit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 85,
+    "name": "Devastating Assault",
+    "effectSha256": "dfcb7d06eda99d41da255624caba59ee08315d864670632806956c8fe78f78da",
+    "summary": "After shooting in your Shooting phase, choose an enemy unit this model hit. Have that unit take a Battle-shock test.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 86,
+    "name": "Speed of Vaul",
+    "effectSha256": "89cd130b312fb233b361be494146af3ddccb1d2d547b3c0a28ddbe0c09862522",
+    "summary": "When this model Advances, use a 9\" increase to its Move for that phase instead of rolling an Advance die.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 87,
+    "name": "Lanced Obliteration",
+    "effectSha256": "d6f5013e7ffe47a61903c99ae9c26fb97ed790967acfb17d5b6c8cd78f0c1136",
+    "summary": "If this model’s twin Scorpion pulsar destroys a model with Deadly Demise, that model’s explosion triggers on 4+ instead of only 6.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 88,
+    "name": "D-rift",
+    "effectSha256": "221e7a456a5b08f0e41edcc3b624fa8c0af62e4e842edbe2652e5b0e9eb86456",
+    "summary": "In your Shooting phase, after choosing a target for the D-impaler, roll a die for that target and every other unit within 3\" of it, including friendly units. Each 5+ marks a unit; after this model finishes attacking the chosen target that phase, each marked unit suffers D3 mortal wounds.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 89,
+    "name": "Interceptor",
+    "effectSha256": "ee13f372cdad1dcc957cf898c560f05c5b5f442ccd4c539bd70a9e1e0069825c",
+    "summary": "Add 1 to this model’s ranged Hit rolls against units that can FLY.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 90,
+    "name": "Strafing Run",
+    "effectSha256": "1f3bd6c2bdba4604f9c868d13782ad84c3ae28ba7c3c39dc7c15465802152534",
+    "summary": "Add 1 to this model’s ranged Hit rolls against units without FLY.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 91,
+    "name": "Into the Foe",
+    "effectSha256": "573d85f54af3dc81f647a75f8a00dc3e3e8fcd0eb341f1b009a896be1829435d",
+    "summary": "A unit leaving this transport before the transport moves may charge in a turn in which it Advances, until the end of that turn.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 92,
+    "name": "Titan Hunter",
+    "effectSha256": "be2ebb406be444224b9cb096085591e3b4b5639317fa21ba791b87b9689db36b",
+    "summary": "For this model’s ranged attacks allocated to MONSTER or VEHICLE models, re-roll Damage rolls of 1.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 93,
+    "name": "Agile",
+    "effectSha256": "0f908765bfc53c3cd49e237f5db902a1010846cfe1a819d4aced373dba8e31b8",
+    "summary": "On a Normal, Advance or Fall Back move, this model may pass over non-TITANIC models and terrain no higher than 4\" as though absent. Check the current core movement requirements as well.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 94,
+    "name": "Webway Shunt Generator",
+    "effectSha256": "ae23c3074814c0767ee822349f5de91a27c82f707bd87ab16e9fc878e4f8b2b7",
+    "summary": "Once per battle, at the opponent’s turn end, this model may leave the battlefield for Strategic Reserves if unengaged.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 95,
+    "name": "Scattershield",
+    "effectSha256": "63aef24e7fc3fbdc3f5cc9bd75f1aec14af3261cf71a69314e7a2c46d823b4c7",
+    "summary": "The equipped model has a 4+ invulnerable save.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 96,
+    "name": "Reckless Abandon",
+    "effectSha256": "df131939877aab2a1da8af968c0a43819a0297195c00695e4eeaf6a1921e89f6",
+    "summary": "This unit may receive Heroic Intervention despite earlier uses that phase, with a 1CP discount; its use does not block other units from using the Stratagem that phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 97,
+    "name": "Reaper of Souls",
+    "effectSha256": "b9fa1cbf41a372ad279f77580ff356f78d4b5a3271f9bb2306f06f30b97cfad6",
+    "summary": "While leading, this model gives its unit’s models +1 to Hit rolls for their attacks.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 98,
+    "name": "Shadow of Death (Aura)",
+    "effectSha256": "e9d68a3697762a8c0e5b437b8a0d8e86d63e6cdb126b7cb25449aba89a4da88d",
+    "summary": "Enemy units within 6\" of this model subtract 1 from Battle-shock and Leadership tests.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 99,
+    "name": "Reaver Band",
+    "effectSha256": "e4f03ea5d3a97ab967908ab08d26bc482e99be622de27e5fe65c78665b888c2b",
+    "summary": "In the opponent’s Movement phase, after an enemy ends a Normal, Advance or Fall Back move within 8\", this unit may make a Normal move up to D6\" if unengaged.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 100,
+    "name": "CORSAIRS",
+    "effectSha256": "b7063d1df9117f6b2f5f4d4cad47669296261dbf7974a923199994e7018e193a",
+    "summary": "A Leader permitted to join Corsair Voidreavers may join this unit instead.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 101,
+    "name": "Sculptor of Torments (Pain)",
+    "effectSha256": "4eae69e753c0dfa76c6eabe09388939efa77226a57fbe138db76c25e401e135c",
+    "summary": "In your Fight phase, when choosing this model’s unit to fight, you may spend one Pain token to Empower it. While Empowered, its models’ melee attacks gain +1 to wound.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 102,
+    "name": "Father of Pain",
+    "effectSha256": "5d9b62e6b6484d20e9c03cd1522eb7ae35441a3bc88e7d332db446d8a5198fa8",
+    "summary": "Against an attack with Damage 1 allocated to a model in this model’s unit, that model has Feel No Pain 4+.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 103,
+    "name": "Horrific Regeneration",
+    "effectSha256": "a5f694e66a165286c6d3552bf4e4703921cfcdd8de491dfe164d6923401e9c7c",
+    "summary": "The first time this model dies, roll a die at phase end. On 2+, return it with full wounds, as close as possible to where it died and outside enemy Engagement Range.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 104,
+    "name": "Macro-steroids (Pain)",
+    "effectSha256": "a5804cefbc26b0fe20b43735b0fd297e928ed8e2cbd00ea23284c0004d102993",
+    "summary": "In either player’s Fight phase, when this unit is selected to fight, you may spend one Pain token to Empower it. While Empowered, its models’ melee weapons are Strength 8 and have LETHAL HITS.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 105,
+    "name": "Monstrous Charge",
+    "effectSha256": "603729683507cb2b97c08c5de94c7b53728410b39063941ce1d35dd1a6b7ea8d",
+    "summary": "After this unit charges, choose one enemy within its Engagement Range. Roll a die for each of this unit’s models within Engagement Range of that enemy; each 4+ causes D3 mortal wounds.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 106,
+    "name": "MONSTROUS HULKS",
+    "effectSha256": "5f895bfd3b03600da82f66f63504b9ca4e9907067b0b614ca697b02c22ad03c2",
+    "summary": "This unit cannot embark in a Venom. In other DRUKHARI transports, each Grotesque model uses three model spaces.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 107,
+    "name": "Goaded Savagery (Pain)",
+    "effectSha256": "cfc3e22c7ebd46e4cfb763962db18bcb7a858addb92e43b3035693d8ba33a9c0",
+    "summary": "In either player’s Fight phase, when selected to fight, spend one Pain token to Empower this unit. While Empowered and containing a BEASTMASTER, its BEAST models may re-roll melee Hit and Wound rolls.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 108,
+    "name": "Beastmaster",
+    "effectSha256": "078b73d2c6c9ccd387fd9d9f1da945eee93fd94962462440b9c3a325f656dd44",
+    "summary": "While a BEASTMASTER remains in this unit, re-roll its Charge rolls.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 109,
+    "name": "Electromagentic Cascade (Pain)",
+    "effectSha256": "f3a46354deadcdf5f2d2c8db5a8df2190a6a45a437219d1fdd95df9cdbf9335c",
+    "summary": "In your Shooting phase, when selected to shoot, spend one Pain token to Empower this model. While Empowered, its ranged attacks gain SUSTAINED HITS 2 against VEHICLES or SUSTAINED HITS 1 against other units.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 110,
+    "name": "Eradicate the Foe",
+    "effectSha256": "a8b690259267e26f40530edc11bd56fbcad488a80982a0fd869a981f61ea1a89",
+    "summary": "Re-roll this model’s Hit rolls of 1 against a unit at Starting Strength. For a target whose Starting Strength is one, it must also be at full wounds.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 111,
+    "name": "Engine of Destruction (Pain)",
+    "effectSha256": "3e02133d2eecd748b858e03de92ffde6a04f26daa9566e069faf0837e8abe39c",
+    "summary": "In your Shooting phase, when selected to shoot, spend one Pain token to Empower this model. While Empowered, its pulse disintegrators gain RAPID FIRE 8.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 112,
+    "name": "Scything Charge",
+    "effectSha256": "0bf293b374cec06402d90c60c49413bd262453dc29930f2fbea69ff107b58a21",
+    "summary": "After this model charges, choose an enemy within its Engagement Range and roll a die: 2–3 causes D3 mortal wounds, 4–5 causes 3, and 6 causes D3+3. A 1 has no effect.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 113,
+    "name": "Shredding Fire (Pain)",
+    "effectSha256": "23aa0a99b44f054a29774bbea64eec1a8215cae070af959d5ec12b9cc2042ee6",
+    "summary": "In your Shooting phase, when chosen to shoot, spend one Pain token to Empower this unit. While Empowered, improve its ranged weapons’ Armour Penetration by 1.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 114,
+    "name": "Ground-attack Craft",
+    "effectSha256": "2f0fe9546447698b722c74f877ab48890ef9c4cff6afdf145721be0ab08bba46",
+    "summary": "Add 1 to this unit’s models’ ranged Hit rolls against enemies without FLY.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 115,
+    "name": "Thunderous Pounce",
+    "effectSha256": "6dbb54630ad96676c0ea25ff546a4221809836d9bdab68cefccd56d6abd811fd",
+    "summary": "After this unit charges, its models’ Knarloc beak and talons gain LANCE for the rest of the turn.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 116,
+    "name": "Loping Stride",
+    "effectSha256": "f33ee3478a1da6b80613b99637ab3821b69a9ec57c26a477f48ba241ae6946e7",
+    "summary": "When this model Advances, replace the Advance die with a 6\" increase to its Move for the phase.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 117,
+    "name": "Baggage Harness (Aura)",
+    "effectSha256": "2feb1f1bb739a8a137ff3650123098451aa45b7aa0d9289a0625e0ab4be6ec6a",
+    "summary": "Friendly KROOT units within 3\" of the bearer gain SUSTAINED HITS 1 on their models’ ranged weapons.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 118,
+    "name": "Hooked",
+    "effectSha256": "df39cf1db86baa3f6406312b01c357f1620367579d19967d24acfebb63824612",
+    "summary": "If this weapon hits a MONSTER or VEHICLE unit, then for the rest of the turn, choosing that enemy as the bearer’s charge target grants +2 to its Charge roll and prevents enemy Fire Overwatch against the bearer.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 119,
+    "name": "Skyfire",
+    "effectSha256": "7f5deba4be7451d6c83edd2858530a3e651d51e0e4e69f1ed13218cf6f01864c",
+    "summary": "When this model receives Fire Overwatch after a FLY enemy starts or ends a Normal, Advance or Fall Back move, it may also shoot its Firestorm scatter laser at up to three other FLY enemies within 24\". Each extra target must be eligible, and those extra attacks hit only on unmodified 6s.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 120,
+    "name": "Way of the Shaper (Psychic)",
+    "effectSha256": "49d30b6e249ea4de46dea8f9596e2044a326737143e1a69bd5db36932c6cc38b",
+    "summary": "While leading, this model gives WRAITH CONSTRUCT models in its unit Feel No Pain 6+.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 121,
+    "name": "Bonesinger",
+    "effectSha256": "433d64cca18260da39da16f3963ef9ee0d079d9f9e21a9c5378f72fb001a874a",
+    "summary": "While within 3\" of a friendly WRAITH CONSTRUCT or ASURYANI VEHICLE unit, this model has Lone Operative unless it is leading a unit.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 122,
+    "name": "Psytronome Shaper",
+    "effectSha256": "439a3952b931e20f2a57fef267cd4f879ff2d9010c00d0eab03da5d31cc6882b",
+    "summary": "In your Command phase, choose a friendly WRAITH CONSTRUCT or ASURYANI VEHICLE model within 3\" to heal up to D3 wounds.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 123,
+    "name": "Crisis Commander",
+    "effectSha256": "24046b3774f15f4382aa29f37defe7e6b5ceefe00b95f8e19dcdea7ee1c04599",
+    "summary": "While leading, this model lets its unit’s models re-roll ranged Hit rolls of 1.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 124,
+    "name": "Workshop",
+    "effectSha256": "e7cc582fa6d189a08967670ed4cbc110e7dc274768063881446d2f9b6ca80db9",
+    "summary": "Set this unit’s parts as one group, with each part within 1\" of another. At the end of either player’s Movement phase, friendly ORKS VEHICLES within 6\" heal D3 wounds; each friendly vehicle unit may benefit only once per turn.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 125,
+    "name": "Fortification",
+    "effectSha256": "82d23023f4b9ce4180e5886866fa1baf51a974a0398f9bc4356da23cabb19abd",
+    "summary": "REVIEW: This Fortification entry uses different shooting and Fall Back terminology from the older exported version; reconcile it with current core rules before enabling it.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 126,
+    "name": "Ramshackle Cover",
+    "effectSha256": "a7adac263fe66cd52fd68b2f783ac8ac08561c62fe892caff7cb7a2240235e80",
+    "summary": "A target benefits from cover if this unit prevents the attacking model from seeing it fully.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 127,
+    "name": "Tectonic Fragdrill",
+    "effectSha256": "cc62fe8dfc66b56a90810e1770c874be4878729a48a1b46656ce919da6b589b3",
+    "summary": "Friendly GENESTEALER CULT INFANTRY models may set up or finish any kind of move on this Fortification’s floor sections.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 128,
+    "name": "Underground Egress",
+    "effectSha256": "d1f3a57e7b886a5035ca8d5ad892b1bf9034987022a55211a3e404050d9c71f1",
+    "summary": "When an enemy move ending within 8\" would remove one of your Cult Ambush markers, you may instead move it wholly within 8\" of this Fortification and more than 8\" horizontally from every enemy. If that setup is impossible, remove the marker normally.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 129,
+    "name": "Manufactorum Cover",
+    "effectSha256": "cc9dd5a40b12543d6620406e0399ccd393c5cbe9e7b440098f4a265414757a63",
+    "summary": "A model receiving a ranged attack gains cover if this Fortification prevents every model in the attacking unit from seeing it fully.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 130,
+    "name": "The Path Least Travelled",
+    "effectSha256": "488c7989d4ebbbf982a3ea6d9527d518ce615e15519255764a8ca222c6cf9d49",
+    "summary": "After both armies deploy and first turn is determined, you may redeploy one friendly Rangers or Shroud Runners unit. It may enter Strategic Reserves even if the usual allowance is already full.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 131,
+    "name": "Path of the Outcast",
+    "effectSha256": "35fd03abd88f8e0e42d2add05378b8a9c6e894ea98b3c98432a04bcd64040bcf",
+    "summary": "In the opponent’s Movement phase, after an enemy ends a Normal, Advance or Fall Back move within 8\", this model may make a Normal move up to D6\" if unengaged.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 132,
+    "name": "Ziggurat Dock",
+    "effectSha256": "a9f63c1f4d453b2af3688022d7967a6f6f6e6686de0c136603311a1432bc595f",
+    "summary": "One friendly Monolith, Obelisk, Tesseract Vault or Sentry Pylon may start on the ziggurat platform and gains HEAVY on ranged weapons while there. Friendly models may set up or finish any kind of move on its ramps or platforms.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 133,
+    "name": "Phased Cover",
+    "effectSha256": "cc9dd5a40b12543d6620406e0399ccd393c5cbe9e7b440098f4a265414757a63",
+    "summary": "A model receiving a ranged attack gains cover if this Fortification prevents every model in the attacking unit from seeing it fully.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 134,
+    "name": "Arcane Cover",
+    "effectSha256": "cc9dd5a40b12543d6620406e0399ccd393c5cbe9e7b440098f4a265414757a63",
+    "summary": "A model receiving a ranged attack gains cover if this Fortification prevents every model in the attacking unit from seeing it fully.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 135,
+    "name": "Webway Strike",
+    "effectSha256": "85322a43d84823be619db04a5a298e1a4b2afd3858bfea1aca6a975e2594998e",
+    "summary": "When a friendly AELDARI unit arrives from Strategic Reserves, you may set it wholly within 6\" of this Fortification, including inside the normal enemy exclusion distance and even within Engagement Range. If set up engaged this way, it counts as having charged that turn and is eligible to fight.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 136,
+    "name": "DEPLOYMENT",
+    "effectSha256": "6397cb20baf6ca7d744e04fc5da10c068b2701ca5fbf97651dbe9af0b4075d94",
+    "summary": "Set the two Wraithbone Arches with their upper tips no more than 1\" apart and statues facing opposite directions to form an arch. Treat the pair as one model.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 137,
+    "name": "Deadly Retinue (Pain)",
+    "effectSha256": "976ffad8248190cca004a7d0812adf1228d8f9e56e0cd71eec361e0ad23020fe",
+    "summary": "At the start of your Shooting phase or either player’s Fight phase, spend one Pain token to Empower this unit. While Empowered, Lhamaeans grant melee LETHAL HITS, Medusae grant ranged IGNORES COVER, Sslyth impose -1 to wound on incoming melee attacks, and Ur-ghuls grant Fights First; each benefit requires that model to remain present.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 138,
+    "name": "Court of the Archon",
+    "effectSha256": "35b5fbfb7071c0b67cbbf817df6d153855c46997e5698530c1dcea1304e404dd",
+    "summary": "A Character leading a unit containing any Lhamaean, Medusae, Sslyth or Ur-ghul has Feel No Pain 4+.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 139,
+    "name": "COURT OF THE ARCHON",
+    "effectSha256": "fe0127e49cf9211a06c25319fbc5fca72d041099b099fc930eeaa07245eed7d8",
+    "summary": "An Archon may lead this unit. Alternatively, at Declare Battle Formations, it may join Kabalite Warriors or Hand of the Archon led by an Archon. Only one Court may join each bodyguard; its models become part of that unit and increase its Starting Strength for the battle.",
+    "reusedCheckedVariant": false
+  },
+  {
+    "index": 140,
+    "name": "Summary Execution",
+    "effectSha256": "394d96164a2a546204360244c717d2f62187880548b7cdda10b4ae497d67d01b",
+    "summary": "Once per battle round, at any phase’s start, choose Battle-shocked friendly ASTRA MILITARUM INFANTRY or MOUNTED within 12\". Destroy one of its models, then remove its Battle-shocked state.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 141,
+    "name": "Political Overwatch",
+    "effectSha256": "7ea614a564dee4d96ccf7d65fd8f8f83faac0ef33557615ae30fa5fff1c60e85",
+    "summary": "While this model shares a unit with another OFFICER model, re-roll that unit’s Battle-shock tests.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 142,
+    "name": "ORDERS",
+    "effectSha256": "8fe501fa0abb3a1a94665f3837ef1b91ca3d9821169ae3a81da399cfddeb417e",
+    "summary": "This Officer issues one Order to a REGIMENT unit, choosing only Duty and Honour! or Fix Bayonets!.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 143,
+    "name": "Medicae Medi-packs",
+    "effectSha256": "0a21585d3fd649c5ce106376ba412c6cd6d5e77a2a1348537804e7c18084cc9a",
+    "summary": "While at least one Medicae Servitor remains, models in this unit have Feel No Pain 5+.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 144,
+    "name": "Mindlock",
+    "effectSha256": "4ac7d2b237d9715e4d4661e765b0105548ee422d1ccea4281ea4d1f1fdaa4e96",
+    "summary": "While the Quartermaster Revenant remains, improve this unit’s Medical scalpels’ WS by 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 145,
+    "name": "Heroic Example",
+    "effectSha256": "a63a673f26d56dd66f2b356695856f42f248b63a795d76ea79ba70bd701c13ee",
+    "summary": "While Minka Lesk is on the battlefield, re-roll Hit rolls for attacks made by models in this unit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 146,
+    "name": "Lesk’s Heroes",
+    "effectSha256": "700d24f1211f8d31e54622f32d2e4bc19269a4c0279c6f6fdd8d5d2b77dc6f00",
+    "summary": "Add 1 to this unit’s models’ Leadership and re-roll its Battle-shock and Leadership tests.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 147,
+    "name": "ORDERS",
+    "effectSha256": "8e50b0f84a31b875ae67d7728784466e7820acb6623dfb16b601a671dd223851",
+    "summary": "This unit’s Officer may issue two Orders to REGIMENT units, following Voice of Command timing and eligibility.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 148,
+    "name": "Regimental Banner",
+    "effectSha256": "244204efb9b04ff76a2dc4c61785442e5b9ac7c4c773f0aa5fb6c7bf326d16d6",
+    "summary": "Add 1 to the Objective Control of models in the bearer’s unit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 149,
+    "name": "Mobile Command Vehicle",
+    "effectSha256": "aa47d65848d8c62c7f1cf552ce39eeb0f362f29bcc8ef827e518e53b4a86afe2",
+    "summary": "In your Command phase, one OFFICER aboard this transport can issue Orders while embarked, measuring from and to the transport instead.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 150,
+    "name": "Earthshaker Rounds",
+    "effectSha256": "1ecc7f46c8e60719b0caac30df5308d5defd755c24cfeeaddb6dcedbb89346f8",
+    "summary": "After shooting in your Shooting phase, an enemy INFANTRY unit hit by this model’s earthshaker cannon suffers -2\" Move and -2 to Advance and Charge rolls through the end of your opponent’s next turn.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 151,
+    "name": "Reinforced Cover",
+    "effectSha256": "b7b06af7ae1735ffd4da9e36a8c83772000db35035b39e4270e2f2d07a8443ba",
+    "summary": "A model receiving a ranged attack gains cover if this Fortification prevents every model in the attacking unit from seeing it fully.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 152,
+    "name": "FORTIFICATION",
+    "effectSha256": "2e43d22b20f10ad4fd1b3398c3af34de2383f0af360e08cc0e678c034795a442",
+    "summary": "REVIEW: This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 153,
+    "name": "Flak Battery",
+    "effectSha256": "3e5418f42e39474f22473080d2defc62c849f013ffce1ef0797e5fe7b0becfe6",
+    "summary": "Re-roll this model’s Hit rolls against units that can FLY.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 154,
+    "name": "Furious Barrage",
+    "effectSha256": "6c48457ce5f24bf7c644e2a5e07f05f17382291dd632e5f00894de7b38327bfd",
+    "summary": "Re-roll Hit rolls for this model’s storm eagle rockets against enemy units containing at least five models.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 155,
+    "name": "Defence Searchlight",
+    "effectSha256": "5308c267f3da84cdebdca854ef9d95ae9163e9a904c7080b724ed03f220991cb",
+    "summary": "At the start of your Shooting phase, choose an enemy visible to the bearer within 24\". It cannot benefit from cover for that phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 156,
+    "name": "Sentinel Directives",
+    "effectSha256": "149aff2ef59494330e8b6ea3510d0544707affc9c07cc508daa27deef5e5d10d",
+    "summary": "When Fire Overwatch targets this unit, its attacks hit on unmodified 5+ rolls during that use.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 157,
+    "name": "Rolling Fortress",
+    "effectSha256": "cb443af6de9d4e72dcc7e9f219040d6bf3984f13f2c29a54700d404fbdd565e0",
+    "summary": "An ASTRA MILITARUM model receiving a ranged attack gains cover if this Arkurian Stormhammer prevents the entire attacking unit from seeing that model fully.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 158,
+    "name": "Pinning Bombardment",
+    "effectSha256": "594e28b1e31d6e4e917fc4615e7f8284e5331c74c6a9e252f7349a89f999fe38",
+    "summary": "After shooting in your Shooting phase, an enemy INFANTRY unit hit by this model’s Medusa siege cannon must take a Battle-shock test.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 159,
+    "name": "Recovery Vehicle",
+    "effectSha256": "6da96f4de9cc23f5455c9ff8ce21a788e83c0db74ff92c21548c9c0880a9de1a",
+    "summary": "At the end of your Movement phase, choose a friendly ASTRA MILITARUM VEHICLE model within 3\" to recover up to D3 wounds. A model can receive this repair only once that turn.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 160,
+    "name": "Ancient Conquest",
+    "effectSha256": "6f3b72b2ae1b8a8c52437b4f0bbc93c4f73889a409be967896b6127ef5938951",
+    "summary": "Against an enemy unit in its own deployment zone, this model re-rolls Hit rolls of 1 and Wound rolls of 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 161,
+    "name": "Blistering Advance",
+    "effectSha256": "27f6ea3a9445d2316b86db2120815cd78973b4bb4ee061f6a54fd12ebd06a453",
+    "summary": "Passengers may leave this transport after it Advances, using the shock disembark mode for that move.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 162,
+    "name": "Tracking Target",
+    "effectSha256": "871c3855ba433e54d8e8e19bfa406b217f539085e5933a8bdfc2be683076bd85",
+    "summary": "When chosen to shoot after staying stationary that turn, this model’s Colossus siege mortar gains ANTI-MONSTER 5+ and ANTI-VEHICLE 5+ for those attacks.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 163,
+    "name": "Fire Support",
+    "effectSha256": "924f6ca0dae35b897d533cbadbae2de9f708151f9b19509e737784f36272896d",
+    "summary": "After this model shoots in your Shooting phase, choose an enemy it hit. Until the phase ends, friendly models that disembarked from this transport this turn may re-roll Wound rolls against that enemy.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 164,
+    "name": "Grenadiers",
+    "effectSha256": "6233167ea05cd87bf56cf66e7ffa0222572e78714296ac6d7f1a2b82a8cd6e2a",
+    "summary": "Once per turn, you may use the Grenade Stratagem on this unit for 0CP. Check the current Grenade/Explosives naming equivalence.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 165,
+    "name": "Vox-caster",
+    "effectSha256": "f2e2351f50fee680f8920d6c2bbfd6505f42c3569c5c9d7439e34f4321b8697b",
+    "summary": "When a Stratagem targets the bearer’s unit, roll a die, adding 1 if a friendly OFFICER is within 6\". On 5+, gain 1CP.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 166,
+    "name": "GRENADIER SQUAD",
+    "effectSha256": "405671405dab7ea612be3bc35e6fa2bdb3bdec755961018be035dafce3884a14",
+    "summary": "A Leader permitted to join Krieg Combat Engineers may join this unit instead.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 167,
+    "name": "Pinning Bombardment",
+    "effectSha256": "5e31e573af1bdc50b0a52e79a93d4b91357d6b0376111fb70a173c8098112628",
+    "summary": "After shooting in your Shooting phase, an enemy INFANTRY unit hit by this model’s Dominus triple bombard must take a Battle-shock test.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 168,
+    "name": "Earthshaker Rounds",
+    "effectSha256": "38f5b6a1858a507f27d9a46a039ecfb08e3d49860d4bf61bf4161e0ca43d9283",
+    "summary": "After shooting in your Shooting phase, an INFANTRY unit hit by this model’s earthshaker cannon becomes shaken through the end of your opponent’s next turn: reduce its Move by 2\" and its Advance and Charge rolls by 2.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 169,
+    "name": "Meteoric Descent",
+    "effectSha256": "574b039dc859e1c0afdac75c8061f48d8e34c1eabc4a3a51eeeddbbdeb68d1e1",
+    "summary": "When using Deep Strike, this model may arrive more than 6\" from all enemies instead of the usual distance. If it does, it cannot declare a charge for the remainder of that turn.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 170,
+    "name": "Mark the Target",
+    "effectSha256": "abce8c2f111f96e92310ad28b2e29bd2653e8952002e98a25e090a8b3e8aac7b",
+    "summary": "When this unit remains stationary, its models’ ranged weapons gain DEVASTATING WOUNDS until your next Movement phase starts.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 171,
+    "name": "SNIPER TEAMS",
+    "effectSha256": "7efd563de077bea661dabfc1bc2dbd0f0e6e05d40eac5a5203b805391fbc97a1",
+    "summary": "For transport capacity, treat each Elysian Sniper Team model as one Heavy Weapons Team model.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 172,
+    "name": "Mount Up!",
+    "effectSha256": "7ca3a4fac561dd154973fd8c571529b33451cbbaa6636efa858753333467131b",
+    "summary": "At the end of the opponent’s Movement phase, an empty transport may embark one friendly ASTRA MILITARUM INFANTRY unit wholly within 6\". The unit cannot be ARTILLERY or be within enemy Engagement Range.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 173,
+    "name": "Suppression Bombardment",
+    "effectSha256": "b60d8eee965fe95f98f79cf3d6aff2ac1d2bc038d6de44530345d4d05a5cf3db",
+    "summary": "After shooting in your Shooting phase, choose a unit hit by the Griffon heavy mortar, excluding MONSTERS and VEHICLES. Until your next turn starts, its attacks suffer -1 to hit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 174,
+    "name": "Subterranean Assault",
+    "effectSha256": "6c59a3f619c56d3eea4b392766f3e6b137d6dccd78637ef69bdef6c84be75797",
+    "summary": "When this model arrives by Deep Strike, you may also place one friendly ASTRA MILITARUM INFANTRY unit from Strategic Reserves wholly within 9\" of it and more than 8\" from every enemy unit.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 175,
+    "name": "Rearm, Reload, Fire",
+    "effectSha256": "6d580b78f22d2c07af4e539a5b875b4e9d49c3e7dcc18d5fdd22242f52619e4b",
+    "summary": "If this model has an Order and stayed stationary this turn, its ranged weapons gain SUSTAINED HITS 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 176,
+    "name": "ARTILLERY TEAM",
+    "effectSha256": "0276f0b7648582caf174ff23a1ff373a0bba8a413363e7d2c455efbae1e889db",
+    "summary": "Use three Crew tokens when this model is set up. Remove a token for each wound lost; the model itself represents the fourth and final wound.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 177,
+    "name": "Suppression Bombardment",
+    "effectSha256": "152ac63c139f6c7d5aa49c510d42abd13c73b47d53f91d0ca49d466f7bdeb2d2",
+    "summary": "After shooting in your Shooting phase, choose a unit hit by this model, excluding MONSTERS and VEHICLES. Its attacks suffer -1 to hit until your next turn starts.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 178,
+    "name": "ARTILLERY TEAM",
+    "effectSha256": "a3c3a5a2f6aa99f2d7d7b79af4238e3fd8b266714e5c3f38f1be4d7a6a802622",
+    "summary": "Start this model with three Crew tokens. Remove one per lost wound; the model represents its last wound.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 179,
+    "name": "Battlefield Control",
+    "effectSha256": "6c731c67c3fa76c54cfba5c287cfcad085bb5970a373a959fcc5b4c63b8a564b",
+    "summary": "While this model is in range of an objective you control, re-roll its ranged Hit rolls of 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 180,
+    "name": "Overwhelming Short-range Firepower",
+    "effectSha256": "b5882e41bd0c55779e791c4a23ad382621e73c78b15979397577c90f8ca5fd6e",
+    "summary": "Against the closest eligible enemy unit, this model re-rolls Hit rolls of 1 and Wound rolls of 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 181,
+    "name": "Tank Hunter",
+    "effectSha256": "f6892aff379cdcdc64d39217daee2f722827cc8d64348dac4b18d1beeadfc2c9",
+    "summary": "Re-roll Hit rolls for this model’s Macharius twin vanquisher cannon against MONSTER or VEHICLE units.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 182,
+    "name": "Armoured Aggressor",
+    "effectSha256": "32430e80355d96026a3abeaf4afa5c39b4162ee63ce16f0b2a1b20cae348ec8d",
+    "summary": "This model ignores the ranged Hit-roll penalty caused by being within enemy Engagement Range.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 183,
+    "name": "Rugged Reliability",
+    "effectSha256": "877998548b3aa787f8c19ea6ca894ea99018541f6e7f050fd4b48817e1c8402c",
+    "summary": "Ranged attacks against this model have their Armour Penetration worsened by 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 184,
+    "name": "Battlefield Dominance",
+    "effectSha256": "17b762d7ee64a15e99c854df56756a6bed6936c17f5279d15035381e5a5068f1",
+    "summary": "Against an enemy within half range, this model’s ranged weapons gain IGNORES COVER.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 185,
+    "name": "Armoured Defender",
+    "effectSha256": "c6238e937320412a00a720805a21697de90c63d30a89002069094b1738d5520b",
+    "summary": "When Fire Overwatch targets this model, its attacks hit on unmodified rolls of 5+ during that use.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 186,
+    "name": "Explosive Death",
+    "effectSha256": "5dadd7751486f11b22a57035464eecb04d73ad5aa97baf86e8b6e335d9072d86",
+    "summary": "When destroyed, roll a die. On 3+, keep the model until the attacker’s unit finishes its attacks, then fire the inferno gun as in your Shooting phase, using full wounds. Remove the model after shooting.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 187,
+    "name": "Siege Bombardment",
+    "effectSha256": "19df64d8b965b85bf11c28f060be65a51e1bffa48da1539e5b1764855d14de40",
+    "summary": "After this unit shoots in your Shooting phase, choose an enemy it hit and have that enemy take a Battle-shock test.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 188,
+    "name": "Armoured Frontis",
+    "effectSha256": "b9b595b9ce07546cab372d5357927b657de2fe536fde3df5c3add27f539dc142",
+    "summary": "Reduce the Damage of each attack allocated to this model by 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 189,
+    "name": "Desert Riders",
+    "effectSha256": "eaeec25946bf88acaeb37b8fccf9e04c055fd23e21c5e4fa769d4c6fb1e215fc",
+    "summary": "This unit may ignore any Move, Advance-roll and Charge-roll modifiers. It can also shoot and declare a charge after falling back that turn.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 190,
+    "name": "Mindlock",
+    "effectSha256": "58873d26a7b4c0685ab0fe9f7a31d05b6bf7b9efb251e2cf06cc8e9b7ca3c53b",
+    "summary": "While a Tech-Priest Enginseer leads this unit, improve the BS and WS of Munitorum Servitors’ ranged and melee weapons by 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 191,
+    "name": "SERVITOR RETINUE",
+    "effectSha256": "d6281a9e78fd6b6f10b936c92c92b58ad4f36d26559d46cd23c7c96534b0e70a",
+    "summary": "At the start of Declare Battle Formations, this unit may join a unit led by a Regimental Enginseer. Only one Munitorum Servitors unit may join each such bodyguard; the models count as part of it and increase its Starting Strength for the battle.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 192,
+    "name": "Targeting Coordinates",
+    "effectSha256": "e4a9f5d6df06e13f715b0e052701d1edd3429a1ead662772fefd8309fe8687b8",
+    "summary": "While this model has an Order, its Praetor launcher ignores the Hit-roll penalty for attacking an enemy it cannot see.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 193,
+    "name": "Powerful Volley",
+    "effectSha256": "35847cdccfbdc83f8a2c11607ea476b79feabdae0d195c471b8b92e69266b12a",
+    "summary": "While this unit has an Order and stayed stationary that turn, its HEAVY weapons gain LETHAL HITS.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 194,
+    "name": "Artillery Commander",
+    "effectSha256": "be470978b012103ccf7f94aaa7a96f8335427a0d317c90cfb385ccc60b1e165f",
+    "summary": "At the start of your Shooting phase, the Master of Ordnance may mark a visible enemy within 30\" not already chosen by this ability that phase. Friendly ASTRA MILITARUM ARTILLERY models’ Blast weapons gain SUSTAINED HITS 1 against it for that phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 195,
+    "name": "Aeronautica Commander",
+    "effectSha256": "a8d209821def08c1c63032a6da2b1839ea10bd9eaddb165d3e394ce810b6f3b1",
+    "summary": "At the start of your Shooting phase, the Officer of the Fleet may choose a visible enemy within 30\". Friendly ASTRA MILITARUM AIRCRAFT models gain +1 to ranged Hit rolls against that enemy for the phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 196,
+    "name": "Divination (Psychic)",
+    "effectSha256": "9ff48f366f71b131db362dc2e061fb2805e8cd040a0801bcef610fc183d4f651",
+    "summary": "Enemy Reinforcements cannot be set up within 12\" of this unit’s Astropath model.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 197,
+    "name": "ATTACHÉS",
+    "effectSha256": "15eaf1d28178109d7c31a602b37a7460fa2442a1b8824059b4ea80353b21d824",
+    "summary": "At Declare Battle Formations’ start, join this unit to one Command Squad; only one Attaché unit may join each squad. Its models become part of the squad and increase its Starting Strength, and may share its transports. If no joining is possible, this unit cannot take part and counts as destroyed.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 198,
+    "name": "Auspex Surveyor",
+    "effectSha256": "989dc2bf2a72f14aeae730e1110f821a8073c63b85cafee81464894919c71b23",
+    "summary": "After this model shoots, choose an enemy unit it hit. That enemy cannot benefit from cover for the remainder of the phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 199,
+    "name": "Outflank",
+    "effectSha256": "9582ea865131664e03e16c7cace6ad4a7a6894bb9f545c25f3091ba3a7e1e579",
+    "summary": "When arriving from Strategic Reserves, this model may enter your opponent’s deployment zone. All other arrival restrictions still apply.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 200,
+    "name": "Powerlifter Charge",
+    "effectSha256": "95b0d2e50a14a6d605eb79409212d0f27dde72b5d636d36beeb088a040466866",
+    "summary": "After this model charges, choose an enemy unit within its Engagement Range and roll a die: 2–5 causes D3 mortal wounds; 6 causes 3 mortal wounds. A 1 has no effect.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 201,
+    "name": "Close-range Devastation",
+    "effectSha256": "2b2c061693a0bcf0f4fdc0ccabe962747291659f01d44cca6e72f9c09cde2a91",
+    "summary": "Re-roll Hit rolls for this model’s Stormblade plasma blastgun when the target is within half range.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 202,
+    "name": "Tank Hunter",
+    "effectSha256": "2b84ee6d3b27f2d20e42755be9d7d4176f4a5fc03fcecc1664de175b172ae0fa",
+    "summary": "Add 1 to Wound rolls for this model’s ranged attacks against VEHICLE units.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 203,
+    "name": "Sentry Programming",
+    "effectSha256": "8350f38173ae97d866f561bb26ffc268556e5e95c50ee4d67780d78f0e2c69d3",
+    "summary": "This unit can receive Fire Overwatch for 0CP even if another unit already received it that phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 204,
+    "name": "Turbo-boost",
+    "effectSha256": "f33ee3478a1da6b80613b99637ab3821b69a9ec57c26a477f48ba241ae6946e7",
+    "summary": "When this model Advances, replace the Advance die with a 6\" increase to its Move characteristic for the phase.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 205,
+    "name": "Mobile Hunter-killer",
+    "effectSha256": "47ab51bf6e70bc32fae29692b296d8c998d5047d00d4e3ab7540edc02cd48c04",
+    "summary": "Re-roll this model’s Wound rolls against MONSTER or VEHICLE units.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 206,
+    "name": "Support Vehicle",
+    "effectSha256": "3a380dbe4ab4f1d1818bbc5d65ac9f9f10a0525ddad3666e0486392869e367ba",
+    "summary": "In your Command phase, choose an ASTRA MILITARUM VEHICLE model within 3\": heal up to D3 wounds and give it re-rolls of Hit rolls of 1 until your next Command phase starts. Each model can receive this once per Command phase, and cannot also receive Omnissiah’s Blessing that turn.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 207,
+    "name": "Power Overload",
+    "effectSha256": "e2b32c337bac45590f9639b2552669610ecb7818eef3f560aeb8e69163da15f4",
+    "summary": "Re-roll this model’s Damage rolls against MONSTER or VEHICLE units.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 208,
+    "name": "Aerial Deployment",
+    "effectSha256": "b3bd9231f0b5ef54cf353aea150a20b212336ad0932a991e4d5684a1f76d175e",
+    "summary": "If the model began the game hovering and in Strategic Reserves, it may arrive in the Reinforcements step of your first, second or third Movement phase, regardless of mission rules.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 209,
+    "name": "Fire Support",
+    "effectSha256": "f66546ec906f0a778468dac3c8770a179a7b9f846f9d61af1b6f930ba006b2ff",
+    "summary": "After shooting in your Shooting phase, choose an enemy this model hit during that phase. Until the phase ends, friendly models that disembarked from this transport this turn may re-roll Wound rolls against that enemy.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 210,
+    "name": "Anti-armour Gunship",
+    "effectSha256": "be2ebb406be444224b9cb096085591e3b4b5639317fa21ba791b87b9689db36b",
+    "summary": "For this model’s ranged attacks allocated to a MONSTER or VEHICLE model, re-roll Damage rolls of 1.",
+    "reusedCheckedVariant": true
+  },
+  {
+    "index": 211,
+    "name": "Gunship Barrage",
+    "effectSha256": "dfcb7d06eda99d41da255624caba59ee08315d864670632806956c8fe78f78da",
+    "summary": "After this model shoots in your Shooting phase, choose an enemy it hit and have that enemy take a Battle-shock test.",
+    "reusedCheckedVariant": true
+  }
+]

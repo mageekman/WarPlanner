@@ -42,3 +42,4 @@ test('an open quiz returns to setup when catalog content changes, instead of sho
 test('unchanged content preserves an active quiz, while replacement rule arrays invalidate it without a generation counter',()=>{
  const h=harness(false);h.render();h.start({});assert.match(h.render(),/class="practice-options"/);assert.match(h.render(),/class="practice-options"/);h.context.rules=[];assert.match(h.render(),/The rules have changed/);
 });
+test('Legends are opt-in and changing the checkbox rebuilds the bank',()=>{const h=harness();const initial=h.render();assert.match(initial,/name="practice_legends"/);assert.equal(h.calls.at(-1).includeLegends,false);h.change({practice_legends:'on'});h.render();assert.equal(h.calls.at(-1).includeLegends,true);assert.equal(h.calls.length,2);h.change({});h.render();assert.equal(h.calls.at(-1).includeLegends,false);assert.equal(h.calls.length,3);});

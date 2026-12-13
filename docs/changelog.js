@@ -2,7 +2,10 @@
 (function(root){
  'use strict';
  const version='1.0.1';
- const entries=[{date:'2026-12-12',label:'December 12, 2026',version,title:'Bring your Knights',items:[
+ const entries=[{date:'2026-12-12',label:'December 12, 2026',version,title:'Knights, Legends and old favourites',items:[
+  ['Legends units','Legends are here! Add old favourites to your lists and find their rules in Guided Play. They have a gold Legends tag so they’re easy to spot.'],
+  ['Legends practice','Want to quiz yourself on Legends too? Tick Include Legends units in practice setup. It’s off by default and works for your lists, whole factions and opponent practice.'],
+  ['A note on older rules','Some Legends wording hasn’t kept up with the main rules. We’ve checked the abilities and attachment options, added notes where the published wording is confusing, and left a few source gaps flagged rather than guessing.'],
   ['Allied Knights','You can now add Imperial Knights to your Imperial lists and Chaos Knights to your Chaos lists. Search for them when adding units, or import a list that includes them. Their own datasheets and abilities come along too.']
  ]},{date:'2026-12-11',label:'December 11, 2026',version:'1.0.0',title:'Guide improvements, report updates and performance refinements',items:[
   ['Chaos Space Marines','Add allied Chaos Daemons through unit search or list import. Allies use their Daemons datasheets and abilities, with Daemonic Pact reminders for points, Battleline requirements, Warlord restrictions, and enhancements.'],
@@ -34,6 +37,6 @@
  if(typeof module!=='undefined'&&module.exports){module.exports={entries,render,version};return;}
  let dialog=null;
  function open(){if(!dialog){dialog=document.createElement('dialog');dialog.className='changelog-dialog';dialog.setAttribute('aria-labelledby','changelog-title');dialog.innerHTML=render();document.body.append(dialog);}if(!dialog.open)dialog.showModal();}
- document.addEventListener('click',event=>{if(event.target.closest?.('[data-open-changelog]'))open();else if(event.target.closest?.('[data-close-changelog]'))dialog?.close();});
+ document.addEventListener('click',event=>{if(event.target.closest?.('[data-open-changelog]')){event.preventDefault();open();}else if(event.target.closest?.('[data-close-changelog]'))dialog?.close();});
  root.WarPlannerChangelog={open};
 })(typeof window!=='undefined'?window:globalThis);

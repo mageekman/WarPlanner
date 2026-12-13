@@ -1,0 +1,42 @@
+[
+  {
+    "file": "Source.csv",
+    "sha256": "d02785aff7b12ecaa775c9f817be5dc5c4eb385a62d1996dff5b5770f7c3ba3e",
+    "rows": 70
+  },
+  {
+    "file": "Factions.csv",
+    "sha256": "d5038518059e5deeafa8d74e814a51598929a45c2864d3056c92c8629e7d4608",
+    "rows": 25
+  },
+  {
+    "file": "Datasheets.csv",
+    "sha256": "0454907fdfd18d05fcef41fd3dfb6c3bdfab46ca6c98869d0ed5b1f29c2ad195",
+    "rows": 1487
+  },
+  {
+    "file": "Datasheets_keywords.csv",
+    "sha256": "6631ddb62b387a55795b5c615de94c3517f3f88d057c08c9709f76a83e21aa95",
+    "rows": 12257
+  },
+  {
+    "file": "Datasheets_models.csv",
+    "sha256": "6d5218706144747cce667c708cf5521360057975f6195b3a3a342b847024adf0",
+    "rows": 1656
+  },
+  {
+    "file": "Datasheets_models_cost.csv",
+    "sha256": "87490356ef9c78a36bcb7ccdf72272a5a3bedc1a91f07690261e45f6c7950f2c",
+    "rows": 5441
+  },
+  {
+    "file": "Datasheets_abilities.csv",
+    "sha256": "d6f4f5bbc73665adea3f2c7692a8e1571eab37280f6e36495ecc3c09d6faeca5",
+    "rows": 6482
+  },
+  {
+    "file": "Abilities.csv",
+    "sha256": "5a8ef44748f8ede6a846e9db2a423a9cd188f28d8fe798ad363b560d1ebb2b46",
+    "rows": 289
+  }
+]

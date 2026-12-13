@@ -1,0 +1,1868 @@
+[
+  {
+    "key": "unit:waha-legends-000002088-adeptus-custodes",
+    "name": "Aleya",
+    "faction": "Adeptus Custodes",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Aleya",
+    "pageSha256": "dc41c057526b6df5d6d14ebf32add350fe46218519cd50e4a150015c6052ffe5",
+    "targets": [
+      {
+        "id": "prosecutor-squad",
+        "name": "Prosecutor Squad",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Prosecutor-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "vigilator-squad",
+        "name": "Vigilator Squad",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Vigilator-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "witchseeker-squad",
+        "name": "Witchseeker Squad",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Witchseeker-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002519-adeptus-custodes",
+    "name": "Valerian",
+    "faction": "Adeptus Custodes",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Valerian",
+    "pageSha256": "c4b64581319a2306fadbee20d881307e079359bccd81fc5ae07f88ef3a38156f",
+    "targets": [
+      {
+        "id": "custodian-guard-sodality",
+        "name": "Custodian Guard Sodality",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000004250-adeptus-custodes",
+        "name": "Custodian Guard Sodality with Adrasite Spears",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Adrasite-Spears",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000004263-adeptus-custodes",
+        "name": "Custodian Guard Sodality with Pyrithite Spears",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Pyrithite-Spears",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "custodian-wardens",
+        "name": "Custodian Wardens",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Wardens",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000004260-adeptus-custodes",
+        "name": "Sagittarum Custodians Sodality",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Sagittarum-Custodians-Sodality",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "sentinel-guard-sodality",
+        "name": "Sentinel Guard Sodality",
+        "faction": "Adeptus Custodes",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Sentinel-Guard-Sodality",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000570-aeldari",
+    "name": "Illic Nightspear",
+    "faction": "Aeldari",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Illic-Nightspear",
+    "pageSha256": "fbdaecc7b322481a1acdf9f9fd2d18e582b6138aff027a2f68515fe7f324ccff",
+    "targets": [
+      {
+        "id": "rangers",
+        "name": "Rangers",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Rangers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000573-aeldari",
+    "name": "Karandras",
+    "faction": "Aeldari",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Karandras",
+    "pageSha256": "a8dba1850388e6b0608493d4b45e07cf4521be91e8a5785e577be04e14804b8a",
+    "targets": [
+      {
+        "id": "striking-scorpions",
+        "name": "Striking Scorpions",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Striking-Scorpions",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000580-aeldari",
+    "name": "Autarch Skyrunner",
+    "faction": "Aeldari",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Autarch-Skyrunner",
+    "pageSha256": "979a3a613f19891796c3596aeddc538d63148dc4bf916ec5b2d3ff7e110e94ba",
+    "targets": [
+      {
+        "id": "waha-legends-000000629-aeldari",
+        "name": "Corsair Cloud Dancer Band",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Corsair-Cloud-Dancer-Band",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "windriders",
+        "name": "Windriders",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Windriders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000630-aeldari",
+    "name": "Irillyth",
+    "faction": "Aeldari",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Irillyth",
+    "pageSha256": "70a7241949ad7dd9025569e73ca116cb99e486055802d105756d40731b3da4c8",
+    "targets": [
+      {
+        "id": "waha-legends-000000615-aeldari",
+        "name": "Shadow Spectres",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Shadow-Spectres",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001400-aeldari",
+    "name": "Bonesinger",
+    "faction": "Aeldari",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Bonesinger",
+    "pageSha256": "a695e48e3e816c28cc0768563cd6cfa52fa285db7da39207fd8bd6bac6c53da8",
+    "targets": [
+      {
+        "id": "wraithblades",
+        "name": "Wraithblades",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wraithblades",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "wraithguard",
+        "name": "Wraithguard",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wraithguard",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "wraithlord",
+        "name": "Wraithlord",
+        "faction": "Aeldari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wraithlord",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000713-astra-militarum",
+    "name": "‘Iron Hand’ Straken",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Iron-Hand-Straken",
+    "pageSha256": "fe2ffd467ac8e5d16ab0fffdc17946e4b5bb1c9169b5aacfd8129a448db7ae20",
+    "targets": [
+      {
+        "id": "catachan-jungle-fighters",
+        "name": "Catachan Jungle Fighters",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Catachan-Jungle-Fighters",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000714-astra-militarum",
+    "name": "Sergeant Harker",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Sergeant-Harker",
+    "pageSha256": "3fadd83be5dc40bb8d372ffb090c432c3103d0f2c97702dda83a1f58f22cd3b1",
+    "targets": [
+      {
+        "id": "catachan-jungle-fighters",
+        "name": "Catachan Jungle Fighters",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Catachan-Jungle-Fighters",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002375-astra-militarum",
+    "name": "Quartermaster Cadre Squad",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Quartermaster-Cadre-Squad",
+    "pageSha256": "570809861de124911a15793a70a77d7d178d7129f670f0dbf5e13bb4f1cec287",
+    "targets": [
+      {
+        "id": "waha-legends-000002374-astra-militarum",
+        "name": "Death Korps Grenadier Squad",
+        "faction": "Astra Militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Death-Korps-Grenadier-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "death-korps-of-krieg",
+        "name": "Death Korps of Krieg",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Death-Korps-Of-Krieg",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "krieg-combat-engineers",
+        "name": "Krieg Combat Engineers",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Krieg-Combat-Engineers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002378-astra-militarum",
+    "name": "Death Rider Commissar",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Death-Rider-Commissar",
+    "pageSha256": "914e6b42835a2db85bdb66825890addf7c50fa504c6468c08cb4f31f70d7108b",
+    "targets": [
+      {
+        "id": "death-riders",
+        "name": "Death Riders",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Death-Riders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000003922-astra-militarum",
+    "name": "Hell’s Last",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Hell-s-Last",
+    "pageSha256": "167285c0d820260c3ddc725531ede3ce97bdc70d9d4f50aee64faa6326584c30",
+    "targets": [
+      {
+        "id": "cadian-shock-troops",
+        "name": "Cadian Shock Troops",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Cadian-Shock-Troops",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000003937-astra-militarum",
+    "name": "Provisionally Prepared",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Provisionally-Prepared",
+    "pageSha256": "4953d26ebc5109ea70fce694ebb0911adb762feee86a0debc64d168b227b88b1",
+    "targets": [
+      {
+        "id": "ratlings",
+        "name": "Ratlings",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Ratlings",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000004244-astra-militarum",
+    "name": "Ciaphas Cain",
+    "faction": "Astra Militarum",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Ciaphas-Cain",
+    "pageSha256": "88acf3299f8d0d6278604ce80ed8ec98c5813fe879822682e963d0ffe78311f0",
+    "targets": [
+      {
+        "id": "cadian-shock-troops",
+        "name": "Cadian Shock Troops",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Cadian-Shock-Troops",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "catachan-jungle-fighters",
+        "name": "Catachan Jungle Fighters",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Catachan-Jungle-Fighters",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "death-korps-of-krieg",
+        "name": "Death Korps of Krieg",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Death-Korps-Of-Krieg",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "kasrkin",
+        "name": "Kasrkin",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Kasrkin",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "tempestus-scions",
+        "name": "Tempestus Scions",
+        "faction": "astra militarum",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Tempestus-Scions",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001579-imperial-agents",
+    "name": "Inquisitor Eisenhorn",
+    "faction": "Imperial Agents",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitor-Eisenhorn",
+    "pageSha256": "e898939e3b9668c1755c085accc57b4b39d84104d3497e34cdce588e3ae6bc36",
+    "targets": [
+      {
+        "id": "aquila-kill-team",
+        "name": "Aquila Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Aquila-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003828-imperial-agents",
+        "name": "Daemonhost",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Daemonhost",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "deathwatch-kill-team",
+        "name": "Deathwatch Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Deathwatch-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003822-imperial-agents",
+        "name": "Deathwatch Terminator Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Deathwatch-Terminator-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "exaction-squad",
+        "name": "Exaction Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Exaction-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003825-imperial-agents",
+        "name": "Fortis Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Fortis-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "imperial-navy-breachers",
+        "name": "Imperial Navy Breachers",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Imperial-Navy-Breachers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003826-imperial-agents",
+        "name": "Indomitor Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Indomitor-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "inquisitorial-agents",
+        "name": "Inquisitorial Agents",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitorial-Agents",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003824-imperial-agents",
+        "name": "Proteus Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Proteus-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003827-imperial-agents",
+        "name": "Spectrus Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Spectrus-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "subductor-squad",
+        "name": "Subductor Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Subductor-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "vigilant-squad",
+        "name": "Vigilant Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Vigilant-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002760-imperial-agents",
+    "name": "Inquisitor In Terminator Armour",
+    "faction": "Imperial Agents",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitor-In-Terminator-Armour",
+    "pageSha256": "156d7ced062a88465e2564605d5669652b32c27cc4723fd977b6bcc65ef206fb",
+    "targets": [
+      {
+        "id": "aquila-kill-team",
+        "name": "Aquila Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Aquila-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "deathwatch-kill-team",
+        "name": "Deathwatch Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Deathwatch-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003822-imperial-agents",
+        "name": "Deathwatch Terminator Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Deathwatch-Terminator-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "exaction-squad",
+        "name": "Exaction Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Exaction-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003825-imperial-agents",
+        "name": "Fortis Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Fortis-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "imperial-navy-breachers",
+        "name": "Imperial Navy Breachers",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Imperial-Navy-Breachers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003826-imperial-agents",
+        "name": "Indomitor Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Indomitor-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "inquisitorial-agents",
+        "name": "Inquisitorial Agents",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitorial-Agents",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003824-imperial-agents",
+        "name": "Proteus Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Proteus-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "sanctifiers-imperial-agents",
+        "name": "Sanctifiers",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Sanctifiers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "sisters-of-battle-squad",
+        "name": "Sisters of Battle Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Sisters-of-Battle-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003827-imperial-agents",
+        "name": "Spectrus Kill Team",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Spectrus-Kill-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "subductor-squad",
+        "name": "Subductor Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Subductor-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "vigilant-squad",
+        "name": "Vigilant Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Vigilant-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002763-imperial-agents",
+    "name": "Janus Draik",
+    "faction": "Imperial Agents",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Janus-Draik",
+    "pageSha256": "35e64d916b6d072d5f73e781a51dbf31e04c46535e9ca1b6cc0bd831c87df6d8",
+    "targets": [
+      {
+        "id": "imperial-navy-breachers",
+        "name": "Imperial Navy Breachers",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Imperial-Navy-Breachers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "voidsmen-at-arms",
+        "name": "Voidsmen-at-Arms",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Voidsmen-at-arms",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002764-imperial-agents",
+    "name": "Neyam Shai Murad",
+    "faction": "Imperial Agents",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Neyam-Shai-Murad",
+    "pageSha256": "ca51f99bddbe58def2ab8ebe7b344346c5b8e5fb851a66255c801ed057048f53",
+    "targets": [
+      {
+        "id": "imperial-navy-breachers",
+        "name": "Imperial Navy Breachers",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Imperial-Navy-Breachers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "voidsmen-at-arms",
+        "name": "Voidsmen-at-Arms",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Voidsmen-at-arms",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000003829-imperial-agents",
+    "name": "Jokaero Weaponsmith",
+    "faction": "Imperial Agents",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Jokaero-Weaponsmith",
+    "pageSha256": "3b3a2199d5bb8e23f35585903861004d3a88f2474fdf04a76da6dbd687d3e47f",
+    "targets": [
+      {
+        "id": "inquisitorial-agents",
+        "name": "Inquisitorial Agents",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitorial-Agents",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000004173-imperial-agents",
+    "name": "Inquisitor Ostromandeus",
+    "faction": "Imperial Agents",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitor-Ostromandeus",
+    "pageSha256": "4540b30c28ef9d078c474ccea8db24692062034c0805e87c081051b7f2bd1129",
+    "targets": [
+      {
+        "id": "exaction-squad",
+        "name": "Exaction Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Exaction-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "imperial-navy-breachers",
+        "name": "Imperial Navy Breachers",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Imperial-Navy-Breachers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "inquisitorial-agents",
+        "name": "Inquisitorial Agents",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Inquisitorial-Agents",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "sisters-of-battle-squad",
+        "name": "Sisters of Battle Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Sisters-of-Battle-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "subductor-squad",
+        "name": "Subductor Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Subductor-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "vigilant-squad",
+        "name": "Vigilant Squad",
+        "faction": "Imperial Agents",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/Vigilant-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001139-chaos-daemons",
+    "name": "Herald Of Slaanesh On Steed Of Slaanesh",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Herald-Of-Slaanesh-On-Steed-Of-Slaanesh",
+    "pageSha256": "7d21cd0da1b18a20f049de617ab3ae7b57132b2424e40c4befbbb67a0f5d0ee7",
+    "targets": [
+      {
+        "id": "seekers",
+        "name": "Seekers",
+        "faction": "Chaos Daemons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Seekers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000004039-chaos-daemons",
+    "name": "Chaos Lord On Disc Of Tzeentch",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chaos-Lord-On-Disc-Of-Tzeentch",
+    "pageSha256": "00e24a21246751e96e4c1faa5b5cbc1204d7c70d330153b97c7263ab9cc5c165",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chosen",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Legionaries",
+        "availableInNativeFaction": false
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000004040-chaos-daemons",
+    "name": "Chaos Lord On Juggernaut",
+    "faction": "Chaos Daemons",
+    "status": "needs-review",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chaos-Lord-On-Juggernaut",
+    "pageSha256": "133d1dfe129fae212fe36a5f48707d6e434d44dfe35321183da4b540ad751f37",
+    "targets": [],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Source has Leader but no attachment section; targets remain unset."
+  },
+  {
+    "key": "unit:waha-legends-000004041-chaos-daemons",
+    "name": "Chaos Lord On Palanquin Of Nurgle",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chaos-Lord-On-Palanquin-Of-Nurgle",
+    "pageSha256": "f745395baba5d36359c9f73e222a8220e80f2aa31a7d99fe963a7074691aa87e",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chosen",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Legionaries",
+        "availableInNativeFaction": false
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000004042-chaos-daemons",
+    "name": "Chaos Lord On Steed Of Slaanesh",
+    "faction": "Chaos Daemons",
+    "status": "needs-review",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chaos-Lord-On-Steed-Of-Slaanesh",
+    "pageSha256": "aae5614f0323d3e87c549e780de28c165207e25d3b4635c8d41ae055661adb9e",
+    "targets": [],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Source has Leader but no attachment section; targets remain unset."
+  },
+  {
+    "key": "unit:waha-legends-000004048-chaos-daemons",
+    "name": "Renegade Enforcer",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Renegade-Enforcer",
+    "pageSha256": "f2d28747d7b59ec28487629cc5387e9f0fbef2889464ec553f795d0555dd9571",
+    "targets": [
+      {
+        "id": "waha-legends-000004058-chaos-daemons",
+        "name": "Renegade Heavy Weapons Squad",
+        "faction": "Chaos Daemons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Renegade-Heavy-Weapons-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "traitor-guardsmen-squad",
+        "name": "Traitor Guardsmen Squad",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Traitor-Guardsmen-Squad",
+        "availableInNativeFaction": false
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000004049-chaos-daemons",
+    "name": "Rogue Psyker",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Rogue-Psyker",
+    "pageSha256": "f2a81d34241ac370d3f960c2df20cad9fc2e8554f04bee6173ee4d2e38d1d2c6",
+    "targets": [
+      {
+        "id": "accursed-cultists",
+        "name": "Accursed Cultists",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Accursed-Cultists",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "cultist-mob",
+        "name": "Cultist Mob",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Cultist-Mob",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "waha-legends-000004057-chaos-daemons",
+        "name": "Negavolt Cultists",
+        "faction": "Chaos Daemons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Negavolt-Cultists",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000004069-chaos-daemons",
+    "name": "Sorcerer On Disc Of Tzeentch",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Sorcerer-On-Disc-Of-Tzeentch",
+    "pageSha256": "72898299703e0855a928732c1de431e4da6c9a48fb754204e5c06f51bfd93b0b",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chosen",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Legionaries",
+        "availableInNativeFaction": false
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000004070-chaos-daemons",
+    "name": "Sorcerer On Palanquin Of Nurgle",
+    "faction": "Chaos Daemons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Sorcerer-On-Palanquin-Of-Nurgle",
+    "pageSha256": "09e7de05e5d56e60693d1730267ce4fe369d21f1cde19231778c98934ae0099c",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Chosen",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Legionaries",
+        "availableInNativeFaction": false
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000004071-chaos-daemons",
+    "name": "Sorcerer On Steed Of Slaanesh",
+    "faction": "Chaos Daemons",
+    "status": "needs-review",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Sorcerer-On-Steed-Of-Slaanesh",
+    "pageSha256": "ad68d264a29cf76475db309b0b77036a8e8f442810be87d1dca002a458106831",
+    "targets": [],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Source has Leader but no attachment section; targets remain unset."
+  },
+  {
+    "key": "unit:waha-legends-000000931-chaos-space-marines",
+    "name": "Chaos Lord On Bike",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Lord-On-Bike",
+    "pageSha256": "8ceaffa2986b2a967d5a743d5766eb900cd6dfcd9ef9c9ed3f016396566b83a4",
+    "targets": [
+      {
+        "id": "chaos-bikers",
+        "name": "Chaos Bikers",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Bikers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000932-chaos-space-marines",
+    "name": "Chaos Lord On Juggernaut",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Lord-On-Juggernaut",
+    "pageSha256": "3d35d206e7b06d86ba49b71fa9a15dbf0a6660cb5bc0f808c53ce6ab7fc477f5",
+    "targets": [
+      {
+        "id": "chaos-bikers",
+        "name": "Chaos Bikers",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Bikers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000933-chaos-space-marines",
+    "name": "Chaos Lord On Disc Of Tzeentch",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Lord-On-Disc-Of-Tzeentch",
+    "pageSha256": "cd4cb2299f2600e357e30c79182c84221f2f82c76322a8b38bffce26c5677c46",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chosen",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Legionaries",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "nemesis-claw",
+        "name": "Nemesis Claw",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Nemesis-Claw",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "red-corsairs-raiders",
+        "name": "Red Corsairs Raiders",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Red-Corsairs-Raiders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000934-chaos-space-marines",
+    "name": "Chaos Lord On Palanquin Of Nurgle",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Lord-On-Palanquin-Of-Nurgle",
+    "pageSha256": "9bfdb4eca485b7a2e51eb91bda0f7339e705a72b0396e7cd6acb1e2e2996895b",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chosen",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Legionaries",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "nemesis-claw",
+        "name": "Nemesis Claw",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Nemesis-Claw",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "red-corsairs-raiders",
+        "name": "Red Corsairs Raiders",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Red-Corsairs-Raiders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000935-chaos-space-marines",
+    "name": "Chaos Lord On Steed Of Slaanesh",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Lord-On-Steed-Of-Slaanesh",
+    "pageSha256": "e1e35f4d913d84678b6f49940a76a01142aed8916f0873184d152fcbd675b6f4",
+    "targets": [
+      {
+        "id": "chaos-bikers",
+        "name": "Chaos Bikers",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Bikers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000940-chaos-space-marines",
+    "name": "Sorcerer On Bike",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Sorcerer-On-Bike",
+    "pageSha256": "0aa8702cda132f72bc1c7b1c1aad89e6af9e1b75897395a3d66be1650ed6d8db",
+    "targets": [
+      {
+        "id": "chaos-bikers",
+        "name": "Chaos Bikers",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Bikers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000941-chaos-space-marines",
+    "name": "Sorcerer On Disc Of Tzeentch",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Sorcerer-On-Disc-Of-Tzeentch",
+    "pageSha256": "daa3e9812bd45a496779528f7fb74650f780317641d76bd2fe77399bc51aecd5",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chosen",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Legionaries",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "nemesis-claw",
+        "name": "Nemesis Claw",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Nemesis-Claw",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "red-corsairs-raiders",
+        "name": "Red Corsairs Raiders",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Red-Corsairs-Raiders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000942-chaos-space-marines",
+    "name": "Sorcerer On Palanquin Of Nurgle",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Sorcerer-On-Palanquin-Of-Nurgle",
+    "pageSha256": "8c46d2140406a4ea39986af637a77a612fdbe62386f78142f86d685e8dc17ec5",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chosen",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Legionaries",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "nemesis-claw",
+        "name": "Nemesis Claw",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Nemesis-Claw",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "red-corsairs-raiders",
+        "name": "Red Corsairs Raiders",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Red-Corsairs-Raiders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000943-chaos-space-marines",
+    "name": "Sorcerer On Steed Of Slaanesh",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Sorcerer-On-Steed-Of-Slaanesh",
+    "pageSha256": "5d55b929dc79a60c27153f5d9e68733fc38f57b4d058ea774813d88fb9250411",
+    "targets": [
+      {
+        "id": "chaos-bikers",
+        "name": "Chaos Bikers",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Bikers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001355-chaos-space-marines",
+    "name": "Exalted Champion",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Exalted-Champion",
+    "pageSha256": "41d6439ef594ad53280234abeaee865ff3dc284a3873d704246f569f7b0a8d5d",
+    "targets": [
+      {
+        "id": "chosen",
+        "name": "Chosen",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chosen",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "legionaries",
+        "name": "Legionaries",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Legionaries",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "nemesis-claw",
+        "name": "Nemesis Claw",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Nemesis-Claw",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "red-corsairs-raiders",
+        "name": "Red Corsairs Raiders",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Red-Corsairs-Raiders",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001600-chaos-space-marines",
+    "name": "Rogue Psyker",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+    "pageSha256": "e1a2b3bdceea05c53f97fcd66c53fab83f43c057f1907d9a754035eb552b920d",
+    "targets": [
+      {
+        "id": "accursed-cultists",
+        "name": "Accursed Cultists",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Accursed-Cultists",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "cultist-mob",
+        "name": "Cultist Mob",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000003713-chaos-space-marines",
+        "name": "Cultist Mob with Firearms",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000001601-chaos-space-marines",
+        "name": "Negavolt Cultists",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000002731-chaos-space-marines",
+    "name": "Renegade Enforcer",
+    "faction": "Chaos Space Marines",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+    "pageSha256": "6bf06225b1bc35a0def8b6671f8991dd49dcf6eea1ff267271e9d5d488d56789",
+    "targets": [
+      {
+        "id": "waha-legends-000002732-chaos-space-marines",
+        "name": "Renegade Heavy Weapons Squad",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "traitor-guardsmen-squad",
+        "name": "Traitor Guardsmen Squad",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Traitor-Guardsmen-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001037-death-guard",
+    "name": "Death Guard Chaos Lord",
+    "faction": "Death Guard",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Death-Guard-Chaos-Lord",
+    "pageSha256": "24864aada38f472099e783ecfd6ed14939bffeba321e94d8094042e4a3e5f899",
+    "targets": [
+      {
+        "id": "plague-marines",
+        "name": "Plague Marines",
+        "faction": "Death Guard",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Plague-Marines",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001038-death-guard",
+    "name": "Death Guard Chaos Lord In Terminator Armour",
+    "faction": "Death Guard",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Death-Guard-Chaos-Lord-In-Terminator-Armour",
+    "pageSha256": "71233bd046c998a5d7a9c98124110341797bba6a495eb7f6299e0c5b8f17833c",
+    "targets": [
+      {
+        "id": "blightlord-terminators",
+        "name": "Blightlord Terminators",
+        "faction": "Death Guard",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Blightlord-Terminators",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "deathshroud-terminators",
+        "name": "Deathshroud Terminators",
+        "faction": "Death Guard",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Deathshroud-Terminators",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001041-death-guard",
+    "name": "Death Guard Sorcerer In Terminator Armour",
+    "faction": "Death Guard",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Death-Guard-Sorcerer-In-Terminator-Armour",
+    "pageSha256": "88aade6e8c57f1c80df23f6d463e449709c02e89237fa666ffdf27d4252a616e",
+    "targets": [
+      {
+        "id": "blightlord-terminators",
+        "name": "Blightlord Terminators",
+        "faction": "Death Guard",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Blightlord-Terminators",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "deathshroud-terminators",
+        "name": "Deathshroud Terminators",
+        "faction": "Death Guard",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Deathshroud-Terminators",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000003592-death-guard",
+    "name": "Chaos Lord On Palanquin Of Nurgle",
+    "faction": "Death Guard",
+    "status": "needs-review",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Chaos-Lord-On-Palanquin-Of-Nurgle",
+    "pageSha256": "0d52d991a160b7ceca684ca775032ab0f71e49bd05f393321465d3f8778ab2f0",
+    "targets": [],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Source has Leader but no attachment section; targets remain unset."
+  },
+  {
+    "key": "unit:waha-legends-000003600-death-guard",
+    "name": "Sorcerer On Palanquin Of Nurgle",
+    "faction": "Death Guard",
+    "status": "needs-review",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/death-guard/Sorcerer-On-Palanquin-Of-Nurgle",
+    "pageSha256": "75ccf4cb8527c2d3ea0b66a8207bcf4b75c41e2252f1b74d6c69d0b90b1dc7fc",
+    "targets": [],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Source has Leader but no attachment section; targets remain unset."
+  },
+  {
+    "key": "unit:waha-legends-000000642-drukhari",
+    "name": "Urien Rakarth",
+    "faction": "Drukhari",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/drukhari/Urien-Rakarth",
+    "pageSha256": "ac6b3c97b138cb0e0c07feb35a3e542cddb1586f5ff894f9cadc2411ffb9d2bc",
+    "targets": [
+      {
+        "id": "wracks",
+        "name": "Wracks",
+        "faction": "Drukhari",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/drukhari/Wracks",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000373-grey-knights",
+    "name": "Kaldor Draigo",
+    "faction": "Grey Knights",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Kaldor-Draigo",
+    "pageSha256": "1764ef1650a79fe5e11f02c2bfb3ef0885c0d366a903622677ec7bce405bc149",
+    "targets": [
+      {
+        "id": "brotherhood-terminator-squad",
+        "name": "Brotherhood Terminator Squad",
+        "faction": "Grey Knights",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Brotherhood-Terminator-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "paladin-squad",
+        "name": "Paladin Squad",
+        "faction": "Grey Knights",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Paladin-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000377-grey-knights",
+    "name": "Brother-captain Stern",
+    "faction": "Grey Knights",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Brother-captain-Stern",
+    "pageSha256": "3fa8116aa193c02fcf971571f08cdca206f16223b55156d19706c67642ba7177",
+    "targets": [
+      {
+        "id": "brotherhood-terminator-squad",
+        "name": "Brotherhood Terminator Squad",
+        "faction": "Grey Knights",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Brotherhood-Terminator-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "paladin-squad",
+        "name": "Paladin Squad",
+        "faction": "Grey Knights",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Paladin-Squad",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000524-necrons",
+    "name": "Lord",
+    "faction": "Necrons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Lord",
+    "pageSha256": "1f547ed8482813087979966d96cfcfb02786d17f2e20e5042a8ddf483c95de6f",
+    "targets": [
+      {
+        "id": "immortals",
+        "name": "Immortals",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Immortals",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "lychguard",
+        "name": "Lychguard",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Lychguard",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "necron-warriors",
+        "name": "Necron Warriors",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Necron-Warriors",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000527-necrons",
+    "name": "Nemesor Zahndrekh",
+    "faction": "Necrons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Nemesor-Zahndrekh",
+    "pageSha256": "af0688304104eba0b249abc6d378f8146b318f92c9a3bd2bf66c0e5b1ce566b0",
+    "targets": [
+      {
+        "id": "immortals",
+        "name": "Immortals",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Immortals",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "lychguard",
+        "name": "Lychguard",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Lychguard",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "necron-warriors",
+        "name": "Necron Warriors",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Necron-Warriors",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000528-necrons",
+    "name": "Vargard Obyron",
+    "faction": "Necrons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Vargard-Obyron",
+    "pageSha256": "8344f72a6445012e149075e355d819dbde28d925c36e4f93a4bcbb22dca127f9",
+    "targets": [
+      {
+        "id": "immortals",
+        "name": "Immortals",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Immortals",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "lychguard",
+        "name": "Lychguard",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Lychguard",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "necron-warriors",
+        "name": "Necron Warriors",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Necron-Warriors",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000531-necrons",
+    "name": "Anrakyr The Traveller",
+    "faction": "Necrons",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Anrakyr-The-Traveller",
+    "pageSha256": "c373083c606f1f39f90a6e0a2faa62b97beeba78ff6627cad8f5ac6b494801b7",
+    "targets": [
+      {
+        "id": "immortals",
+        "name": "Immortals",
+        "faction": "Necrons",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Immortals",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000003-orks",
+    "name": "Warboss on Warbike",
+    "faction": "Orks",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Warboss-on-Warbike",
+    "pageSha256": "1648a74a06c2e12cddf2742a704cdaf7c904e8787ba995dcc84a15d5f6f77adb",
+    "targets": [
+      {
+        "id": "warbikers",
+        "name": "Warbikers",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Warbikers",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000009-orks",
+    "name": "Kaptin Badrukk",
+    "faction": "Orks",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Kaptin-Badrukk",
+    "pageSha256": "2b8458cb38dc12eb7b7598ec180a4725694aedbd6e76341b46540900fd10c2f4",
+    "targets": [
+      {
+        "id": "flash-gitz",
+        "name": "Flash Gitz",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Flash-Gitz",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000010-orks",
+    "name": "Boss Zagstruk",
+    "faction": "Orks",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Boss-Zagstruk",
+    "pageSha256": "1da3fb7ac4783854cfde3f5c617884c50c6de9e423e3540723f8cae5c6451677",
+    "targets": [
+      {
+        "id": "stormboyz",
+        "name": "Stormboyz",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Stormboyz",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000015-orks",
+    "name": "Mad Dok Grotsnik",
+    "faction": "Orks",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Mad-Dok-Grotsnik",
+    "pageSha256": "b452de9323917317c81d2e2002a1f2130119a6e939f1650f094d2176c4afad30",
+    "targets": [
+      {
+        "id": "boyz",
+        "name": "Boyz",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Boyz",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000000019-orks",
+        "name": "Burna Boyz",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Burna-Boyz",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "waha-legends-000000044-orks",
+        "name": "Lootas",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Lootas",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "nobz",
+        "name": "Nobz",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Nobz",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "tankbustas",
+        "name": "Tankbustas",
+        "faction": "Orks",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Tankbustas",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000003847-chaos-knights",
+    "name": "Renegade Enforcer",
+    "faction": "Chaos Knights",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Enforcer",
+    "pageSha256": "f92f1e736d465278ad760ddadaf7266364680479431dd6f8c72ab34e35b708db",
+    "targets": [
+      {
+        "id": "waha-legends-000003857-chaos-knights",
+        "name": "Renegade Heavy Weapons Squad",
+        "faction": "Chaos Knights",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Heavy-Weapons-Squad",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "traitor-guardsmen-squad",
+        "name": "Traitor Guardsmen Squad",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Traitor-Guardsmen-Squad",
+        "availableInNativeFaction": false
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000003848-chaos-knights",
+    "name": "Rogue Psyker",
+    "faction": "Chaos Knights",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Rogue-Psyker",
+    "pageSha256": "899a8a63fd08153b49d385131485177f5fcccf668ecd61d49418823e9f4e9cfc",
+    "targets": [
+      {
+        "id": "accursed-cultists",
+        "name": "Accursed Cultists",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Accursed-Cultists",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "cultist-mob",
+        "name": "Cultist Mob",
+        "faction": "Chaos Space Marines",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Cultist-Mob",
+        "availableInNativeFaction": false
+      },
+      {
+        "id": "waha-legends-000003856-chaos-knights",
+        "name": "Negavolt Cultists",
+        "faction": "Chaos Knights",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Negavolt-Cultists",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Cross-faction targets require independent army eligibility; this does not unlock those units."
+  },
+  {
+    "key": "unit:waha-legends-000000408-t-au-empire",
+    "name": "Aun’shi",
+    "faction": "T'au Empire",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Aun-shi",
+    "pageSha256": "5fb1879ae0a39bdea8e0505a53c200f2791b1b613dcb522e681bc6d0f6d329f8",
+    "targets": [
+      {
+        "id": "breacher-team",
+        "name": "Breacher Team",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Breacher-Team",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "kroot-carnivores",
+        "name": "Kroot Carnivores",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Kroot-Carnivores",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "kroot-farstalkers",
+        "name": "Kroot Farstalkers",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Kroot-Farstalkers",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "strike-team",
+        "name": "Strike Team",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Strike-Team",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000000439-t-au-empire",
+    "name": "Shas’o R’alai",
+    "faction": "T'au Empire",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Shas-o-R-alai",
+    "pageSha256": "07315f12a0b3fafcbea6576223341a5555f73567ec86f4a4807429b35d85bebf",
+    "targets": [
+      {
+        "id": "waha-legends-000000443-t-au-empire",
+        "name": "Xv9 Hazard Battlesuits",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Xv9-Hazard-Battlesuits",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000001477-t-au-empire",
+    "name": "Commander In Crisis Battlesuit",
+    "faction": "T'au Empire",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Commander-In-Crisis-Battlesuit",
+    "pageSha256": "88d545df420fc5e4c8e9493eb538410788e2b336253b53dc52d9ad89d6492833",
+    "targets": [
+      {
+        "id": "waha-legends-000000418-t-au-empire",
+        "name": "Crisis Battlesuits",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Crisis-Battlesuits",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "crisis-fireknife-battlesuits",
+        "name": "Crisis Fireknife Battlesuits",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Crisis-Fireknife-Battlesuits",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "crisis-starscythe-battlesuits",
+        "name": "Crisis Starscythe Battlesuits",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Crisis-Starscythe-Battlesuits",
+        "availableInNativeFaction": true
+      },
+      {
+        "id": "crisis-sunforge-battlesuits",
+        "name": "Crisis Sunforge Battlesuits",
+        "faction": "T'au Empire",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Crisis-Sunforge-Battlesuits",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  },
+  {
+    "key": "unit:waha-legends-000003597-thousand-sons",
+    "name": "Chaos Lord On Disc Of Tzeentch",
+    "faction": "Thousand Sons",
+    "status": "needs-review",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/thousand-sons/Chaos-Lord-On-Disc-Of-Tzeentch",
+    "pageSha256": "a846ca1fe3f02219176b9d3c4d1409b2eec21123451295f4b710dae485ab0600",
+    "targets": [],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": "Source has Leader but no attachment section; targets remain unset."
+  },
+  {
+    "key": "unit:waha-legends-000000499-tyranids",
+    "name": "Malanthrope",
+    "faction": "Tyranids",
+    "status": "source-checked",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/tyranids/Malanthrope",
+    "pageSha256": "d6f4af2e70d7fe8b01a4adc275beec7bc77585c78cc74323ad56b9343ab91e72",
+    "targets": [
+      {
+        "id": "venomthropes",
+        "name": "Venomthropes",
+        "faction": "Tyranids",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/tyranids/Venomthropes",
+        "availableInNativeFaction": true
+      }
+    ],
+    "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+    "note": ""
+  }
+]

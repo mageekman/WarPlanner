@@ -159,6 +159,7 @@
     }
     if(!d.unitMemberships.some(m=>m.faction===row.faction&&m.unitId===d.id))throw Error('Keep the primary unit faction and stable ID in its memberships.');
    }
+   if(d.statsQuizEnabled!==undefined&&typeof d.statsQuizEnabled!=='boolean')throw Error('Stats quiz eligibility must be true or false.');
    if(d.profiles!==undefined)Profiles.validate(d.profiles);
    for(const k of ['keywords','bodyguardIds'])stringList(d[k],k);
    if(!Array.isArray(d.abilities)||d.abilities.some(a=>!a||typeof a.id!=='string'))throw Error('Review this unit’s ability references.');

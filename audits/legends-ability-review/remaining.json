@@ -1,0 +1,13 @@
+[
+  {
+    "key": "rule:waha-legends-000004263-adeptus-custodes-ability-4",
+    "faction": "Adeptus Custodes",
+    "unit": "Custodian Guard Sodality with Pyrithite Spears",
+    "name": "No Foe Shall Stand (Once per battle, per unit)",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "No Foe Shall Stand lists a once-per-battle Lethal Hits/Ignores Cover effect without a trigger or expiry; verify both before use.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Pyrithite-Spears"
+  }
+]

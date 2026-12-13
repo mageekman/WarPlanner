@@ -1,0 +1,2501 @@
+[
+  {
+    "id": "000000883",
+    "name": "Venerable Contemptor Dreadnought",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000883-adeptus-custodes"
+  },
+  {
+    "id": "000000884",
+    "name": "Venerable Land Raider",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000884-adeptus-custodes"
+  },
+  {
+    "id": "000002088",
+    "name": "Aleya",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002088-adeptus-custodes"
+  },
+  {
+    "id": "000002519",
+    "name": "Valerian",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002519-adeptus-custodes"
+  },
+  {
+    "id": "000004250",
+    "name": "Custodian Guard Sodality with Adrasite Spears",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004250-adeptus-custodes"
+  },
+  {
+    "id": "000004260",
+    "name": "Sagittarum Custodians Sodality",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004260-adeptus-custodes"
+  },
+  {
+    "id": "000004263",
+    "name": "Custodian Guard Sodality with Pyrithite Spears",
+    "faction": "Adeptus Custodes",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004263-adeptus-custodes"
+  },
+  {
+    "id": "000001525",
+    "name": "Secutarii Hoplites",
+    "faction": "Adeptus Mechanicus",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001525-adeptus-mechanicus"
+  },
+  {
+    "id": "000001526",
+    "name": "Secutarii Peltasts",
+    "faction": "Adeptus Mechanicus",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001526-adeptus-mechanicus"
+  },
+  {
+    "id": "000001533",
+    "name": "Terrax-pattern Termite",
+    "faction": "Adeptus Mechanicus",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001533-adeptus-mechanicus"
+  },
+  {
+    "id": "000001822",
+    "name": "X-101",
+    "faction": "Adeptus Mechanicus",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001822-adeptus-mechanicus"
+  },
+  {
+    "id": "000000570",
+    "name": "Illic Nightspear",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000570-aeldari"
+  },
+  {
+    "id": "000000573",
+    "name": "Karandras",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000573-aeldari"
+  },
+  {
+    "id": "000000580",
+    "name": "Autarch Skyrunner",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000580-aeldari"
+  },
+  {
+    "id": "000000615",
+    "name": "Shadow Spectres",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000615-aeldari"
+  },
+  {
+    "id": "000000616",
+    "name": "Wasp Assault Walker",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000616-aeldari"
+  },
+  {
+    "id": "000000617",
+    "name": "Wraithseer",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000617-aeldari"
+  },
+  {
+    "id": "000000618",
+    "name": "Hornet",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000618-aeldari"
+  },
+  {
+    "id": "000000619",
+    "name": "Warp Hunter",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000619-aeldari"
+  },
+  {
+    "id": "000000620",
+    "name": "Lynx",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000620-aeldari"
+  },
+  {
+    "id": "000000621",
+    "name": "Scorpion",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000621-aeldari"
+  },
+  {
+    "id": "000000622",
+    "name": "Cobra",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000622-aeldari"
+  },
+  {
+    "id": "000000623",
+    "name": "Nightwing",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000623-aeldari"
+  },
+  {
+    "id": "000000624",
+    "name": "Phoenix",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000624-aeldari"
+  },
+  {
+    "id": "000000625",
+    "name": "Vampire Raider",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000625-aeldari"
+  },
+  {
+    "id": "000000626",
+    "name": "Vampire Hunter",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000626-aeldari"
+  },
+  {
+    "id": "000000627",
+    "name": "Skathach Wraithknight",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000627-aeldari"
+  },
+  {
+    "id": "000000629",
+    "name": "Corsair Cloud Dancer Band",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000629-aeldari"
+  },
+  {
+    "id": "000000630",
+    "name": "Irillyth",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000630-aeldari"
+  },
+  {
+    "id": "000000632",
+    "name": "Corsair Reaver Band",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000632-aeldari"
+  },
+  {
+    "id": "000001393",
+    "name": "Firestorm",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001393-aeldari"
+  },
+  {
+    "id": "000001400",
+    "name": "Bonesinger",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001400-aeldari"
+  },
+  {
+    "id": "000001598",
+    "name": "Amallyn Shadowguide",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001598-aeldari"
+  },
+  {
+    "id": "000002459",
+    "name": "Webway Gate",
+    "faction": "Aeldari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002459-aeldari"
+  },
+  {
+    "id": "000000713",
+    "name": "‘Iron Hand’ Straken",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000713-astra-militarum"
+  },
+  {
+    "id": "000000714",
+    "name": "Sergeant Harker",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000714-astra-militarum"
+  },
+  {
+    "id": "000000728",
+    "name": "Atlas Recovery Vehicle",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000728-astra-militarum"
+  },
+  {
+    "id": "000000729",
+    "name": "Salamander Command Vehicle",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000729-astra-militarum"
+  },
+  {
+    "id": "000000730",
+    "name": "Hades Breaching Drill",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000730-astra-militarum"
+  },
+  {
+    "id": "000000731",
+    "name": "Centaur Light Carrier",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000731-astra-militarum"
+  },
+  {
+    "id": "000000733",
+    "name": "Trojan Support Vehicle",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000733-astra-militarum"
+  },
+  {
+    "id": "000000735",
+    "name": "Salamander Scout Vehicle",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000735-astra-militarum"
+  },
+  {
+    "id": "000000736",
+    "name": "Tauros Assault Vehicle",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000736-astra-militarum"
+  },
+  {
+    "id": "000000737",
+    "name": "Tauros Venator",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000737-astra-militarum"
+  },
+  {
+    "id": "000000739",
+    "name": "Armageddon-pattern Medusa",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000739-astra-militarum"
+  },
+  {
+    "id": "000000740",
+    "name": "Colossus",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000740-astra-militarum"
+  },
+  {
+    "id": "000000743",
+    "name": "Earthshaker Carriage Battery",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000743-astra-militarum"
+  },
+  {
+    "id": "000000744",
+    "name": "Griffon Mortar Carrier",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000744-astra-militarum"
+  },
+  {
+    "id": "000000745",
+    "name": "Heavy Mortar Team",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000745-astra-militarum"
+  },
+  {
+    "id": "000000746",
+    "name": "Heavy Quad Launcher Team",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000746-astra-militarum"
+  },
+  {
+    "id": "000000747",
+    "name": "Hydra Platform",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000747-astra-militarum"
+  },
+  {
+    "id": "000000751",
+    "name": "Malcador Annihilator",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000751-astra-militarum"
+  },
+  {
+    "id": "000000752",
+    "name": "Malcador Defender",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000752-astra-militarum"
+  },
+  {
+    "id": "000000753",
+    "name": "Malcador",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000753-astra-militarum"
+  },
+  {
+    "id": "000000754",
+    "name": "Malcador Infernus",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000754-astra-militarum"
+  },
+  {
+    "id": "000000755",
+    "name": "Manticore Platform",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000755-astra-militarum"
+  },
+  {
+    "id": "000000756",
+    "name": "Medusa Carriage Battery",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000756-astra-militarum"
+  },
+  {
+    "id": "000000757",
+    "name": "Rapier Laser Destroyer Battery",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000757-astra-militarum"
+  },
+  {
+    "id": "000000758",
+    "name": "Sabre Weapons Battery",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000758-astra-militarum"
+  },
+  {
+    "id": "000000759",
+    "name": "Sentinel Powerlifter",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000759-astra-militarum"
+  },
+  {
+    "id": "000000760",
+    "name": "Stygies Destroyer Tank Hunter",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000760-astra-militarum"
+  },
+  {
+    "id": "000000762",
+    "name": "Tarantula Battery",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000762-astra-militarum"
+  },
+  {
+    "id": "000000763",
+    "name": "Stormblade",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000763-astra-militarum"
+  },
+  {
+    "id": "000000764",
+    "name": "Arkurian Stormhammer",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000764-astra-militarum"
+  },
+  {
+    "id": "000000766",
+    "name": "Crassus",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000766-astra-militarum"
+  },
+  {
+    "id": "000000767",
+    "name": "Dominus Armoured Siege Bombard",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000767-astra-militarum"
+  },
+  {
+    "id": "000000768",
+    "name": "Gorgon Heavy Transport",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000768-astra-militarum"
+  },
+  {
+    "id": "000000769",
+    "name": "Macharius",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000769-astra-militarum"
+  },
+  {
+    "id": "000000770",
+    "name": "Macharius Omega",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000770-astra-militarum"
+  },
+  {
+    "id": "000000771",
+    "name": "Macharius Vanquisher",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000771-astra-militarum"
+  },
+  {
+    "id": "000000772",
+    "name": "Macharius Vulcan",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000772-astra-militarum"
+  },
+  {
+    "id": "000000773",
+    "name": "Marauder Bomber",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000773-astra-militarum"
+  },
+  {
+    "id": "000000774",
+    "name": "Marauder Destroyer",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000774-astra-militarum"
+  },
+  {
+    "id": "000000775",
+    "name": "Minotaur",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000775-astra-militarum"
+  },
+  {
+    "id": "000000776",
+    "name": "Praetor",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000776-astra-militarum"
+  },
+  {
+    "id": "000000777",
+    "name": "Valdor",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000777-astra-militarum"
+  },
+  {
+    "id": "000000778",
+    "name": "Aquila Lander",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000778-astra-militarum"
+  },
+  {
+    "id": "000000779",
+    "name": "Arvus Lighter",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000779-astra-militarum"
+  },
+  {
+    "id": "000000781",
+    "name": "Voss-pattern Lightning",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000781-astra-militarum"
+  },
+  {
+    "id": "000000783",
+    "name": "Vendetta Gunship",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000783-astra-militarum"
+  },
+  {
+    "id": "000000784",
+    "name": "Vulture Gunship",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000784-astra-militarum"
+  },
+  {
+    "id": "000001237",
+    "name": "Valkyrie Sky Talon",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001237-astra-militarum"
+  },
+  {
+    "id": "000001383",
+    "name": "Mukaali Riders",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001383-astra-militarum"
+  },
+  {
+    "id": "000001397",
+    "name": "Munitorum Servitors",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001397-astra-militarum"
+  },
+  {
+    "id": "000001596",
+    "name": "Rein And Raus",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001596-astra-militarum"
+  },
+  {
+    "id": "000001994",
+    "name": "Carnodon",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001994-astra-militarum"
+  },
+  {
+    "id": "000002374",
+    "name": "Death Korps Grenadier Squad",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002374-astra-militarum"
+  },
+  {
+    "id": "000002375",
+    "name": "Quartermaster Cadre Squad",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002375-astra-militarum"
+  },
+  {
+    "id": "000002377",
+    "name": "Elysian Sniper Squad",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002377-astra-militarum"
+  },
+  {
+    "id": "000002378",
+    "name": "Death Rider Commissar",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002378-astra-militarum"
+  },
+  {
+    "id": "000002379",
+    "name": "Storm Chimera",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002379-astra-militarum"
+  },
+  {
+    "id": "000002610",
+    "name": "Regimental Attachés",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002610-astra-militarum"
+  },
+  {
+    "id": "000002739",
+    "name": "Earthshaker Platform",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002739-astra-militarum"
+  },
+  {
+    "id": "000002740",
+    "name": "Elysian Drop Sentinel",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002740-astra-militarum"
+  },
+  {
+    "id": "000003922",
+    "name": "Hell’s Last",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003922-astra-militarum"
+  },
+  {
+    "id": "000003937",
+    "name": "Provisionally Prepared",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003937-astra-militarum"
+  },
+  {
+    "id": "000004244",
+    "name": "Ciaphas Cain",
+    "faction": "Astra Militarum",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004244-astra-militarum"
+  },
+  {
+    "id": "000000875",
+    "name": "Inquisitor Karamazov",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000875-imperial-agents"
+  },
+  {
+    "id": "000001579",
+    "name": "Inquisitor Eisenhorn",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001579-imperial-agents"
+  },
+  {
+    "id": "000002760",
+    "name": "Inquisitor In Terminator Armour",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002760-imperial-agents"
+  },
+  {
+    "id": "000002761",
+    "name": "Damned Legionnaires",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002761-imperial-agents"
+  },
+  {
+    "id": "000002763",
+    "name": "Janus Draik",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002763-imperial-agents"
+  },
+  {
+    "id": "000002764",
+    "name": "Neyam Shai Murad",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002764-imperial-agents"
+  },
+  {
+    "id": "000002766",
+    "name": "UR-025",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002766-imperial-agents"
+  },
+  {
+    "id": "000003821",
+    "name": "Kill Team Cassius",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003821-imperial-agents"
+  },
+  {
+    "id": "000003822",
+    "name": "Deathwatch Terminator Squad",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003822-imperial-agents"
+  },
+  {
+    "id": "000003823",
+    "name": "Veteran Bike Squad",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003823-imperial-agents"
+  },
+  {
+    "id": "000003824",
+    "name": "Proteus Kill Team",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003824-imperial-agents"
+  },
+  {
+    "id": "000003825",
+    "name": "Fortis Kill Team",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003825-imperial-agents"
+  },
+  {
+    "id": "000003826",
+    "name": "Indomitor Kill Team",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003826-imperial-agents"
+  },
+  {
+    "id": "000003827",
+    "name": "Spectrus Kill Team",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003827-imperial-agents"
+  },
+  {
+    "id": "000003828",
+    "name": "Daemonhost",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003828-imperial-agents"
+  },
+  {
+    "id": "000003829",
+    "name": "Jokaero Weaponsmith",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003829-imperial-agents"
+  },
+  {
+    "id": "000004173",
+    "name": "Inquisitor Ostromandeus",
+    "faction": "Imperial Agents",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004173-imperial-agents"
+  },
+  {
+    "id": "000000894",
+    "name": "Crusaders",
+    "faction": "Adepta Sororitas",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000894-adepta-sororitas"
+  },
+  {
+    "id": "000000895",
+    "name": "Death Cult Assassins",
+    "faction": "Adepta Sororitas",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000895-adepta-sororitas"
+  },
+  {
+    "id": "000001199",
+    "name": "Repressor",
+    "faction": "Adepta Sororitas",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001199-adepta-sororitas"
+  },
+  {
+    "id": "000002068",
+    "name": "Battle Sanctum",
+    "faction": "Adepta Sororitas",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002068-adepta-sororitas"
+  },
+  {
+    "id": "000003811",
+    "name": "Celestian Sacresant Aveline",
+    "faction": "Adepta Sororitas",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003811-adepta-sororitas"
+  },
+  {
+    "id": "000001139",
+    "name": "Herald Of Slaanesh On Steed Of Slaanesh",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001139-chaos-daemons"
+  },
+  {
+    "id": "000001150",
+    "name": "Furies",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001150-chaos-daemons"
+  },
+  {
+    "id": "000001329",
+    "name": "An’ggrath the Unbound",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001329-chaos-daemons"
+  },
+  {
+    "id": "000001332",
+    "name": "Zarakynel",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001332-chaos-daemons"
+  },
+  {
+    "id": "000001333",
+    "name": "Aetaos’rau’keres",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001333-chaos-daemons"
+  },
+  {
+    "id": "000001336",
+    "name": "Plague Toads",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001336-chaos-daemons"
+  },
+  {
+    "id": "000001337",
+    "name": "Pox Riders",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001337-chaos-daemons"
+  },
+  {
+    "id": "000001338",
+    "name": "Spined Chaos Beast",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001338-chaos-daemons"
+  },
+  {
+    "id": "000001339",
+    "name": "Giant Chaos Spawn",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001339-chaos-daemons"
+  },
+  {
+    "id": "000001340",
+    "name": "Scabeiathrax The Bloated",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001340-chaos-daemons"
+  },
+  {
+    "id": "000004039",
+    "name": "Chaos Lord On Disc Of Tzeentch",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004039-chaos-daemons"
+  },
+  {
+    "id": "000004040",
+    "name": "Chaos Lord On Juggernaut",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004040-chaos-daemons"
+  },
+  {
+    "id": "000004041",
+    "name": "Chaos Lord On Palanquin Of Nurgle",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004041-chaos-daemons"
+  },
+  {
+    "id": "000004042",
+    "name": "Chaos Lord On Steed Of Slaanesh",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004042-chaos-daemons"
+  },
+  {
+    "id": "000004048",
+    "name": "Renegade Enforcer",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004048-chaos-daemons"
+  },
+  {
+    "id": "000004049",
+    "name": "Rogue Psyker",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004049-chaos-daemons"
+  },
+  {
+    "id": "000004051",
+    "name": "Cultist Mob with Firearms",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004051-chaos-daemons"
+  },
+  {
+    "id": "000004055",
+    "name": "Gellerpox Infected",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004055-chaos-daemons"
+  },
+  {
+    "id": "000004056",
+    "name": "Mutoid Vermin",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004056-chaos-daemons"
+  },
+  {
+    "id": "000004057",
+    "name": "Negavolt Cultists",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004057-chaos-daemons"
+  },
+  {
+    "id": "000004058",
+    "name": "Renegade Heavy Weapons Squad",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004058-chaos-daemons"
+  },
+  {
+    "id": "000004059",
+    "name": "Renegade Ogryn Beast Handler",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004059-chaos-daemons"
+  },
+  {
+    "id": "000004060",
+    "name": "Renegade Ogryn Brutes",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004060-chaos-daemons"
+  },
+  {
+    "id": "000004061",
+    "name": "Renegade Plague Ogryns",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004061-chaos-daemons"
+  },
+  {
+    "id": "000004069",
+    "name": "Sorcerer On Disc Of Tzeentch",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004069-chaos-daemons"
+  },
+  {
+    "id": "000004070",
+    "name": "Sorcerer On Palanquin Of Nurgle",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004070-chaos-daemons"
+  },
+  {
+    "id": "000004071",
+    "name": "Sorcerer On Steed Of Slaanesh",
+    "faction": "Chaos Daemons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004071-chaos-daemons"
+  },
+  {
+    "id": "000000931",
+    "name": "Chaos Lord On Bike",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000931-chaos-space-marines"
+  },
+  {
+    "id": "000000932",
+    "name": "Chaos Lord On Juggernaut",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000932-chaos-space-marines"
+  },
+  {
+    "id": "000000933",
+    "name": "Chaos Lord On Disc Of Tzeentch",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000933-chaos-space-marines"
+  },
+  {
+    "id": "000000934",
+    "name": "Chaos Lord On Palanquin Of Nurgle",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000934-chaos-space-marines"
+  },
+  {
+    "id": "000000935",
+    "name": "Chaos Lord On Steed Of Slaanesh",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000935-chaos-space-marines"
+  },
+  {
+    "id": "000000940",
+    "name": "Sorcerer On Bike",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000940-chaos-space-marines"
+  },
+  {
+    "id": "000000941",
+    "name": "Sorcerer On Disc Of Tzeentch",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000941-chaos-space-marines"
+  },
+  {
+    "id": "000000942",
+    "name": "Sorcerer On Palanquin Of Nurgle",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000942-chaos-space-marines"
+  },
+  {
+    "id": "000000943",
+    "name": "Sorcerer On Steed Of Slaanesh",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000943-chaos-space-marines"
+  },
+  {
+    "id": "000001293",
+    "name": "Blood Slaughterer",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001293-chaos-space-marines"
+  },
+  {
+    "id": "000001294",
+    "name": "Greater Blight Drone",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001294-chaos-space-marines"
+  },
+  {
+    "id": "000001295",
+    "name": "Decimator",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001295-chaos-space-marines"
+  },
+  {
+    "id": "000001297",
+    "name": "Kytan Ravager",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001297-chaos-space-marines"
+  },
+  {
+    "id": "000001298",
+    "name": "Greater Brass Scorpion",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001298-chaos-space-marines"
+  },
+  {
+    "id": "000001302",
+    "name": "Chaos Deimos Predator",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001302-chaos-space-marines"
+  },
+  {
+    "id": "000001310",
+    "name": "Dreadclaw Drop Pod",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001310-chaos-space-marines"
+  },
+  {
+    "id": "000001311",
+    "name": "Kharybdis Assault Claw",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001311-chaos-space-marines"
+  },
+  {
+    "id": "000001317",
+    "name": "Hell Blade",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001317-chaos-space-marines"
+  },
+  {
+    "id": "000001318",
+    "name": "Hell Talon",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001318-chaos-space-marines"
+  },
+  {
+    "id": "000001321",
+    "name": "Chaos Thunderhawk",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001321-chaos-space-marines"
+  },
+  {
+    "id": "000001355",
+    "name": "Exalted Champion",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001355-chaos-space-marines"
+  },
+  {
+    "id": "000001600",
+    "name": "Rogue Psyker",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001600-chaos-space-marines"
+  },
+  {
+    "id": "000001601",
+    "name": "Negavolt Cultists",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001601-chaos-space-marines"
+  },
+  {
+    "id": "000002591",
+    "name": "Mutoid Vermin",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002591-chaos-space-marines"
+  },
+  {
+    "id": "000002592",
+    "name": "Gellerpox Infected",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002592-chaos-space-marines"
+  },
+  {
+    "id": "000002731",
+    "name": "Renegade Enforcer",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002731-chaos-space-marines"
+  },
+  {
+    "id": "000002732",
+    "name": "Renegade Heavy Weapons Squad",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002732-chaos-space-marines"
+  },
+  {
+    "id": "000002733",
+    "name": "Renegade Ogryn Beast Handler",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002733-chaos-space-marines"
+  },
+  {
+    "id": "000002734",
+    "name": "Renegade Ogryn Brutes",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002734-chaos-space-marines"
+  },
+  {
+    "id": "000002735",
+    "name": "Renegade Plague Ogryns",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002735-chaos-space-marines"
+  },
+  {
+    "id": "000003713",
+    "name": "Cultist Mob with Firearms",
+    "faction": "Chaos Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003713-chaos-space-marines"
+  },
+  {
+    "id": "000001037",
+    "name": "Death Guard Chaos Lord",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001037-death-guard"
+  },
+  {
+    "id": "000001038",
+    "name": "Death Guard Chaos Lord In Terminator Armour",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001038-death-guard"
+  },
+  {
+    "id": "000001041",
+    "name": "Death Guard Sorcerer In Terminator Armour",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001041-death-guard"
+  },
+  {
+    "id": "000001043",
+    "name": "Death Guard Cultists",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001043-death-guard"
+  },
+  {
+    "id": "000001045",
+    "name": "Death Guard Possessed",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001045-death-guard"
+  },
+  {
+    "id": "000003585",
+    "name": "Chaos Thunderhawk",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003585-death-guard"
+  },
+  {
+    "id": "000003586",
+    "name": "Greater Blight Drone",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003586-death-guard"
+  },
+  {
+    "id": "000003592",
+    "name": "Chaos Lord On Palanquin Of Nurgle",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003592-death-guard"
+  },
+  {
+    "id": "000003593",
+    "name": "Gellerpox Infected",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003593-death-guard"
+  },
+  {
+    "id": "000003594",
+    "name": "Hell Blade",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003594-death-guard"
+  },
+  {
+    "id": "000003595",
+    "name": "Hell Talon",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003595-death-guard"
+  },
+  {
+    "id": "000003596",
+    "name": "Mutoid Vermin",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003596-death-guard"
+  },
+  {
+    "id": "000003600",
+    "name": "Sorcerer On Palanquin Of Nurgle",
+    "faction": "Death Guard",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003600-death-guard"
+  },
+  {
+    "id": "000000642",
+    "name": "Urien Rakarth",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000642-drukhari"
+  },
+  {
+    "id": "000000651",
+    "name": "Grotesques",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000651-drukhari"
+  },
+  {
+    "id": "000000652",
+    "name": "Beastmaster",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000652-drukhari"
+  },
+  {
+    "id": "000000666",
+    "name": "Reaper",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000666-drukhari"
+  },
+  {
+    "id": "000000667",
+    "name": "Tantalus",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000667-drukhari"
+  },
+  {
+    "id": "000001390",
+    "name": "Raven Strike Fighter",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001390-drukhari"
+  },
+  {
+    "id": "000002471",
+    "name": "Court of the Archon",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002471-drukhari"
+  },
+  {
+    "id": "000004170",
+    "name": "Corsair Cloud Dancer Band",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004170-drukhari"
+  },
+  {
+    "id": "000004171",
+    "name": "Corsair Reaver Band",
+    "faction": "Drukhari",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004171-drukhari"
+  },
+  {
+    "id": "000001576",
+    "name": "Tectonic Fragdrill",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001576-genestealer-cults"
+  },
+  {
+    "id": "000003945",
+    "name": "Death Rider Commissar",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003945-genestealer-cults"
+  },
+  {
+    "id": "000003946",
+    "name": "Quartermaster Cadre Squad",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003946-genestealer-cults"
+  },
+  {
+    "id": "000003947",
+    "name": "Hell’s Last",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003947-genestealer-cults"
+  },
+  {
+    "id": "000003954",
+    "name": "Storm Chimera",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003954-genestealer-cults"
+  },
+  {
+    "id": "000003956",
+    "name": "Earthshaker Platform",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003956-genestealer-cults"
+  },
+  {
+    "id": "000003957",
+    "name": "Hydra Platform",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003957-genestealer-cults"
+  },
+  {
+    "id": "000003958",
+    "name": "Manticore Platform",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003958-genestealer-cults"
+  },
+  {
+    "id": "000003959",
+    "name": "Sabre Weapons Battery",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003959-genestealer-cults"
+  },
+  {
+    "id": "000003994",
+    "name": "Arkurian Stormhammer",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003994-genestealer-cults"
+  },
+  {
+    "id": "000003995",
+    "name": "Armageddon-pattern Medusa",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003995-genestealer-cults"
+  },
+  {
+    "id": "000003996",
+    "name": "Atlas Recovery Vehicle",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003996-genestealer-cults"
+  },
+  {
+    "id": "000003997",
+    "name": "Carnodon",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003997-genestealer-cults"
+  },
+  {
+    "id": "000003998",
+    "name": "Centaur Light Carrier",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003998-genestealer-cults"
+  },
+  {
+    "id": "000003999",
+    "name": "Colossus",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003999-genestealer-cults"
+  },
+  {
+    "id": "000004000",
+    "name": "Crassus",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004000-genestealer-cults"
+  },
+  {
+    "id": "000004001",
+    "name": "Death Korps Grenadier Squad",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004001-genestealer-cults"
+  },
+  {
+    "id": "000004002",
+    "name": "Dominus Armoured Siege Bombard",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004002-genestealer-cults"
+  },
+  {
+    "id": "000004003",
+    "name": "Earthshaker Carriage Battery",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004003-genestealer-cults"
+  },
+  {
+    "id": "000004004",
+    "name": "Elysian Drop Sentinel",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004004-genestealer-cults"
+  },
+  {
+    "id": "000004005",
+    "name": "Elysian Sniper Squad",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004005-genestealer-cults"
+  },
+  {
+    "id": "000004006",
+    "name": "Gorgon Heavy Transport",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004006-genestealer-cults"
+  },
+  {
+    "id": "000004007",
+    "name": "Griffon Mortar Carrier",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004007-genestealer-cults"
+  },
+  {
+    "id": "000004008",
+    "name": "Hades Breaching Drill",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004008-genestealer-cults"
+  },
+  {
+    "id": "000004009",
+    "name": "Heavy Mortar Team",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004009-genestealer-cults"
+  },
+  {
+    "id": "000004010",
+    "name": "Heavy Quad Launcher Team",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004010-genestealer-cults"
+  },
+  {
+    "id": "000004011",
+    "name": "Macharius",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004011-genestealer-cults"
+  },
+  {
+    "id": "000004012",
+    "name": "Macharius Omega",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004012-genestealer-cults"
+  },
+  {
+    "id": "000004013",
+    "name": "Macharius Vanquisher",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004013-genestealer-cults"
+  },
+  {
+    "id": "000004014",
+    "name": "Macharius Vulcan",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004014-genestealer-cults"
+  },
+  {
+    "id": "000004015",
+    "name": "Malcador",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004015-genestealer-cults"
+  },
+  {
+    "id": "000004016",
+    "name": "Malcador Annihilator",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004016-genestealer-cults"
+  },
+  {
+    "id": "000004017",
+    "name": "Malcador Defender",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004017-genestealer-cults"
+  },
+  {
+    "id": "000004018",
+    "name": "Malcador Infernus",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004018-genestealer-cults"
+  },
+  {
+    "id": "000004019",
+    "name": "Medusa Carriage Battery",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004019-genestealer-cults"
+  },
+  {
+    "id": "000004020",
+    "name": "Minotaur",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004020-genestealer-cults"
+  },
+  {
+    "id": "000004021",
+    "name": "Mukaali Riders",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004021-genestealer-cults"
+  },
+  {
+    "id": "000004022",
+    "name": "Munitorum Servitors",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004022-genestealer-cults"
+  },
+  {
+    "id": "000004023",
+    "name": "Praetor",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004023-genestealer-cults"
+  },
+  {
+    "id": "000004024",
+    "name": "Rapier Laser Destroyer Battery",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004024-genestealer-cults"
+  },
+  {
+    "id": "000004025",
+    "name": "Regimental Attachés",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004025-genestealer-cults"
+  },
+  {
+    "id": "000004026",
+    "name": "Salamander Command Vehicle",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004026-genestealer-cults"
+  },
+  {
+    "id": "000004027",
+    "name": "Salamander Scout Vehicle",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004027-genestealer-cults"
+  },
+  {
+    "id": "000004028",
+    "name": "Sentinel Powerlifter",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004028-genestealer-cults"
+  },
+  {
+    "id": "000004029",
+    "name": "Stormblade",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004029-genestealer-cults"
+  },
+  {
+    "id": "000004030",
+    "name": "Stygies Destroyer Tank Hunter",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004030-genestealer-cults"
+  },
+  {
+    "id": "000004031",
+    "name": "Tarantula Battery",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004031-genestealer-cults"
+  },
+  {
+    "id": "000004032",
+    "name": "Tauros Assault Vehicle",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004032-genestealer-cults"
+  },
+  {
+    "id": "000004033",
+    "name": "Tauros Venator",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004033-genestealer-cults"
+  },
+  {
+    "id": "000004034",
+    "name": "Trojan Support Vehicle",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004034-genestealer-cults"
+  },
+  {
+    "id": "000004035",
+    "name": "Valdor",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004035-genestealer-cults"
+  },
+  {
+    "id": "000004266",
+    "name": "Aquila Lander",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004266-genestealer-cults"
+  },
+  {
+    "id": "000004267",
+    "name": "Arvus Lighter",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004267-genestealer-cults"
+  },
+  {
+    "id": "000004268",
+    "name": "Valkyrie Sky Talon",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004268-genestealer-cults"
+  },
+  {
+    "id": "000004269",
+    "name": "Vendetta Gunship",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004269-genestealer-cults"
+  },
+  {
+    "id": "000004270",
+    "name": "Vulture Gunship",
+    "faction": "Genestealer Cults",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004270-genestealer-cults"
+  },
+  {
+    "id": "000000373",
+    "name": "Kaldor Draigo",
+    "faction": "Grey Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000373-grey-knights"
+  },
+  {
+    "id": "000000377",
+    "name": "Brother-captain Stern",
+    "faction": "Grey Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000377-grey-knights"
+  },
+  {
+    "id": "000000390",
+    "name": "Grey Knights Dreadnought",
+    "faction": "Grey Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000390-grey-knights"
+  },
+  {
+    "id": "000000397",
+    "name": "Servitors",
+    "faction": "Grey Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000397-grey-knights"
+  },
+  {
+    "id": "000002768",
+    "name": "Grey Knights Relic Razorback",
+    "faction": "Grey Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002768-grey-knights"
+  },
+  {
+    "id": "000000524",
+    "name": "Lord",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000524-necrons"
+  },
+  {
+    "id": "000000527",
+    "name": "Nemesor Zahndrekh",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000527-necrons"
+  },
+  {
+    "id": "000000528",
+    "name": "Vargard Obyron",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000528-necrons"
+  },
+  {
+    "id": "000000531",
+    "name": "Anrakyr The Traveller",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000531-necrons"
+  },
+  {
+    "id": "000000558",
+    "name": "Canoptek Tomb Stalker",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000558-necrons"
+  },
+  {
+    "id": "000000559",
+    "name": "Canoptek Acanthrites",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000559-necrons"
+  },
+  {
+    "id": "000000560",
+    "name": "Canoptek Tomb Sentinel",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000560-necrons"
+  },
+  {
+    "id": "000000561",
+    "name": "Night Shroud",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000561-necrons"
+  },
+  {
+    "id": "000000562",
+    "name": "Sentry Pylon",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000562-necrons"
+  },
+  {
+    "id": "000000564",
+    "name": "Tesseract Ark",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000564-necrons"
+  },
+  {
+    "id": "000000567",
+    "name": "Gauss Pylon",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000567-necrons"
+  },
+  {
+    "id": "000002362",
+    "name": "Tomb Citadel Walls",
+    "faction": "Necrons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002362-necrons"
+  },
+  {
+    "id": "000000003",
+    "name": "Warboss on Warbike",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000003-orks"
+  },
+  {
+    "id": "000000009",
+    "name": "Kaptin Badrukk",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000009-orks"
+  },
+  {
+    "id": "000000010",
+    "name": "Boss Zagstruk",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000010-orks"
+  },
+  {
+    "id": "000000015",
+    "name": "Mad Dok Grotsnik",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000015-orks"
+  },
+  {
+    "id": "000000019",
+    "name": "Burna Boyz",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000019-orks"
+  },
+  {
+    "id": "000000044",
+    "name": "Lootas",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000044-orks"
+  },
+  {
+    "id": "000000049",
+    "name": "Grot Tanks",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000049-orks"
+  },
+  {
+    "id": "000000050",
+    "name": "Grot Mega-tank",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000050-orks"
+  },
+  {
+    "id": "000000053",
+    "name": "Lifta Wagon",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000053-orks"
+  },
+  {
+    "id": "000000054",
+    "name": "Big Trakk",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000054-orks"
+  },
+  {
+    "id": "000000056",
+    "name": "Kill Tank",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000056-orks"
+  },
+  {
+    "id": "000001545",
+    "name": "Mekboy Workshop",
+    "faction": "Orks",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001545-orks"
+  },
+  {
+    "id": "000003847",
+    "name": "Renegade Enforcer",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003847-chaos-knights"
+  },
+  {
+    "id": "000003848",
+    "name": "Rogue Psyker",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003848-chaos-knights"
+  },
+  {
+    "id": "000003850",
+    "name": "Cultist Mob with Firearms",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003850-chaos-knights"
+  },
+  {
+    "id": "000003854",
+    "name": "Gellerpox Infected",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003854-chaos-knights"
+  },
+  {
+    "id": "000003855",
+    "name": "Mutoid Vermin",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003855-chaos-knights"
+  },
+  {
+    "id": "000003856",
+    "name": "Negavolt Cultists",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003856-chaos-knights"
+  },
+  {
+    "id": "000003857",
+    "name": "Renegade Heavy Weapons Squad",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003857-chaos-knights"
+  },
+  {
+    "id": "000003858",
+    "name": "Renegade Ogryn Beast Handler",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003858-chaos-knights"
+  },
+  {
+    "id": "000003859",
+    "name": "Renegade Ogryn Brutes",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003859-chaos-knights"
+  },
+  {
+    "id": "000003860",
+    "name": "Renegade Plague Ogryns",
+    "faction": "Chaos Knights",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003860-chaos-knights"
+  },
+  {
+    "id": "000000067",
+    "name": "Land Raider Excelsior",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000067-space-marines"
+  },
+  {
+    "id": "000000084",
+    "name": "Stormhawk Interceptor",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000084-space-marines"
+  },
+  {
+    "id": "000000085",
+    "name": "Rhino Primaris",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000085-space-marines"
+  },
+  {
+    "id": "000000093",
+    "name": "Typhon",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000093-space-marines"
+  },
+  {
+    "id": "000000097",
+    "name": "Hammerfall Bunker",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000097-space-marines"
+  },
+  {
+    "id": "000000098",
+    "name": "Tarantula Sentry Battery",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000098-space-marines"
+  },
+  {
+    "id": "000000099",
+    "name": "Tarantula Air Defence Battery",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000099-space-marines"
+  },
+  {
+    "id": "000000110",
+    "name": "Rapier Carrier",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000110-space-marines"
+  },
+  {
+    "id": "000000117",
+    "name": "Dreadnought",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000117-space-marines"
+  },
+  {
+    "id": "000000120",
+    "name": "Venerable Dreadnought",
+    "faction": "Space Marines",
+    "action": "classify-existing",
+    "key": "unit:venerable-dreadnought-space-marines"
+  },
+  {
+    "id": "000000129",
+    "name": "Razorback",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000129-space-marines"
+  },
+  {
+    "id": "000000137",
+    "name": "Scout Bike Squad",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000137-space-marines"
+  },
+  {
+    "id": "000001153",
+    "name": "Cerberus",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001153-space-marines"
+  },
+  {
+    "id": "000001154",
+    "name": "Vanguard Veteran Squad",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001154-space-marines"
+  },
+  {
+    "id": "000001175",
+    "name": "Kratos",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001175-space-marines"
+  },
+  {
+    "id": "000001188",
+    "name": "Vindicator",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001188-space-marines"
+  },
+  {
+    "id": "000001189",
+    "name": "Mastodon",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001189-space-marines"
+  },
+  {
+    "id": "000001190",
+    "name": "Stormtalon Gunship",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001190-space-marines"
+  },
+  {
+    "id": "000001191",
+    "name": "Stormraven Gunship",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001191-space-marines"
+  },
+  {
+    "id": "000001193",
+    "name": "Centurion Devastator Squad",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001193-space-marines"
+  },
+  {
+    "id": "000001666",
+    "name": "Falchion",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001666-space-marines"
+  },
+  {
+    "id": "000001991",
+    "name": "Terrax-pattern Termite",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001991-space-marines"
+  },
+  {
+    "id": "000002703",
+    "name": "Centurion Assault Squad",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002703-space-marines"
+  },
+  {
+    "id": "000002714",
+    "name": "Predator Annihilator",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002714-space-marines"
+  },
+  {
+    "id": "000002715",
+    "name": "Predator Destructor",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002715-space-marines"
+  },
+  {
+    "id": "000002720",
+    "name": "Relic Razorback",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002720-space-marines"
+  },
+  {
+    "id": "000002727",
+    "name": "Whirlwind",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000002727-space-marines"
+  },
+  {
+    "id": "000003875",
+    "name": "Kill Team Cassius",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003875-space-marines"
+  },
+  {
+    "id": "000004245",
+    "name": "Sicaran",
+    "faction": "Space Marines",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000004245-space-marines"
+  },
+  {
+    "id": "000000408",
+    "name": "Aun’shi",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000408-t-au-empire"
+  },
+  {
+    "id": "000000409",
+    "name": "Aun’va",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000409-t-au-empire"
+  },
+  {
+    "id": "000000418",
+    "name": "Crisis Battlesuits",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000418-t-au-empire"
+  },
+  {
+    "id": "000000431",
+    "name": "Longstrike",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000431-t-au-empire"
+  },
+  {
+    "id": "000000439",
+    "name": "Shas’o R’alai",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000439-t-au-empire"
+  },
+  {
+    "id": "000000443",
+    "name": "Xv9 Hazard Battlesuits",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000443-t-au-empire"
+  },
+  {
+    "id": "000000444",
+    "name": "Y’vahra Battlesuit",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000444-t-au-empire"
+  },
+  {
+    "id": "000000445",
+    "name": "R’varna Battlesuit",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000445-t-au-empire"
+  },
+  {
+    "id": "000000447",
+    "name": "Tetras",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000447-t-au-empire"
+  },
+  {
+    "id": "000000448",
+    "name": "Tx42 Piranha",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000448-t-au-empire"
+  },
+  {
+    "id": "000000449",
+    "name": "Heavy Gun Drones",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000449-t-au-empire"
+  },
+  {
+    "id": "000000452",
+    "name": "Remora Stealth Drones",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000452-t-au-empire"
+  },
+  {
+    "id": "000000453",
+    "name": "Barracuda",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000453-t-au-empire"
+  },
+  {
+    "id": "000000456",
+    "name": "Orca Dropship",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000456-t-au-empire"
+  },
+  {
+    "id": "000000458",
+    "name": "Remote Sensor Tower",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000458-t-au-empire"
+  },
+  {
+    "id": "000000459",
+    "name": "Drone Sentry Turret",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000459-t-au-empire"
+  },
+  {
+    "id": "000001391",
+    "name": "Knarloc Riders",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001391-t-au-empire"
+  },
+  {
+    "id": "000001392",
+    "name": "Great Knarloc",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001392-t-au-empire"
+  },
+  {
+    "id": "000001477",
+    "name": "Commander In Crisis Battlesuit",
+    "faction": "T'au Empire",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000001477-t-au-empire"
+  },
+  {
+    "id": "000003591",
+    "name": "Chaos Thunderhawk",
+    "faction": "Thousand Sons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003591-thousand-sons"
+  },
+  {
+    "id": "000003597",
+    "name": "Chaos Lord On Disc Of Tzeentch",
+    "faction": "Thousand Sons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003597-thousand-sons"
+  },
+  {
+    "id": "000003598",
+    "name": "Hell Blade",
+    "faction": "Thousand Sons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003598-thousand-sons"
+  },
+  {
+    "id": "000003599",
+    "name": "Hell Talon",
+    "faction": "Thousand Sons",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003599-thousand-sons"
+  },
+  {
+    "id": "000000483",
+    "name": "Sky-slasher Swarms",
+    "faction": "Tyranids",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000483-tyranids"
+  },
+  {
+    "id": "000000499",
+    "name": "Malanthrope",
+    "faction": "Tyranids",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000499-tyranids"
+  },
+  {
+    "id": "000000500",
+    "name": "Dimachaeron",
+    "faction": "Tyranids",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000500-tyranids"
+  },
+  {
+    "id": "000000503",
+    "name": "Barbed Hierodule",
+    "faction": "Tyranids",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000503-tyranids"
+  },
+  {
+    "id": "000000506",
+    "name": "Scythed Hierodule",
+    "faction": "Tyranids",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000000506-tyranids"
+  },
+  {
+    "id": "000003587",
+    "name": "Blood Slaughterer",
+    "faction": "World Eaters",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003587-world-eaters"
+  },
+  {
+    "id": "000003588",
+    "name": "Chaos Thunderhawk",
+    "faction": "World Eaters",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003588-world-eaters"
+  },
+  {
+    "id": "000003589",
+    "name": "Greater Brass Scorpion",
+    "faction": "World Eaters",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003589-world-eaters"
+  },
+  {
+    "id": "000003590",
+    "name": "Kytan Ravager",
+    "faction": "World Eaters",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003590-world-eaters"
+  },
+  {
+    "id": "000003601",
+    "name": "Hell Blade",
+    "faction": "World Eaters",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003601-world-eaters"
+  },
+  {
+    "id": "000003602",
+    "name": "Hell Talon",
+    "faction": "World Eaters",
+    "action": "new-datasheet",
+    "key": "unit:waha-legends-000003602-world-eaters"
+  }
+]

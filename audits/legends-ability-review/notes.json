@@ -1,0 +1,135 @@
+[
+  {
+    "unit": "Autarch Skyrunner",
+    "name": "Ride the Wind",
+    "summary": "While leading a unit, replace its Advance roll with a 6\" increase to the models’ Move characteristic for that phase.",
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "turn": "either",
+    "window": "select",
+    "triggerText": "When the led unit Advances",
+    "conditions": [
+      "Only works while this model is leading a unit.",
+      "Do not roll an Advance die; the Move increase is 6\" and lasts for the phase."
+    ],
+    "leadingUnitRequired": true,
+    "anyTime": true,
+    "targetText": "Autarch Skyrunner"
+  },
+  {
+    "unit": "Autarch Skyrunner",
+    "name": "Path of Command",
+    "summary": "When this model’s unit is targeted with a Stratagem, you may reduce that use’s CP cost by 1. Across your army, only one model with Path of Command may do this each battle round.",
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "turn": "either",
+    "window": "react",
+    "triggerText": "When this model’s unit is targeted with a Stratagem",
+    "conditions": [
+      "The discount applies to the Stratagem targeting this model’s own unit.",
+      "This use shares a once-per-battle-round limit across models in your army with this ability."
+    ],
+    "anyTime": true,
+    "targetText": "Autarch Skyrunner"
+  },
+  {
+    "unit": "Shadow Spectres",
+    "name": "Shade of Twilight",
+    "summary": "After shooting in your Shooting phase, this unit may move up to D6\" using a Normal move. It must be outside Engagement Range to do so, and taking the move prevents it from charging that turn.",
+    "phase": [
+      2
+    ],
+    "turn": "you",
+    "window": "after",
+    "triggerText": "After this unit shoots in your Shooting phase",
+    "conditions": [
+      "The unit must not be within Engagement Range of an enemy unit.",
+      "If you take this move, the unit cannot declare a charge for the rest of the turn."
+    ],
+    "targetText": "Shadow Spectres"
+  },
+  {
+    "unit": "Wasp Assault Walker",
+    "name": "Cloudbreakers",
+    "summary": "For this model’s Advance, use a 6\" increase to its Move characteristic instead of rolling an Advance die. The increase lasts for the phase.",
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "turn": "either",
+    "window": "select",
+    "triggerText": "When this model Advances",
+    "conditions": [
+      "This changes this model’s Advance; it does not grant a separate move."
+    ],
+    "anyTime": true,
+    "targetText": "Wasp Assault Walker"
+  },
+  {
+    "unit": "Wraithseer",
+    "name": "Horrify (Psychic)",
+    "summary": "After shooting in your Shooting phase, pick an enemy unit hit by this model. That unit must take a Battle-shock test.",
+    "phase": [
+      2
+    ],
+    "turn": "you",
+    "window": "after",
+    "triggerText": "After this model shoots in your Shooting phase",
+    "conditions": [
+      "Choose one enemy unit hit by at least one of those attacks.",
+      "A hit is enough; causing damage is not required."
+    ],
+    "targetText": "One enemy unit hit by this model’s shooting attacks."
+  },
+  {
+    "unit": "Hornet",
+    "name": "Lightning Assault",
+    "summary": "After this model finishes a Normal move, choose one enemy unit it moved over, excluding Monsters and Vehicles. Roll six dice; each result of 4+ inflicts one mortal wound on that unit.",
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "turn": "either",
+    "window": "after",
+    "triggerText": "After this model ends a Normal move",
+    "conditions": [
+      "The selected enemy must have been moved over during that Normal move.",
+      "MONSTER and VEHICLE units cannot be selected.",
+      "Roll six D6; apply one mortal wound for each 4+."
+    ],
+    "anyTime": true,
+    "targetText": "One enemy unit moved over during this Normal move, excluding MONSTER and VEHICLE units."
+  },
+  {
+    "unit": "Warp Hunter",
+    "name": "Devastating Assault",
+    "summary": "After shooting in your Shooting phase, choose an enemy unit this model hit. Have that unit take a Battle-shock test.",
+    "phase": [
+      2
+    ],
+    "turn": "you",
+    "window": "after",
+    "triggerText": "After this model shoots in your Shooting phase",
+    "conditions": [
+      "Select one enemy unit hit by at least one of the model’s attacks.",
+      "The attacks do not need to inflict damage for this effect."
+    ],
+    "targetText": "One enemy unit hit by this model’s shooting attacks."
+  }
+]

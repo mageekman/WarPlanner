@@ -1,0 +1,97 @@
+{
+  "newUnitRows": 356,
+  "activeNewUnits": 301,
+  "disabledSharedListings": 55,
+  "missingAttachmentOptions": [
+    {
+      "key": "unit:waha-legends-000004040-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Chaos Lord On Juggernaut",
+      "reason": "Source has Leader but no attachment section; targets remain unset."
+    },
+    {
+      "key": "unit:waha-legends-000004042-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Chaos Lord On Steed Of Slaanesh",
+      "reason": "Source has Leader but no attachment section; targets remain unset."
+    },
+    {
+      "key": "unit:waha-legends-000004071-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Sorcerer On Steed Of Slaanesh",
+      "reason": "Source has Leader but no attachment section; targets remain unset."
+    },
+    {
+      "key": "unit:waha-legends-000003592-death-guard",
+      "faction": "Death Guard",
+      "name": "Chaos Lord On Palanquin Of Nurgle",
+      "reason": "Source has Leader but no attachment section; targets remain unset."
+    },
+    {
+      "key": "unit:waha-legends-000003600-death-guard",
+      "faction": "Death Guard",
+      "name": "Sorcerer On Palanquin Of Nurgle",
+      "reason": "Source has Leader but no attachment section; targets remain unset."
+    },
+    {
+      "key": "unit:waha-legends-000003597-thousand-sons",
+      "faction": "Thousand Sons",
+      "name": "Chaos Lord On Disc Of Tzeentch",
+      "reason": "Source has Leader but no attachment section; targets remain unset."
+    }
+  ],
+  "unspecifiedSourceEdition": [
+    {
+      "key": "unit:waha-legends-000000894-adepta-sororitas",
+      "name": "Crusaders"
+    },
+    {
+      "key": "unit:waha-legends-000000895-adepta-sororitas",
+      "name": "Death Cult Assassins"
+    },
+    {
+      "key": "unit:waha-legends-000001199-adepta-sororitas",
+      "name": "Repressor"
+    },
+    {
+      "key": "unit:waha-legends-000002068-adepta-sororitas",
+      "name": "Battle Sanctum"
+    },
+    {
+      "key": "unit:waha-legends-000003811-adepta-sororitas",
+      "name": "Celestian Sacresant Aveline"
+    }
+  ],
+  "duplicateKeys": 0,
+  "brokenAbilityLinks": [],
+  "attachmentOptionsChecked": 59,
+  "attachmentLinks": 156,
+  "crossFactionOnlyAttachments": [
+    {
+      "key": "unit:waha-legends-000004039-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Chaos Lord On Disc Of Tzeentch"
+    },
+    {
+      "key": "unit:waha-legends-000004041-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Chaos Lord On Palanquin Of Nurgle"
+    },
+    {
+      "key": "unit:waha-legends-000004069-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Sorcerer On Disc Of Tzeentch"
+    },
+    {
+      "key": "unit:waha-legends-000004070-chaos-daemons",
+      "faction": "Chaos Daemons",
+      "name": "Sorcerer On Palanquin Of Nurgle"
+    }
+  ],
+  "abilityCoverage": {
+    "sourceChecked": 839,
+    "referenceChecked": 510,
+    "needsReview": 1
+  },
+  "publishedLegendsAmbiguities": 18
+}

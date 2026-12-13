@@ -1,0 +1,14 @@
+[
+  {
+    "ability": "Voice of Command",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+    "pageSha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb",
+    "effectMatches": false
+  },
+  {
+    "ability": "Assigned Agents",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/",
+    "pageSha256": "fbd7bfe668cf7b24c02956395d6372bc1064e99c722f4496879caa0de6e774e7",
+    "effectMatches": true
+  }
+]

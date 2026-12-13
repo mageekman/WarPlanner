@@ -30,7 +30,7 @@
    if(data?.key&&data?.kind){canonical.push({row:data,file:file.name});continue;}
    if(Array.isArray(data)&&data.some(x=>x?.key&&x?.kind)){if(data.some(x=>!x?.key||!x?.kind))throw Error(file.name+': mixed catalog and source records.');canonical.push(...data.map(row=>({row,file:file.name})));continue;}
    if(!Array.isArray(data)){const key=Object.keys(data||{}).find(k=>Array.isArray(data[k])&&['abilities','units','detachments','factions','enhancements','stratagems','rules'].includes(k));if(key){data=data[key];file={...file,name:file.name.replace(/[^/\\]+$/,key+'.json')};}else throw Error(file.name+': expected a JSON array or Learn Your Rules export.');}
-   const key=baseName(file.name),known=['abilities','units','detachments','factions','enhancements','stratagems','phase-mappings','leader-attachments','unit-compositions','datasheets','datasheets_abilities','detachment_abilities','datasheets_keywords','datasheets_leader'];
+   const key=baseName(file.name),known=['abilities','units','detachments','factions','enhancements','stratagems','phase-mappings','leader-attachments','unit-compositions','datasheets','datasheets_abilities','detachment_abilities','datasheets_keywords','datasheets_leader','source'];
    if(!known.includes(key)){warnings.push('Skipped '+file.name+' (unsupported source table).');continue;}
    if(!tables.has(key))tables.set(key,[]);tables.get(key).push(...data.map(raw=>({raw,file:file.name,csv:! /\.json$/i.test(file.name)})));
   }
@@ -68,6 +68,7 @@
    const row={key:kind+':'+id,kind,faction:factionValue,name:plain(name),data:{id,name:plain(name),...data},enabled:true,revision:0};if(source)row.data.importSource=source;candidates.push({row,source:true});
   }
   const lookupUnit=id=>table('units').find(x=>x.raw.id===id)||table('datasheets').find(x=>x.raw.id===id);
+  const sourcePublications=new Map(rawTables('source').map(x=>[x.raw.id,x.raw]));
   const selectedSheets=table('datasheets').filter(x=>inFaction(x.raw)),sheetIds=new Set(selectedSheets.map(x=>x.raw.id));
   const units=table('units').filter(x=>inFaction(x.raw)),detRows=table('detachments').filter(x=>inFaction(x.raw));
   const unitNames=new Map([...units,...selectedSheets].map(x=>[x.raw.id,plain(x.raw.name)]));
@@ -83,11 +84,12 @@
    add('unit',raw.id,raw.name,{keywords:[...(raw.keywords||[]),...(raw.faction_keywords||[])],abilities:(raw.ability_ids||[]).map(a=>typeof a==='string'?{id:a}:a),bodyguardIds:attachment?.eligible_bodyguard_ids||[],modelCounts:[...counts].sort((a,b)=>a-b).length?[...counts].sort((a,b)=>a-b):[1],legend:!!raw.is_legend},provenance(raw,file));
   }
   for(const {raw,file} of selectedSheets){
-   const match=existing.find(r=>r.kind==='unit'&&L.factionMatches(r.faction,factionName)&&norm(r.name)===norm(raw.name));
+   const match=existing.find(r=>r.kind==='unit'&&L.factionMatches(r.faction,factionName)&&norm(r.name)===norm(raw.name)),publication=sourcePublications.get(raw.source_id),legend=publication? /\blegends\b/i.test(publication.name||''):match?.data.legend===true;
+   if(raw.source_id&&!publication)warnings.push('Include Source.csv to identify Legends publications; background text is not a Legends flag.');
    if(!match)warnings.push('New CSV units use a model count of 1 until you review their unit settings.');
    const bodyguardIds=table('datasheets_leader').filter(x=>x.raw.leader_id===raw.id).map(x=>{const name=unitNames.get(x.raw.attached_id);return existing.find(r=>r.kind==='unit'&&L.factionMatches(r.faction,factionName)&&norm(r.name)===norm(name))?.data.id||'waha-unit-'+x.raw.attached_id+'-'+slug(factionName);});
    const keywords=table('datasheets_keywords').filter(x=>x.raw.datasheet_id===raw.id).map(x=>plain(x.raw.keyword));
-   add('unit','waha-unit-'+raw.id+'-'+slug(factionName),raw.name,{keywords,abilities:[],bodyguardIds,modelCounts:match?.data.modelCounts||[1],legend:false},provenance(raw,file));
+   add('unit','waha-unit-'+raw.id+'-'+slug(factionName),raw.name,{keywords,abilities:[],bodyguardIds,modelCounts:match?.data.modelCounts||[1],legend,...(publication?{sourcePublication:{id:publication.id,name:plain(publication.name),edition:publication.edition,version:publication.version}}:{})},provenance(raw,file));
   }
   for(const {raw,file,csv:fromCSV} of detRows)add('detachment',fromCSV?'waha-detachment-'+raw.id+'-'+slug(factionName):raw.id,raw.name,{rules:raw.detachment_rule_ids||[raw.detachment_rule_id].filter(Boolean),stratagems:raw.stratagem_ids||[],enhancements:raw.enhancement_ids||[],dispositions:raw.force_dispositions||String(raw.force_disposition||'').split(/[,;]+/).map(s=>s.trim()).filter(Boolean),gameModes:raw.game_modes||[]},provenance(raw,file));
   const sourceAbilities=table('abilities'),sourceStrats=table('stratagems').filter(x=>inFaction(x.raw)&&(!x.csv||x.raw.faction_id||/^core\b/i.test(x.raw.type||''))),sourceEnh=table('enhancements').filter(x=>inFaction(x.raw));
@@ -133,8 +135,8 @@
   const rows=[],seen=new Map();
   for(const candidate of parsed.candidates){
    let old,proposed,error='';try{C.validate(candidate.row);old=match(candidate,existing);proposed=copy(candidate.row);if(old){proposed.key=old.key;proposed.data.id=old.data.id;proposed.revision=old.revision;if(candidate.source)proposed.faction=old.faction;if(C.siteExcluded(old))C.archiveCombatPatrol(proposed);}if(C.combatPatrolOnly(proposed))C.archiveCombatPatrol(proposed);C.validate(proposed);}catch(e){error=e.message;const rejected=proposed||candidate.row;proposed={key:'invalid:'+rows.length,kind:typeof rejected?.kind==='string'?rejected.kind:'rule',faction:typeof rejected?.faction==='string'?rejected.faction:'',name:typeof rejected?.name==='string'?rejected.name:'Invalid entry '+(rows.length+1),data:{summary:'Entry rejected: '+error},enabled:false,revision:0};}
-   const before=old?copy(old):null,sourceOnly=old&&candidate.source?{...copy(old),data:{...copy(old.data),importSource:copy(proposed.data.importSource)}}:null;
-   const action=error?'skip':old?(candidate.source&&stable(old.data.importSource)!==stable(sourceOnly.data.importSource)?'source':'skip'):'add';
+   const before=old?copy(old):null,sourceOnly=old&&candidate.source?{...copy(old),data:{...copy(old.data),importSource:copy(proposed.data.importSource),...(old.kind==='unit'&&proposed.data.sourcePublication?{legend:proposed.data.legend,sourcePublication:copy(proposed.data.sourcePublication)}:{})}}:null;
+   const action=error?'skip':old?(candidate.source&&stable(old.data)!==stable(sourceOnly.data)?'source':'skip'):'add';
    const entry={key:proposed.key,name:proposed.name,kind:proposed.kind,before,proposed,sourceOnly,action,error,source:candidate.source};
    const previous=seen.get(entry.key);if(previous){if(stable(previous.proposed.data)!==stable(entry.proposed.data)){previous.error='Conflicting source records share this ID. Choose one source file.';previous.action='skip';}continue;}
    seen.set(entry.key,entry);rows.push(entry);

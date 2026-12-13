@@ -1,0 +1,277 @@
+[
+  {
+    "name": "Death Rider Commissar",
+    "aliasKey": "unit:waha-legends-000003945-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002378-astra-militarum"
+  },
+  {
+    "name": "Quartermaster Cadre Squad",
+    "aliasKey": "unit:waha-legends-000003946-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002375-astra-militarum"
+  },
+  {
+    "name": "Hell\u2019s Last",
+    "aliasKey": "unit:waha-legends-000003947-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000003922-astra-militarum"
+  },
+  {
+    "name": "Storm Chimera",
+    "aliasKey": "unit:waha-legends-000003954-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002379-astra-militarum"
+  },
+  {
+    "name": "Earthshaker Platform",
+    "aliasKey": "unit:waha-legends-000003956-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002739-astra-militarum"
+  },
+  {
+    "name": "Hydra Platform",
+    "aliasKey": "unit:waha-legends-000003957-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000747-astra-militarum"
+  },
+  {
+    "name": "Manticore Platform",
+    "aliasKey": "unit:waha-legends-000003958-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000755-astra-militarum"
+  },
+  {
+    "name": "Sabre Weapons Battery",
+    "aliasKey": "unit:waha-legends-000003959-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000758-astra-militarum"
+  },
+  {
+    "name": "Arkurian Stormhammer",
+    "aliasKey": "unit:waha-legends-000003994-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000764-astra-militarum"
+  },
+  {
+    "name": "Armageddon-pattern Medusa",
+    "aliasKey": "unit:waha-legends-000003995-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000739-astra-militarum"
+  },
+  {
+    "name": "Atlas Recovery Vehicle",
+    "aliasKey": "unit:waha-legends-000003996-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000728-astra-militarum"
+  },
+  {
+    "name": "Carnodon",
+    "aliasKey": "unit:waha-legends-000003997-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000001994-astra-militarum"
+  },
+  {
+    "name": "Centaur Light Carrier",
+    "aliasKey": "unit:waha-legends-000003998-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000731-astra-militarum"
+  },
+  {
+    "name": "Colossus",
+    "aliasKey": "unit:waha-legends-000003999-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000740-astra-militarum"
+  },
+  {
+    "name": "Crassus",
+    "aliasKey": "unit:waha-legends-000004000-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000766-astra-militarum"
+  },
+  {
+    "name": "Death Korps Grenadier Squad",
+    "aliasKey": "unit:waha-legends-000004001-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002374-astra-militarum"
+  },
+  {
+    "name": "Dominus Armoured Siege Bombard",
+    "aliasKey": "unit:waha-legends-000004002-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000767-astra-militarum"
+  },
+  {
+    "name": "Earthshaker Carriage Battery",
+    "aliasKey": "unit:waha-legends-000004003-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000743-astra-militarum"
+  },
+  {
+    "name": "Elysian Drop Sentinel",
+    "aliasKey": "unit:waha-legends-000004004-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002740-astra-militarum"
+  },
+  {
+    "name": "Elysian Sniper Squad",
+    "aliasKey": "unit:waha-legends-000004005-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002377-astra-militarum"
+  },
+  {
+    "name": "Gorgon Heavy Transport",
+    "aliasKey": "unit:waha-legends-000004006-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000768-astra-militarum"
+  },
+  {
+    "name": "Griffon Mortar Carrier",
+    "aliasKey": "unit:waha-legends-000004007-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000744-astra-militarum"
+  },
+  {
+    "name": "Hades Breaching Drill",
+    "aliasKey": "unit:waha-legends-000004008-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000730-astra-militarum"
+  },
+  {
+    "name": "Heavy Mortar Team",
+    "aliasKey": "unit:waha-legends-000004009-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000745-astra-militarum"
+  },
+  {
+    "name": "Heavy Quad Launcher Team",
+    "aliasKey": "unit:waha-legends-000004010-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000746-astra-militarum"
+  },
+  {
+    "name": "Macharius",
+    "aliasKey": "unit:waha-legends-000004011-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000769-astra-militarum"
+  },
+  {
+    "name": "Macharius Omega",
+    "aliasKey": "unit:waha-legends-000004012-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000770-astra-militarum"
+  },
+  {
+    "name": "Macharius Vanquisher",
+    "aliasKey": "unit:waha-legends-000004013-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000771-astra-militarum"
+  },
+  {
+    "name": "Macharius Vulcan",
+    "aliasKey": "unit:waha-legends-000004014-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000772-astra-militarum"
+  },
+  {
+    "name": "Malcador",
+    "aliasKey": "unit:waha-legends-000004015-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000753-astra-militarum"
+  },
+  {
+    "name": "Malcador Annihilator",
+    "aliasKey": "unit:waha-legends-000004016-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000751-astra-militarum"
+  },
+  {
+    "name": "Malcador Defender",
+    "aliasKey": "unit:waha-legends-000004017-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000752-astra-militarum"
+  },
+  {
+    "name": "Malcador Infernus",
+    "aliasKey": "unit:waha-legends-000004018-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000754-astra-militarum"
+  },
+  {
+    "name": "Medusa Carriage Battery",
+    "aliasKey": "unit:waha-legends-000004019-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000756-astra-militarum"
+  },
+  {
+    "name": "Minotaur",
+    "aliasKey": "unit:waha-legends-000004020-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000775-astra-militarum"
+  },
+  {
+    "name": "Mukaali Riders",
+    "aliasKey": "unit:waha-legends-000004021-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000001383-astra-militarum"
+  },
+  {
+    "name": "Munitorum Servitors",
+    "aliasKey": "unit:waha-legends-000004022-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000001397-astra-militarum"
+  },
+  {
+    "name": "Praetor",
+    "aliasKey": "unit:waha-legends-000004023-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000776-astra-militarum"
+  },
+  {
+    "name": "Rapier Laser Destroyer Battery",
+    "aliasKey": "unit:waha-legends-000004024-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000757-astra-militarum"
+  },
+  {
+    "name": "Regimental Attach\u00e9s",
+    "aliasKey": "unit:waha-legends-000004025-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000002610-astra-militarum"
+  },
+  {
+    "name": "Salamander Command Vehicle",
+    "aliasKey": "unit:waha-legends-000004026-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000729-astra-militarum"
+  },
+  {
+    "name": "Salamander Scout Vehicle",
+    "aliasKey": "unit:waha-legends-000004027-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000735-astra-militarum"
+  },
+  {
+    "name": "Sentinel Powerlifter",
+    "aliasKey": "unit:waha-legends-000004028-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000759-astra-militarum"
+  },
+  {
+    "name": "Stormblade",
+    "aliasKey": "unit:waha-legends-000004029-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000763-astra-militarum"
+  },
+  {
+    "name": "Stygies Destroyer Tank Hunter",
+    "aliasKey": "unit:waha-legends-000004030-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000760-astra-militarum"
+  },
+  {
+    "name": "Tarantula Battery",
+    "aliasKey": "unit:waha-legends-000004031-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000762-astra-militarum"
+  },
+  {
+    "name": "Tauros Assault Vehicle",
+    "aliasKey": "unit:waha-legends-000004032-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000736-astra-militarum"
+  },
+  {
+    "name": "Tauros Venator",
+    "aliasKey": "unit:waha-legends-000004033-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000737-astra-militarum"
+  },
+  {
+    "name": "Trojan Support Vehicle",
+    "aliasKey": "unit:waha-legends-000004034-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000733-astra-militarum"
+  },
+  {
+    "name": "Valdor",
+    "aliasKey": "unit:waha-legends-000004035-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000777-astra-militarum"
+  },
+  {
+    "name": "Aquila Lander",
+    "aliasKey": "unit:waha-legends-000004266-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000778-astra-militarum"
+  },
+  {
+    "name": "Arvus Lighter",
+    "aliasKey": "unit:waha-legends-000004267-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000779-astra-militarum"
+  },
+  {
+    "name": "Valkyrie Sky Talon",
+    "aliasKey": "unit:waha-legends-000004268-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000001237-astra-militarum"
+  },
+  {
+    "name": "Vendetta Gunship",
+    "aliasKey": "unit:waha-legends-000004269-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000783-astra-militarum"
+  },
+  {
+    "name": "Vulture Gunship",
+    "aliasKey": "unit:waha-legends-000004270-genestealer-cults",
+    "canonicalKey": "unit:waha-legends-000000784-astra-militarum"
+  }
+]

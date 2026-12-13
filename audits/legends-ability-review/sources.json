@@ -1,0 +1,65 @@
+[
+  {
+    "datasheetId": "000000580",
+    "unit": "Autarch Skyrunner",
+    "ability": "Ride the Wind",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Autarch-Skyrunner",
+    "pageSha256": "979a3a613f19891796c3596aeddc538d63148dc4bf916ec5b2d3ff7e110e94ba",
+    "exportEffectSha256": "3d0a54301b4c808046d891b43143fa9216f80a9049420bdecec6033df4573cd0",
+    "exportMatchesLivePage": true
+  },
+  {
+    "datasheetId": "000000580",
+    "unit": "Autarch Skyrunner",
+    "ability": "Path of Command",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Autarch-Skyrunner",
+    "pageSha256": "979a3a613f19891796c3596aeddc538d63148dc4bf916ec5b2d3ff7e110e94ba",
+    "exportEffectSha256": "a1885dda43588e06e9bbde5918c9220fa86c8fe26b73b12b6021467d1514822b",
+    "exportMatchesLivePage": true
+  },
+  {
+    "datasheetId": "000000615",
+    "unit": "Shadow Spectres",
+    "ability": "Shade of Twilight",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Shadow-Spectres",
+    "pageSha256": "f519ee02a3a6b561e021a6eef9897baee0f3a5da308f8ccba555abb010b5b492",
+    "exportEffectSha256": "4cb493e8dd9c0b23ca6ab89c027b33f7283a024fdaaa682c7fc7b7b1e8574a09",
+    "exportMatchesLivePage": true
+  },
+  {
+    "datasheetId": "000000616",
+    "unit": "Wasp Assault Walker",
+    "ability": "Cloudbreakers",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wasp-Assault-Walker",
+    "pageSha256": "9f61f7f22420af4289084e5256d2ec6a847c12d4b1ba096516b6eb6875ed9915",
+    "exportEffectSha256": "f33ee3478a1da6b80613b99637ab3821b69a9ec57c26a477f48ba241ae6946e7",
+    "exportMatchesLivePage": true
+  },
+  {
+    "datasheetId": "000000617",
+    "unit": "Wraithseer",
+    "ability": "Horrify (Psychic)",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wraithseer",
+    "pageSha256": "fd10fe442698c3eb8e3410ae99ca2b6d560f4e49963e41fa4a020c9fa30263ad",
+    "exportEffectSha256": "dfcb7d06eda99d41da255624caba59ee08315d864670632806956c8fe78f78da",
+    "exportMatchesLivePage": true
+  },
+  {
+    "datasheetId": "000000618",
+    "unit": "Hornet",
+    "ability": "Lightning Assault",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Hornet",
+    "pageSha256": "756a1febdd1303517d226c07bca62e650b1750f8fa4996f313fbc3f0a0263e04",
+    "exportEffectSha256": "8dc444aa358dacac1732c96cb6bf9f94faf93281c069be44d9018cb30d858987",
+    "exportMatchesLivePage": true
+  },
+  {
+    "datasheetId": "000000619",
+    "unit": "Warp Hunter",
+    "ability": "Devastating Assault",
+    "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Warp-Hunter",
+    "pageSha256": "c378a732ca6f42caffc73600f8637f8eb13f4a8dc3f77e7870d53c1f3ce87434",
+    "exportEffectSha256": "dfcb7d06eda99d41da255624caba59ee08315d864670632806956c8fe78f78da",
+    "exportMatchesLivePage": true
+  }
+]

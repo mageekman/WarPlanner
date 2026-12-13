@@ -147,3 +147,7 @@ Licensing audit (December 11, 2026): pinned enrichment licence verified at `LICE
 ### Locally hosted fonts
 
 DM Sans and Manrope are distributed unmodified under the SIL Open Font License 1.1. Full copyright and licence notices are included in `dist/fonts/DM-Sans-OFL.txt` and `dist/fonts/Manrope-OFL.txt` and copied into the published site. Font source URLs and fingerprints are recorded in `audits/local-fonts-and-diagnostics/font-sources.json`.
+
+### Legends metadata import
+
+Prepared from Wahapedia's 11th-edition CSV exports, retrieved December 12, 2026 (Wisconsin). Datasheet identities, publication IDs, keywords, numeric profiles and ability names are recorded with per-entry source links and file fingerprints in `audits/legends-import/`. Full background text and effect descriptions are not copied into this batch. Missing ability summaries/timings are reference-only and await review. Five datasheets cite a publication whose edition is unset and are explicitly flagged. Export availability is not treated as permission for underlying third-party material; unresolved rights scope remains as described above.

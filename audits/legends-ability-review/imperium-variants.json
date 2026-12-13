@@ -1,0 +1,518 @@
+[
+  {
+    "index": 0,
+    "name": "Untouchable Purity",
+    "effectSha256": "57869f2085617d110f07d23d7b773482d942fc31233f711bf2c4dbbaf587adaa",
+    "summary": "While leading, this model gives models in its unit Feel No Pain 4+ against mortal wounds."
+  },
+  {
+    "index": 1,
+    "name": "One With the Warp (Psychic)",
+    "effectSha256": "6bfd5b191193a57b4f2b5ef30aeb5d6e13059688c23d9fab448aeb1dad8655c4",
+    "summary": "REVIEW: This arrival-and-charge bonus still names Teleport Assault; reconcile it with the current Grey Knights Gate of Infinity rule before enabling it."
+  },
+  {
+    "index": 2,
+    "name": "SUPREME COMMANDER",
+    "effectSha256": "23697cf3d31fbda1b10a7d504371076966c8cfaf408d40a40816ec2a191500a8",
+    "summary": "If this model is in your army, you must select it as your Warlord."
+  },
+  {
+    "index": 3,
+    "name": "Exemplar of the Silvered Host",
+    "effectSha256": "0855f7b25709428be1499a1a4637ed2a4c49d4261b2b1764345f94addbe933d0",
+    "summary": "While leading, this model adds one mortal wound whenever a model in its unit scores a Critical Wound with a melee attack, in addition to the attack’s normal damage."
+  },
+  {
+    "index": 4,
+    "name": "Strands of Fate (Psychic)",
+    "effectSha256": "f661cc02affe300782cab9c3fa2411502b45945d14de7147d2cd4d8839db840a",
+    "summary": "The first time this model is destroyed, roll a die at phase end. On 2+, return it with full wounds, as close as possible to where it died and outside enemy Engagement Range."
+  },
+  {
+    "index": 5,
+    "name": "Wisdom of the Ancients (Aura)",
+    "effectSha256": "13811e9c1ce05eae09e5af4bcb1af5bf65de46bf991d588c4f48847754ad3fd7",
+    "summary": "Friendly GREY KNIGHTS INFANTRY within 6\" of this model re-roll Hit rolls of 1 and Wound rolls of 1 for their attacks."
+  },
+  {
+    "index": 6,
+    "name": "Mindlock",
+    "effectSha256": "8297170a8f9e6050909d33831e050c717adc07d3d37037ab1b5755da97f3c22d",
+    "summary": "While a Brotherhood Techmarine leads this unit, improve the BS and WS of SERVITOR models’ ranged and melee weapons by 1."
+  },
+  {
+    "index": 7,
+    "name": "Retinue",
+    "effectSha256": "c5285ea6c25fe18951ed2b9220f77d39dcc0f8c1727119e72119eada8f774443",
+    "summary": "REVIEW: This Techmarine-led Servitor benefit still grants Teleport Assault; verify its relationship to the current Grey Knights army rule."
+  },
+  {
+    "index": 8,
+    "name": "SERVITOR RETINUE",
+    "effectSha256": "aac225762418e560dbf0089a17a785be176488ef554082db02351bb9ced14c79",
+    "summary": "At the start of Declare Battle Formations, this unit may join one unit led by a Brotherhood Techmarine. Only one Servitors unit may join each such bodyguard; its models become part of that bodyguard and increase its Starting Strength for the battle."
+  },
+  {
+    "index": 9,
+    "name": "Throne of Judgement (Aura)",
+    "effectSha256": "c04cee30edc1cb9cc73edcfce02dc279bc8d083e628cbcd26d47df49171205c7",
+    "summary": "Friendly units within 6\" of this model improve their models’ Leadership by 1; enemy units within the same distance worsen theirs by 1."
+  },
+  {
+    "index": 10,
+    "name": "Unsubtle Crusader",
+    "effectSha256": "5a1853a46aec1a945e8a65a35fe6f0a8c0b6523e7665abaa20ffd51e647fe87b",
+    "summary": "At the start of Declare Battle Formations, give Scouts 6\" to either up to three AGENTS OF THE IMPERIUM INFANTRY units, or one IMPERIUM BATTLELINE unit, from your army."
+  },
+  {
+    "index": 11,
+    "name": "Unyielding Ancient (Once per battle, per unit)",
+    "effectSha256": "c1676cbda25a6a43cb205e3cde075ffb12c94cbe99314624ed7728e736c2dd21",
+    "summary": "Once per battle for this unit, at the end of the phase in which this model dies, roll a die. A 2+ returns it unengaged, as close as possible to where it died, with 3 wounds."
+  },
+  {
+    "index": 12,
+    "name": "Assault Ramp",
+    "effectSha256": "d13b4497304027f0e197c489afe9b77a817124f0a5c0177b1494110172427724",
+    "summary": "In your Movement phase, after this transport ends a Normal move, its passengers may make an assault disembark move."
+  },
+  {
+    "index": 13,
+    "name": "Spiritual Fortitude",
+    "effectSha256": "7bb1e3fde0b7b376c14b9b9a27613ffad3157c25bcf7e9e896c235c0a50519e1",
+    "summary": "Models in this unit have Feel No Pain 4+ against Psychic attacks and mortal wounds."
+  },
+  {
+    "index": 14,
+    "name": "ATTACHED UNIT",
+    "effectSha256": "1d30aeeffd00cc6c5867d9f8a54a9cf6b07fbddf490400c5370957bfe8090525",
+    "summary": "A Character Leader permitted to join a Battle Sisters Squad may join this unit instead."
+  },
+  {
+    "index": 15,
+    "name": "Death Cult",
+    "effectSha256": "f9366fcf2ade047b935e15c2de9ddef48a4ea4118f9626198eb5993a901103d3",
+    "summary": "Re-roll Wound rolls for this unit’s attacks against CHARACTER units."
+  },
+  {
+    "index": 16,
+    "name": "Emergency Combat Embarkation",
+    "effectSha256": "b14ad54df0e00dca30ae781ab1c28206b0d3a50cf7ed1bf69f5df646eecc2ef5",
+    "summary": "Once per turn, after the opponent chooses charge targets but before moving chargers, a targeted ADEPTA SORORITAS unit may embark in this transport if unengaged and every model is within 3\" of it."
+  },
+  {
+    "index": 17,
+    "name": "One Shot",
+    "effectSha256": "a584d61871327a3c8b7adeb311ad753fbdef7427e382761bf39a1fa44ca5ba90",
+    "summary": "The equipped weapon can be fired only once during the battle. Track the use for that weapon, not for every weapon in the unit."
+  },
+  {
+    "index": 18,
+    "name": "Enhanced data-tether",
+    "effectSha256": "707d6fa5d79c5af6c4c801bc67a5301209f40f16847c28c07669b3fbde01cb3b",
+    "summary": "When a Stratagem targets the bearer’s unit, roll a die. On 5+, gain 1CP."
+  },
+  {
+    "index": 19,
+    "name": "Omnispex",
+    "effectSha256": "6b6e8832989092cf94aa9c9270d25ecaa0e3178f0c8b5229d7f4b2daeb092130",
+    "summary": "The bearer’s unit’s ranged weapons gain IGNORES COVER."
+  },
+  {
+    "index": 20,
+    "name": "Titan Guard",
+    "effectSha256": "feebb9c1c49a46282bfad3040bde91c9fa4b0f716d136cdc8dca2e623e638e1d",
+    "summary": "This unit may receive Heroic Intervention for 0CP despite an earlier use on another unit that phase. If any friendly ADEPTUS TITANICUS unit is on the battlefield, re-roll the resulting charge roll."
+  },
+  {
+    "index": 21,
+    "name": "ATTACHED UNIT",
+    "effectSha256": "b11383c1f0962cc147676b96540c0488bcc53fb08e4454e963358bbaafc20d4a",
+    "summary": "A Character Leader permitted to join Skitarii Vanguard may join this unit instead."
+  },
+  {
+    "index": 22,
+    "name": "Blind Barrage",
+    "effectSha256": "15bb03230f62645232d9e2026230f0e606b9faba2dcfbade38a95cfec3948984",
+    "summary": "After this unit shoots in your Shooting phase, choose an enemy INFANTRY unit it hit. Until your next turn starts, that enemy’s attacks suffer -1 to hit, but only while this unit remains on the battlefield."
+  },
+  {
+    "index": 23,
+    "name": "SECUTARII",
+    "effectSha256": "b03e796c767173bcdc00d12f70993e0d404b4f4bdad8160e6121101d4100f53b",
+    "summary": "A Leader permitted to join Skitarii Vanguard may join this unit instead."
+  },
+  {
+    "index": 24,
+    "name": "Termite Assault",
+    "effectSha256": "9d5140b779ce3a5c8017ed4e8c1ebab43976076542834e5e736c899b3415e855",
+    "summary": "This model and its passengers must start in Reserves without using the normal starting Reserves allowance. It may arrive in your first, second or third Movement-phase Reinforcements step regardless of mission rules; passengers may then disembark more than 9\" from every enemy model."
+  },
+  {
+    "index": 25,
+    "name": "Authority of the Inquisition",
+    "effectSha256": "1002c580e802b64ae1f9e93d346729770bb60ef03384938528550acc10ceaccc",
+    "summary": "While this model is leading, it may use any transport its bodyguard unit is permitted to embark in."
+  },
+  {
+    "index": 26,
+    "name": "Malus Codicium",
+    "effectSha256": "49d6cd411aab0639ec4f708d59c586417ce82912a10b3c655df3925e18aa9741",
+    "summary": "While this model leads, double the Attacks characteristic of DAEMONHOST models’ melee weapons in its unit."
+  },
+  {
+    "index": 27,
+    "name": "Dominate Will (Psychic)",
+    "effectSha256": "e884e532ce263d9b6fdbda33a3b52dcb1415dcea2e7261398a99e0c750888b9d",
+    "summary": "At the start of the opponent’s Shooting phase, choose a visible enemy INFANTRY unit within 12\" and roll a die: 1 causes D3 mortal wounds to this model; 2–5 gives the enemy -1 to hit for that phase; 6 makes that enemy ineligible to shoot for the phase."
+  },
+  {
+    "index": 28,
+    "name": "Mindlock",
+    "effectSha256": "aba56eef45a45a91a47da8faf954b51c1244ab42c916d15baf00f25182e875ff",
+    "summary": "While a Tech-Priest leads this model’s unit, improve this model’s weapons’ BS and WS by 1."
+  },
+  {
+    "index": 29,
+    "name": "Bound Creation",
+    "effectSha256": "0707bb215bfeccc7886407f7492621085204920a7bc704b5b7e746dcad82b206",
+    "summary": "While a Tech-Priest leads this model’s unit, that Tech-Priest model gains Feel No Pain 5+."
+  },
+  {
+    "index": 30,
+    "name": "SERVITOR BODYGUARD",
+    "effectSha256": "4bc369b9efb3b9fb1ee66c44c6c5369c5e14606290605f553520cdcb9523b754",
+    "summary": "At the start of Declare Battle Formations, this model may join one unit led by a TECH-PRIEST INFANTRY model. It then counts as part of that bodyguard and increases its Starting Strength for the battle."
+  },
+  {
+    "index": 31,
+    "name": "Consecrated Ground",
+    "effectSha256": "54f25f08d85b6bfbee8e7e92abefecadd936575611877e42a34d5afac4655738",
+    "summary": "Place every part of this Fortification within 1\" of another part. Friendly ADEPTA SORORITAS INFANTRY may set up or end moves on its floors. Friendly ADEPTA SORORITAS units within 1\" may perform one extra Act of Faith each phase."
+  },
+  {
+    "index": 32,
+    "name": "Holy Cover",
+    "effectSha256": "b7b06af7ae1735ffd4da9e36a8c83772000db35035b39e4270e2f2d07a8443ba",
+    "summary": "A model receiving a ranged attack benefits from cover if this Fortification prevents every model in the attacking unit from seeing it fully."
+  },
+  {
+    "index": 33,
+    "name": "FORTIFICATION",
+    "effectSha256": "2e43d22b20f10ad4fd1b3398c3af34de2383f0af360e08cc0e678c034795a442",
+    "summary": "REVIEW: This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules."
+  },
+  {
+    "index": 34,
+    "name": "Tactical Perception",
+    "effectSha256": "fd44f2f4d4a26403dc6c5fac4e35da7a9213c94472f52db8b93657a2136c1643",
+    "summary": "This unit has Fights First. Apply the Fight-phase ordering rules rather than making an extra attack or fight."
+  },
+  {
+    "index": 35,
+    "name": "Tenacious Spirit",
+    "effectSha256": "375e59209093aa1e6e1d030000fa43c82790d7771373e11fb9bc781565655c48",
+    "summary": "When this unit is below Starting Strength, its attacks gain +1 to hit. If also Below Half-strength, they gain +1 to wound as well."
+  },
+  {
+    "index": 36,
+    "name": "Golden Laurels",
+    "effectSha256": "ee2b08aa9ffc2b88adaba52e96a6f09348871d435f5cc9e23f65c41c2b4d93c4",
+    "summary": "Worsen the Armour Penetration of attacks targeting this unit by 1."
+  },
+  {
+    "index": 37,
+    "name": "Hero of Lion's Gate (Once per battle, per unit)",
+    "effectSha256": "7e9ec805271744978f45c441270a4467e2515b9753ecda67048e7f963dc67497",
+    "summary": "Once per battle for this unit, after this model makes a Hit, Wound or saving roll, you may replace that result with an unmodified 6."
+  },
+  {
+    "index": 38,
+    "name": "Power of the Rosette",
+    "effectSha256": "3d16894dd905e6b36e3cf0191bb200dd167adc7d953cf7d43b0ea6653b178fa0",
+    "summary": "When a Stratagem targets this model’s unit, roll a die. On 3+, gain 1CP."
+  },
+  {
+    "index": 39,
+    "name": "Blessed Wardings",
+    "effectSha256": "b8f016b8f7f06782bc5cd909e54bcbbcc78630ec71665ba47240489219e5f344",
+    "summary": "While the bearer leads, models in its unit have a 6+ invulnerable save."
+  },
+  {
+    "index": 40,
+    "name": "Psychic Gifts",
+    "effectSha256": "e825f00f58accca903a4cf4bc692657a24fdb761d3bc4d4c5ae71811e34d0b78",
+    "summary": "The model equipped with this item gains the PSYKER keyword."
+  },
+  {
+    "index": 41,
+    "name": "Grim Spectres",
+    "effectSha256": "a12d9edbfe8389b262810a4b7e4e541a7586cba8a1b777d0fec00f82c3837749",
+    "summary": "After this unit shoots in your Shooting phase, choose an enemy it hit. That enemy takes a Battle-shock test with -1 to the result."
+  },
+  {
+    "index": 42,
+    "name": "Backroom Deals",
+    "effectSha256": "af738594206fec194adf4bef06a02cba1fd674ed95d82b22a2137c7d960af324",
+    "summary": "During Declare Battle Formations, choose only one unit with this ability from your army. While that chosen unit leads, models in the unit it leads have Infiltrators."
+  },
+  {
+    "index": 43,
+    "name": "Warrant of Trade",
+    "effectSha256": "17a7d926874d36a86c23df34fdcc88c427a9b0a9614269d39a12d68b6db7c0da",
+    "summary": "After both armies deploy, an army with this ability may redeploy up to D3 IMPERIUM BATTLELINE units. Those units may enter Strategic Reserves even if the usual Reserves allowance is already full."
+  },
+  {
+    "index": 44,
+    "name": "Self Repair",
+    "effectSha256": "2cb5764d4f3e840a8f51d09cd13e42eb14b6d0f298898010e880f301c57ca51f",
+    "summary": "At the start of your Command phase, this model heals 1 wound."
+  },
+  {
+    "index": 45,
+    "name": "Evade and Survive",
+    "effectSha256": "37dbbaa1843ff3e175dd71b523f40038a9e5e7dafc567470a596025860638a65",
+    "summary": "In the opponent’s Movement phase, after an enemy ends a Normal, Advance or Fall Back move within 8\", this model may make a Normal move if it is unengaged."
+  },
+  {
+    "index": 46,
+    "name": "Fire Support",
+    "effectSha256": "cfdaee00ab62a0ef47d185e280af9f0d6d25052378b1ecd7aae7d93f63db4337",
+    "summary": "After this model shoots in your Shooting phase, choose an enemy it hit during that phase. Until the phase ends, friendly models that disembarked from this transport this turn may re-roll Wound rolls against that enemy."
+  },
+  {
+    "index": 47,
+    "name": "Instrument of the Emperor’s Wrath",
+    "effectSha256": "dfeec38d64af1538dc23a44c02c5f0de77ff1bbaeb020630a7c6a7bb755f8676",
+    "summary": "Once per battle, at the start of either player’s Fight phase, this model may add 3 Attacks to its melee weapons and give those weapons DEVASTATING WOUNDS for that phase."
+  },
+  {
+    "index": 48,
+    "name": "Daemonbreaker",
+    "effectSha256": "288d792947409137849e1f507f883a9b3351c220a2012a6eab24dbe7ba067e5f",
+    "summary": "Re-roll this model’s Hit and Wound rolls against DAEMON units."
+  },
+  {
+    "index": 49,
+    "name": "Catechism of Death",
+    "effectSha256": "024e809717420911d2576f743360d14d5eceab005ff7109b4bb5cf5b090907fa",
+    "summary": "While Chaplain Cassius remains in this unit, its models’ melee weapons gain DEVASTATING WOUNDS."
+  },
+  {
+    "index": 50,
+    "name": "Unflinching",
+    "effectSha256": "21be169c2be0b66c58e50ef5da8cb0063e36bbf0bcd24bea8a8c17e18d5115f1",
+    "summary": "Re-roll this unit’s Battle-shock tests."
+  },
+  {
+    "index": 51,
+    "name": "Jump Pack",
+    "effectSha256": "1852b92ab91dc788393f408d9ade219c242ee676e33e06843ecd22a4f8326286",
+    "summary": "The model equipped with this item has Move 12\" and may pass over models and terrain as though they were absent."
+  },
+  {
+    "index": 52,
+    "name": "Psychic Hood",
+    "effectSha256": "4882d484e0bec17b993be94c04727b29e692adcdcf2e42f249a17b4e21d3c7f4",
+    "summary": "Models in the bearer’s unit have Feel No Pain 4+ against Psychic attacks."
+  },
+  {
+    "index": 53,
+    "name": "CASSIUS",
+    "effectSha256": "dd6f959da1c0298cb191557ae3d1b9c4176cd72bf2e384a17f7a8dd96f3558c0",
+    "summary": "Your army cannot include both Chaplain Cassius and Kill Team Cassius."
+  },
+  {
+    "index": 54,
+    "name": "Terminatus Assault",
+    "effectSha256": "4fa4e4ff75e8c6512eccd13bd713e141e5fdca2213ed2ab422843f9262fe57e2",
+    "summary": "After this unit finishes a Charge move, every enemy unit within its Engagement Range takes a Battle-shock test."
+  },
+  {
+    "index": 55,
+    "name": "Teleport Homer",
+    "effectSha256": "8f28f57f24dcdfe7862fd42bd17bc816862a8780256467e874e9933092928258",
+    "summary": "At battle start, place a Teleport Homer token outside the enemy deployment zone. Once per battle, Rapid Ingress may target this unit for 0CP, but its setup must be within 3\" of the token and not within 8\" of any enemy model. Remove the token after use."
+  },
+  {
+    "index": 56,
+    "name": "Storm Shield",
+    "effectSha256": "bb6ef2b67cd853cb374c86d98522b8d1f1e8829fb56a536cfe71ff4fefec6917",
+    "summary": "The shield’s bearer has a Wounds characteristic of 4. This sets Wounds; it does not grant a 4+ invulnerable save."
+  },
+  {
+    "index": 57,
+    "name": "ATTACHED UNIT",
+    "effectSha256": "a8b362a8529bc0e1b1b05e0692079c9352367fd62124d1499e420aa4bd2e6887",
+    "summary": "A Character Leader permitted to join a Deathwatch Kill Team may join this unit instead."
+  },
+  {
+    "index": 58,
+    "name": "Turbo-boost",
+    "effectSha256": "88ea68c0b95abb171a7583ecfa61b43979fd0df169eb4adae2dcbb710ed3bde4",
+    "summary": "When this unit Advances, use a 6\" increase to its models’ Move for that phase instead of rolling an Advance die."
+  },
+  {
+    "index": 59,
+    "name": "Astartes Shield",
+    "effectSha256": "63aef24e7fc3fbdc3f5cc9bd75f1aec14af3261cf71a69314e7a2c46d823b4c7",
+    "summary": "The shield’s bearer has a 4+ invulnerable save; the shield does not grant this save to the whole unit."
+  },
+  {
+    "index": 60,
+    "name": "Proteus Doctrines",
+    "effectSha256": "9f59892e3b7769e6ca472546a4f56242edfcd34c9b7c1911d300efb504f7a466",
+    "summary": "Add 1 to this unit’s models’ Hit rolls against targets that are not Below Half-strength."
+  },
+  {
+    "index": 61,
+    "name": "Jump Pack",
+    "effectSha256": "dad53d983000e4fb95e26c5d9eb7f39c8d22d1df96eb4bf740a564e7928c1fa4",
+    "summary": "The equipped model has Move 12\" and may pass over models and terrain as though they were absent."
+  },
+  {
+    "index": 62,
+    "name": "ATTACHED UNIT",
+    "effectSha256": "5029f19af282faa379517cfec0fed58c0c6ca7a0d0afe2415ea10cd56b149262",
+    "summary": "A Character Leader permitted to join a Deathwatch Kill Team may join this unit instead."
+  },
+  {
+    "index": 63,
+    "name": "Fortis Doctrines",
+    "effectSha256": "d70d63c51859174743afff68097ab8ce3841706471d3444eeb9c90de9b0c2bb7",
+    "summary": "Add 1 to this unit’s models’ Hit rolls against targets that are Below Half-strength."
+  },
+  {
+    "index": 64,
+    "name": "TRANSPORT",
+    "effectSha256": "612ca9f5f32b5603c76109fe6b9d39276bd0ec8f48e6459cbe8e6d945d53a595",
+    "summary": "This unit cannot embark in an Imperial Rhino."
+  },
+  {
+    "index": 65,
+    "name": "Jump Pack",
+    "effectSha256": "1d10d6925f58e3d7acd1cab746c9f98ce5d0a59aafbef0a6407a7e706334a8d1",
+    "summary": "The equipped model has Move 10\" and may pass over models and terrain as though they were absent."
+  },
+  {
+    "index": 66,
+    "name": "Indomitor Doctrines",
+    "effectSha256": "6b2825e1895c55b489b4dd0f7b712c7d74f4d731559cefecda3a8579f4a304d4",
+    "summary": "This unit’s models gain +1 to hit while their unit is below Starting Strength, and +1 to wound as well while Below Half-strength."
+  },
+  {
+    "index": 67,
+    "name": "ATTACHED UNIT",
+    "effectSha256": "4ea4a4e308b0d266cb447c19cf680ca05deedc894a6e62836638587136472508",
+    "summary": "A Character permitted to join a Deathwatch Kill Team may join this unit instead; check the specific Character’s attachment eligibility."
+  },
+  {
+    "index": 68,
+    "name": "Spectrus Doctrines",
+    "effectSha256": "d8e6eaa3d7612485a65e6380501314e5a2d8f697274408a87890b03c1aca7dbe",
+    "summary": "At the end of the opponent’s turn, if this unit is more than 6\" from every enemy unit, you may remove it and place it in Strategic Reserves."
+  },
+  {
+    "index": 69,
+    "name": "Helix Gauntlet",
+    "effectSha256": "e12f09afcefc8f759f157bc88dee7412ecdd5a9e5b107d46e5c53ae5e7bf353b",
+    "summary": "Models in the bearer’s unit have Feel No Pain 6+."
+  },
+  {
+    "index": 70,
+    "name": "Infiltrator Comms Array",
+    "effectSha256": "813246ccc5daf0d5817543871e81af4fce5bd6296ed908acea3efbfe90862450",
+    "summary": "When a Stratagem targets the bearer’s unit, roll a die. On 5+, gain 1CP."
+  },
+  {
+    "index": 71,
+    "name": "ATTACHED UNIT",
+    "effectSha256": "a567a8be763bb35bbec0da5a7022cccd85d613262c4c74ea0af241fb78c87db2",
+    "summary": "A Character permitted to join a Deathwatch Kill Team may join this unit instead; confirm its Leader eligibility."
+  },
+  {
+    "index": 72,
+    "name": "Malefic Warding",
+    "effectSha256": "43ed792ac16c460d0dccf9021a4b720ae53a8852bc082fa4e9bed0a74787aa91",
+    "summary": "While an Inquisitor leads a unit containing at least one DAEMONHOST, models in that unit have a 5+ invulnerable save."
+  },
+  {
+    "index": 73,
+    "name": "Bound Daemon",
+    "effectSha256": "b14b4b1a2e26951c100f50a5d70ca0f87e862bc7bac1b75b5fd9aa9ea5c6d5b3",
+    "summary": "While an Inquisitor leads a unit containing DAEMONHOST models, those DAEMONHOST models have Objective Control 1."
+  },
+  {
+    "index": 74,
+    "name": "INQUISITORIAL RETINUE",
+    "effectSha256": "9a833a0b785504cfcb230390764e53791e41d159565237eeb0a5b95bd05969b7",
+    "summary": "In an army whose faction is not AGENTS OF THE IMPERIUM, each unique pairing of an Inquisitorial Agents unit and a Daemonhost unit increases the Retinue allowance by one. At Declare Battle Formations’ start, this unit may join an Inquisitorial Agents unit led by an Inquisitor; only one Daemonhost unit may join each such bodyguard. Joined models count toward its Starting Strength for the battle."
+  },
+  {
+    "index": 75,
+    "name": "Inconceivable Augmentation",
+    "effectSha256": "a594cd810f1e0d26e57a90665f46c31a7cb8279b98b29d4ed2dd62b698322b1b",
+    "summary": "While this model leads, its unit’s ranged weapons gain LETHAL HITS."
+  },
+  {
+    "index": 76,
+    "name": "A Weaponsmith, Not a Warlord",
+    "effectSha256": "3cedc7af1ee6a4a4679814c752b972889c23c1ee9972aff89e7e15e1f8807429",
+    "summary": "This model cannot be your Warlord. While an Inquisitor leads a unit containing Jokaero Weaponsmith models, those Jokaero models have Objective Control 1."
+  },
+  {
+    "index": 77,
+    "name": "INQUISITORIAL AGENT",
+    "effectSha256": "fb162d54fe1793a79d34bdd2b7839061408b3e952ecce27976ba7da66c0b0d57",
+    "summary": "In an army whose faction is not AGENTS OF THE IMPERIUM, each unique pairing of an Inquisitorial Agents unit and a Jokaero Weaponsmith unit increases the Character allowance by one."
+  },
+  {
+    "index": 78,
+    "name": "Authority of the Inquisition",
+    "effectSha256": "2d89f436447060e3cdf52c64e7b4dfb3f1bf206a728c92a3dba2f568fb1f3fe5",
+    "summary": "While this unit leads a bodyguard, it may use any transport that bodyguard is permitted to embark in."
+  },
+  {
+    "index": 79,
+    "name": "Ward Against the Malefic Arts",
+    "effectSha256": "c337c0ff41ebacca8f9a4bd7690520b1faefe54cf01e875014980a0bcb47e7b6",
+    "summary": "While this unit leads, Psychic attacks against its unit suffer -1 to hit and -1 to wound."
+  },
+  {
+    "index": 80,
+    "name": "Vox-cast Proclamations (Aura)",
+    "effectSha256": "b08f627a464a0f9dc4823c95cfe5e6c2501e8fa10548792c6f2f106101581776",
+    "summary": "When an enemy within 12\" of this unit’s Inquisitor Ostromandeus model is targeted with a Stratagem, increase that use’s cost by 1CP."
+  },
+  {
+    "index": 81,
+    "name": "Vox-skull",
+    "effectSha256": "d3b4c336ec87ab838f03eb1280c95ee4a230912466393d8e0be2ab7aa4998235",
+    "summary": "Once per battle, at any phase’s start, choose an enemy within 12\" of the bearer, excluding MONSTERS and VEHICLES. It takes a Battle-shock test; on failure, it cannot benefit from cover through the end of your next turn. Remove the vox-skull token when used."
+  },
+  {
+    "index": 82,
+    "name": "Stand Vigil",
+    "effectSha256": "248b95a667829db84b6756d2b5ac610251bc3b544ab3c751bb06133ec9a8ddbc",
+    "summary": "Re-roll this unit’s Wound rolls of 1. While the unit is within range of an objective, re-roll all Wound rolls instead."
+  },
+  {
+    "index": 83,
+    "name": "Disintegration Beams (Once per battle, per unit)",
+    "effectSha256": "80fec157a08bcfb774f2edb16e8b176f8e5ded1af2a8eead6f4a05b7cca22913",
+    "summary": "REVIEW: The once-per-battle Devastating Wounds effect gives a Shooting-phase activation but no explicit expiry; clarify duration before activating it."
+  },
+  {
+    "index": 84,
+    "name": "Saturation Volleys",
+    "effectSha256": "d387b84b516117519bfa4bd04c74f7423745e5120f684d0796bce618a312bc5a",
+    "summary": "After this unit shoots in your Shooting phase, choose an enemy it hit that is neither MONSTER nor VEHICLE. Its attacks suffer -1 to hit until your next turn starts."
+  },
+  {
+    "index": 85,
+    "name": "No Foe Shall Stand (Once per battle, per unit)",
+    "effectSha256": "425eebb980a6a4e1c5457d8e00010ed5962fe8a2c4fcfc033bf9198fcc251bfe",
+    "summary": "REVIEW: No Foe Shall Stand lists a once-per-battle Lethal Hits/Ignores Cover effect without a trigger or expiry; verify both before use."
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "key": "rule:waha-legends-000000580-aeldari-ability-3",
+    "unit": "Autarch Skyrunner",
+    "name": "Ride the Wind",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Autarch-Skyrunner",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": false
+  },
+  {
+    "key": "rule:waha-legends-000000580-aeldari-ability-4",
+    "unit": "Autarch Skyrunner",
+    "name": "Path of Command",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Autarch-Skyrunner",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": false
+  },
+  {
+    "key": "rule:waha-legends-000000615-aeldari-ability-4",
+    "unit": "Shadow Spectres",
+    "name": "Shade of Twilight",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Shadow-Spectres",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": true
+  },
+  {
+    "key": "rule:waha-legends-000000616-aeldari-ability-3",
+    "unit": "Wasp Assault Walker",
+    "name": "Cloudbreakers",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wasp-Assault-Walker",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": false
+  },
+  {
+    "key": "rule:waha-legends-000000617-aeldari-ability-3",
+    "unit": "Wraithseer",
+    "name": "Horrify (Psychic)",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Wraithseer",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": true
+  },
+  {
+    "key": "rule:waha-legends-000000618-aeldari-ability-3",
+    "unit": "Hornet",
+    "name": "Lightning Assault",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Hornet",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": false
+  },
+  {
+    "key": "rule:waha-legends-000000619-aeldari-ability-3",
+    "unit": "Warp Hunter",
+    "name": "Devastating Assault",
+    "source": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Warp-Hunter",
+    "accuracyStatus": "source-checked",
+    "permissionStatus": "unresolved",
+    "timingQuizEligible": true
+  }
+]

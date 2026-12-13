@@ -799,3 +799,7 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 .legal-content p{margin:12px 0}
 .legal-footer .site-footer-actions{align-self:center;justify-content:center}
 @media(max-width:500px){.legal-header{padding:20px;gap:16px}.legal-content{padding:0 20px;font-size:15px}.legal-content h2{font-size:20px}}
+
+/* Legends status stays separate from the unit name and source-review note. */
+.legends-badge{display:inline-flex;align-items:center;vertical-align:middle;margin-left:.45rem;padding:.2rem .5rem;border:1px solid #c6a568;border-radius:999px;background:#382e20;color:#f3d89e;font-size:.65rem;font-weight:700;line-height:1.2;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.builder-search-result .legends-badge{display:inline-flex;width:fit-content;margin:.35rem 0 0}

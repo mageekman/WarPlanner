@@ -1,0 +1,211 @@
+[
+  {
+    "key": "rule:waha-legends-000004263-adeptus-custodes-ability-4",
+    "faction": "Adeptus Custodes",
+    "unit": "Custodian Guard Sodality with Pyrithite Spears",
+    "name": "No Foe Shall Stand (Once per battle, per unit)",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "No Foe Shall Stand lists a once-per-battle Lethal Hits/Ignores Cover effect without a trigger or expiry; verify both before use.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Pyrithite-Spears"
+  },
+  {
+    "key": "rule:waha-legends-000002459-aeldari-ability-4",
+    "faction": "Aeldari",
+    "unit": "Webway Gate",
+    "name": "Fortification",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Webway-Gate"
+  },
+  {
+    "key": "rule:waha-legends-000000747-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Hydra Platform",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Hydra-Platform"
+  },
+  {
+    "key": "rule:waha-legends-000000755-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Manticore Platform",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Manticore-Platform"
+  },
+  {
+    "key": "rule:waha-legends-000000758-astra-militarum-ability-3",
+    "faction": "Astra Militarum",
+    "unit": "Sabre Weapons Battery",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Sabre-Weapons-Battery"
+  },
+  {
+    "key": "rule:waha-legends-000002739-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Earthshaker Platform",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Earthshaker-Platform"
+  },
+  {
+    "key": "rule:waha-legends-000002068-adepta-sororitas-ability-5",
+    "faction": "Adepta Sororitas",
+    "unit": "Battle Sanctum",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "The source publication has no edition set; confirm the current rules before using this effect.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Battle-Sanctum"
+  },
+  {
+    "key": "rule:waha-legends-000001576-genestealer-cults-ability-5",
+    "faction": "Genestealer Cults",
+    "unit": "Tectonic Fragdrill",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Tectonic-Fragdrill"
+  },
+  {
+    "key": "rule:waha-legends-000003956-genestealer-cults-ability-4",
+    "faction": "Genestealer Cults",
+    "unit": "Earthshaker Platform",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Earthshaker-Platform"
+  },
+  {
+    "key": "rule:waha-legends-000003957-genestealer-cults-ability-4",
+    "faction": "Genestealer Cults",
+    "unit": "Hydra Platform",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Hydra-Platform"
+  },
+  {
+    "key": "rule:waha-legends-000003958-genestealer-cults-ability-4",
+    "faction": "Genestealer Cults",
+    "unit": "Manticore Platform",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Manticore-Platform"
+  },
+  {
+    "key": "rule:waha-legends-000003959-genestealer-cults-ability-3",
+    "faction": "Genestealer Cults",
+    "unit": "Sabre Weapons Battery",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Sabre-Weapons-Battery"
+  },
+  {
+    "key": "rule:waha-legends-000000373-grey-knights-ability-5",
+    "faction": "Grey Knights",
+    "unit": "Kaldor Draigo",
+    "name": "One With the Warp (Psychic)",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This arrival-and-charge bonus still names Teleport Assault; reconcile it with the current Grey Knights Gate of Infinity rule before enabling it.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Kaldor-Draigo"
+  },
+  {
+    "key": "rule:waha-legends-000000397-grey-knights-ability-2",
+    "faction": "Grey Knights",
+    "unit": "Servitors",
+    "name": "Retinue",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Techmarine-led Servitor benefit still grants Teleport Assault; verify its relationship to the current Grey Knights army rule.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Servitors"
+  },
+  {
+    "key": "rule:waha-legends-000000562-necrons-ability-5",
+    "faction": "Necrons",
+    "unit": "Sentry Pylon",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Sentry-Pylon"
+  },
+  {
+    "key": "rule:waha-legends-000000567-necrons-ability-5",
+    "faction": "Necrons",
+    "unit": "Gauss Pylon",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Gauss-Pylon"
+  },
+  {
+    "key": "rule:waha-legends-000002362-necrons-ability-5",
+    "faction": "Necrons",
+    "unit": "Tomb Citadel Walls",
+    "name": "FORTIFICATION",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Tomb-Citadel-Walls"
+  },
+  {
+    "key": "rule:waha-legends-000000458-t-au-empire-ability-3",
+    "faction": "T'au Empire",
+    "unit": "Remote Sensor Tower",
+    "name": "Fortification",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Remote-Sensor-Tower"
+  },
+  {
+    "key": "rule:waha-legends-000000459-t-au-empire-ability-3",
+    "faction": "T'au Empire",
+    "unit": "Drone Sentry Turret",
+    "name": "Fortification",
+    "accuracyStatus": "needs-review",
+    "permissionStatus": "unresolved",
+    "referenceOnly": true,
+    "reason": "This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Drone-Sentry-Turret"
+  }
+]

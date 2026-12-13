@@ -1,0 +1,33 @@
+{
+  "sourceLegends": 357,
+  "existingToClassify": 1,
+  "newUnits": 356,
+  "newReferenceRules": 1350,
+  "pending": 0,
+  "editions": {
+    "11": 352,
+    "0": 5
+  },
+  "byFaction": {
+    "Adeptus Custodes": 7,
+    "Adeptus Mechanicus": 4,
+    "Aeldari": 23,
+    "Astra Militarum": 63,
+    "Imperial Agents": 17,
+    "Adepta Sororitas": 5,
+    "Chaos Daemons": 27,
+    "Chaos Space Marines": 31,
+    "Death Guard": 13,
+    "Drukhari": 9,
+    "Genestealer Cults": 56,
+    "Grey Knights": 5,
+    "Necrons": 12,
+    "Orks": 12,
+    "Chaos Knights": 10,
+    "Space Marines": 29,
+    "T'au Empire": 19,
+    "Thousand Sons": 4,
+    "Tyranids": 5,
+    "World Eaters": 6
+  }
+}

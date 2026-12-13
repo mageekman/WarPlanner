@@ -1,0 +1,794 @@
+[
+  {
+    "key": "rule:waha-legends-000004260-adeptus-custodes-ability-4",
+    "faction": "Adeptus Custodes",
+    "unit": "Sagittarum Custodians Sodality",
+    "name": "Disintegration Beams (Once per battle, per unit)",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Sagittarum-Custodians-Sodality",
+    "pageSha256": "c9c5e3f62d4690e7715f51906da8fed4260d92c4494d0f46a9dac61ef59b3247",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/the-rules/core-rules/",
+        "file": "4b852036dcefabc16414ce528a73534c5d870a175c6cd81d6d8526e1a08857b8.html",
+        "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000004263-adeptus-custodes-ability-4",
+    "faction": "Adeptus Custodes",
+    "unit": "Custodian Guard Sodality with Pyrithite Spears",
+    "name": "No Foe Shall Stand (Once per battle, per unit)",
+    "status": "needs-review",
+    "reason": "No Foe Shall Stand lists a once-per-battle Lethal Hits/Ignores Cover effect without a trigger or expiry; verify both before use.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/Custodian-Guard-Sodality-with-Pyrithite-Spears",
+    "pageSha256": "4ccbeef73c6b20f005b2e050424667bbdbf68ecf0f8aa8399a090a6ceebe93c0",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002459-aeldari-ability-4",
+    "faction": "Aeldari",
+    "unit": "Webway Gate",
+    "name": "Fortification",
+    "status": "needs-review",
+    "reason": "This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/aeldari/Webway-Gate",
+    "pageSha256": "ac4c1164445334034634bc332296c36e2932a4c8dea287ce079653803d57329c",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000713-astra-militarum-ability-3",
+    "faction": "Astra Militarum",
+    "unit": "‘Iron Hand’ Straken",
+    "name": "Voice of Command",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Iron-Hand-Straken",
+    "pageSha256": "fe2ffd467ac8e5d16ab0fffdc17946e4b5bb1c9169b5aacfd8129a448db7ae20",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+        "file": "1d17233e6ec8995d004f262bf9a703754d06ba580a9879b295634a6b0eb20ddc.html",
+        "sha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000000714-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Sergeant Harker",
+    "name": "Voice of Command",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Sergeant-Harker",
+    "pageSha256": "3fadd83be5dc40bb8d372ffb090c432c3103d0f2c97702dda83a1f58f22cd3b1",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+        "file": "1d17233e6ec8995d004f262bf9a703754d06ba580a9879b295634a6b0eb20ddc.html",
+        "sha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000000747-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Hydra Platform",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Hydra-Platform",
+    "pageSha256": "f2f44332240da5f495c2af93c29f3f75b3bab8ceb8b1d1e9a365a53fcdec59e4",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000755-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Manticore Platform",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Manticore-Platform",
+    "pageSha256": "db40fd9e2d450c496f7428e0304164d591ccea615dbf902fdd47a61a0020dce6",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000758-astra-militarum-ability-3",
+    "faction": "Astra Militarum",
+    "unit": "Sabre Weapons Battery",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Sabre-Weapons-Battery",
+    "pageSha256": "5d8c8302cf66c8fa01975a011f3b5311189ec6832362e0250d28b844b512475f",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002378-astra-militarum-ability-2",
+    "faction": "Astra Militarum",
+    "unit": "Death Rider Commissar",
+    "name": "Voice of Command",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Death-Rider-Commissar",
+    "pageSha256": "914e6b42835a2db85bdb66825890addf7c50fa504c6468c08cb4f31f70d7108b",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+        "file": "1d17233e6ec8995d004f262bf9a703754d06ba580a9879b295634a6b0eb20ddc.html",
+        "sha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000002739-astra-militarum-ability-4",
+    "faction": "Astra Militarum",
+    "unit": "Earthshaker Platform",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older Pistol and Desperate Escape wording; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Earthshaker-Platform",
+    "pageSha256": "0d57a6aa124d928ecfc8d06847d221f5980f6118d3c680a9c05125739050c128",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003922-astra-militarum-ability-2",
+    "faction": "Astra Militarum",
+    "unit": "Hell’s Last",
+    "name": "Voice of Command",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Hell-s-Last",
+    "pageSha256": "167285c0d820260c3ddc725531ede3ce97bdc70d9d4f50aee64faa6326584c30",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+        "file": "1d17233e6ec8995d004f262bf9a703754d06ba580a9879b295634a6b0eb20ddc.html",
+        "sha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000004244-astra-militarum-ability-3",
+    "faction": "Astra Militarum",
+    "unit": "Ciaphas Cain",
+    "name": "Voice of Command",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Ciaphas-Cain",
+    "pageSha256": "88acf3299f8d0d6278604ce80ed8ec98c5813fe879822682e963d0ffe78311f0",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+        "file": "1d17233e6ec8995d004f262bf9a703754d06ba580a9879b295634a6b0eb20ddc.html",
+        "sha256": "f106362ac751e79f570e9dc110eb48bc6a0b06db7231c43e4382dba9fc72aeeb"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000004244-astra-militarum-ability-7",
+    "faction": "Astra Militarum",
+    "unit": "Ciaphas Cain",
+    "name": "Unparalleled Luck (Once per battle, per army)",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/Ciaphas-Cain",
+    "pageSha256": "88acf3299f8d0d6278604ce80ed8ec98c5813fe879822682e963d0ffe78311f0",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/the-rules/core-rules/",
+        "file": "4b852036dcefabc16414ce528a73534c5d870a175c6cd81d6d8526e1a08857b8.html",
+        "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000000894-adepta-sororitas-ability-1",
+    "faction": "Adepta Sororitas",
+    "unit": "Crusaders",
+    "name": "Acts of Faith",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Crusaders",
+    "pageSha256": "411d42bb871625802ab446d5d4549fea2abc1c88cda60f8e098b57a8b89b4685",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+        "file": "ef0282386a69359db456a180a1f8239a336f71e93e79c65c7d233de90f488c95.html",
+        "sha256": "0437f4ba8e6368d4fc3dbd29060be9d91643ef4214ec76fd3ec62ee24897006f"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000000894-adepta-sororitas-ability-2",
+    "faction": "Adepta Sororitas",
+    "unit": "Crusaders",
+    "name": "Spiritual Fortitude",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Crusaders",
+    "pageSha256": "411d42bb871625802ab446d5d4549fea2abc1c88cda60f8e098b57a8b89b4685",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000894-adepta-sororitas-ability-3",
+    "faction": "Adepta Sororitas",
+    "unit": "Crusaders",
+    "name": "ATTACHED UNIT",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Crusaders",
+    "pageSha256": "411d42bb871625802ab446d5d4549fea2abc1c88cda60f8e098b57a8b89b4685",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000895-adepta-sororitas-ability-1",
+    "faction": "Adepta Sororitas",
+    "unit": "Death Cult Assassins",
+    "name": "Fights First",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Death-Cult-Assassins",
+    "pageSha256": "35a63421a928ecf6aecc71c6e5965783a2db840e76522f05ddc8fbf22a179c07",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000895-adepta-sororitas-ability-2",
+    "faction": "Adepta Sororitas",
+    "unit": "Death Cult Assassins",
+    "name": "Infiltrators",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Death-Cult-Assassins",
+    "pageSha256": "35a63421a928ecf6aecc71c6e5965783a2db840e76522f05ddc8fbf22a179c07",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000895-adepta-sororitas-ability-3",
+    "faction": "Adepta Sororitas",
+    "unit": "Death Cult Assassins",
+    "name": "Lone Operative",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Death-Cult-Assassins",
+    "pageSha256": "35a63421a928ecf6aecc71c6e5965783a2db840e76522f05ddc8fbf22a179c07",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000895-adepta-sororitas-ability-4",
+    "faction": "Adepta Sororitas",
+    "unit": "Death Cult Assassins",
+    "name": "Acts of Faith",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Death-Cult-Assassins",
+    "pageSha256": "35a63421a928ecf6aecc71c6e5965783a2db840e76522f05ddc8fbf22a179c07",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+        "file": "ef0282386a69359db456a180a1f8239a336f71e93e79c65c7d233de90f488c95.html",
+        "sha256": "0437f4ba8e6368d4fc3dbd29060be9d91643ef4214ec76fd3ec62ee24897006f"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000000895-adepta-sororitas-ability-5",
+    "faction": "Adepta Sororitas",
+    "unit": "Death Cult Assassins",
+    "name": "Death Cult",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Death-Cult-Assassins",
+    "pageSha256": "35a63421a928ecf6aecc71c6e5965783a2db840e76522f05ddc8fbf22a179c07",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000001199-adepta-sororitas-ability-1",
+    "faction": "Adepta Sororitas",
+    "unit": "Repressor",
+    "name": "Deadly Demise",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Repressor",
+    "pageSha256": "76c6b377e4a90705c8df135aaa273fd75458f9006c4f880465c7ef2567de4e9c",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000001199-adepta-sororitas-ability-2",
+    "faction": "Adepta Sororitas",
+    "unit": "Repressor",
+    "name": "Firing Deck",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Repressor",
+    "pageSha256": "76c6b377e4a90705c8df135aaa273fd75458f9006c4f880465c7ef2567de4e9c",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000001199-adepta-sororitas-ability-3",
+    "faction": "Adepta Sororitas",
+    "unit": "Repressor",
+    "name": "Acts of Faith",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Repressor",
+    "pageSha256": "76c6b377e4a90705c8df135aaa273fd75458f9006c4f880465c7ef2567de4e9c",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+        "file": "ef0282386a69359db456a180a1f8239a336f71e93e79c65c7d233de90f488c95.html",
+        "sha256": "0437f4ba8e6368d4fc3dbd29060be9d91643ef4214ec76fd3ec62ee24897006f"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000001199-adepta-sororitas-ability-4",
+    "faction": "Adepta Sororitas",
+    "unit": "Repressor",
+    "name": "Emergency Combat Embarkation",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Repressor",
+    "pageSha256": "76c6b377e4a90705c8df135aaa273fd75458f9006c4f880465c7ef2567de4e9c",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000001199-adepta-sororitas-ability-5",
+    "faction": "Adepta Sororitas",
+    "unit": "Repressor",
+    "name": "One Shot",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Repressor",
+    "pageSha256": "76c6b377e4a90705c8df135aaa273fd75458f9006c4f880465c7ef2567de4e9c",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002068-adepta-sororitas-ability-1",
+    "faction": "Adepta Sororitas",
+    "unit": "Battle Sanctum",
+    "name": "Deadly Demise",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Battle-Sanctum",
+    "pageSha256": "04d70106d94b0429c016cc56c5532c8206fd9a6d93cff40feac3a16fec177026",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002068-adepta-sororitas-ability-2",
+    "faction": "Adepta Sororitas",
+    "unit": "Battle Sanctum",
+    "name": "Acts of Faith",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Battle-Sanctum",
+    "pageSha256": "04d70106d94b0429c016cc56c5532c8206fd9a6d93cff40feac3a16fec177026",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+        "file": "ef0282386a69359db456a180a1f8239a336f71e93e79c65c7d233de90f488c95.html",
+        "sha256": "0437f4ba8e6368d4fc3dbd29060be9d91643ef4214ec76fd3ec62ee24897006f"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000002068-adepta-sororitas-ability-3",
+    "faction": "Adepta Sororitas",
+    "unit": "Battle Sanctum",
+    "name": "Consecrated Ground",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Battle-Sanctum",
+    "pageSha256": "04d70106d94b0429c016cc56c5532c8206fd9a6d93cff40feac3a16fec177026",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002068-adepta-sororitas-ability-4",
+    "faction": "Adepta Sororitas",
+    "unit": "Battle Sanctum",
+    "name": "Holy Cover",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Battle-Sanctum",
+    "pageSha256": "04d70106d94b0429c016cc56c5532c8206fd9a6d93cff40feac3a16fec177026",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002068-adepta-sororitas-ability-5",
+    "faction": "Adepta Sororitas",
+    "unit": "Battle Sanctum",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "The source publication has no edition set; confirm the current rules before using this effect.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Battle-Sanctum",
+    "pageSha256": "04d70106d94b0429c016cc56c5532c8206fd9a6d93cff40feac3a16fec177026",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003811-adepta-sororitas-ability-1",
+    "faction": "Adepta Sororitas",
+    "unit": "Celestian Sacresant Aveline",
+    "name": "Feel No Pain",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Celestian-Sacresant-Aveline",
+    "pageSha256": "f5a18468c7f998e55fa1ad77f3c7282a6a9e681aa54d17b899bbde085071c2a8",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003811-adepta-sororitas-ability-2",
+    "faction": "Adepta Sororitas",
+    "unit": "Celestian Sacresant Aveline",
+    "name": "Lone Operative",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Celestian-Sacresant-Aveline",
+    "pageSha256": "f5a18468c7f998e55fa1ad77f3c7282a6a9e681aa54d17b899bbde085071c2a8",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003811-adepta-sororitas-ability-3",
+    "faction": "Adepta Sororitas",
+    "unit": "Celestian Sacresant Aveline",
+    "name": "Acts of Faith",
+    "status": "reference-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": false,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Celestian-Sacresant-Aveline",
+    "pageSha256": "f5a18468c7f998e55fa1ad77f3c7282a6a9e681aa54d17b899bbde085071c2a8",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+        "file": "ef0282386a69359db456a180a1f8239a336f71e93e79c65c7d233de90f488c95.html",
+        "sha256": "0437f4ba8e6368d4fc3dbd29060be9d91643ef4214ec76fd3ec62ee24897006f"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000003811-adepta-sororitas-ability-4",
+    "faction": "Adepta Sororitas",
+    "unit": "Celestian Sacresant Aveline",
+    "name": "Instrument of the Emperor’s Wrath",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Celestian-Sacresant-Aveline",
+    "pageSha256": "f5a18468c7f998e55fa1ad77f3c7282a6a9e681aa54d17b899bbde085071c2a8",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003811-adepta-sororitas-ability-5",
+    "faction": "Adepta Sororitas",
+    "unit": "Celestian Sacresant Aveline",
+    "name": "Daemonbreaker",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/Celestian-Sacresant-Aveline",
+    "pageSha256": "f5a18468c7f998e55fa1ad77f3c7282a6a9e681aa54d17b899bbde085071c2a8",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000001297-chaos-space-marines-ability-2",
+    "faction": "Chaos Space Marines",
+    "unit": "Kytan Ravager",
+    "name": "Super-heavy Walker",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Kytan-Ravager",
+    "pageSha256": "c294b432f74681acbc971f9bf57c063a1a9a1146f8f7a7e7f426c0c8a341e0a3",
+    "additionalSources": [
+      {
+        "url": "https://40k-rules.warhammer-community.com/en/update-log",
+        "sha256": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0",
+        "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved."
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000001298-chaos-space-marines-ability-2",
+    "faction": "Chaos Space Marines",
+    "unit": "Greater Brass Scorpion",
+    "name": "Super-heavy Walker",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Greater-Brass-Scorpion",
+    "pageSha256": "d4aac6eef59cd631553530126aeb548996575015c9984d7e3688fe039a325484",
+    "additionalSources": [
+      {
+        "url": "https://40k-rules.warhammer-community.com/en/update-log",
+        "sha256": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0",
+        "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved."
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000001576-genestealer-cults-ability-5",
+    "faction": "Genestealer Cults",
+    "unit": "Tectonic Fragdrill",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Tectonic-Fragdrill",
+    "pageSha256": "65c6edd0a4b769d5dd9b3dd62d30f88029def7f3f5b40740d2ca38c3662d1101",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003956-genestealer-cults-ability-4",
+    "faction": "Genestealer Cults",
+    "unit": "Earthshaker Platform",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Earthshaker-Platform",
+    "pageSha256": "5738aacf18c959340571adf35481679febc1df3e9d4c0aa4c0db879c1c45cf8b",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003957-genestealer-cults-ability-4",
+    "faction": "Genestealer Cults",
+    "unit": "Hydra Platform",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Hydra-Platform",
+    "pageSha256": "2038e258b20f8d4ed698b458852a45dc4fda476fd6e88938bccb93bdddf77b70",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003958-genestealer-cults-ability-4",
+    "faction": "Genestealer Cults",
+    "unit": "Manticore Platform",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Manticore-Platform",
+    "pageSha256": "91ad2b2251ed12c511bb214ab9a9199cae2a2e2665b87d40afb4769bb3a06ebe",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003959-genestealer-cults-ability-3",
+    "faction": "Genestealer Cults",
+    "unit": "Sabre Weapons Battery",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification wording uses older Pistol and Desperate Escape exceptions; reconcile it with the current core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/Sabre-Weapons-Battery",
+    "pageSha256": "5e837e9d8e0135d17b38fe9a325f7db62bff284e86d8dcd3678c2c16762edcc0",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000373-grey-knights-ability-5",
+    "faction": "Grey Knights",
+    "unit": "Kaldor Draigo",
+    "name": "One With the Warp (Psychic)",
+    "status": "needs-review",
+    "reason": "This arrival-and-charge bonus still names Teleport Assault; reconcile it with the current Grey Knights Gate of Infinity rule before enabling it.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Kaldor-Draigo",
+    "pageSha256": "1764ef1650a79fe5e11f02c2bfb3ef0885c0d366a903622677ec7bce405bc149",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000397-grey-knights-ability-2",
+    "faction": "Grey Knights",
+    "unit": "Servitors",
+    "name": "Retinue",
+    "status": "needs-review",
+    "reason": "This Techmarine-led Servitor benefit still grants Teleport Assault; verify its relationship to the current Grey Knights army rule.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/Servitors",
+    "pageSha256": "cf5bc5a6fd7e5f11329411cb78213ec5718fc4fce268bd4c02c8035a225f78a2",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000562-necrons-ability-5",
+    "faction": "Necrons",
+    "unit": "Sentry Pylon",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Sentry-Pylon",
+    "pageSha256": "f69fdbd52ca68c1679b530661f0a7c241d65d2c253dfdc1b764e7a2eddf94bbb",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000567-necrons-ability-5",
+    "faction": "Necrons",
+    "unit": "Gauss Pylon",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Gauss-Pylon",
+    "pageSha256": "ee381190a5faa7684f2634f53aaf9ec14c4724d08188d337514948109db2fdfa",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000002362-necrons-ability-5",
+    "faction": "Necrons",
+    "unit": "Tomb Citadel Walls",
+    "name": "FORTIFICATION",
+    "status": "needs-review",
+    "reason": "This Fortification entry uses older shooting and Desperate Escape exceptions; check it against the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/Tomb-Citadel-Walls",
+    "pageSha256": "91e0c726ab2201ce51e04f07fbe5610755af7c57f0287c42bd0abf29b779a880",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000001545-orks-ability-4",
+    "faction": "Orks",
+    "unit": "Mekboy Workshop",
+    "name": "Fortification",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/orks/Mekboy-Workshop",
+    "pageSha256": "31b4a3e9d88f3bc3106f7b8efe14068dcffbe831ff4d6680d622ff125fbfa289",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000097-space-marines-ability-6",
+    "faction": "Space Marines",
+    "unit": "Hammerfall Bunker",
+    "name": "Fortification",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Hammerfall-Bunker",
+    "pageSha256": "7207e18afc59f6ae73045fd21fae1c774cf2dfd095599c545a3329d2422d40d9",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000129-space-marines-ability-3",
+    "faction": "Space Marines",
+    "unit": "Razorback",
+    "name": "Fire Support",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Razorback",
+    "pageSha256": "4c9ab98c01cf9257d7199541d5dc660fc6997318baee23f6165ee2032c4a838d",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/the-rules/core-rules/",
+        "file": "4b852036dcefabc16414ce528a73534c5d870a175c6cd81d6d8526e1a08857b8.html",
+        "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000002720-space-marines-ability-3",
+    "faction": "Space Marines",
+    "unit": "Relic Razorback",
+    "name": "Fire Supprt",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Relic-Razorback",
+    "pageSha256": "e58e342e28d2d536c7894cbd0f1f8829298aa13184919eb3261b98ad3b03f0b8",
+    "additionalSources": [
+      {
+        "url": "https://wahapedia.ru/wh40k11ed/the-rules/core-rules/",
+        "file": "4b852036dcefabc16414ce528a73534c5d870a175c6cd81d6d8526e1a08857b8.html",
+        "sha256": "ab85b7fb50fb59612e2af3fe627a0482471d4b81e7f98f92e22d4377b384696a"
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000004245-space-marines-ability-4",
+    "faction": "Space Marines",
+    "unit": "Sicaran",
+    "name": "Armoured Spearhead",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Sicaran",
+    "pageSha256": "995aea103c94ebb6848ed7c26a86328c3f6aca5007e6aa344c9d2f294ecfdff2",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000458-t-au-empire-ability-3",
+    "faction": "T'au Empire",
+    "unit": "Remote Sensor Tower",
+    "name": "Fortification",
+    "status": "needs-review",
+    "reason": "This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Remote-Sensor-Tower",
+    "pageSha256": "7eb5665285269c1fa5c2f874b8f651a0ef265376fd97a6963da8343d3e7831d2",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000000459-t-au-empire-ability-3",
+    "faction": "T'au Empire",
+    "unit": "Drone Sentry Turret",
+    "name": "Fortification",
+    "status": "needs-review",
+    "reason": "This Fortification entry still uses older Pistol and Desperate Escape wording; reconcile it with the updated core rules.",
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/Drone-Sentry-Turret",
+    "pageSha256": "437d53df7387cfcad025d7dae7a9d082169b12507d791b648ffb8d591b2fa57a",
+    "additionalSources": []
+  },
+  {
+    "key": "rule:waha-legends-000003589-world-eaters-ability-2",
+    "faction": "World Eaters",
+    "unit": "Greater Brass Scorpion",
+    "name": "Super-heavy Walker",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Greater-Brass-Scorpion",
+    "pageSha256": "d2fb234a26d9c1a5d908852836e835c7b0dbf362fd9072adebf690a25dd22d76",
+    "additionalSources": [
+      {
+        "url": "https://40k-rules.warhammer-community.com/en/update-log",
+        "sha256": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0",
+        "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved."
+      }
+    ]
+  },
+  {
+    "key": "rule:waha-legends-000003590-world-eaters-ability-2",
+    "faction": "World Eaters",
+    "unit": "Kytan Ravager",
+    "name": "Super-heavy Walker",
+    "status": "source-checked",
+    "reason": null,
+    "exportMatchesCurrentPage": true,
+    "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/Kytan-Ravager",
+    "pageSha256": "a43b9e688bbaf5852b89620bca95651bfab80ab61b8ffd37cc17238e4c4ff324",
+    "additionalSources": [
+      {
+        "url": "https://40k-rules.warhammer-community.com/en/update-log",
+        "sha256": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0",
+        "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved."
+      }
+    ]
+  }
+]
