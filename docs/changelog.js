@@ -1,14 +1,16 @@
 /* Public release notes, shared by signed-in and signed-out visitors. */
 (function(root){
  'use strict';
- const version='1.0.0';
- const entries=[{date:'2026-12-11',label:'December 11, 2026',version,title:'Guide improvements, report updates and performance refinements',items:[
+ const version='1.0.1';
+ const entries=[{date:'2026-12-12',label:'December 12, 2026',version,title:'Bring your Knights',items:[
+  ['Allied Knights','You can now add Imperial Knights to your Imperial lists and Chaos Knights to your Chaos lists. Search for them when adding units, or import a list that includes them. Their own datasheets and abilities come along too.']
+ ]},{date:'2026-12-11',label:'December 11, 2026',version:'1.0.0',title:'Guide improvements, report updates and performance refinements',items:[
   ['Chaos Space Marines','Add allied Chaos Daemons through unit search or list import. Allies use their Daemons datasheets and abilities, with Daemonic Pact reminders for points, Battleline requirements, Warlord restrictions, and enhancements.'],
   ['Genestealer Cults','Cult Ambush now has one full reference under Any time this phase, with short, action-based Movement reminders for reserves arrivals, checking markers, and returning units through surviving markers.'],
   ['Clearer Army-rule Reminders','Reviewed 88 faction army-rule entries and streamlined 13 multi-part rules. Full references stay under Any time this phase, with short action-based reminders for the relevant steps, including Observer selection, Gate of Infinity arrivals, Orders, Miracle dice, Pain tokens, and War Cry. Workshop rules and practice quiz timings are unchanged.'],
   ['My Reports & Admin Replies','My Account now includes your rule reports and general feedback, with their current status and any admin reply. Admins can add a reply when approving or rejecting a rule report, or when updating feedback. Reports and replies remain private to the submitter and admins.'],
   ['Site-wide Performance Improvements','Behind-the-scenes updates improve loading speed and reliability across the site.']
- ]},{date:'2026-12-10',label:'December 10, 2026',version,title:'Learn Your Rules: new name, more ways to learn',items:[
+ ]},{date:'2026-12-10',label:'December 10, 2026',version:'1.0.0',title:'Learn Your Rules: new name, more ways to learn',items:[
   ['December Rules Update','Faction and core rules are up to date with the December update, with practice quiz content and timing aligned to the revised rules.'],
   ['Learn Your Rules (LYR)','WarPlanner is now Learn Your Rules, with a new lyre-and-sword logo, favicon, and learnyourrules.com address. A big thank-you to Molly for helping with the name!'],
   ['Simpler Homepage & Navigation','Large shortcuts for Guided Play, My Army Lists, Practice Quiz, and My Rules; Getting Started above the shortcuts; dismissible update announcements; and a cleaner sidebar. The header now shows the supported 40K rules edition.'],
