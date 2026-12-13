@@ -807,3 +807,5 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 .practice-type-picker .practice-legends-option{display:flex;align-items:flex-start;gap:9px;margin-top:14px;padding:12px;border:1px solid #344b54;border-radius:6px;cursor:pointer;line-height:1.5}.practice-legends-option:has(input:checked){border-color:#83b7ac;background:#203b40}.practice-legends-option input{accent-color:#91c9bb;margin:4px 0 0;flex-shrink:0;width:16px;height:16px}.practice-legends-option small{display:block;font-size:11px;color:#aabac0;font-weight:400}
 
 .guide-anytime>summary>span:first-child{color:var(--gold);font-weight:600}
+
+.auth-service-notice{margin:18px 0;padding:12px 14px;border:1px solid #8f794d;border-left:3px solid var(--gold);border-radius:8px;background:#2c2c23}.auth-card .auth-service-notice h2{margin:0 0 6px;color:var(--gold);font-size:15px;line-height:1.4}.auth-card .auth-service-notice p{margin:0;font-size:12px;line-height:1.65;overflow-wrap:anywhere}
