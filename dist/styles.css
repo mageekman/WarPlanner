@@ -803,3 +803,7 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 /* Legends status stays separate from the unit name and source-review note. */
 .legends-badge{display:inline-flex;align-items:center;vertical-align:middle;margin-left:.45rem;padding:.2rem .5rem;border:1px solid #c6a568;border-radius:999px;background:#382e20;color:#f3d89e;font-size:.65rem;font-weight:700;line-height:1.2;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
 .builder-search-result .legends-badge{display:inline-flex;width:fit-content;margin:.35rem 0 0}
+
+.practice-type-picker .practice-legends-option{display:flex;align-items:flex-start;gap:9px;margin-top:14px;padding:12px;border:1px solid #344b54;border-radius:6px;cursor:pointer;line-height:1.5}.practice-legends-option:has(input:checked){border-color:#83b7ac;background:#203b40}.practice-legends-option input{accent-color:#91c9bb;margin:4px 0 0;flex-shrink:0;width:16px;height:16px}.practice-legends-option small{display:block;font-size:11px;color:#aabac0;font-weight:400}
+
+.guide-anytime>summary>span:first-child{color:var(--gold);font-weight:600}
