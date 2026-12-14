@@ -1,0 +1,6599 @@
+[
+  {
+    "key": "rule:in-the-shadow-of-giants-questor-forgepact-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "In the Shadow of Giants",
+    "data": {
+      "id": "in-the-shadow-of-giants-questor-forgepact-imperial-knights",
+      "name": "In the Shadow of Giants",
+      "turn": "you",
+      "phase": [
+        1
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "select",
+      "summary": "The selected Adeptus Mechanicus unit’s Advance or Fall Back move does not prevent it from starting an action. This action-eligibility exception lasts only until the current Movement phase ends; an action must allow starting in that phase to use it.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "select"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-knights/#IN-THE-SHADOW-OF-GIANTS",
+      "conditions": [
+        "Cost: 1CP.",
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Effects without an expiry last for their specified triggering period, or the phase in which granted. Separately printed durations and permanent benefits are unchanged."
+      ],
+      "detachment": "Questor Forgepact",
+      "targetText": "That ADEPTUS MECHANICUS unit.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · faction source and Rules Appendix checked 16 November 2026",
+      "triggerText": "Your Movement phase , when a friendly ADEPTUS MECHANICUS unit is selected to make an advance / fall-back move .",
+      "adminManaged": true,
+      "sourceRuleId": "in-the-shadow-of-giants-questor-forgepact-imperial-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "unit:tech-priest-dominus",
+    "kind": "unit",
+    "faction": "Adeptus Mechanicus",
+    "name": "Tech-Priest Dominus",
+    "data": {
+      "id": "tech-priest-dominus",
+      "name": "Tech-Priest Dominus",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Cult Mechanicus",
+        "Tech-Priest",
+        "Dominus",
+        "Tech-Priest Dominus",
+        "Adeptus Mechanicus"
+      ],
+      "abilities": [
+        {
+          "id": "dataspike-adeptus-mechanicus"
+        },
+        {
+          "id": "leader"
+        },
+        {
+          "id": "lord-of-the-machine-cult-adeptus-mechanicus"
+        },
+        {
+          "id": "doctrina-imperatives-adeptus-mechanicus"
+        },
+        {
+          "id": "strategic-commander-adeptus-mechanicus"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "corpuscarii-electro-priests",
+        "fulgurite-electro-priests",
+        "hastarii-exterminators",
+        "hastarii-fusiliers",
+        "kataphron-breachers",
+        "kataphron-destroyers",
+        "servitor-battleclade",
+        "skitarii-rangers",
+        "skitarii-vanguard"
+      ],
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus/updates",
+        "section": "Faction Abilities / Strategic Commander",
+        "version": "1.7",
+        "sections": [
+          {
+            "section": "Faction Abilities / Strategic Commander",
+            "version": "1.7"
+          }
+        ],
+        "provenance": "Official changelog transcript uploaded by the user; not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "eb7cdcaa747077a667663d1a2b7a21dd8aabc215349f401f89846e64aa95ec63"
+      },
+      "profiles": [
+        {
+          "M": 6,
+          "T": 4,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 2,
+          "name": "Tech-Priest Dominus",
+          "invuln_sv": 5
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:tech-priest-manipulus",
+    "kind": "unit",
+    "faction": "Adeptus Mechanicus",
+    "name": "Tech-Priest Manipulus",
+    "data": {
+      "id": "tech-priest-manipulus",
+      "name": "Tech-Priest Manipulus",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Cult Mechanicus",
+        "Tech-Priest",
+        "Manipulus",
+        "Tech-Priest Manipulus",
+        "Adeptus Mechanicus"
+      ],
+      "abilities": [
+        {
+          "id": "defend-the-divine-work-adeptus-mechanicus"
+        },
+        {
+          "id": "galvanic-field-adeptus-mechanicus"
+        },
+        {
+          "id": "leader"
+        },
+        {
+          "id": "doctrina-imperatives-adeptus-mechanicus"
+        },
+        {
+          "id": "strategic-commander-adeptus-mechanicus"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "corpuscarii-electro-priests",
+        "fulgurite-electro-priests",
+        "hastarii-exterminators",
+        "hastarii-fusiliers",
+        "kataphron-breachers",
+        "kataphron-destroyers",
+        "servitor-battleclade",
+        "skitarii-rangers",
+        "skitarii-vanguard"
+      ],
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus/updates",
+        "section": "Faction Abilities / Strategic Commander",
+        "version": "1.7",
+        "sections": [
+          {
+            "section": "Faction Abilities / Strategic Commander",
+            "version": "1.7"
+          }
+        ],
+        "provenance": "Official changelog transcript uploaded by the user; not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "eb7cdcaa747077a667663d1a2b7a21dd8aabc215349f401f89846e64aa95ec63"
+      },
+      "profiles": [
+        {
+          "M": 6,
+          "T": 4,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 2,
+          "name": "Tech-Priest Manipulus",
+          "invuln_sv": 5
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:skitarii-marshal",
+    "kind": "unit",
+    "faction": "Adeptus Mechanicus",
+    "name": "Skitarii Marshal",
+    "data": {
+      "id": "skitarii-marshal",
+      "name": "Skitarii Marshal",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Skitarii",
+        "Marshal",
+        "Skitarii Marshal",
+        "Adeptus Mechanicus"
+      ],
+      "abilities": [
+        {
+          "id": "control-edict-adeptus-mechanicus"
+        },
+        {
+          "id": "servo-skull-uplink-adeptus-mechanicus"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "doctrina-imperatives-adeptus-mechanicus"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "hastarii-exterminators",
+        "hastarii-fusiliers",
+        "skitarii-rangers",
+        "skitarii-vanguard"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 3,
+          "Ld": 6,
+          "OC": 1,
+          "Sv": 4,
+          "name": "Skitarii Marshal",
+          "invuln_sv": 5
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:skitarii-rangers",
+    "kind": "unit",
+    "faction": "Adeptus Mechanicus",
+    "name": "Skitarii Rangers",
+    "data": {
+      "id": "skitarii-rangers",
+      "name": "Skitarii Rangers",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Imperium",
+        "Skitarii",
+        "Rangers",
+        "Skitarii Rangers",
+        "Adeptus Mechanicus"
+      ],
+      "abilities": [
+        {
+          "id": "objective-scouted-adeptus-mechanicus"
+        },
+        {
+          "id": "scouts",
+          "value": 6
+        },
+        {
+          "id": "enhanced-data-tether-adeptus-mechanicus",
+          "wargear": "enhanced-data-tether"
+        },
+        {
+          "id": "omnispex-adeptus-mechanicus",
+          "wargear": "omnispex"
+        },
+        {
+          "id": "doctrina-imperatives-adeptus-mechanicus"
+        }
+      ],
+      "modelCounts": [
+        10
+      ],
+      "bodyguardIds": [],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 2,
+          "Sv": 4,
+          "name": "Skitarii Ranger",
+          "invuln_sv": 5
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:skitarii-vanguard",
+    "kind": "unit",
+    "faction": "Adeptus Mechanicus",
+    "name": "Skitarii Vanguard",
+    "data": {
+      "id": "skitarii-vanguard",
+      "name": "Skitarii Vanguard",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Imperium",
+        "Skitarii",
+        "Vanguard",
+        "Skitarii Vanguard",
+        "Adeptus Mechanicus"
+      ],
+      "abilities": [
+        {
+          "id": "enhanced-data-tether-adeptus-mechanicus",
+          "wargear": "enhanced-data-tether"
+        },
+        {
+          "id": "omnispex-adeptus-mechanicus",
+          "wargear": "omnispex"
+        },
+        {
+          "id": "rad-saturation-adeptus-mechanicus"
+        },
+        {
+          "id": "doctrina-imperatives-adeptus-mechanicus"
+        }
+      ],
+      "modelCounts": [
+        10
+      ],
+      "bodyguardIds": [],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 2,
+          "Sv": 4,
+          "name": "Skitarii Vanguard",
+          "invuln_sv": 5
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:preserve-the-idols-iconoclast-fiefdom-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Preserve the Idols",
+    "data": {
+      "id": "preserve-the-idols-iconoclast-fiefdom-chaos-knights",
+      "name": "Preserve the Idols",
+      "turn": "either",
+      "phase": [],
+      "units": [],
+      "status": "source-reference",
+      "window": "act",
+      "faction": "Chaos Knights",
+      "summary": "Target-section correction: the distance is 8 inches, replacing 9 inches. The supplied changelog does not include the full target, timing, CP cost or effect; consult the full current rule before use.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [],
+          "window": "act"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights/updates",
+      "conditions": [
+        "The rule was absent from the current catalog. The current Wahapedia faction page checked during this review also did not contain Preserve the Idols. Full source mechanics are still needed."
+      ],
+      "detachment": "Iconoclast Fiefdom",
+      "enhancement": null,
+      "sourceLabel": "GW Chaos Knights v1.6 · user-supplied official changelog",
+      "adminManaged": true,
+      "sourceReview": {
+        "reason": "The official erratum supplies an 8-inch target-range change only; full rule is missing.",
+        "checkedUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/"
+      },
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/chaos-knights/updates",
+        "section": "Preserve the Idols / target range only",
+        "version": "1.6",
+        "provenance": "Official faction changelog uploaded by the user; transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-10-23",
+        "transcriptHash": "360d03d278b4c9085c8a62443981a4683e9960cf3f02f63d312198b133349bb0"
+      },
+      "referenceOnly": true,
+      "timingOverride": true,
+      "leadingUnitRequired": false,
+      "mechanicsPresentation": "missing"
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:iconoclast-idol-aura-iconoclast-fiefdom-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Iconoclast Idol",
+    "data": {
+      "id": "iconoclast-idol-aura-iconoclast-fiefdom-chaos-knights",
+      "name": "Iconoclast Idol",
+      "turn": "opponent",
+      "phase": [
+        3
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "Friendly Damned units within 6 inches of the bearer use Heroic Intervention at -1CP.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            3
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "enhancement",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/#Iconoclast-Fiefdom",
+      "conditions": [],
+      "detachment": "Iconoclast Fiefdom",
+      "targetText": "CHAOS KNIGHTS model.",
+      "enhancement": "Iconoclast Idol (Aura)",
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "iconoclast-idol-aura-iconoclast-fiefdom-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [
+        {
+          "keywords": [
+            "Chaos Knights"
+          ]
+        }
+      ],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:knight-of-the-opus-machina-aura-questor-forgepact-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "Knight of the Opus Machina (Aura)",
+    "data": {
+      "id": "knight-of-the-opus-machina-aura-questor-forgepact-imperial-knights",
+      "name": "Knight of the Opus Machina (Aura)",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Friendly Adeptus Mechanicus units within 6 inches of the bearer improve melee WS and AP by 1.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "enhancement",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-knights/#Questor-Forgepact",
+      "conditions": [],
+      "detachment": "Questor Forgepact",
+      "targetText": "IMPERIAL KNIGHTS model.",
+      "enhancement": "Knight of the Opus Machina (Aura)",
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "knight-of-the-opus-machina-aura-questor-forgepact-imperial-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [
+        {
+          "keywords": [
+            "Imperial Knights"
+          ]
+        }
+      ],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:magos-questoris-questor-forgepact-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "Magos Questoris",
+    "data": {
+      "id": "magos-questoris-questor-forgepact-imperial-knights",
+      "name": "Magos Questoris",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "When the bearer uses Sacristan Pledge, the selected Knight heals 2 additional wounds.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "enhancement",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-knights/#Questor-Forgepact",
+      "conditions": [],
+      "detachment": "Questor Forgepact",
+      "targetText": "TECH-PRIEST model.",
+      "enhancement": "Magos Questoris",
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "magos-questoris-questor-forgepact-imperial-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [
+        {
+          "keywords": [
+            "Tech-Priest"
+          ]
+        }
+      ],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "unit:fellgor-beastmen",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Fellgor Beastmen",
+    "data": {
+      "id": "fellgor-beastmen",
+      "name": "Fellgor Beastmen",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Grenades",
+        "Chaos",
+        "Damned",
+        "Fellgor Beastmen",
+        "Heretic Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "bestial-raiders-chaos-space-marines"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        10
+      ],
+      "bodyguardIds": [],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 4,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Fellgor Beastmen",
+          "invuln_sv": null
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:accursed-cultists",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Accursed Cultists",
+    "data": {
+      "id": "accursed-cultists",
+      "name": "Accursed Cultists",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Chaos",
+        "Damned",
+        "Accursed Cultists",
+        "Heretic Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "howling-horde-chaos-space-marines"
+        },
+        {
+          "id": "feel-no-pain",
+          "value": 6
+        },
+        {
+          "id": "scouts",
+          "value": 6
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        8,
+        9,
+        16
+      ],
+      "bodyguardIds": [],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 4,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "Mutant",
+          "invuln_sv": null
+        },
+        {
+          "M": 6,
+          "T": 4,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "Torment",
+          "invuln_sv": null
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:cultist-firebrand",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Cultist Firebrand",
+    "data": {
+      "id": "cultist-firebrand",
+      "name": "Cultist Firebrand",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Grenades",
+        "Chaos",
+        "Damned",
+        "Cultist Firebrand",
+        "Heretic Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "cursed-flames-chaos-space-marines"
+        },
+        {
+          "id": "fiery-faith-chaos-space-marines"
+        },
+        {
+          "id": "leader"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "accursed-cultists",
+        "cultist-mob"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 4,
+          "W": 4,
+          "Ld": 6,
+          "OC": 1,
+          "Sv": 4,
+          "name": "Cultist Firebrand",
+          "invuln_sv": null
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:cultist-mob",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Cultist Mob",
+    "data": {
+      "id": "cultist-mob",
+      "name": "Cultist Mob",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Grenades",
+        "Chaos",
+        "Damned",
+        "Cultist Mob",
+        "Heretic Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "for-the-dark-gods-chaos-space-marines"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        10,
+        11,
+        20
+      ],
+      "bodyguardIds": [],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "Chaos Cultist",
+          "invuln_sv": null
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:dark-commune",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Commune",
+    "data": {
+      "id": "dark-commune",
+      "name": "Dark Commune",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Grenades",
+        "Chaos",
+        "Damned",
+        "Dark Commune",
+        "Character",
+        "Cult Demagogue",
+        "Psyker",
+        "Heretic Astartes"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 4,
+          "Ld": 6,
+          "OC": 1,
+          "Sv": 6,
+          "name": "CULT DEMAGOGUE",
+          "invuln_sv": null
+        },
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "OTHER MODELS",
+          "invuln_sv": null
+        }
+      ],
+      "abilities": [
+        {
+          "id": "chaos-icon-chaos-space-marines",
+          "wargear": "chaos-icon"
+        },
+        {
+          "id": "dark-ritual-chaos-space-marines"
+        },
+        {
+          "id": "faithful-flock-chaos-space-marines"
+        },
+        {
+          "id": "leader"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        5
+      ],
+      "bodyguardIds": [
+        "accursed-cultists",
+        "cultist-mob"
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:traitor-guardsmen-squad",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Traitor Guardsmen Squad",
+    "data": {
+      "id": "traitor-guardsmen-squad",
+      "name": "Traitor Guardsmen Squad",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Grenades",
+        "Chaos",
+        "Damned",
+        "Traitor Guardsmen Squad",
+        "Heretic Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "twisted-defence-force-chaos-space-marines"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        10
+      ],
+      "bodyguardIds": [],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 2,
+          "Sv": 5,
+          "name": "Traitor Guardsmen",
+          "invuln_sv": null
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:traitor-enforcer",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Traitor Enforcer",
+    "data": {
+      "id": "traitor-enforcer",
+      "name": "Traitor Enforcer",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Grenades",
+        "Chaos",
+        "Damned",
+        "Character",
+        "Traitor Enforcer",
+        "Heretic Astartes"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 3,
+          "Ld": 6,
+          "OC": 1,
+          "Sv": 5,
+          "name": "TRAITOR ENFORCER",
+          "invuln_sv": 5,
+          "invuln_sv_condition": "* Traitor Enforcer model only."
+        },
+        {
+          "M": 6,
+          "T": 6,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "TRAITOR OGRYN",
+          "invuln_sv": null
+        }
+      ],
+      "abilities": [
+        {
+          "id": "brutal-example-chaos-space-marines"
+        },
+        {
+          "id": "leader"
+        },
+        {
+          "id": "mutated-bodyguard-chaos-space-marines"
+        },
+        {
+          "id": "dark-pacts-chaos-space-marines"
+        }
+      ],
+      "modelCounts": [
+        2
+      ],
+      "bodyguardIds": [
+        "traitor-guardsmen-squad"
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "rule:cogbound-alliance-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "Cogbound Alliance",
+    "data": {
+      "id": "cogbound-alliance-imperial-knights",
+      "name": "Cogbound Alliance",
+      "turn": "you",
+      "phase": [
+        0,
+        2
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Friendly Imperial Knights project Assisted Targeting: friendly Adeptus Mechanicus units within 6 inches improve ranged BS by 1 and gain Heavy. Friendly Tech-Priests can use Sacristan Pledge in your Command phase to heal a friendly Knight within 3 inches for D3 wounds.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights/updates",
+      "conditions": [
+        "Each Knight can be selected by Sacristan Pledge only once per phase.",
+        "May include up to 500 points combined of Tech-Priest Dominus, Tech-Priest Manipulus, Marshal, Rangers and Vanguard units.",
+        "FAQ: Adeptus Mechanicus units included through Questor Forgepact cannot use Doctrina Imperatives."
+      ],
+      "detachment": "Questor Forgepact",
+      "targetText": "Friendly Imperial Knights, Adeptus Mechanicus and Tech-Priest models; see each effect.",
+      "enhancement": null,
+      "sourceLabel": "GW Imperial Knights v1.6 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "cogbound-alliance-imperial-knights",
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/imperial-knights/updates",
+        "section": "Questor Forgepact / no Doctrina Imperatives FAQ",
+        "version": "1.6",
+        "provenance": "Official faction changelog uploaded by the user; transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-10-23",
+        "transcriptHash": "9487d5e9e1e20d98b355ddf204590f66311caa0cc438d98a81ddb9025ad09043"
+      },
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:vengeance-of-the-machine-cult-questor-forgepact-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "Vengeance of the Machine Cult",
+    "data": {
+      "id": "vengeance-of-the-machine-cult-questor-forgepact-imperial-knights",
+      "name": "Vengeance of the Machine Cult",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "after",
+      "summary": "For the rest of the battle, friendly Adeptus Mechanicus attacks re-roll Wound rolls against the enemy that destroyed this Titanic Knight.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "after"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-knights/#VENGEANCE-OF-THE-MACHINE-CULT",
+      "conditions": [
+        "Cost: 1CP."
+      ],
+      "detachment": "Questor Forgepact",
+      "targetText": "1 friendly ADEPTUS MECHANICUS unit.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "Any phase, when a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit.",
+      "adminManaged": true,
+      "sourceRuleId": "vengeance-of-the-machine-cult-questor-forgepact-imperial-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:omnissiahs-grace-questor-forgepact-imperial-knights",
+    "kind": "rule",
+    "faction": "Imperial Knights",
+    "name": "Omnissiah’s Grace",
+    "data": {
+      "id": "omnissiahs-grace-questor-forgepact-imperial-knights",
+      "name": "Omnissiah’s Grace",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "This unit gains Feel No Pain 5+ against mortal wounds. The activated effect lasts until the current phase ends.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/imperial-knights/#OMNISSIAH-S-GRACE",
+      "conditions": [
+        "Cost: 1CP.",
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Effects without an expiry last for their specified triggering period, or the phase in which granted. Separately printed durations and permanent benefits are unchanged."
+      ],
+      "detachment": "Questor Forgepact",
+      "targetText": "That IMPERIAL KNIGHTS unit.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · faction source and Rules Appendix checked 16 November 2026",
+      "triggerText": "Any phase, when a friendly IMPERIAL KNIGHTS unit suffers a mortal wound .",
+      "adminManaged": true,
+      "sourceRuleId": "omnissiahs-grace-questor-forgepact-imperial-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:coursing-thralls-iconoclast-fiefdom-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Coursing Thralls",
+    "data": {
+      "id": "coursing-thralls-iconoclast-fiefdom-chaos-knights",
+      "name": "Coursing Thralls",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "start",
+      "summary": "Choose a visible enemy within 12 inches of this Damned unit. That enemy gains 6 inches of detection range. The activated effect lasts until this Shooting phase ends.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/#COURSING-THRALLS",
+      "conditions": [
+        "Cost: 1CP.",
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Effects without an expiry last for their specified triggering period, or the phase in which granted. Separately printed durations and permanent benefits are unchanged."
+      ],
+      "detachment": "Iconoclast Fiefdom",
+      "targetText": "1 friendly DAMNED unit.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · faction source and Rules Appendix checked 16 November 2026",
+      "triggerText": "Start of your Shooting phase .",
+      "adminManaged": true,
+      "sourceRuleId": "coursing-thralls-iconoclast-fiefdom-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:cruel-lashmaster-aura-iconoclast-fiefdom-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Cruel Lashmaster",
+    "data": {
+      "id": "cruel-lashmaster-aura-iconoclast-fiefdom-chaos-knights",
+      "name": "Cruel Lashmaster",
+      "turn": "you",
+      "phase": [
+        1
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "select",
+      "summary": "When a friendly Damned unit within 6 inches of the bearer is selected for a Normal, Advance or Fall Back move, it gains 2 Move for the phase.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "select"
+        }
+      ],
+      "category": "enhancement",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/#Iconoclast-Fiefdom",
+      "conditions": [],
+      "detachment": "Iconoclast Fiefdom",
+      "targetText": "CHAOS KNIGHTS model.",
+      "enhancement": "Cruel Lashmaster (Aura)",
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "cruel-lashmaster-aura-iconoclast-fiefdom-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [
+        {
+          "keywords": [
+            "Chaos Knights"
+          ]
+        }
+      ],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "unit:waha-legends-000001600-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Rogue Psyker",
+    "data": {
+      "id": "waha-legends-000001600-chaos-space-marines",
+      "name": "Rogue Psyker",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Character",
+        "Infantry",
+        "Rogue Psyker",
+        "Damned",
+        "Chaos",
+        "Psyker"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Rogue Psyker",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000001600-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000001600-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000001600-chaos-space-marines-ability-3"
+        },
+        {
+          "id": "waha-legends-000001600-chaos-space-marines-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "accursed-cultists",
+        "cultist-mob",
+        "waha-legends-000003713-chaos-space-marines",
+        "waha-legends-000001601-chaos-space-marines"
+      ],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000001600",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "attachmentAudit": {
+        "note": "",
+        "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+        "status": "source-checked",
+        "targets": [
+          {
+            "id": "accursed-cultists",
+            "name": "Accursed Cultists",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Accursed-Cultists",
+            "availableInNativeFaction": true
+          },
+          {
+            "id": "cultist-mob",
+            "name": "Cultist Mob",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob",
+            "availableInNativeFaction": true
+          },
+          {
+            "id": "waha-legends-000003713-chaos-space-marines",
+            "name": "Cultist Mob with Firearms",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+            "availableInNativeFaction": true
+          },
+          {
+            "id": "waha-legends-000001601-chaos-space-marines",
+            "name": "Negavolt Cultists",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+            "availableInNativeFaction": true
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+        "pageSha256": "e1a2b3bdceea05c53f97fcd66c53fab83f43c057f1907d9a754035eb552b920d"
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options checked.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000001601-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Negavolt Cultists",
+    "data": {
+      "id": "waha-legends-000001601-chaos-space-marines",
+      "name": "Negavolt Cultists",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Negavolt Cultists",
+        "Damned",
+        "Infantry",
+        "Chaos"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 7,
+          "name": "Negavolt Cultists",
+          "invuln_sv": 5
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000001601-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000001601-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000001601-chaos-space-marines-ability-3"
+        },
+        {
+          "id": "waha-legends-000001601-chaos-space-marines-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+      "modelCounts": [
+        4
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000001601",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002591-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Mutoid Vermin",
+    "data": {
+      "id": "waha-legends-000002591-chaos-space-marines",
+      "name": "Mutoid Vermin",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Nurgle",
+        "Swarm",
+        "Chaos",
+        "Damned",
+        "Mutoid Vermin"
+      ],
+      "profiles": [
+        {
+          "M": 8,
+          "T": 2,
+          "W": 1,
+          "Ld": 8,
+          "OC": 0,
+          "Sv": 7,
+          "name": "Mutoid Vermin",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002591-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002591-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000002591-chaos-space-marines-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Mutoid-Vermin",
+      "modelCounts": [
+        16
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002591",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Mutoid-Vermin",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002592-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Gellerpox Infected",
+    "data": {
+      "id": "waha-legends-000002592-chaos-space-marines",
+      "name": "Gellerpox Infected",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Damned",
+        "Nurgle",
+        "Gellerpox Infected",
+        "Infantry",
+        "Chaos"
+      ],
+      "profiles": [
+        {
+          "M": 5,
+          "T": 5,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "NIGHTMARE HULK",
+          "invuln_sv": "-"
+        },
+        {
+          "M": 5,
+          "T": 5,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "GELLERPOX MUTANTS",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002592-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002592-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000002592-chaos-space-marines-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Gellerpox-Infected",
+      "modelCounts": [
+        7
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002592",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Gellerpox-Infected",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002731-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Renegade Enforcer",
+    "data": {
+      "id": "waha-legends-000002731-chaos-space-marines",
+      "name": "Renegade Enforcer",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Character",
+        "Grenades",
+        "Damned",
+        "Chaos",
+        "Infantry",
+        "Renegade Enforcer"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 3,
+          "Ld": 6,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Renegade Enforcer",
+          "invuln_sv": 5
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002731-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002731-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000002731-chaos-space-marines-ability-3"
+        },
+        {
+          "id": "waha-legends-000002731-chaos-space-marines-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "waha-legends-000002732-chaos-space-marines",
+        "traitor-guardsmen-squad"
+      ],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002731",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "attachmentAudit": {
+        "note": "",
+        "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+        "status": "source-checked",
+        "targets": [
+          {
+            "id": "waha-legends-000002732-chaos-space-marines",
+            "name": "Renegade Heavy Weapons Squad",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+            "availableInNativeFaction": true
+          },
+          {
+            "id": "traitor-guardsmen-squad",
+            "name": "Traitor Guardsmen Squad",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Traitor-Guardsmen-Squad",
+            "availableInNativeFaction": true
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+        "pageSha256": "6bf06225b1bc35a0def8b6671f8991dd49dcf6eea1ff267271e9d5d488d56789"
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options checked.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002732-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Renegade Heavy Weapons Squad",
+    "data": {
+      "id": "waha-legends-000002732-chaos-space-marines",
+      "name": "Renegade Heavy Weapons Squad",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Infantry",
+        "Chaos",
+        "Grenades",
+        "Renegade Heavy Weapons Squad",
+        "Damned"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 2,
+          "Ld": 7,
+          "OC": 2,
+          "Sv": 5,
+          "name": "Renegade Heavy Weapons Squad",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002732-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002732-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000002732-chaos-space-marines-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002732",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002733-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Renegade Ogryn Beast Handler",
+    "data": {
+      "id": "waha-legends-000002733-chaos-space-marines",
+      "name": "Renegade Ogryn Beast Handler",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Beasts",
+        "Renegade Ogryn Beast Handler",
+        "Chaos",
+        "Damned"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 6,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "OGRYN PACK MASTER",
+          "invuln_sv": "-"
+        },
+        {
+          "M": 6,
+          "T": 4,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "CHAOS MAULER HOUND",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002733-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002733-chaos-space-marines-ability-2"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Beast-Handler",
+      "modelCounts": [
+        4,
+        7
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002733",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Beast-Handler",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "2 of 2 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002734-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Renegade Ogryn Brutes",
+    "data": {
+      "id": "waha-legends-000002734-chaos-space-marines",
+      "name": "Renegade Ogryn Brutes",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Infantry",
+        "Renegade Ogryn Brutes",
+        "Damned",
+        "Chaos"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 6,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Renegade Ogryn Brutes",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002734-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002734-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000002734-chaos-space-marines-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Brutes",
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002734",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Brutes",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000002735-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Renegade Plague Ogryns",
+    "data": {
+      "id": "waha-legends-000002735-chaos-space-marines",
+      "name": "Renegade Plague Ogryns",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Damned",
+        "Nurgle",
+        "Renegade Plague Ogryns",
+        "Chaos",
+        "Infantry"
+      ],
+      "profiles": [
+        {
+          "M": 5,
+          "T": 7,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Renegade Plague Ogryns",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000002735-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000002735-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000002735-chaos-space-marines-ability-3"
+        },
+        {
+          "id": "waha-legends-000002735-chaos-space-marines-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Plague-Ogryns",
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000002735",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Plague-Ogryns",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003713-chaos-space-marines",
+    "kind": "unit",
+    "faction": "Chaos Space Marines",
+    "name": "Cultist Mob with Firearms",
+    "data": {
+      "id": "waha-legends-000003713-chaos-space-marines",
+      "name": "Cultist Mob with Firearms",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Chaos",
+        "Grenades",
+        "Battleline",
+        "Infantry",
+        "Cultist Mob with Firearms",
+        "Damned"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "Cultist Mob with Firearms",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003713-chaos-space-marines-ability-1"
+        },
+        {
+          "id": "waha-legends-000003713-chaos-space-marines-ability-2"
+        },
+        {
+          "id": "waha-legends-000003713-chaos-space-marines-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+      "modelCounts": [
+        10,
+        20
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003713",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003847-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Renegade Enforcer",
+    "data": {
+      "id": "waha-legends-000003847-chaos-knights",
+      "name": "Renegade Enforcer",
+      "legend": true,
+      "keywords": [
+        "Chaos Knights",
+        "Heretic Astartes",
+        "Infantry",
+        "Chaos",
+        "Damned",
+        "Grenades",
+        "Character",
+        "Renegade Enforcer"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 3,
+          "Ld": 6,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Renegade Enforcer",
+          "invuln_sv": 5
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003847-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003847-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003847-chaos-knights-ability-3"
+        },
+        {
+          "id": "waha-legends-000003847-chaos-knights-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Enforcer",
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "waha-legends-000003857-chaos-knights",
+        "traitor-guardsmen-squad"
+      ],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003847",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Enforcer",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "attachmentAudit": {
+        "note": "Cross-faction targets require independent army eligibility; this does not unlock those units.",
+        "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+        "status": "source-checked",
+        "targets": [
+          {
+            "id": "waha-legends-000003857-chaos-knights",
+            "name": "Renegade Heavy Weapons Squad",
+            "faction": "Chaos Knights",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Heavy-Weapons-Squad",
+            "availableInNativeFaction": true
+          },
+          {
+            "id": "traitor-guardsmen-squad",
+            "name": "Traitor Guardsmen Squad",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Traitor-Guardsmen-Squad",
+            "availableInNativeFaction": false
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Enforcer",
+        "pageSha256": "f92f1e736d465278ad760ddadaf7266364680479431dd6f8c72ab34e35b708db"
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options checked.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003848-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Rogue Psyker",
+    "data": {
+      "id": "waha-legends-000003848-chaos-knights",
+      "name": "Rogue Psyker",
+      "legend": true,
+      "keywords": [
+        "Chaos Knights",
+        "Heretic Astartes",
+        "Infantry",
+        "Psyker",
+        "Chaos",
+        "Damned",
+        "Rogue Psyker",
+        "Character"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Rogue Psyker",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003848-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003848-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003848-chaos-knights-ability-3"
+        },
+        {
+          "id": "waha-legends-000003848-chaos-knights-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Rogue-Psyker",
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "accursed-cultists",
+        "cultist-mob",
+        "waha-legends-000003856-chaos-knights"
+      ],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003848",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Rogue-Psyker",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "attachmentAudit": {
+        "note": "Cross-faction targets require independent army eligibility; this does not unlock those units.",
+        "method": "Explicit bodyguard list only; no inferred targets or faction access.",
+        "status": "source-checked",
+        "targets": [
+          {
+            "id": "accursed-cultists",
+            "name": "Accursed Cultists",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Accursed-Cultists",
+            "availableInNativeFaction": false
+          },
+          {
+            "id": "cultist-mob",
+            "name": "Cultist Mob",
+            "faction": "Chaos Space Marines",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Cultist-Mob",
+            "availableInNativeFaction": false
+          },
+          {
+            "id": "waha-legends-000003856-chaos-knights",
+            "name": "Negavolt Cultists",
+            "faction": "Chaos Knights",
+            "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Negavolt-Cultists",
+            "availableInNativeFaction": true
+          }
+        ],
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Rogue-Psyker",
+        "pageSha256": "899a8a63fd08153b49d385131485177f5fcccf668ecd61d49418823e9f4e9cfc"
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options checked.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003850-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Cultist Mob with Firearms",
+    "data": {
+      "id": "waha-legends-000003850-chaos-knights",
+      "name": "Cultist Mob with Firearms",
+      "legend": true,
+      "keywords": [
+        "Chaos Knights",
+        "Heretic Astartes",
+        "Grenades",
+        "Infantry",
+        "Cultist Mob with Firearms",
+        "Damned",
+        "Chaos",
+        "Battleline"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "Cultist Mob with Firearms",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003850-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003850-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003850-chaos-knights-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Cultist-Mob-with-Firearms",
+      "modelCounts": [
+        10,
+        20
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003850",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Cultist-Mob-with-Firearms",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003854-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Gellerpox Infected",
+    "data": {
+      "id": "waha-legends-000003854-chaos-knights",
+      "name": "Gellerpox Infected",
+      "legend": true,
+      "keywords": [
+        "Chaos Knights",
+        "Heretic Astartes",
+        "Gellerpox Infected",
+        "Nurgle",
+        "Damned",
+        "Chaos",
+        "Infantry"
+      ],
+      "profiles": [
+        {
+          "M": 5,
+          "T": 5,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "NIGHTMARE HULK",
+          "invuln_sv": "-"
+        },
+        {
+          "M": 5,
+          "T": 5,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "GELLERPOX MUTANTS",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003854-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003854-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003854-chaos-knights-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Gellerpox-Infected",
+      "modelCounts": [
+        7
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003854",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Gellerpox-Infected",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003855-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Mutoid Vermin",
+    "data": {
+      "id": "waha-legends-000003855-chaos-knights",
+      "name": "Mutoid Vermin",
+      "legend": true,
+      "keywords": [
+        "Chaos Knights",
+        "Heretic Astartes",
+        "Damned",
+        "Swarm",
+        "Mutoid Vermin",
+        "Nurgle",
+        "Chaos"
+      ],
+      "profiles": [
+        {
+          "M": 8,
+          "T": 2,
+          "W": 1,
+          "Ld": 8,
+          "OC": 0,
+          "Sv": 7,
+          "name": "Mutoid Vermin",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003855-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003855-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003855-chaos-knights-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Mutoid-Vermin",
+      "modelCounts": [
+        16
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003855",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Mutoid-Vermin",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003856-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Negavolt Cultists",
+    "data": {
+      "id": "waha-legends-000003856-chaos-knights",
+      "name": "Negavolt Cultists",
+      "legend": true,
+      "keywords": [
+        "Chaos Knights",
+        "Heretic Astartes",
+        "Negavolt Cultists",
+        "Infantry",
+        "Chaos",
+        "Damned"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 7,
+          "name": "Negavolt Cultists",
+          "invuln_sv": 5
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003856-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003856-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003856-chaos-knights-ability-3"
+        },
+        {
+          "id": "waha-legends-000003856-chaos-knights-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Negavolt-Cultists",
+      "modelCounts": [
+        4
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003856",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Negavolt-Cultists",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003857-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Renegade Heavy Weapons Squad",
+    "data": {
+      "id": "waha-legends-000003857-chaos-knights",
+      "name": "Renegade Heavy Weapons Squad",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Chaos Knights",
+        "Infantry",
+        "Renegade Heavy Weapons Squad",
+        "Chaos",
+        "Damned",
+        "Grenades"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 3,
+          "W": 2,
+          "Ld": 7,
+          "OC": 2,
+          "Sv": 5,
+          "name": "Renegade Heavy Weapons Squad",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003857-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003857-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003857-chaos-knights-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Heavy-Weapons-Squad",
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003857",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Heavy-Weapons-Squad",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003858-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Renegade Ogryn Beast Handler",
+    "data": {
+      "id": "waha-legends-000003858-chaos-knights",
+      "name": "Renegade Ogryn Beast Handler",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Chaos Knights",
+        "Renegade Ogryn Beast Handler",
+        "Chaos",
+        "Beasts",
+        "Damned"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 6,
+          "W": 4,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "OGRYN PACK MASTER",
+          "invuln_sv": "-"
+        },
+        {
+          "M": 6,
+          "T": 4,
+          "W": 1,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 6,
+          "name": "CHAOS MAULER HOUND",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003858-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003858-chaos-knights-ability-2"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Ogryn-Beast-Handler",
+      "modelCounts": [
+        4,
+        7
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003858",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Ogryn-Beast-Handler",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "2 of 2 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003859-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Renegade Ogryn Brutes",
+    "data": {
+      "id": "waha-legends-000003859-chaos-knights",
+      "name": "Renegade Ogryn Brutes",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Chaos Knights",
+        "Renegade Ogryn Brutes",
+        "Damned",
+        "Chaos",
+        "Infantry"
+      ],
+      "profiles": [
+        {
+          "M": 6,
+          "T": 6,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Renegade Ogryn Brutes",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003859-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003859-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003859-chaos-knights-ability-3"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Ogryn-Brutes",
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003859",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Ogryn-Brutes",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "3 of 3 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:waha-legends-000003860-chaos-knights",
+    "kind": "unit",
+    "faction": "Chaos Knights",
+    "name": "Renegade Plague Ogryns",
+    "data": {
+      "id": "waha-legends-000003860-chaos-knights",
+      "name": "Renegade Plague Ogryns",
+      "legend": true,
+      "keywords": [
+        "Heretic Astartes",
+        "Chaos Knights",
+        "Renegade Plague Ogryns",
+        "Damned",
+        "Chaos",
+        "Infantry",
+        "Nurgle"
+      ],
+      "profiles": [
+        {
+          "M": 5,
+          "T": 7,
+          "W": 3,
+          "Ld": 7,
+          "OC": 1,
+          "Sv": 5,
+          "name": "Renegade Plague Ogryns",
+          "invuln_sv": "-"
+        }
+      ],
+      "abilities": [
+        {
+          "id": "waha-legends-000003860-chaos-knights-ability-1"
+        },
+        {
+          "id": "waha-legends-000003860-chaos-knights-ability-2"
+        },
+        {
+          "id": "waha-legends-000003860-chaos-knights-ability-3"
+        },
+        {
+          "id": "waha-legends-000003860-chaos-knights-ability-4"
+        }
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Plague-Ogryns",
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "legendsSource": {
+        "file": "Datasheets.csv",
+        "name": "Wahapedia export",
+        "sourceId": "000003860",
+        "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/Renegade-Plague-Ogryns",
+        "retrievedAt": "2026-12-12",
+        "sourcePublication": {
+          "id": "000000355",
+          "name": "Chaos Space Marines (Warhammer Legends)",
+          "edition": "11",
+          "version": ""
+        }
+      },
+      "legendsReviewNote": "4 of 4 rule references checked. Attachment options still need review.",
+      "sourcePublication": {
+        "id": "000000355",
+        "name": "Chaos Space Marines (Warhammer Legends)",
+        "edition": "11",
+        "version": ""
+      }
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:avenge-the-masters-iconoclast-fiefdom-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Avenge the Masters!",
+    "data": {
+      "id": "avenge-the-masters-iconoclast-fiefdom-chaos-knights",
+      "name": "Avenge the Masters!",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "after",
+      "summary": "Mark the enemy that destroyed the friendly Knight for the rest of the battle. Friendly Damned attacks against marked enemies gain Lethal Hits.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "after"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/#AVENGE-THE-MASTERS-",
+      "conditions": [
+        "Cost: 1CP."
+      ],
+      "detachment": "Iconoclast Fiefdom",
+      "targetText": "That enemy unit.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "Any phase, when a friendly CHAOS KNIGHTS unit is destroyed by an enemy unit.",
+      "adminManaged": true,
+      "sourceRuleId": "avenge-the-masters-iconoclast-fiefdom-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:dark-sacrifice-iconoclast-fiefdom-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Dark Sacrifice",
+    "data": {
+      "id": "dark-sacrifice-iconoclast-fiefdom-chaos-knights",
+      "name": "Dark Sacrifice",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Choose a friendly Chaos Knights model within 9 inches of this Damned unit. Roll D3+3: the Damned unit suffers that many mortal wounds and the Knight heals that many wounds.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "stratagem",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/#DARK-SACRIFICE",
+      "conditions": [
+        "Cost: 1CP.",
+        "Cannot target Accursed Cultists."
+      ],
+      "detachment": "Iconoclast Fiefdom",
+      "targetText": "1 friendly DAMNED unit (excluding ACCURSED CULTISTS units) within 9\" of a friendly CHAOS KNIGHTS model.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "Your Command phase .",
+      "adminManaged": true,
+      "sourceRuleId": "dark-sacrifice-iconoclast-fiefdom-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:wretched-thralls-chaos-knights",
+    "kind": "rule",
+    "faction": "Chaos Knights",
+    "name": "Wretched Thralls",
+    "data": {
+      "id": "wretched-thralls-chaos-knights",
+      "name": "Wretched Thralls",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "You may include up to 500 points of Damned units from Chaos Space Marines. Friendly Damned units re-roll Leadership rolls.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [],
+          "window": "prebattle"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "shock"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/#Wretched-Thralls",
+      "conditions": [],
+      "detachment": "Iconoclast Fiefdom",
+      "targetText": "Allied and friendly Damned units.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "wretched-thralls-chaos-knights",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "faction:adeptus-mechanicus",
+    "kind": "faction",
+    "faction": "",
+    "name": "Adeptus Mechanicus",
+    "data": {
+      "id": "adeptus-mechanicus",
+      "name": "Adeptus Mechanicus",
+      "group": "Imperium",
+      "aliases": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:bestial-raiders-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Bestial Raiders",
+    "data": {
+      "id": "bestial-raiders-chaos-space-marines",
+      "name": "Bestial Raiders",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Fellgor Beastmen"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "If this unit starts in Strategic Reserves, it may arrive in your first, second or third Movement-phase Reinforcements step regardless of mission rules. When setting it up from Strategic Reserves, treat the battle round as one higher.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "prebattle"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "arrivals"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            1
+          ],
+          "window": "end"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Fellgor-Beastmen",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Fellgor Beastmen",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:dataspike-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Dataspike",
+    "data": {
+      "id": "dataspike-adeptus-mechanicus",
+      "name": "Dataspike",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Tech-Priest Dominus"
+      ],
+      "status": "admin-reviewed",
+      "window": "start",
+      "summary": "At either Fight-phase start, choose one enemy VEHICLE engaging this model’s unit. On D6 4+, it suffers D6 mortal wounds and its melee Weapon Skill worsens by 1 through the phase.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Tech-priest-Dominus",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Tech-Priest Dominus",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "dataspike-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:fiery-faith-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Fiery Faith",
+    "data": {
+      "id": "fiery-faith-chaos-space-marines",
+      "name": "Fiery Faith",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Cultist Firebrand"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "While this model leads a unit, that unit may re-roll Leadership tests.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Firebrand",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Cultist Firebrand",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:enhanced-data-tether-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Enhanced data-tether",
+    "data": {
+      "id": "enhanced-data-tether-adeptus-mechanicus",
+      "name": "Enhanced data-tether",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Skitarii Vanguard",
+        "Serberys Raiders",
+        "Skitarii Rangers"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "Whenever you target the bearer’s unit with a Stratagem, roll D6; on 5+, gain 1CP.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Serberys-Raiders",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skitarii Vanguard / Serberys Raiders / Skitarii Rangers",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "enhanced-data-tether-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:objective-scouted-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Objective Scouted",
+    "data": {
+      "id": "objective-scouted-adeptus-mechanicus",
+      "name": "Objective Scouted",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Skitarii Rangers"
+      ],
+      "status": "admin-reviewed",
+      "window": "end",
+      "summary": "At your Command-phase end, an objective you control in range of this unit stays yours until an opponent has greater Level of Control there at a phase end.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "end"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Skitarii-Rangers",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skitarii Rangers",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "objective-scouted-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:doctrina-imperatives-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Doctrina Imperatives",
+    "data": {
+      "id": "doctrina-imperatives-adeptus-mechanicus",
+      "name": "Doctrina Imperatives",
+      "turn": "either",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Archaeopter Stratoraptor",
+        "Onager Dunecrawler",
+        "Kataphron Destroyers",
+        "Cybernetica Datasmith",
+        "Ironstrider Ballistarii",
+        "Tech-Priest Manipulus",
+        "Sydonian Dragoons with Radium Jezzails",
+        "Belisarius Cawl",
+        "Servitor Battleclade",
+        "Fulgurite Electro-Priests",
+        "Skorpius Disintegrator",
+        "Sydonian Skatros",
+        "Sicarian Infiltrators",
+        "Archaeopter Transvector",
+        "Skitarii Vanguard",
+        "Tech-Priest Dominus",
+        "Pteraxii Skystalkers",
+        "Kataphron Breachers",
+        "Sicarian Ruststalkers",
+        "Technoarcheologist",
+        "Corpuscarii Electro-Priests",
+        "Serberys Raiders",
+        "Sydonian Dragoons with Taser Lances",
+        "Serberys Sulphurhounds",
+        "Tech-Priest Enginseer",
+        "Skitarii Marshal",
+        "Skorpius Dunerider",
+        "Kastelan Robots",
+        "Pteraxii Sterylizors",
+        "Archaeopter Fusilave",
+        "Skitarii Rangers",
+        "Hastarii Exterminators",
+        "Hastarii Fusiliers",
+        "Thulia Ghuld"
+      ],
+      "status": "admin-reviewed",
+      "window": "round",
+      "summary": "At each battle round’s start, choose one Imperative for units with Doctrina Imperatives through that round. Protector grants ranged Heavy and +1 BS; BATTLELINE units, and units within 6 inches of friendly ADEPTUS MECHANICUS BATTLELINE, also impose -1 to enemy melee Hit rolls. Conqueror grants ranged Assault and +1 melee WS; those same BATTLELINE/proximity conditions also improve AP by 1 for all attacks.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "round"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/#Doctrina-Imperatives",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "All friendly units with Doctrina Imperatives.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "doctrina-imperatives-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:lord-of-the-machine-cult-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Lord of the Machine Cult",
+    "data": {
+      "id": "lord-of-the-machine-cult-adeptus-mechanicus",
+      "name": "Lord of the Machine Cult",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Tech-Priest Dominus"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "While this model leads a unit, its models gain Feel No Pain 5+, or 4+ instead if the unit has ELECTRO-PRIESTS.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Tech-priest-Dominus",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Tech-Priest Dominus",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "lord-of-the-machine-cult-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:servo-skull-uplink-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Servo-skull Uplink",
+    "data": {
+      "id": "servo-skull-uplink-adeptus-mechanicus",
+      "name": "Servo-skull Uplink",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Skitarii Marshal"
+      ],
+      "status": "admin-reviewed",
+      "window": "start",
+      "summary": "Once per battle, at any phase start, choose one friendly battle-shocked SKITARII unit within 6 inches; it stops being battle-shocked.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Skitarii-Marshal",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skitarii Marshal",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "servo-skull-uplink-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:omnispex-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Omnispex",
+    "data": {
+      "id": "omnispex-adeptus-mechanicus",
+      "name": "Omnispex",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Skitarii Vanguard",
+        "Skitarii Rangers"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Ranged weapons carried by models in the bearer’s unit gain Ignores Cover.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Skitarii-Rangers",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skitarii Vanguard / Skitarii Rangers",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "omnispex-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:rad-saturation-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Rad-saturation (Aura)",
+    "data": {
+      "id": "rad-saturation-adeptus-mechanicus",
+      "name": "Rad-saturation (Aura)",
+      "turn": "either",
+      "phase": [
+        0,
+        4
+      ],
+      "units": [
+        "Skitarii Vanguard"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Non-VEHICLE enemy units within 3 inches have -1 Objective Control on their models.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "end"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Skitarii-Vanguard",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skitarii Vanguard",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "rad-saturation-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "detachment:iconoclast-fiefdom",
+    "kind": "detachment",
+    "faction": "Chaos Knights",
+    "name": "Iconoclast Fiefdom",
+    "data": {
+      "id": "iconoclast-fiefdom",
+      "name": "Iconoclast Fiefdom",
+      "rules": [
+        "wretched-thralls-chaos-knights"
+      ],
+      "gameModes": [],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights/updates",
+      "stratagems": [
+        "avenge-the-masters-iconoclast-fiefdom-chaos-knights",
+        "coursing-thralls-iconoclast-fiefdom-chaos-knights",
+        "dark-sacrifice-iconoclast-fiefdom-chaos-knights",
+        "preserve-the-idols-iconoclast-fiefdom-chaos-knights"
+      ],
+      "sourceLabel": "GW Chaos Knights v1.7 · user-supplied official changelog",
+      "dispositions": [
+        "take-and-hold"
+      ],
+      "enhancements": [
+        "cruel-lashmaster-aura-iconoclast-fiefdom-chaos-knights",
+        "iconoclast-idol-aura-iconoclast-fiefdom-chaos-knights"
+      ],
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/chaos-knights/updates",
+        "section": "Preserve the Idols / incomplete source reference",
+        "version": "1.7",
+        "provenance": "Official faction changelog uploaded by the user; transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "360d03d278b4c9085c8a62443981a4683e9960cf3f02f63d312198b133349bb0"
+      }
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "faction:chaos-space-marines",
+    "kind": "faction",
+    "faction": "",
+    "name": "Chaos Space Marines",
+    "data": {
+      "id": "chaos-space-marines",
+      "name": "Chaos Space Marines",
+      "group": "Chaos",
+      "aliases": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:dark-pacts-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "dark-pacts-chaos-space-marines",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "phase": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Heretic Astartes Daemon Prince",
+        "Heretic Astartes Daemon Prince with Wings",
+        "Sorcerer in Terminator Armour",
+        "Nemesis Claw",
+        "Sorcerer",
+        "Dark Commune",
+        "Master of Possession",
+        "Obliterators",
+        "Lord Discordant on Helstalker",
+        "Chaos Terminator Squad",
+        "Cultist Firebrand",
+        "Chaos Land Raider",
+        "Possessed",
+        "Traitor Enforcer",
+        "Dark Apostle",
+        "Chaos Spawn",
+        "Chaos Predator Annihilator",
+        "Venomcrawler",
+        "Havocs",
+        "Noctilith Crown",
+        "Raptors",
+        "Defiler",
+        "Chaos Predator Destructor",
+        "Chosen",
+        "Traitor Guardsmen Squad",
+        "Heldrake",
+        "Chaos Vindicator",
+        "Forgefiend",
+        "Warpsmith",
+        "Chaos Lord in Terminator Armour",
+        "Red Corsairs Raiders",
+        "Master of Executions",
+        "Accursed Cultists",
+        "Helbrute",
+        "Chaos Lord with Jump Pack",
+        "Cultist Mob",
+        "Chaos Lord",
+        "Chaos Bikers",
+        "Warp Talons",
+        "Fellgor Beastmen",
+        "Maulerfiend",
+        "Chaos Rhino",
+        "Legionaries",
+        "Red Corsairs Reave-Captain",
+        "Masters of the Maelstrom",
+        "Vashtorr the Arkifane",
+        "Huron Blackheart",
+        "Haarken Worldclaimer",
+        "Abaddon the Despoiler",
+        "Fabius Bile",
+        "Cypher",
+        "Khorne Lord of Skulls",
+        "Mutilators",
+        "Kravek Morne",
+        "Aranis Zarkan",
+        "Zarkan's Daemonkin Cultist Mob",
+        "Zarkan's Daemonkin Legionaries",
+        "Zarkan's Daemonkin Possessed"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "If your Army Faction is HERETIC ASTARTES, a unit with Dark Pacts may use it when selected to shoot or fight. First take Leadership; failure causes D3 mortal wounds before pact effects. Then choose Lethal Hits or Sustained Hits 1 for its weapons through the phase. FAQ: Overwatch can trigger a pact, but a unit cannot be selected to shoot without eligible targets just to make one.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            1
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            3
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/#Dark-Pacts",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Friendly units with Dark Pacts when Army Faction is HERETIC ASTARTES.",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:dark-ritual-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Ritual",
+    "data": {
+      "id": "dark-ritual-chaos-space-marines",
+      "name": "Dark Ritual",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Dark Commune"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "Once per battle in your Command phase, if this unit includes a CULT DEMAGOGUE, grant charge-after-Advance and +1 to Hit and Wound through the turn.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Dark-Commune",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Dark Commune",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:strategic-commander-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Strategic Commander",
+    "data": {
+      "id": "strategic-commander-adeptus-mechanicus",
+      "name": "Strategic Commander",
+      "turn": "either",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Belisarius Cawl",
+        "Tech-Priest Dominus",
+        "Tech-Priest Manipulus",
+        "Thulia Ghuld"
+      ],
+      "status": "admin-reviewed",
+      "window": "round",
+      "faction": "Adeptus Mechanicus",
+      "summary": "At the start of the battle round, if a model with this ability is your Warlord, gain 1CP.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "round"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/update-log",
+      "conditions": [
+        "Only applies if that model is your Warlord. This triggers at the start of the battle round, not at the start of every player’s Command phase.",
+        "No CP are gained from this ability while your Warlord is destroyed. Being embarked or in reserve does not by itself count as destroyed."
+      ],
+      "detachment": "",
+      "targetText": "Your Warlord, if it is Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus or Thulia Ghuld.",
+      "enhancement": null,
+      "sourceLabel": "GW Core/Event Companion v1.7 · user-supplied changelog",
+      "triggerText": "Start of the battle round, if this model is your Warlord.",
+      "adminManaged": true,
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/update-log",
+        "section": "strategic-commander-adeptus-mechanicus",
+        "version": "1.7",
+        "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-10",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0"
+      },
+      "referenceOnly": false,
+      "timingOverride": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "detachment:questor-forgepact",
+    "kind": "detachment",
+    "faction": "Imperial Knights",
+    "name": "Questor Forgepact",
+    "data": {
+      "id": "questor-forgepact",
+      "name": "Questor Forgepact",
+      "rules": [
+        "cogbound-alliance-imperial-knights"
+      ],
+      "gameModes": [],
+      "stratagems": [
+        "in-the-shadow-of-giants-questor-forgepact-imperial-knights",
+        "vengeance-of-the-machine-cult-questor-forgepact-imperial-knights",
+        "omnissiahs-grace-questor-forgepact-imperial-knights"
+      ],
+      "dispositions": [
+        "disruption"
+      ],
+      "enhancements": [
+        "magos-questoris-questor-forgepact-imperial-knights",
+        "knight-of-the-opus-machina-aura-questor-forgepact-imperial-knights"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "faction:imperial-knights",
+    "kind": "faction",
+    "faction": "",
+    "name": "Imperial Knights",
+    "data": {
+      "id": "imperial-knights",
+      "name": "Imperial Knights",
+      "group": "Imperium",
+      "aliases": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:brutal-example-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Brutal Example",
+    "data": {
+      "id": "brutal-example-chaos-space-marines",
+      "name": "Brutal Example",
+      "turn": "opponent",
+      "phase": [
+        1,
+        3
+      ],
+      "units": [
+        "Traitor Enforcer"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "Once per turn, while this unit leads another unit and includes a TRAITOR ENFORCER, use Fire Overwatch on the led unit for 0CP even if already used on another unit this turn. Destroy one Bodyguard model before resolving Overwatch, per the FAQ.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            1
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "opponent",
+          "phase": [
+            3
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Traitor-Enforcer",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Traitor Enforcer",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:chaos-icon-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Chaos Icon",
+    "data": {
+      "id": "chaos-icon-chaos-space-marines",
+      "name": "Chaos Icon",
+      "turn": "either",
+      "phase": [
+        2,
+        4
+      ],
+      "units": [
+        "Dark Commune",
+        "Possessed",
+        "Chosen",
+        "Chaos Bikers",
+        "Legionaries"
+      ],
+      "status": "admin-reviewed",
+      "window": "select",
+      "summary": "The bearer’s unit may re-roll Leadership tests for Dark Pacts.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "select"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "select"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Chaos-Bikers",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Dark Commune / Possessed / Chosen / Chaos Bikers / Legionaries",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:cursed-flames-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Cursed Flames",
+    "data": {
+      "id": "cursed-flames-chaos-space-marines",
+      "name": "Cursed Flames",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Cultist Firebrand"
+      ],
+      "status": "admin-reviewed",
+      "window": "after",
+      "summary": "After this model shoots, choose an enemy INFANTRY unit hit; it must take Battle-shock.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "after"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Firebrand",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Cultist Firebrand",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:faithful-flock-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Faithful Flock",
+    "data": {
+      "id": "faithful-flock-chaos-space-marines",
+      "name": "Faithful Flock",
+      "turn": "either",
+      "phase": [
+        2,
+        4
+      ],
+      "units": [
+        "Dark Commune"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "While this unit leads another unit and includes a CULT DEMAGOGUE, models in the led unit gain a 5+ invulnerable save.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            2
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Dark-Commune",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Dark Commune",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:for-the-dark-gods-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "For the Dark Gods",
+    "data": {
+      "id": "for-the-dark-gods-chaos-space-marines",
+      "name": "For the Dark Gods",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Cultist Mob"
+      ],
+      "status": "admin-reviewed",
+      "window": "end",
+      "summary": "At your Command-phase end, an objective you control in range of this unit stays yours until the opponent has greater Level of Control there at a phase end.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "end"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Cultist Mob",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:howling-horde-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Howling Horde",
+    "data": {
+      "id": "howling-horde-chaos-space-marines",
+      "name": "Howling Horde",
+      "turn": "opponent",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Accursed Cultists"
+      ],
+      "status": "admin-reviewed",
+      "window": "after",
+      "summary": "After enemy shooting destroys a model in this unit, it may surge up to D6 inches.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            2
+          ],
+          "window": "after"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Accursed-Cultists",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Accursed Cultists",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:mutated-bodyguard-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Mutated Bodyguard",
+    "data": {
+      "id": "mutated-bodyguard-chaos-space-marines",
+      "name": "Mutated Bodyguard",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Traitor Enforcer"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "While this unit includes a Traitor Ogryn, CHARACTER models in it gain Feel No Pain 4+.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Traitor-Enforcer",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Traitor Enforcer",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:twisted-defence-force-chaos-space-marines",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Twisted Defence Force",
+    "data": {
+      "id": "twisted-defence-force-chaos-space-marines",
+      "name": "Twisted Defence Force",
+      "turn": "opponent",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Traitor Guardsmen Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "summary": "While in range of an objective, this unit improves its armour Save characteristic by 1 against ranged attacks.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            2
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Traitor-Guardsmen-Squad",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Traitor Guardsmen Squad",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:waha-legends-000001600-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Leader",
+    "data": {
+      "id": "waha-legends-000001600-chaos-space-marines-ability-1",
+      "name": "Leader",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Rogue Psyker"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "Before the battle, choose a permitted bodyguard unit for this Leader. Normally a bodyguard may have one Leader and one Support unit; check this datasheet’s actual attachment options.",
+      "category": "core",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "sourceRuleId": "leader",
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001600",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001600-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000001600-chaos-space-marines-ability-2",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Rogue Psyker"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001600",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001600-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Cursed Wardings (Psychic)",
+    "data": {
+      "id": "waha-legends-000001600-chaos-space-marines-ability-3",
+      "name": "Cursed Wardings (Psychic)",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Rogue Psyker"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "While leading, this model gives models in its unit Feel No Pain 4+ against Psychic attacks.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001600",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001600-chaos-space-marines-ability-4",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Psychic Barrier (Psychic)",
+    "data": {
+      "id": "waha-legends-000001600-chaos-space-marines-ability-4",
+      "name": "Psychic Barrier (Psychic)",
+      "turn": "opponent",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "opponent",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          2
+        ],
+        "anyTime": false
+      },
+      "phase": [
+        2
+      ],
+      "units": [
+        "Rogue Psyker"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "start",
+      "summary": "At the start of the opponent’s Shooting phase, you may roll a die: 1 causes D3 mortal wounds to this Psyker’s unit; 2+ gives models in that unit a 4+ invulnerable save for the phase.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Rogue-Psyker",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001600",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001601-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Feel No Pain",
+    "data": {
+      "id": "waha-legends-000001601-chaos-space-marines-ability-1",
+      "name": "Feel No Pain",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Negavolt Cultists"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "For each wound this model would lose, roll a die. A 5+ prevents that wound; this is separate from its saving throw.",
+      "category": "core",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "sourceRuleId": "feel-no-pain",
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001601",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001601-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000001601-chaos-space-marines-ability-2",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Negavolt Cultists"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001601",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001601-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Voltagheist Field",
+    "data": {
+      "id": "waha-legends-000001601-chaos-space-marines-ability-3",
+      "name": "Voltagheist Field",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Negavolt Cultists"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "After this unit charges, choose an enemy unit within Engagement Range and roll one die for each model in this unit. Each 4+ causes one mortal wound.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001601",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000001601-chaos-space-marines-ability-4",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "SERVANTS OF THE ABYSS",
+    "data": {
+      "id": "waha-legends-000001601-chaos-space-marines-ability-4",
+      "name": "SERVANTS OF THE ABYSS",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Negavolt Cultists"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "A Leader allowed to join a Cultist Mob may join this unit instead.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Negavolt-Cultists",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000001601",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002591-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Feel No Pain",
+    "data": {
+      "id": "waha-legends-000002591-chaos-space-marines-ability-1",
+      "name": "Feel No Pain",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Mutoid Vermin"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "For each wound this model would lose, roll a die. A 6+ prevents that wound; this is separate from its saving throw.",
+      "category": "core",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Mutoid-Vermin",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "sourceRuleId": "feel-no-pain",
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002591",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002591-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002591-chaos-space-marines-ability-2",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Mutoid Vermin"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Mutoid-Vermin",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002591",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002591-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Mischief Makers (Aura)",
+    "data": {
+      "id": "waha-legends-000002591-chaos-space-marines-ability-3",
+      "name": "Mischief Makers (Aura)",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Mutoid Vermin"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "Enemy units within 6\", excluding MONSTERS and VEHICLES, suffer -1 to melee Hit rolls.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Mutoid-Vermin",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002591",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002592-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Feel No Pain",
+    "data": {
+      "id": "waha-legends-000002592-chaos-space-marines-ability-1",
+      "name": "Feel No Pain",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Gellerpox Infected"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "For each wound this model would lose, roll a die. A 5+ prevents that wound; this is separate from its saving throw.",
+      "category": "core",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Gellerpox-Infected",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "sourceRuleId": "feel-no-pain",
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002592",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002592-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002592-chaos-space-marines-ability-2",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Gellerpox Infected"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Gellerpox-Infected",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002592",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002592-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Fearsome (Aura)",
+    "data": {
+      "id": "waha-legends-000002592-chaos-space-marines-ability-3",
+      "name": "Fearsome (Aura)",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Gellerpox Infected"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "Enemy units within 6\" subtract 1 from Battle-shock and Leadership test results.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Gellerpox-Infected",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002592",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002731-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Leader",
+    "data": {
+      "id": "waha-legends-000002731-chaos-space-marines-ability-1",
+      "name": "Leader",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Enforcer"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "Before the battle, choose a permitted bodyguard unit for this Leader. Normally a bodyguard may have one Leader and one Support unit; check this datasheet’s actual attachment options.",
+      "category": "core",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "sourceRuleId": "leader",
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002731",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002731-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002731-chaos-space-marines-ability-2",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Enforcer"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002731",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002731-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Brutal Example",
+    "data": {
+      "id": "waha-legends-000002731-chaos-space-marines-ability-3",
+      "name": "Brutal Example",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Enforcer"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "While leading, this model lets its unit receive Insane Bravery for 0CP, even after another unit used it that phase. Each use destroys a bodyguard model; check the Stratagem’s normal targeting restrictions.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002731",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002731-chaos-space-marines-ability-4",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Enforcer",
+    "data": {
+      "id": "waha-legends-000002731-chaos-space-marines-ability-4",
+      "name": "Enforcer",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Enforcer"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "This model’s unit may declare a charge during a turn in which it fell back.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Enforcer",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002731",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002732-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002732-chaos-space-marines-ability-1",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Heavy Weapons Squad"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002732",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002732-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Covering Fire",
+    "data": {
+      "id": "waha-legends-000002732-chaos-space-marines-ability-2",
+      "name": "Covering Fire",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Heavy Weapons Squad"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "During Fire Overwatch for this unit, unmodified Hit rolls of 5+ score hits.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002732",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002732-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "HEAVY WEAPONS TEAM",
+    "data": {
+      "id": "waha-legends-000002732-chaos-space-marines-ability-3",
+      "name": "HEAVY WEAPONS TEAM",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Heavy Weapons Squad"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "Each Renegade Heavy Weapons Team model uses two model spaces when embarking in a transport.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Heavy-Weapons-Squad",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002732",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002733-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002733-chaos-space-marines-ability-1",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Ogryn Beast Handler"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Beast-Handler",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002733",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002733-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Beastmaster",
+    "data": {
+      "id": "waha-legends-000002733-chaos-space-marines-ability-2",
+      "name": "Beastmaster",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Ogryn Beast Handler"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "While an Ogryn Pack Master remains, re-roll this unit’s Charge rolls, and re-roll Chaos Mauler Hounds’ Hit rolls of 1.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Beast-Handler",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002733",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002734-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002734-chaos-space-marines-ability-1",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Ogryn Brutes"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Brutes",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002734",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002734-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Ogryn Combat Stimms",
+    "data": {
+      "id": "waha-legends-000002734-chaos-space-marines-ability-2",
+      "name": "Ogryn Combat Stimms",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Ogryn Brutes"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "When a model is destroyed by a melee attack before it has fought that phase, roll a die. On 4+, keep it to fight after the attacking unit finishes its attacks, then remove it.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Brutes",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002734",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002734-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "OGRYNS",
+    "data": {
+      "id": "waha-legends-000002734-chaos-space-marines-ability-3",
+      "name": "OGRYNS",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Ogryn Brutes"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "For transport capacity, each Renegade Ogryn Brute counts as a TERMINATOR model.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Ogryn-Brutes",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002734",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002735-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Feel No Pain",
+    "data": {
+      "id": "waha-legends-000002735-chaos-space-marines-ability-1",
+      "name": "Feel No Pain",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Plague Ogryns"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "For each wound this model would lose, roll a die. A 6+ prevents that wound; this is separate from its saving throw.",
+      "category": "core",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Plague-Ogryns",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "sourceRuleId": "feel-no-pain",
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002735",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002735-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000002735-chaos-space-marines-ability-2",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Plague Ogryns"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Plague-Ogryns",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002735",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002735-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Wall of Muscle",
+    "data": {
+      "id": "waha-legends-000002735-chaos-space-marines-ability-3",
+      "name": "Wall of Muscle",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "anyTime": true
+      },
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Renegade Plague Ogryns"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "react",
+      "summary": "Reduce the Damage of attacks allocated to models in this unit by 1.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Plague-Ogryns",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002735",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000002735-chaos-space-marines-ability-4",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "OGRYNS",
+    "data": {
+      "id": "waha-legends-000002735-chaos-space-marines-ability-4",
+      "name": "OGRYNS",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Renegade Plague Ogryns"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "For transport capacity, each Renegade Plague Ogryn counts as a TERMINATOR model.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Renegade-Plague-Ogryns",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000002735",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000003713-chaos-space-marines-ability-1",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "Dark Pacts",
+    "data": {
+      "id": "waha-legends-000003713-chaos-space-marines-ability-1",
+      "name": "Dark Pacts",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Cultist Mob with Firearms"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "When selected to shoot or fight, this HERETIC ASTARTES unit may make a Dark Pact. First take its Leadership test and suffer D3 mortal wounds on failure, then choose LETHAL HITS or SUSTAINED HITS 1 for its weapons for that phase. This requires the army-faction condition.",
+      "category": "army",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000003713",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000003713-chaos-space-marines-ability-2",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "For the Dark Gods",
+    "data": {
+      "id": "waha-legends-000003713-chaos-space-marines-ability-2",
+      "name": "For the Dark Gods",
+      "turn": "you",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "you",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [
+          0
+        ],
+        "anyTime": false
+      },
+      "phase": [
+        0
+      ],
+      "units": [
+        "Cultist Mob with Firearms"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "end",
+      "summary": "At your Command phase’s end, if this unit is within range of an objective you control, keep control of that objective until your opponent has greater control over it at a phase’s end.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000003713",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:waha-legends-000003713-chaos-space-marines-ability-3",
+    "kind": "rule",
+    "faction": "Chaos Space Marines",
+    "name": "ATTACHED UNIT",
+    "data": {
+      "id": "waha-legends-000003713-chaos-space-marines-ability-3",
+      "name": "ATTACHED UNIT",
+      "turn": "either",
+      "guide": {
+        "note": "",
+        "rank": 50,
+        "turn": "either",
+        "flags": [],
+        "label": "",
+        "order": "normal",
+        "phases": [],
+        "anyTime": false
+      },
+      "phase": [],
+      "units": [
+        "Cultist Mob with Firearms"
+      ],
+      "legend": true,
+      "status": "source-reference",
+      "window": "prebattle",
+      "summary": "A Character Leader permitted to join a Cultist Mob can join this unit instead.",
+      "category": "ability",
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/Cultist-Mob-with-Firearms",
+      "conditions": [
+        "Check this rule’s stated bearer, weapon, range and duration; it does not grant these effects to unrelated units."
+      ],
+      "targetText": "Eligible models, weapons or units described in this summary.",
+      "sourceLabel": "Chaos Space Marines (Warhammer Legends)",
+      "triggerText": "Use at the event stated in the summary.",
+      "rightsReview": {
+        "note": "Editorial source comparison is separate from permission and legal clearance.",
+        "status": "unresolved"
+      },
+      "legendsSource": {
+        "file": "Datasheets_abilities.csv",
+        "datasheetId": "000003713",
+        "retrievedAt": "2026-12-12",
+        "publicationId": "000000355"
+      },
+      "referenceOnly": true,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:control-edict-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Control Edict",
+    "data": {
+      "id": "control-edict-adeptus-mechanicus",
+      "name": "Control Edict",
+      "turn": "either",
+      "phase": [
+        2,
+        4
+      ],
+      "units": [
+        "Skitarii Marshal"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "While this model leads a unit, that unit’s models may re-roll Hit rolls for their attacks.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Skitarii-Marshal",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Skitarii Marshal",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "control-edict-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:defend-the-divine-work-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Defend the Divine Work",
+    "data": {
+      "id": "defend-the-divine-work-adeptus-mechanicus",
+      "name": "Defend the Divine Work",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Tech-Priest Manipulus"
+      ],
+      "status": "admin-reviewed",
+      "window": "start",
+      "summary": "Once per battle, at any phase start, give all models in this model’s unit a 4+ invulnerable save until the phase ends.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Tech-priest-Manipulus",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Tech-Priest Manipulus",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "defend-the-divine-work-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "rule:galvanic-field-adeptus-mechanicus",
+    "kind": "rule",
+    "faction": "Adeptus Mechanicus",
+    "name": "Galvanic Field",
+    "data": {
+      "id": "galvanic-field-adeptus-mechanicus",
+      "name": "Galvanic Field",
+      "turn": "either",
+      "phase": [
+        2,
+        4
+      ],
+      "units": [
+        "Tech-Priest Manipulus"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "While this model leads a unit, weapons carried by models in that unit gain Lethal Hits.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/Tech-priest-Manipulus",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Tech-Priest Manipulus",
+      "enhancement": null,
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "galvanic-field-adeptus-mechanicus",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": true
+    },
+    "enabled": true,
+    "revision": 4
+  },
+  {
+    "key": "faction:chaos-knights",
+    "kind": "faction",
+    "faction": "",
+    "name": "Chaos Knights",
+    "data": {
+      "id": "chaos-knights",
+      "name": "Chaos Knights",
+      "group": "Chaos",
+      "aliases": []
+    },
+    "enabled": true,
+    "revision": 1
+  }
+]
