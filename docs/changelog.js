@@ -2,7 +2,10 @@
 (function(root){
  'use strict';
  const version='1.0.1';
- const entries=[{date:'2026-12-13',label:'December 13, 2026',version,title:'Updated stats, easier imports and quiz fixes',items:[
+ const entries=[{date:'2026-12-14',label:'December 14, 2026',version,title:'More allies for your Knights',items:[
+  ['Imperial Knights','Running Questor Forgepact? You can now add Tech-Priest Dominus, Tech-Priest Manipulus, Skitarii Marshal, Rangers and Vanguard to your list.'],
+  ['Chaos Knights','Iconoclast Fiefdom now lets you bring Cultists, Traitor Guard and other Damned units, including eligible Legends. Both detachments bring along the allies’ datasheets, abilities and attachment options, with reminders for the 500-point limit.']
+ ]},{date:'2026-12-13',label:'December 13, 2026',version,title:'Updated stats, easier imports and quiz fixes',items:[
   ['Updated unit stats','Checked unit profiles across every supported faction, starting with Custodes, and corrected older values used in practice quizzes. Saves that only work in certain situations and minimum movement values won’t show up as simple number questions.'],
   ['GW app imports','Fixed GW app lists that use dots for thousands, like 1.500 points. Attached units, detachments and enhancements now come through correctly in that format too.'],
   ['Fewer quiz giveaways','Quiz clues now hide shortened unit names and aliases too, so a mention of “Stormhawk” won’t hand you the answer. The full wording is still there after you answer.'],
