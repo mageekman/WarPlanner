@@ -733,7 +733,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-vi
  case 'close-game-settings':closeGameGuideSettings();break;
  case 'open-setup-settings':openSetupGuideSettings();break;
  case 'cancel-setup-settings':closeSetupGuideSettings();break;
- case 'print-guide':try{window.WarPlannerGuidePrint.open(state);}catch{toast('Could not prepare your printable guide. Please try again.');}break;
+ case 'print-guide':try{window.WarPlannerGuidePrint.open(state).catch(()=>toast('Could not prepare your printable guide. Please try again.'));}catch{toast('Could not prepare your printable guide. Please try again.');}break;
  case 'reload-guide':reloadGuide();break;
  case 'reset-home-guide':state.homeGuideDismissed=true;showGuideStart(true,'overview');break;
  case 'reset-guide':showGuideStart(true);break;
