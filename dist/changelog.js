@@ -2,7 +2,8 @@
 (function(root){
  'use strict';
  const version='1.0.1';
- const entries=[{date:'2026-12-14',label:'December 14, 2026',version,title:'More allies for your Knights',items:[
+ const entries=[{date:'2026-12-14',label:'December 14, 2026',version,title:'Google sign-in and more allies for your Knights',items:[
+  ['Google sign-in','You can now sign in with Google! Already have an account? Connect Google from My Account to keep using your saved lists and rules.'],
   ['Imperial Knights','Running Questor Forgepact? You can now add Tech-Priest Dominus, Tech-Priest Manipulus, Skitarii Marshal, Rangers and Vanguard to your list.'],
   ['Chaos Knights','Iconoclast Fiefdom now lets you bring Cultists, Traitor Guard and other Damned units, including eligible Legends. Both detachments bring along the allies’ datasheets, abilities and attachment options, with reminders for the 500-point limit.']
  ]},{date:'2026-12-13',label:'December 13, 2026',version,title:'Updated stats, easier imports and quiz fixes',items:[

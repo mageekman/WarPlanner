@@ -3,7 +3,7 @@
 (function () {
  const screen=document.querySelector('#auth-screen'), app=document.querySelector('#app');
  const form=document.querySelector('#auth-form'), email=document.querySelector('#auth-email'), password=document.querySelector('#auth-password');
- const confirmPassword=document.querySelector('#auth-password-confirm');
+ const confirmPassword=document.querySelector('#auth-password-confirm'),google=document.querySelector('#auth-google'),googleOptions=document.querySelector('#auth-google-options');
  const message=document.querySelector('#auth-message'), submit=document.querySelector('#auth-submit');
  const loading=document.querySelector('#auth-loading'),entry=document.querySelector('#auth-entry');
  const confirmation=document.querySelector('#auth-confirmation'),resend=document.querySelector('#auth-resend'),confirmationMessage=document.querySelector('#auth-confirmation-message');
@@ -11,7 +11,8 @@
  const cooldowns=new Map();
  try{const saved=JSON.parse(window.sessionStorage?.getItem(confirmationKey)||'null');if(saved&&typeof saved.email==='string'&&saved.email.length<=254&&saved.email.includes('@')&&Number.isFinite(saved.createdAt)&&Date.now()-saved.createdAt<86400000&&Number.isFinite(saved.resendAt)){confirmationEmail=saved.email;resendAt=Math.min(saved.resendAt,Date.now()+3600000);cooldowns.set(saved.email.toLowerCase(),resendAt);}}catch{}
  let mode='signin',busy=false,accountId=null,sessionRevision=0,pendingAccount=null,authEventVersion=0,latestAuthUser;
- const config=window.WARPLANNER_CONFIG;
+ const config=window.WARPLANNER_CONFIG;let linkReturnHandled=false;
+ const returnUrl=new URL(window.location.href),returnError=returnUrl.searchParams.has('error')||/(?:^|&)error=/.test(returnUrl.hash.slice(1))?'Sign-in was cancelled or could not be completed. Please try again.':'';
  function report(text){message.textContent=text;}
  function showView(view){screen.hidden=view==='app';app.hidden=view!=='app';loading.hidden=view!=='loading';entry.hidden=view!=='entry';confirmation.hidden=view!=='confirmation';if(view==='confirmation'){document.querySelector('#auth-confirmation-email').textContent=confirmationEmail;updateConfirmation();}else if(confirmationTimer){clearTimeout(confirmationTimer);confirmationTimer=null;}}
  function updateConfirmation(){
@@ -34,7 +35,7 @@
  function showLoading(title,detail){document.querySelector('#auth-loading-title').textContent=title;document.querySelector('#auth-loading-message').textContent=detail;showView('loading');}
  function disposePending(){pendingAccount?.personal?.dispose();pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
  function setMode(value){
-  clearConfirmation();mode=value;showView('entry');report('');
+  clearConfirmation();mode=value;showView('entry');report('');if(googleOptions)googleOptions.hidden=!['signin','signup'].includes(mode);
   confirmPassword.value='';confirmPassword.hidden=mode!=='signup';confirmPassword.disabled=mode!=='signup';confirmPassword.required=mode==='signup';
   document.querySelector('label[for="auth-password-confirm"]').hidden=mode!=='signup';
   confirmPassword.removeAttribute('aria-invalid');
@@ -46,9 +47,10 @@
   document.querySelector('label[for="auth-email"]').hidden=mode==='update';
   password.autocomplete=mode==='signup'||mode==='update'?'new-password':'current-password';
  }
+ function finishLinkReturn(){if(linkReturnHandled||returnUrl.searchParams.get('account_link')!=='google')return;linkReturnHandled=true;const clean=new URL(window.location.href);clean.searchParams.delete('account_link');window.history?.replaceState(null,'',clean.pathname+clean.search+clean.hash);window.location.hash='/account';}
  function showSession(session){
-  if(!session){window.WarPlannerAccount?.setService(null);const hadAccount=!!accountId||!!pendingAccount;++sessionRevision;disposePending();accountId=null;if(hadAccount){clearConfirmation();window.clearWarPlannerAccount?.();}showView(confirmationEmail?'confirmation':'entry');return Promise.resolve();}
-  if(accountId===session.user.id){window.WarPlannerAccount?.setUser(session.user);showView('app');void window.resumeWarPlannerLists?.(session)?.catch(()=>{});return Promise.resolve();}
+  if(!session){window.WarPlannerAccount?.setService(null);const hadAccount=!!accountId||!!pendingAccount;++sessionRevision;disposePending();accountId=null;if(hadAccount){clearConfirmation();window.clearWarPlannerAccount?.();}showView(confirmationEmail?'confirmation':'entry');if(returnError)report(returnError);return Promise.resolve();}
+  if(accountId===session.user.id){window.WarPlannerAccount?.setUser(session.user);showView('app');finishLinkReturn();void window.resumeWarPlannerLists?.(session)?.catch(()=>{});return Promise.resolve();}
   // INITIAL_SESSION, SIGNED_IN and the password response can describe the same
   // login. They share one verified load instead of cancelling each other.
   if(pendingAccount?.id===session.user.id)return pendingAccount.promise;
@@ -80,13 +82,20 @@
    }}),identity.user);
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
    report('');
-   clearConfirmation();accountId=identity.user.id;showView('app');
+   clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();
   }catch(error){request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
  }
  showLoading('Restoring your session…','Checking whether you are already signed in…');
  if(!config?.supabaseUrl||!window.supabase){showView('entry');report('Account service is unavailable. Please reload and try again.');submit.disabled=true;return;}
  const client=window.supabase.createClient(config.supabaseUrl,config.supabasePublishableKey,{auth:{storageKey:'warplanner.auth.v1',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
  const redirectTo=new URL('./',window.location.href).href;
+ async function signInWithGoogle(){
+  if(busy||entry.hidden||!['signin','signup'].includes(mode))return;
+  busy=true;submit.disabled=true;if(google)google.disabled=true;report('');password.value='';confirmPassword.value='';let leaving=false;
+  try{showLoading('Opening Google sign-in…','Choose your Google account to continue.');const {data,error}=await client.auth.signInWithOAuth({provider:'google',options:{redirectTo}});if(error)throw error;if(!data?.url)throw Error('Google sign-in could not be opened. Please try again.');leaving=true;}
+  catch(error){if(!accountId&&!pendingAccount){showView('entry');report(error.message||'Google sign-in could not be opened. Please try again.');}}
+  finally{if(!leaving){busy=false;submit.disabled=false;if(google)google.disabled=false;}}
+ }
  // Do not use an async callback here: auth calls inside it can deadlock.
  client.auth.onAuthStateChange((event,session)=>{
   const version=++authEventVersion;latestAuthUser=session?.user.id||null;
@@ -97,6 +106,7 @@
  const initialVersion=authEventVersion;
  client.auth.getSession().then(({data,error})=>{if(initialVersion!==authEventVersion||mode==='update')return;if(error)throw error;return showSession(data.session);}).catch(()=>{if(initialVersion===authEventVersion&&mode!=='update'){showSession(null);report('Could not restore your session. Please sign in again.');}});
  document.addEventListener('click',async event=>{
+  if(event.target.closest('[data-auth-google]')){await signInWithGoogle();return;}
   const action=event.target.closest('[data-auth-confirmation]')?.dataset.authConfirmation;
   if(action&&!busy){if(action==='resend')await resendConfirmation();else if(action==='signin'){email.value=confirmationEmail;setMode('signin');password.focus();}else if(action==='change-email'){setMode('signup');email.focus();}return;}
   const toggle=event.target.closest('[data-auth-mode]');
@@ -116,7 +126,7 @@
   event.preventDefault();if(busy||!confirmation.hidden)return;
   if(mode==='signup'&&(cooldowns.get(email.value.trim().toLowerCase())||0)>Date.now()){pendingConfirmation(email.value.trim(),Math.ceil((cooldowns.get(email.value.trim().toLowerCase())-Date.now())/1000));return;}
   if(mode==='signup'&&(!confirmPassword.value||confirmPassword.value!==password.value)){report(confirmPassword.value?"Passwords don’t match. Please enter the same password in both fields.":'Please confirm your password.');confirmPassword.setAttribute('aria-invalid','true');confirmPassword.focus();return;}
-  busy=true;submit.disabled=true;report('');
+  busy=true;submit.disabled=true;if(google)google.disabled=true;report('');
   const operationVersion=authEventVersion;
   try{
    let result;
@@ -133,6 +143,6 @@
    else if(mode==='update'){setMode('signin');await showSession((await client.auth.getSession()).data.session);}
    else if(operationVersion===authEventVersion||latestAuthUser===result.data.session?.user.id)await showSession(result.data.session);
   }catch(error){if(!accountId&&!pendingAccount){const seconds=mode==='signup'?retrySeconds(error):null;if(seconds)pendingConfirmation(email.value.trim(),seconds,'A confirmation email was requested recently. Please check your inbox or wait for the countdown.');else{showView('entry');report(error.message||'Unable to complete that request. Please try again.');}}}
-  finally{busy=false;submit.disabled=false;if(!confirmation.hidden)updateConfirmation();}
+  finally{busy=false;submit.disabled=false;if(google)google.disabled=false;if(!confirmation.hidden)updateConfirmation();}
  });
 })();
