@@ -48,7 +48,7 @@
  }
  function showSession(session){
   if(!session){window.WarPlannerAccount?.setService(null);const hadAccount=!!accountId||!!pendingAccount;++sessionRevision;disposePending();accountId=null;if(hadAccount){clearConfirmation();window.clearWarPlannerAccount?.();}showView(confirmationEmail?'confirmation':'entry');return Promise.resolve();}
-  if(accountId===session.user.id){window.WarPlannerAccount?.setUser(session.user);showView('app');return Promise.resolve();}
+  if(accountId===session.user.id){window.WarPlannerAccount?.setUser(session.user);showView('app');void window.resumeWarPlannerLists?.(session)?.catch(()=>{});return Promise.resolve();}
   // INITIAL_SESSION, SIGNED_IN and the password response can describe the same
   // login. They share one verified load instead of cancelling each other.
   if(pendingAccount?.id===session.user.id)return pendingAccount.promise;
@@ -66,7 +66,7 @@
    showLoading('Loading your study space…','Your account is verified. Opening the app…');
    await window.loadWarPlannerApp?.();if(!current())return;
    showLoading('Loading your study space…','Your account is verified. Loading your lists and rules…');
-   request.service=window.WarPlannerCloudLists.create(client,identity.user.id,{status:status=>window.setWarPlannerCloudStatus?.(status),saved:result=>window.applyWarPlannerCloudSave?.(result),deleted:id=>window.applyWarPlannerCloudDeletion?.(id)});
+   request.service=window.WarPlannerCloudLists.create(client,identity.user.id,{status:(status,detail)=>window.setWarPlannerCloudStatus?.(status,detail),saved:result=>window.applyWarPlannerCloudSave?.(result),deleted:id=>window.applyWarPlannerCloudDeletion?.(id)});
    if(window.WarPlannerContent)request.content=window.WarPlannerContent.create(client,identity.user.id,{runtime:true});
    if(window.WarPlannerPersonalRules&&request.content)request.personal=window.WarPlannerPersonalRules.create(client,identity.user.id,request.content);
    const local=window.getWarPlannerLocalLists?.(identity.user)||[];
