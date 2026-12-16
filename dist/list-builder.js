@@ -13,7 +13,7 @@
  const detachments=(faction='Aeldari')=>data.detachments.filter(d=>same(d.faction,faction)).sort((a,b)=>a.name.localeCompare(b.name));
  const dispositions=(faction='Aeldari',selected=null)=>[...new Set(detachments(faction).filter(d=>selected===null||selected.some(name=>norm(name)===norm(d.name))).flatMap(d=>d.dispositions||[]))].map(title).sort();
  function selectedDetachments(army){const names=Array.isArray(army.detachments)?army.detachments:army.detachment?[army.detachment]:[],core=typeof module!=='undefined'&&module.exports?require('./core.js'):root.WarPlan;return core?.resolveDetachmentNames?core.resolveDetachmentNames(names,detachments(army.faction),{knownOnly:true}):[...new Set(names)];}
- function setDetachments(army,names){army.detachments=[...new Map(names.map(s=>String(s).trim()).filter(Boolean).map(name=>[norm(name),name])).values()];army.detachment=army.detachments[0]||'';}
+ function setDetachments(army,names){const attached=(army.units||[]).filter(u=>attachedTo(army,u)&&eligibleBodies(army,u).some(b=>b.id===attachedTo(army,u)));army.detachments=[...new Map(names.map(s=>String(s).trim()).filter(Boolean).map(name=>[norm(name),name])).values()];army.detachment=army.detachments[0]||'';for(const unit of attached)detachUnavailable(army,unit);}
  function newArmy(){return {name:'',faction:'Aeldari',detachment:'',disposition:'',points:0,limit:2000,version:'Created in Learn Your Rules',origin:'builder',units:[]};}
  function search(query,faction='Aeldari',army=null){const q=norm(query);return data.units.filter(u=>same(u.faction,faction)&&(!u.alliedKind||Allies.eligible(data,u,army))&&(!q||norm(u.name).includes(q))).sort((a,b)=>a.name.localeCompare(b.name));}
  function add(army,id,unitId){const source=data.units.find(u=>u.id===id&&same(u.faction,army.faction));if(!source||Allies?.eligible(data,source,army)===false)throw Error('Choose a unit available for this faction and detachment.');army.units.push({id:unitId,name:source.name,points:source.personalUnit?source.points||0:0,role:'',group:'',details:[],modelCount:source.modelCounts?.find(n=>n>0)||1,...(source.personalUnit||source.allied||data.units.some(u=>same(u.faction,army.faction)&&norm(u.name)===norm(source.name)&&u.id!==source.id)?{catalogUnitId:source.id,catalogFaction:source.originFaction||source.faction||army.faction}: {})});}
@@ -26,7 +26,15 @@
  }
  function remove(army,id){army.units=army.units.filter(u=>u.id!==id);cleanup(army);}
  function attachedTo(army,unit){return unit.group&&['leader','support'].includes(unit.role)?army.units.find(u=>u.group===unit.group&&u.role==='bodyguard')?.id||'':'';}
- function eligibleBodies(army,unit){const source=info(unit,army.faction);return army.units.filter(u=>u.id!==unit.id&&!['leader','support'].includes(u.role)&&source?.bodyguardIds.includes(info(u,army.faction)?.id)&&Allies?.eligible(data,source,army)!==false&&Allies?.eligible(data,info(u,army.faction),army)!==false);}
+ function attachmentIds(army,unit){
+  const source=info(unit,army.faction),ids=new Set(source?.bodyguardIds||[]);
+  if(unit.enhancementId?unit.enhancementId!=='murdermind-cursed-legion-necrons':norm(enhancement(unit))!=='murdermind')return ids;
+  const murdermind=enhancements(army,unit).find(e=>e.id==='murdermind-cursed-legion-necrons');
+  if(murdermind)for(const id of ['lokhust-destroyers','lokhust-heavy-destroyers','ophydian-destroyers','skorpekh-destroyers'])ids.add(id);
+  return ids;
+ }
+ function eligibleBodies(army,unit){const source=info(unit,army.faction),ids=attachmentIds(army,unit);return army.units.filter(u=>u.id!==unit.id&&!['leader','support'].includes(u.role)&&ids.has(info(u,army.faction)?.id)&&Allies?.eligible(data,source,army)!==false&&Allies?.eligible(data,info(u,army.faction),army)!==false);}
+ function detachUnavailable(army,unit){const bodyId=attachedTo(army,unit);if(bodyId&&!eligibleBodies(army,unit).some(b=>b.id===bodyId))attach(army,unit.id,'');}
  function attach(army,id,bodyId){
   const unit=army.units.find(u=>u.id===id);if(!unit)throw Error('Unit not found.');
   if(bodyId&&!eligibleBodies(army,unit).some(u=>u.id===bodyId))throw Error('That attachment is not in the available source.');
@@ -47,6 +55,7 @@
   if(choice&&matches.length!==1)throw Error('Choose an enhancement available for this bearer and detachment.');
   unit.details=unit.details.filter(d=>!/^Enhancement\s*:/i.test(d));delete unit.enhancementId;
   if(choice){unit.details.push('Enhancement: '+matches[0].name);unit.enhancementId=matches[0].id;}
+  detachUnavailable(army,unit);
  }
 
  function tokens(unit){const text=unit.details.find(d=>/aspect shrine token/i.test(d));if(!text)return 0;return Number(text.match(/(\d+)\s*x/i)?.[1]||1);}

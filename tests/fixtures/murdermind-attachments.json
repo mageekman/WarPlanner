@@ -1,0 +1,539 @@
+[
+  {
+    "key": "detachment:cursed-legion",
+    "kind": "detachment",
+    "faction": "Necrons",
+    "name": "Cursed Legion",
+    "data": {
+      "id": "cursed-legion",
+      "name": "Cursed Legion",
+      "rules": [
+        "cold-fervour-necrons",
+        "strategic-commander-cursed-legion-necrons"
+      ],
+      "gameModes": [],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons/updates",
+      "stratagems": [
+        "methodical-murder-cursed-legion-necrons",
+        "image-of-death-cursed-legion-necrons",
+        "mortis-protocols-cursed-legion-necrons",
+        "driven-to-butchery-cursed-legion-necrons",
+        "spreading-madness-cursed-legion-necrons",
+        "unnatural-aggression-cursed-legion-necrons"
+      ],
+      "sourceLabel": "GW Necrons v1.7 · user-supplied official changelog",
+      "dispositions": [
+        "purge-the-foe"
+      ],
+      "enhancements": [
+        "destroyer-ankh-cursed-legion-necrons",
+        "murdermind-cursed-legion-necrons",
+        "mark-of-the-nekrosor-cursed-legion-necrons",
+        "cursed-circlet-cursed-legion-necrons"
+      ],
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/necrons/updates",
+        "section": "Grant Strategic Commander to Nekrosor Ammentar",
+        "version": "1.7",
+        "provenance": "Official faction changelog uploaded by the user; transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-09",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "221d9d17082bbeb43b62a5b7af4462ef455c5bd37dc91e8400aaedddbf1e3b62"
+      }
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:chronomancer",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Chronomancer",
+    "data": {
+      "id": "chronomancer",
+      "name": "Chronomancer",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Cryptek",
+        "Chronomancer",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "chronometron-necrons"
+        },
+        {
+          "id": "timesplinter-mantle-necrons"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "immortals",
+        "necron-warriors"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:geomancer",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Geomancer",
+    "data": {
+      "id": "geomancer",
+      "name": "Geomancer",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Cryptek",
+        "Geomancer",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "obelisk-node-control-necrons"
+        },
+        {
+          "id": "tectonic-reverberations-necrons"
+        },
+        {
+          "id": "vanguard-protocols-necrons"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "canoptek-macrocytes",
+        "immortals",
+        "necron-warriors"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:illuminor-szeras",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Illuminor Szeras",
+    "data": {
+      "id": "illuminor-szeras",
+      "name": "Illuminor Szeras",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Cryptek",
+        "Illuminor Szeras",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "atomic-energy-manipulator-necrons"
+        },
+        {
+          "id": "illuminor-necrons"
+        },
+        {
+          "id": "mechanical-augmentation-necrons"
+        },
+        {
+          "id": "feel-no-pain",
+          "value": 4
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:lokhust-destroyers",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Lokhust Destroyers",
+    "data": {
+      "id": "lokhust-destroyers",
+      "name": "Lokhust Destroyers",
+      "legend": false,
+      "keywords": [
+        "Mounted",
+        "Fly",
+        "Destroyer Cult",
+        "Lokhust Destroyers",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "hard-wired-for-destruction-necrons"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "bodyguardIds": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:lokhust-heavy-destroyers",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Lokhust Heavy Destroyers",
+    "data": {
+      "id": "lokhust-heavy-destroyers",
+      "name": "Lokhust Heavy Destroyers",
+      "legend": false,
+      "keywords": [
+        "Mounted",
+        "Fly",
+        "Destroyer Cult",
+        "Lokhust Heavy Destroyers",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "optimised-for-slaughter-necrons"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1,
+        2,
+        3
+      ],
+      "bodyguardIds": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:ophydian-destroyers",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Ophydian Destroyers",
+    "data": {
+      "id": "ophydian-destroyers",
+      "name": "Ophydian Destroyers",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Destroyer Cult",
+        "Ophydian Destroyers",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "tunnelling-horrors-necrons"
+        },
+        {
+          "id": "deep-strike"
+        },
+        {
+          "id": "plasmacyte-necrons",
+          "wargear": "plasmacyte"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        3,
+        4,
+        6
+      ],
+      "bodyguardIds": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:orikan-the-diviner",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Orikan the Diviner",
+    "data": {
+      "id": "orikan-the-diviner",
+      "name": "Orikan the Diviner",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Cryptek",
+        "Chronomancer",
+        "Orikan the Diviner",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "master-chronomancer-necrons"
+        },
+        {
+          "id": "the-stars-are-right-necrons"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "immortals",
+        "necron-warriors"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:plasmancer",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Plasmancer",
+    "data": {
+      "id": "plasmancer",
+      "name": "Plasmancer",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Cryptek",
+        "Plasmancer",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "harbinger-of-destruction-necrons"
+        },
+        {
+          "id": "living-lightning-necrons"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "immortals",
+        "necron-warriors"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:psychomancer",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Psychomancer",
+    "data": {
+      "id": "psychomancer",
+      "name": "Psychomancer",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Cryptek",
+        "Psychomancer",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "harbinger-of-despair-necrons"
+        },
+        {
+          "id": "nightmare-shroud-necrons"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "immortals",
+        "necron-warriors"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:skorpekh-destroyers",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Skorpekh Destroyers",
+    "data": {
+      "id": "skorpekh-destroyers",
+      "name": "Skorpekh Destroyers",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Destroyer Cult",
+        "Skorpekh Destroyers",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "plasmacyte-necrons",
+          "wargear": "plasmacyte"
+        },
+        {
+          "id": "whirling-onslaught-necrons"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        3,
+        4,
+        6
+      ],
+      "bodyguardIds": []
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "unit:technomancer",
+    "kind": "unit",
+    "faction": "Necrons",
+    "name": "Technomancer",
+    "data": {
+      "id": "technomancer",
+      "name": "Technomancer",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Fly",
+        "Cryptek",
+        "Technomancer",
+        "Necrons"
+      ],
+      "abilities": [
+        {
+          "id": "rites-of-reanimation-necrons"
+        },
+        {
+          "id": "technomancer-necrons"
+        },
+        {
+          "id": "support"
+        },
+        {
+          "id": "reanimation-protocols-necrons"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "canoptek-wraiths",
+        "immortals",
+        "necron-warriors"
+      ]
+    },
+    "enabled": true,
+    "revision": 1
+  },
+  {
+    "key": "rule:murdermind-cursed-legion-necrons",
+    "kind": "rule",
+    "faction": "Necrons",
+    "name": "Murdermind",
+    "data": {
+      "id": "murdermind-cursed-legion-necrons",
+      "name": "Murdermind",
+      "turn": "you",
+      "phase": [
+        1
+      ],
+      "units": [],
+      "status": "admin-reviewed",
+      "window": "act",
+      "summary": "The bearer gains Destroyer Cult and 3 Move.",
+      "category": "enhancement",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/necrons/#Cursed-Legion",
+      "conditions": [
+        "The source lists support for Ophydian Destroyers, Skorpekh Destroyers, Lokhust Destroyers and Lokhust Heavy Destroyers."
+      ],
+      "detachment": "Cursed Legion",
+      "targetText": "CRYPTEK model.",
+      "enhancement": "Murdermind",
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceRuleId": "murdermind-cursed-legion-necrons",
+      "referenceOnly": false,
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [
+        {
+          "keywords": [
+            "Cryptek"
+          ]
+        }
+      ],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 4
+  }
+]
