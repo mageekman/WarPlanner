@@ -1,0 +1,5601 @@
+[
+  {
+    "key": "unit:intercessor-squad",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Intercessor Squad",
+    "data": {
+      "id": "intercessor-squad",
+      "name": "Intercessor Squad",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Explosives",
+        "Imperium",
+        "Tacticus",
+        "Intercessor Squad",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "bolter-discipline-adeptus-astartes"
+        },
+        {
+          "id": "tactical-mainstay-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        5,
+        10
+      ],
+      "bodyguardIds": [],
+      "unitMemberships": [
+        {
+          "unitId": "intercessor-squad",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "intercessor-squad-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "intercessor-squad-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "bolter-discipline-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "tactical-mainstay-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:infiltrator-squad",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Infiltrator Squad",
+    "data": {
+      "id": "infiltrator-squad",
+      "name": "Infiltrator Squad",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Smoke",
+        "Imperium",
+        "Phobos",
+        "Infiltrator Squad",
+        "Explosives",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "omni-scramblers-adeptus-astartes"
+        },
+        {
+          "id": "infiltrators"
+        },
+        {
+          "id": "helix-gauntlet-adeptus-astartes",
+          "wargear": "helix-gauntlet"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        5,
+        10
+      ],
+      "bodyguardIds": [],
+      "unitMemberships": [
+        {
+          "unitId": "infiltrator-squad",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "infiltrator-squad-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-black-templars",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-blood-angels",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-dark-angels",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-deathwatch",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-imperial-fists",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-iron-hands",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-raven-guard",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-salamanders",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-space-wolves",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-ultramarines",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "infiltrator-squad-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "omni-scramblers-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "helix-gauntlet-adeptus-astartes-white-scars",
+              "wargear": "helix-gauntlet"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:eliminator-squad",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Eliminator Squad",
+    "data": {
+      "id": "eliminator-squad",
+      "name": "Eliminator Squad",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Explosives",
+        "Imperium",
+        "Phobos",
+        "Smoke",
+        "Eliminator Squad",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "stealth"
+        },
+        {
+          "id": "infiltrators"
+        },
+        {
+          "id": "chameleoline-cloaks-adeptus-astartes"
+        },
+        {
+          "id": "special-issue-optics-and-ammunition-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        3
+      ],
+      "bodyguardIds": [],
+      "unitMemberships": [
+        {
+          "unitId": "eliminator-squad",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "eliminator-squad-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "eliminator-squad-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "stealth"
+            },
+            {
+              "id": "infiltrators"
+            },
+            {
+              "id": "chameleoline-cloaks-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "special-issue-optics-and-ammunition-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:assault-intercessor-squad",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Assault Intercessor Squad",
+    "data": {
+      "id": "assault-intercessor-squad",
+      "name": "Assault Intercessor Squad",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Battleline",
+        "Explosives",
+        "Imperium",
+        "Tacticus",
+        "Assault Intercessor Squad",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "targeted-intercession-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        5,
+        10
+      ],
+      "bodyguardIds": [],
+      "unitMemberships": [
+        {
+          "unitId": "assault-intercessor-squad",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "assault-intercessor-squad-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "assault-intercessor-squad-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "targeted-intercession-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:captain",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Captain",
+    "data": {
+      "id": "captain",
+      "name": "Captain",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Explosives",
+        "Imperium",
+        "Tacticus",
+        "Captain",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "leader"
+        },
+        {
+          "id": "finest-hour-adeptus-astartes"
+        },
+        {
+          "id": "relic-shield-adeptus-astartes",
+          "wargear": "relic-shield"
+        },
+        {
+          "id": "strategic-acumen-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        },
+        {
+          "id": "transhuman-strategist-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "crusader-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad",
+        "victrix-honour-guard"
+      ],
+      "unitMemberships": [
+        {
+          "unitId": "captain",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "captain-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-black-templars",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            },
+            {
+              "id": "transhuman-strategist-black-templars-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "captain-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-blood-angels",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            },
+            {
+              "id": "transhuman-strategist-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "captain-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-dark-angels",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            },
+            {
+              "id": "transhuman-strategist-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "captain-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-deathwatch",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            },
+            {
+              "id": "transhuman-strategist-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "captain-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-imperial-fists",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "captain-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-iron-hands",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "captain-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-raven-guard",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "captain-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-salamanders",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "captain-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-space-wolves",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            },
+            {
+              "id": "transhuman-strategist-space-wolves-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "captain-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-ultramarines",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "captain-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "finest-hour-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "relic-shield-adeptus-astartes-white-scars",
+              "wargear": "relic-shield"
+            },
+            {
+              "id": "strategic-acumen-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:chaplain",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Chaplain",
+    "data": {
+      "id": "chaplain",
+      "name": "Chaplain",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Explosives",
+        "Imperium",
+        "Tacticus",
+        "Chaplain",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "leader"
+        },
+        {
+          "id": "spiritual-leader-adeptus-astartes"
+        },
+        {
+          "id": "litany-of-hate-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "crusader-squad",
+        "death-company-marines",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad"
+      ],
+      "unitMemberships": [
+        {
+          "unitId": "chaplain",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "chaplain-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "chaplain-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "chaplain-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "chaplain-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "chaplain-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "chaplain-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "chaplain-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "chaplain-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "chaplain-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "chaplain-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "chaplain-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "spiritual-leader-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "litany-of-hate-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:librarian",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Librarian",
+    "data": {
+      "id": "librarian",
+      "name": "Librarian",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Character",
+        "Explosives",
+        "Imperium",
+        "Psyker",
+        "Tacticus",
+        "Librarian",
+        "Adeptus Astartes"
+      ],
+      "abilities": [
+        {
+          "id": "leader"
+        },
+        {
+          "id": "psychic-hood-adeptus-astartes"
+        },
+        {
+          "id": "librarian-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        },
+        {
+          "id": "librarius-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "assault-intercessor-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad"
+      ],
+      "unitMemberships": [
+        {
+          "unitId": "librarian",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes"
+            },
+            {
+              "id": "librarian-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            },
+            {
+              "id": "librarius-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "librarian-black-templars",
+          "faction": "Black Templars",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "librarian-adeptus-astartes-black-templars"
+            },
+            {
+              "id": "combat-doctrines-black-templars-black-templars"
+            },
+            {
+              "id": "librarius-adeptus-astartes-black-templars"
+            }
+          ],
+          "keywordAdditions": [
+            "Black Templars"
+          ]
+        },
+        {
+          "unitId": "librarian-blood-angels",
+          "faction": "Blood Angels",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "librarian-adeptus-astartes-blood-angels"
+            },
+            {
+              "id": "combat-doctrines-blood-angels"
+            },
+            {
+              "id": "librarius-adeptus-astartes-blood-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Blood Angels"
+          ]
+        },
+        {
+          "unitId": "librarian-dark-angels",
+          "faction": "Dark Angels",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "librarian-adeptus-astartes-dark-angels"
+            },
+            {
+              "id": "combat-doctrines-dark-angels"
+            },
+            {
+              "id": "librarius-adeptus-astartes-dark-angels"
+            }
+          ],
+          "keywordAdditions": [
+            "Dark Angels"
+          ]
+        },
+        {
+          "unitId": "librarian-deathwatch",
+          "faction": "Deathwatch",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "librarian-adeptus-astartes-deathwatch"
+            },
+            {
+              "id": "combat-doctrines-deathwatch"
+            },
+            {
+              "id": "librarius-adeptus-astartes-deathwatch"
+            }
+          ],
+          "keywordAdditions": [
+            "Deathwatch"
+          ]
+        },
+        {
+          "unitId": "librarian-imperial-fists",
+          "faction": "Imperial Fists",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "librarian-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-imperial-fists"
+            },
+            {
+              "id": "librarius-adeptus-astartes-imperial-fists"
+            }
+          ],
+          "keywordAdditions": [
+            "Imperial Fists"
+          ]
+        },
+        {
+          "unitId": "librarian-iron-hands",
+          "faction": "Iron Hands",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "librarian-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-iron-hands"
+            },
+            {
+              "id": "librarius-adeptus-astartes-iron-hands"
+            }
+          ],
+          "keywordAdditions": [
+            "Iron Hands"
+          ]
+        },
+        {
+          "unitId": "librarian-raven-guard",
+          "faction": "Raven Guard",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "librarian-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-raven-guard"
+            },
+            {
+              "id": "librarius-adeptus-astartes-raven-guard"
+            }
+          ],
+          "keywordAdditions": [
+            "Raven Guard"
+          ]
+        },
+        {
+          "unitId": "librarian-salamanders",
+          "faction": "Salamanders",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "librarian-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-salamanders"
+            },
+            {
+              "id": "librarius-adeptus-astartes-salamanders"
+            }
+          ],
+          "keywordAdditions": [
+            "Salamanders"
+          ]
+        },
+        {
+          "unitId": "librarian-space-wolves",
+          "faction": "Space Wolves",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "librarian-adeptus-astartes-space-wolves"
+            },
+            {
+              "id": "combat-doctrines-space-wolves-space-wolves"
+            },
+            {
+              "id": "librarius-adeptus-astartes-space-wolves"
+            }
+          ],
+          "keywordAdditions": [
+            "Space Wolves"
+          ]
+        },
+        {
+          "unitId": "librarian-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "librarian-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "librarius-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": [
+            "Ultramarines"
+          ]
+        },
+        {
+          "unitId": "librarian-white-scars",
+          "faction": "White Scars",
+          "abilities": [
+            {
+              "id": "leader"
+            },
+            {
+              "id": "psychic-hood-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "librarian-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-white-scars"
+            },
+            {
+              "id": "librarius-adeptus-astartes-white-scars"
+            }
+          ],
+          "keywordAdditions": [
+            "White Scars"
+          ]
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "unit:captain-titus",
+    "kind": "unit",
+    "faction": "Space Marines",
+    "name": "Captain Titus",
+    "data": {
+      "id": "captain-titus",
+      "name": "Captain Titus",
+      "legend": false,
+      "keywords": [
+        "Infantry",
+        "Captain",
+        "Character",
+        "Epic Hero",
+        "Explosives",
+        "Imperium",
+        "Tacticus",
+        "Captain Titus",
+        "Adeptus Astartes",
+        "Ultramarines"
+      ],
+      "abilities": [
+        {
+          "id": "honour-of-ultramar-adeptus-astartes"
+        },
+        {
+          "id": "press-the-attack-adeptus-astartes"
+        },
+        {
+          "id": "feel-no-pain",
+          "value": 5
+        },
+        {
+          "id": "leader"
+        },
+        {
+          "id": "righteous-fury-adeptus-astartes"
+        },
+        {
+          "id": "combat-doctrines-adeptus-astartes"
+        },
+        {
+          "id": "transhuman-strategist-adeptus-astartes"
+        }
+      ],
+      "modelCounts": [
+        1
+      ],
+      "bodyguardIds": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "hellblaster-squad",
+        "infernus-squad",
+        "intercessor-squad",
+        "sternguard-veteran-squad"
+      ],
+      "unitMemberships": [
+        {
+          "unitId": "captain-titus",
+          "faction": "Space Marines",
+          "abilities": [
+            {
+              "id": "honour-of-ultramar-adeptus-astartes"
+            },
+            {
+              "id": "press-the-attack-adeptus-astartes"
+            },
+            {
+              "id": "feel-no-pain",
+              "value": 5
+            },
+            {
+              "id": "leader"
+            },
+            {
+              "id": "righteous-fury-adeptus-astartes"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes"
+            }
+          ],
+          "keywordAdditions": []
+        },
+        {
+          "unitId": "captain-titus-ultramarines",
+          "faction": "Ultramarines",
+          "abilities": [
+            {
+              "id": "honour-of-ultramar-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "press-the-attack-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "feel-no-pain",
+              "value": 5
+            },
+            {
+              "id": "leader"
+            },
+            {
+              "id": "righteous-fury-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "combat-doctrines-adeptus-astartes-ultramarines"
+            },
+            {
+              "id": "transhuman-strategist-adeptus-astartes-ultramarines"
+            }
+          ],
+          "keywordAdditions": []
+        }
+      ]
+    },
+    "enabled": true,
+    "revision": 2
+  },
+  {
+    "key": "rule:librarius-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Librarius",
+    "data": {
+      "id": "librarius-adeptus-astartes",
+      "name": "Librarius",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Chief Librarian Tigurius",
+        "Librarian",
+        "Librarian in Phobos Armour",
+        "Librarian in Terminator Armour"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "Each ADEPTUS ASTARTES PSYKER unit with Librarius has a stated psyker level. Each battle round, the total psychic levels of abilities it uses cannot exceed that level: level 3 permits three level-1 powers, a level-1 plus a level-2, or one level-3.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/#Librarius",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Friendly ADEPTUS ASTARTES PSYKER units with Librarius.",
+      "enhancement": null,
+      "memberships": [
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Black Templars",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Blood Angels",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Dark Angels",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Deathwatch",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Imperial Fists",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Iron Hands",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Raven Guard",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Salamanders",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "Space Wolves",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour"
+          ],
+          "faction": "White Scars",
+          "targetText": "This Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour. Apply the summary’s target and range conditions.",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "librarius-adeptus-astartes-black-templars",
+        "librarius-adeptus-astartes-blood-angels",
+        "librarius-adeptus-astartes-dark-angels",
+        "librarius-adeptus-astartes-deathwatch",
+        "librarius-adeptus-astartes-imperial-fists",
+        "librarius-adeptus-astartes-iron-hands",
+        "librarius-adeptus-astartes-raven-guard",
+        "librarius-adeptus-astartes-salamanders",
+        "librarius-adeptus-astartes-space-wolves",
+        "librarius-adeptus-astartes-ultramarines",
+        "librarius-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:litany-of-hate-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Litany of Hate",
+    "data": {
+      "id": "litany-of-hate-adeptus-astartes",
+      "name": "Litany of Hate",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Chaplain",
+        "Chaplain in Terminator Armour",
+        "Chaplain on Bike",
+        "Chaplain with Jump Pack"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "This unit’s melee attacks gain Lance.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Chaplain",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Chaplain / Chaplain in Terminator Armour / Chaplain on Bike / Chaplain with Jump Pack",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "litany-of-hate-adeptus-astartes-black-templars",
+        "litany-of-hate-adeptus-astartes-blood-angels",
+        "litany-of-hate-adeptus-astartes-dark-angels",
+        "litany-of-hate-adeptus-astartes-deathwatch",
+        "litany-of-hate-adeptus-astartes-imperial-fists",
+        "litany-of-hate-adeptus-astartes-iron-hands",
+        "litany-of-hate-adeptus-astartes-raven-guard",
+        "litany-of-hate-adeptus-astartes-salamanders",
+        "litany-of-hate-adeptus-astartes-space-wolves",
+        "litany-of-hate-adeptus-astartes-ultramarines",
+        "litany-of-hate-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:relic-shield-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Relic Shield",
+    "data": {
+      "id": "relic-shield-adeptus-astartes",
+      "name": "Relic Shield",
+      "turn": "either",
+      "phase": [
+        2,
+        4
+      ],
+      "units": [
+        "Captain",
+        "Captain with Jump Pack",
+        "Chaplain in Terminator Armour"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "faction": "Space Marines",
+      "summary": "This model gains +1 Wounds.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            2
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Captain",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Captain / Captain with Jump Pack / Chaplain in Terminator Armour",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "relic-shield-adeptus-astartes-black-templars",
+        "relic-shield-adeptus-astartes-blood-angels",
+        "relic-shield-adeptus-astartes-dark-angels",
+        "relic-shield-adeptus-astartes-deathwatch",
+        "relic-shield-adeptus-astartes-imperial-fists",
+        "relic-shield-adeptus-astartes-iron-hands",
+        "relic-shield-adeptus-astartes-raven-guard",
+        "relic-shield-adeptus-astartes-salamanders",
+        "relic-shield-adeptus-astartes-space-wolves",
+        "relic-shield-adeptus-astartes-ultramarines",
+        "relic-shield-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:spiritual-leader-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Spiritual Leader",
+    "data": {
+      "id": "spiritual-leader-adeptus-astartes",
+      "name": "Spiritual Leader",
+      "turn": "either",
+      "phase": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "units": [
+        "Chaplain"
+      ],
+      "status": "admin-reviewed",
+      "window": "start",
+      "faction": "Space Marines",
+      "summary": "Once per battle round per unit, at any phase start, end Battle-shock on friendly ADEPTUS ASTARTES within 6 inches of this model.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Chaplain",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Chaplain",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "spiritual-leader-adeptus-astartes-black-templars",
+        "spiritual-leader-adeptus-astartes-blood-angels",
+        "spiritual-leader-adeptus-astartes-dark-angels",
+        "spiritual-leader-adeptus-astartes-deathwatch",
+        "spiritual-leader-adeptus-astartes-imperial-fists",
+        "spiritual-leader-adeptus-astartes-iron-hands",
+        "spiritual-leader-adeptus-astartes-raven-guard",
+        "spiritual-leader-adeptus-astartes-salamanders",
+        "spiritual-leader-adeptus-astartes-space-wolves",
+        "spiritual-leader-adeptus-astartes-ultramarines",
+        "spiritual-leader-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:strategic-acumen-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Strategic Acumen",
+    "data": {
+      "id": "strategic-acumen-adeptus-astartes",
+      "name": "Strategic Acumen",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Captain",
+        "Captain in Gravis Armour",
+        "Captain in Phobos Armour",
+        "Captain in Terminator Armour",
+        "Captain on Bike",
+        "Captain with Jump Pack"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "In your Command phase, activate one chosen doctrine for this unit until your next Command phase starts. Selecting a Combat Doctrine for a unit through Author of the Codex, Master Tactician or Strategic Acumen does not use up that doctrine’s once-per-battle selection under the Combat Doctrines army rule.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain with Jump Pack",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "GW Space Marines v1.7 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+        "section": "v1.7 / Combat Doctrine selection FAQ",
+        "version": "1.7",
+        "provenance": "Official changelog pasted by the user; normalized transcription retained locally, not independently retrieved.",
+        "reviewedAt": "2026-12-10",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "c608c27c5da16bea55f20bece7439b0546f7d3c88926bd4fa0ec40e68806abfa",
+        "ownershipLookup": {
+          "url": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Company-Heroes",
+          "finding": "Ancient was the only model with Character; Company Champion has Champion. The supplied v1.7 erratum removes Character from Ancient, leaving no inherent Character model in Company Heroes. Historical source saved locally."
+        }
+      },
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "strategic-acumen-adeptus-astartes-black-templars",
+        "strategic-acumen-adeptus-astartes-blood-angels",
+        "strategic-acumen-adeptus-astartes-dark-angels",
+        "strategic-acumen-adeptus-astartes-deathwatch",
+        "strategic-acumen-adeptus-astartes-imperial-fists",
+        "strategic-acumen-adeptus-astartes-iron-hands",
+        "strategic-acumen-adeptus-astartes-raven-guard",
+        "strategic-acumen-adeptus-astartes-salamanders",
+        "strategic-acumen-adeptus-astartes-space-wolves",
+        "strategic-acumen-adeptus-astartes-ultramarines",
+        "strategic-acumen-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:tactical-mainstay-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Tactical Mainstay",
+    "data": {
+      "id": "tactical-mainstay-adeptus-astartes",
+      "name": "Tactical Mainstay",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Intercessor Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "Engagement and Battle-shock do not prevent this unit starting an action. Starting an action does not prevent it shooting.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Intercessor-Squad",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Intercessor Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "tactical-mainstay-adeptus-astartes-black-templars",
+        "tactical-mainstay-adeptus-astartes-blood-angels",
+        "tactical-mainstay-adeptus-astartes-dark-angels",
+        "tactical-mainstay-adeptus-astartes-deathwatch",
+        "tactical-mainstay-adeptus-astartes-imperial-fists",
+        "tactical-mainstay-adeptus-astartes-iron-hands",
+        "tactical-mainstay-adeptus-astartes-raven-guard",
+        "tactical-mainstay-adeptus-astartes-salamanders",
+        "tactical-mainstay-adeptus-astartes-space-wolves",
+        "tactical-mainstay-adeptus-astartes-ultramarines",
+        "tactical-mainstay-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:honour-of-ultramar-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Honour of Ultramar",
+    "data": {
+      "id": "honour-of-ultramar-adeptus-astartes",
+      "name": "Honour of Ultramar",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Captain Titus"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "faction": "Space Marines",
+      "summary": "If this model dies in the Fight phase before its unit is selected to fight, on D6 2+ retain it until the unit fights or phase end.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Captain-Titus",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Captain Titus",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "honour-of-ultramar-adeptus-astartes-ultramarines"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:librarian-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Librarian (psyker level 1)",
+    "data": {
+      "id": "librarian-adeptus-astartes",
+      "name": "Librarian (psyker level 1)",
+      "turn": "either",
+      "phase": [
+        1,
+        2,
+        4
+      ],
+      "units": [
+        "Librarian"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "This Librarian is psyker level 1 and has its datasheet’s psychic abilities. Its total psychic levels used cannot exceed 1 per battle round.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            1
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Librarian",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Librarian",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "librarian-adeptus-astartes-black-templars",
+        "librarian-adeptus-astartes-blood-angels",
+        "librarian-adeptus-astartes-dark-angels",
+        "librarian-adeptus-astartes-deathwatch",
+        "librarian-adeptus-astartes-imperial-fists",
+        "librarian-adeptus-astartes-iron-hands",
+        "librarian-adeptus-astartes-raven-guard",
+        "librarian-adeptus-astartes-salamanders",
+        "librarian-adeptus-astartes-space-wolves",
+        "librarian-adeptus-astartes-ultramarines",
+        "librarian-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:omni-scramblers-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Omni-scramblers",
+    "data": {
+      "id": "omni-scramblers-adeptus-astartes",
+      "name": "Omni-scramblers",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Infiltrator Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "In your Shooting phase, select a visible enemy within 18 inches. It becomes detected with +3 inches detection range. The benefit lasts until this Shooting phase ends.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Infiltrator-Squad",
+      "conditions": [
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Where the ability omits an expiry, its effect lasts for the specified triggering period, or the phase in which it is granted. Explicit durations in the ability still apply."
+      ],
+      "detachment": "",
+      "targetText": "Infiltrator Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · rule and Rules Appendix checked 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "omni-scramblers-adeptus-astartes-black-templars",
+        "omni-scramblers-adeptus-astartes-blood-angels",
+        "omni-scramblers-adeptus-astartes-dark-angels",
+        "omni-scramblers-adeptus-astartes-deathwatch",
+        "omni-scramblers-adeptus-astartes-imperial-fists",
+        "omni-scramblers-adeptus-astartes-iron-hands",
+        "omni-scramblers-adeptus-astartes-raven-guard",
+        "omni-scramblers-adeptus-astartes-salamanders",
+        "omni-scramblers-adeptus-astartes-space-wolves",
+        "omni-scramblers-adeptus-astartes-ultramarines",
+        "omni-scramblers-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:transhuman-strategist-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Transhuman Strategist",
+    "data": {
+      "id": "transhuman-strategist-adeptus-astartes",
+      "name": "Transhuman Strategist",
+      "turn": "either",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Adrax Agatone",
+        "Aethon Shaan",
+        "Caanok Var",
+        "Captain",
+        "Captain in Gravis Armour",
+        "Captain in Phobos Armour",
+        "Captain in Terminator Armour",
+        "Captain on Bike",
+        "Captain Titus",
+        "Captain with Jump Pack",
+        "Cato Sicarius",
+        "Chief Librarian Tigurius",
+        "Darnath Lysander",
+        "Iron Father Feirros",
+        "Kayvaan Shrike",
+        "Kor’sarro Khan",
+        "Marneus Calgar",
+        "Roboute Guilliman",
+        "Suboden Khan",
+        "Tor Garadon",
+        "Vulkan He’stan"
+      ],
+      "status": "admin-reviewed",
+      "window": "round",
+      "faction": "Space Marines",
+      "summary": "At each battle round’s start, gain 1CP if your Warlord has Transhuman Strategist.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            0
+          ],
+          "window": "round"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/update-log",
+      "conditions": [
+        "No CP are gained from this ability while your Warlord is destroyed. Being embarked or in reserve does not by itself count as destroyed."
+      ],
+      "detachment": "",
+      "targetText": "Your Warlord, if it has Transhuman Strategist.",
+      "enhancement": null,
+      "memberships": [
+        {
+          "units": [
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Darnath Lysander",
+            "Tor Garadon"
+          ],
+          "faction": "Imperial Fists",
+          "targetText": "This Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain with Jump Pack / Darnath Lysander / Tor Garadon. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Caanok Var",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Iron Father Feirros"
+          ],
+          "faction": "Iron Hands",
+          "targetText": "This Caanok Var / Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain with Jump Pack / Iron Father Feirros. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aethon Shaan",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Kayvaan Shrike"
+          ],
+          "faction": "Raven Guard",
+          "targetText": "This Aethon Shaan / Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain with Jump Pack / Kayvaan Shrike. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Adrax Agatone",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Vulkan He’stan"
+          ],
+          "faction": "Salamanders",
+          "targetText": "This Adrax Agatone / Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain with Jump Pack / Vulkan He’stan. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain Titus",
+            "Captain with Jump Pack",
+            "Cato Sicarius",
+            "Chief Librarian Tigurius",
+            "Marneus Calgar",
+            "Roboute Guilliman"
+          ],
+          "faction": "Ultramarines",
+          "targetText": "This Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain Titus / Captain with Jump Pack / Cato Sicarius / Chief Librarian Tigurius / Marneus Calgar / Roboute Guilliman. Apply the summary’s target and range conditions.",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Kor’sarro Khan",
+            "Suboden Khan"
+          ],
+          "faction": "White Scars",
+          "targetText": "This Captain / Captain in Gravis Armour / Captain in Phobos Armour / Captain in Terminator Armour / Captain on Bike / Captain with Jump Pack / Kor’sarro Khan / Suboden Khan. Apply the summary’s target and range conditions.",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "GW Core/Event Companion v1.7 · user-supplied changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/update-log",
+        "section": "transhuman-strategist-adeptus-astartes",
+        "version": "1.7",
+        "provenance": "Official core/event changelog pasted by user; normalized topic transcript retained, not independently retrieved.",
+        "reviewedAt": "2026-12-10",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "2709c820b3a7648c9dab8467b54e44371b45d913bf1b281a59679ff2dafa9fc0"
+      },
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "transhuman-strategist-adeptus-astartes-imperial-fists",
+        "transhuman-strategist-adeptus-astartes-iron-hands",
+        "transhuman-strategist-adeptus-astartes-raven-guard",
+        "transhuman-strategist-adeptus-astartes-salamanders",
+        "transhuman-strategist-adeptus-astartes-ultramarines",
+        "transhuman-strategist-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:targeted-intercession-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Targeted Intercession",
+    "data": {
+      "id": "targeted-intercession-adeptus-astartes",
+      "name": "Targeted Intercession",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Assault Intercessor Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "After charging, this unit’s melee attacks gain +1 Strength and AP.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Assault-Intercessor-Squad",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Assault Intercessor Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "targeted-intercession-adeptus-astartes-black-templars",
+        "targeted-intercession-adeptus-astartes-blood-angels",
+        "targeted-intercession-adeptus-astartes-dark-angels",
+        "targeted-intercession-adeptus-astartes-deathwatch",
+        "targeted-intercession-adeptus-astartes-imperial-fists",
+        "targeted-intercession-adeptus-astartes-iron-hands",
+        "targeted-intercession-adeptus-astartes-raven-guard",
+        "targeted-intercession-adeptus-astartes-salamanders",
+        "targeted-intercession-adeptus-astartes-space-wolves",
+        "targeted-intercession-adeptus-astartes-ultramarines",
+        "targeted-intercession-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:chameleoline-cloaks-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Chameleoline Cloaks",
+    "data": {
+      "id": "chameleoline-cloaks-adeptus-astartes",
+      "name": "Chameleoline Cloaks",
+      "turn": "either",
+      "phase": [],
+      "units": [
+        "Eliminator Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "This unit has -3 inches detection range.",
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Eliminator-Squad",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Eliminator Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "chameleoline-cloaks-adeptus-astartes-black-templars",
+        "chameleoline-cloaks-adeptus-astartes-blood-angels",
+        "chameleoline-cloaks-adeptus-astartes-dark-angels",
+        "chameleoline-cloaks-adeptus-astartes-deathwatch",
+        "chameleoline-cloaks-adeptus-astartes-imperial-fists",
+        "chameleoline-cloaks-adeptus-astartes-iron-hands",
+        "chameleoline-cloaks-adeptus-astartes-raven-guard",
+        "chameleoline-cloaks-adeptus-astartes-salamanders",
+        "chameleoline-cloaks-adeptus-astartes-space-wolves",
+        "chameleoline-cloaks-adeptus-astartes-ultramarines",
+        "chameleoline-cloaks-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:finest-hour-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Finest Hour",
+    "data": {
+      "id": "finest-hour-adeptus-astartes",
+      "name": "Finest Hour",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Captain"
+      ],
+      "status": "admin-reviewed",
+      "window": "select",
+      "faction": "Space Marines",
+      "summary": "Once per battle per unit, when this unit fights, this model’s melee attacks gain +3 Attacks and Devastating Wounds. The benefit lasts until this Fight phase ends.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "select"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Captain",
+      "conditions": [
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Where the ability omits an expiry, its effect lasts for the specified triggering period, or the phase in which it is granted. Explicit durations in the ability still apply."
+      ],
+      "detachment": "",
+      "targetText": "Captain",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · rule and Rules Appendix checked 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "finest-hour-adeptus-astartes-black-templars",
+        "finest-hour-adeptus-astartes-blood-angels",
+        "finest-hour-adeptus-astartes-dark-angels",
+        "finest-hour-adeptus-astartes-deathwatch",
+        "finest-hour-adeptus-astartes-imperial-fists",
+        "finest-hour-adeptus-astartes-iron-hands",
+        "finest-hour-adeptus-astartes-raven-guard",
+        "finest-hour-adeptus-astartes-salamanders",
+        "finest-hour-adeptus-astartes-space-wolves",
+        "finest-hour-adeptus-astartes-ultramarines",
+        "finest-hour-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:special-issue-optics-and-ammunition-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Special-issue Optics and Ammunition",
+    "data": {
+      "id": "special-issue-optics-and-ammunition-adeptus-astartes",
+      "name": "Special-issue Optics and Ammunition",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Eliminator Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "select",
+      "faction": "Space Marines",
+      "summary": "When this unit is selected to shoot in your Shooting phase, choose either Ignores Cover for its ranged attacks until this phase ends, or an enemy within 24 inches to gain 6 inches of detection range only until this unit has shot.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "select"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Eliminator-Squad",
+      "conditions": [
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Where the ability omits an expiry, its effect lasts for the specified triggering period, or the phase in which it is granted. Explicit durations in the ability still apply."
+      ],
+      "detachment": "",
+      "targetText": "Eliminator Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · rule and Rules Appendix checked 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "special-issue-optics-and-ammunition-adeptus-astartes-black-templars",
+        "special-issue-optics-and-ammunition-adeptus-astartes-blood-angels",
+        "special-issue-optics-and-ammunition-adeptus-astartes-dark-angels",
+        "special-issue-optics-and-ammunition-adeptus-astartes-deathwatch",
+        "special-issue-optics-and-ammunition-adeptus-astartes-imperial-fists",
+        "special-issue-optics-and-ammunition-adeptus-astartes-iron-hands",
+        "special-issue-optics-and-ammunition-adeptus-astartes-raven-guard",
+        "special-issue-optics-and-ammunition-adeptus-astartes-salamanders",
+        "special-issue-optics-and-ammunition-adeptus-astartes-space-wolves",
+        "special-issue-optics-and-ammunition-adeptus-astartes-ultramarines",
+        "special-issue-optics-and-ammunition-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 6
+  },
+  {
+    "key": "rule:righteous-fury-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Righteous Fury (Once per battle, per army)",
+    "data": {
+      "id": "righteous-fury-adeptus-astartes",
+      "name": "Righteous Fury (Once per battle, per army)",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Captain Titus"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "Once per battle, per army, in the Fight phase you can give this unit’s melee attacks +1 Strength until the phase ends. When this unit has fought, Captain Titus heals D3 wounds, or 2D3 wounds if Captain Titus himself destroyed an enemy model this phase.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "after"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+      "conditions": [
+        "Default duration: Rules Appendix 01.02.02, Persisting Rules Effects. Where the ability omits an expiry, its effect lasts for the specified triggering period, or the phase in which it is granted. Explicit durations in the ability still apply."
+      ],
+      "detachment": "",
+      "targetText": "Captain Titus",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "GW Space Marines v1.7 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+        "section": "v1.6 / Captain Titus / Righteous Fury",
+        "version": "1.7",
+        "provenance": "Official changelog pasted by the user; normalized transcription retained locally, not independently retrieved.",
+        "reviewedAt": "2026-12-10",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "c608c27c5da16bea55f20bece7439b0546f7d3c88926bd4fa0ec40e68806abfa",
+        "ownershipLookup": {
+          "url": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Company-Heroes",
+          "finding": "Ancient was the only model with Character; Company Champion has Champion. The supplied v1.7 erratum removes Character from Ancient, leaving no inherent Character model in Company Heroes. Historical source saved locally."
+        }
+      },
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "righteous-fury-adeptus-astartes-ultramarines"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 7
+  },
+  {
+    "key": "rule:bolter-discipline-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Bolter Discipline",
+    "data": {
+      "id": "bolter-discipline-adeptus-astartes",
+      "name": "Bolter Discipline",
+      "turn": "you",
+      "phase": [
+        2
+      ],
+      "units": [
+        "Intercessor Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "In your Shooting phase, this unit gets +1 to Hit with ranged attacks if it or its target is in range of an objective.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            2
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Intercessor-Squad",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Intercessor Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "bolter-discipline-adeptus-astartes-black-templars",
+        "bolter-discipline-adeptus-astartes-blood-angels",
+        "bolter-discipline-adeptus-astartes-dark-angels",
+        "bolter-discipline-adeptus-astartes-deathwatch",
+        "bolter-discipline-adeptus-astartes-imperial-fists",
+        "bolter-discipline-adeptus-astartes-iron-hands",
+        "bolter-discipline-adeptus-astartes-raven-guard",
+        "bolter-discipline-adeptus-astartes-salamanders",
+        "bolter-discipline-adeptus-astartes-space-wolves",
+        "bolter-discipline-adeptus-astartes-ultramarines",
+        "bolter-discipline-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:combat-doctrines-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Combat Doctrines",
+    "data": {
+      "id": "combat-doctrines-adeptus-astartes",
+      "name": "Combat Doctrines",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Adrax Agatone",
+        "Aethon Shaan",
+        "Aggressor Squad",
+        "Ancient",
+        "Ancient in Terminator Armour",
+        "Apothecary",
+        "Apothecary Biologis",
+        "Assault Intercessor Squad",
+        "Assault Intercessors with Jump Packs",
+        "Astraeus",
+        "Ballistus Dreadnought",
+        "Bladeguard Ancient",
+        "Bladeguard Veteran Squad",
+        "Brutalis Dreadnought",
+        "Caanok Var",
+        "Captain",
+        "Captain in Gravis Armour",
+        "Captain in Phobos Armour",
+        "Captain in Terminator Armour",
+        "Captain on Bike",
+        "Captain Titus",
+        "Captain with Jump Pack",
+        "Cato Sicarius",
+        "Chaplain",
+        "Chaplain in Terminator Armour",
+        "Chaplain on Bike",
+        "Chaplain with Jump Pack",
+        "Chief Librarian Tigurius",
+        "Company Heroes",
+        "Darnath Lysander",
+        "Desolation Squad",
+        "Drop Pod",
+        "Eliminator Squad",
+        "Eradicator Squad with Heavy Bolters",
+        "Eradicator Squad with melta rifles",
+        "Firestrike Servo-turrets",
+        "Gladiator Lancer",
+        "Gladiator Reaper",
+        "Gladiator Valiant",
+        "Heavy Intercessor Squad",
+        "Hellblaster Squad",
+        "Impulsor",
+        "Inceptor Squad",
+        "Incursor Squad",
+        "Infernus Squad",
+        "Infiltrator Squad",
+        "Intercessor Squad",
+        "Invader ATVs",
+        "Invictor Tactical Warsuit",
+        "Iron Father Feirros",
+        "Judiciar",
+        "Kaius Konorius",
+        "Kayvaan Shrike",
+        "Kor’sarro Khan",
+        "Land Raider Crusader",
+        "Land Raider Redeemer",
+        "Land Raider",
+        "Land Speeder",
+        "Librarian",
+        "Librarian in Phobos Armour",
+        "Librarian in Terminator Armour",
+        "Lieutenant",
+        "Lieutenant in Phobos Armour",
+        "Lieutenant with Combi-weapon",
+        "Marneus Calgar",
+        "Outrider Squad",
+        "Redemptor Dreadnought",
+        "Reiver Squad",
+        "Repulsor",
+        "Repulsor Executioner",
+        "Rhino",
+        "Roboute Guilliman",
+        "Scout Squad",
+        "Sternguard Veteran Squad",
+        "Storm Speeder Hailstrike",
+        "Storm Speeder Hammerstrike",
+        "Storm Speeder Thunderstrike",
+        "Suboden Khan",
+        "Techmarine",
+        "Terminator Assault Squad",
+        "Terminator Squad",
+        "Thunderhawk Gunship",
+        "Tor Garadon",
+        "Vanguard Veteran Squad with Jump Packs",
+        "Victrix Honour Guard",
+        "Vulkan He’stan",
+        "Wardens of Ultramar",
+        "Castellan",
+        "Chaplain Grimaldus",
+        "Crusade Ancient",
+        "Crusader Squad",
+        "Emperor’s Champion",
+        "Execrator",
+        "High Marshal Helbrecht",
+        "Marshal",
+        "Sword Brethren Squad",
+        "Astorath",
+        "Baal Predator",
+        "Blood Angels Captain",
+        "Chief Librarian Mephiston",
+        "Commander Dante",
+        "Death Company Captain",
+        "Death Company Captain with Jump Pack",
+        "Death Company Dreadnought",
+        "Death Company Marines",
+        "Death Company Marines with Jump Packs",
+        "Lemartes",
+        "Sanguinary Guard",
+        "Sanguinary Priest",
+        "The Sanguinor",
+        "Asmodai",
+        "Azrael",
+        "Belial",
+        "Deathwing Knights",
+        "Deathwing Terminator Squad",
+        "Ezekiel",
+        "Inner Circle Companions",
+        "Land Speeder Vengeance",
+        "Lazarus",
+        "Lion El’Jonson",
+        "Nephilim Jetfighter",
+        "Ravenwing Black Knights",
+        "Ravenwing Command Squad",
+        "Ravenwing Dark Talon",
+        "Ravenwing Darkshroud",
+        "Sammael",
+        "Corvus Blackstar",
+        "Deathwatch Terminator Squad",
+        "Deathwatch Veterans",
+        "Decimus Kill Team",
+        "Fortis Kill Team",
+        "Indomitor Kill Team",
+        "Spectrus Kill Team",
+        "Talonstrike Kill Team",
+        "Watch Captain Artemis",
+        "Watch Master",
+        "Arjac Rockfist",
+        "Bjorn the Fell-Handed",
+        "Blood Claws",
+        "Fenrisian Wolves",
+        "Grey Hunters",
+        "Iron Priest",
+        "Logan Grimnar",
+        "Murderfang",
+        "Njal Stormcaller",
+        "Ragnar Blackmane",
+        "Thunderwolf Cavalry",
+        "Ulrik the Slayer",
+        "Venerable Dreadnought",
+        "Wolf Guard Battle Leader",
+        "Wolf Guard Headtakers",
+        "Wolf Guard Terminators",
+        "Wolf Priest",
+        "Wolf Scouts",
+        "Wulfen",
+        "Wulfen Dreadnought",
+        "Wulfen with Storm Shields"
+      ],
+      "status": "admin-reviewed",
+      "window": "start",
+      "faction": "Space Marines",
+      "summary": "At your Command-phase start, choose a Combat Doctrine for friendly units with this ability until your next Command phase. Assault permits charging after Advance; Devastator grants Assault to ranged attacks; Tactical permits shooting and charging after Fall Back. Each doctrine may be selected only once per battle unless another rule says otherwise. A newly applied doctrine replaces the unit’s prior doctrine unless explicitly allowed alongside it. Selecting a Combat Doctrine for a unit through Author of the Codex, Master Tactician or Strategic Acumen does not use up that doctrine’s once-per-battle selection under the Combat Doctrines army rule.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "start"
+        }
+      ],
+      "category": "army",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "All Adeptus Astartes units",
+      "enhancement": null,
+      "memberships": [
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Castellan",
+            "Chaplain",
+            "Chaplain Grimaldus",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Crusade Ancient",
+            "Crusader Squad",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Emperor’s Champion",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Execrator",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "High Marshal Helbrecht",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Marshal",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Sword Brethren Squad",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "Black Templars",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astorath",
+            "Astraeus",
+            "Baal Predator",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Blood Angels Captain",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Chief Librarian Mephiston",
+            "Commander Dante",
+            "Company Heroes",
+            "Death Company Captain",
+            "Death Company Captain with Jump Pack",
+            "Death Company Dreadnought",
+            "Death Company Marines",
+            "Death Company Marines with Jump Packs",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Lemartes",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Sanguinary Guard",
+            "Sanguinary Priest",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "The Sanguinor",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "Blood Angels",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Asmodai",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Azrael",
+            "Ballistus Dreadnought",
+            "Belial",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Deathwing Knights",
+            "Deathwing Terminator Squad",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Ezekiel",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Inner Circle Companions",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Land Speeder Vengeance",
+            "Lazarus",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Lion El’Jonson",
+            "Nephilim Jetfighter",
+            "Outrider Squad",
+            "Ravenwing Black Knights",
+            "Ravenwing Command Squad",
+            "Ravenwing Dark Talon",
+            "Ravenwing Darkshroud",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Sammael",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "Dark Angels",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Darnath Lysander",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Tor Garadon",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "Imperial Fists",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Caanok Var",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Iron Father Feirros",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "Iron Hands",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aethon Shaan",
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Kayvaan Shrike",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "Raven Guard",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Adrax Agatone",
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs",
+            "Vulkan He’stan"
+          ],
+          "faction": "Salamanders",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Arjac Rockfist",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bjorn the Fell-Handed",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Blood Claws",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Fenrisian Wolves",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Grey Hunters",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Iron Priest",
+            "Judiciar",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Logan Grimnar",
+            "Murderfang",
+            "Njal Stormcaller",
+            "Outrider Squad",
+            "Ragnar Blackmane",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Thunderwolf Cavalry",
+            "Ulrik the Slayer",
+            "Vanguard Veteran Squad with Jump Packs",
+            "Venerable Dreadnought",
+            "Wolf Guard Battle Leader",
+            "Wolf Guard Headtakers",
+            "Wolf Guard Terminators",
+            "Wolf Priest",
+            "Wolf Scouts",
+            "Wulfen",
+            "Wulfen Dreadnought",
+            "Wulfen with Storm Shields"
+          ],
+          "faction": "Space Wolves",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain Titus",
+            "Captain with Jump Pack",
+            "Cato Sicarius",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Chief Librarian Tigurius",
+            "Company Heroes",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Kaius Konorius",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Marneus Calgar",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Roboute Guilliman",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs",
+            "Victrix Honour Guard",
+            "Wardens of Ultramar"
+          ],
+          "faction": "Ultramarines",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        },
+        {
+          "units": [
+            "Aggressor Squad",
+            "Ancient",
+            "Ancient in Terminator Armour",
+            "Apothecary",
+            "Apothecary Biologis",
+            "Assault Intercessor Squad",
+            "Assault Intercessors with Jump Packs",
+            "Astraeus",
+            "Ballistus Dreadnought",
+            "Bladeguard Ancient",
+            "Bladeguard Veteran Squad",
+            "Brutalis Dreadnought",
+            "Captain",
+            "Captain in Gravis Armour",
+            "Captain in Phobos Armour",
+            "Captain in Terminator Armour",
+            "Captain on Bike",
+            "Captain with Jump Pack",
+            "Chaplain",
+            "Chaplain in Terminator Armour",
+            "Chaplain on Bike",
+            "Chaplain with Jump Pack",
+            "Company Heroes",
+            "Desolation Squad",
+            "Drop Pod",
+            "Eliminator Squad",
+            "Eradicator Squad with Heavy Bolters",
+            "Eradicator Squad with melta rifles",
+            "Firestrike Servo-turrets",
+            "Gladiator Lancer",
+            "Gladiator Reaper",
+            "Gladiator Valiant",
+            "Heavy Intercessor Squad",
+            "Hellblaster Squad",
+            "Impulsor",
+            "Inceptor Squad",
+            "Incursor Squad",
+            "Infernus Squad",
+            "Infiltrator Squad",
+            "Intercessor Squad",
+            "Invader ATVs",
+            "Invictor Tactical Warsuit",
+            "Judiciar",
+            "Kor’sarro Khan",
+            "Land Raider Crusader",
+            "Land Raider Redeemer",
+            "Land Raider",
+            "Land Speeder",
+            "Librarian",
+            "Librarian in Phobos Armour",
+            "Librarian in Terminator Armour",
+            "Lieutenant",
+            "Lieutenant in Phobos Armour",
+            "Lieutenant with Combi-weapon",
+            "Outrider Squad",
+            "Redemptor Dreadnought",
+            "Reiver Squad",
+            "Repulsor",
+            "Repulsor Executioner",
+            "Rhino",
+            "Scout Squad",
+            "Sternguard Veteran Squad",
+            "Storm Speeder Hailstrike",
+            "Storm Speeder Hammerstrike",
+            "Storm Speeder Thunderstrike",
+            "Suboden Khan",
+            "Techmarine",
+            "Terminator Assault Squad",
+            "Terminator Squad",
+            "Thunderhawk Gunship",
+            "Vanguard Veteran Squad with Jump Packs"
+          ],
+          "faction": "White Scars",
+          "targetText": "All Adeptus Astartes units",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "GW Space Marines v1.7 · user-supplied official changelog",
+      "triggerText": "",
+      "adminManaged": true,
+      "sourceUpdate": {
+        "url": "https://40k-rules.warhammer-community.com/en/space-marines/updates",
+        "section": "v1.7 / Combat Doctrine selection FAQ",
+        "version": "1.7",
+        "provenance": "Official changelog pasted by the user; normalized transcription retained locally, not independently retrieved.",
+        "reviewedAt": "2026-12-10",
+        "publishedAt": "2026-12-09",
+        "transcriptHash": "c608c27c5da16bea55f20bece7439b0546f7d3c88926bd4fa0ec40e68806abfa",
+        "ownershipLookup": {
+          "url": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Company-Heroes",
+          "finding": "Ancient was the only model with Character; Company Champion has Champion. The supplied v1.7 erratum removes Character from Ancient, leaving no inherent Character model in Company Heroes. Historical source saved locally."
+        }
+      },
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "combat-doctrines-adeptus-astartes-imperial-fists",
+        "combat-doctrines-adeptus-astartes-iron-hands",
+        "combat-doctrines-adeptus-astartes-raven-guard",
+        "combat-doctrines-adeptus-astartes-salamanders",
+        "combat-doctrines-adeptus-astartes-ultramarines",
+        "combat-doctrines-adeptus-astartes-white-scars",
+        "combat-doctrines-black-templars-black-templars",
+        "combat-doctrines-black-templars-space-marines",
+        "combat-doctrines-blood-angels",
+        "combat-doctrines-blood-angels-space-marines",
+        "combat-doctrines-dark-angels",
+        "combat-doctrines-dark-angels-space-marines",
+        "combat-doctrines-deathwatch-space-marines",
+        "combat-doctrines-space-wolves-space-marines",
+        "combat-doctrines-space-wolves-space-wolves"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 7
+  },
+  {
+    "key": "rule:helix-gauntlet-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Helix Gauntlet",
+    "data": {
+      "id": "helix-gauntlet-adeptus-astartes",
+      "name": "Helix Gauntlet",
+      "turn": "you",
+      "phase": [
+        0
+      ],
+      "units": [
+        "Infiltrator Squad"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "In your Command phase, this unit heals D3 wounds.",
+      "timings": [
+        {
+          "turn": "you",
+          "phase": [
+            0
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Infiltrator-Squad",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Infiltrator Squad",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "helix-gauntlet-adeptus-astartes-black-templars",
+        "helix-gauntlet-adeptus-astartes-blood-angels",
+        "helix-gauntlet-adeptus-astartes-dark-angels",
+        "helix-gauntlet-adeptus-astartes-deathwatch",
+        "helix-gauntlet-adeptus-astartes-imperial-fists",
+        "helix-gauntlet-adeptus-astartes-iron-hands",
+        "helix-gauntlet-adeptus-astartes-raven-guard",
+        "helix-gauntlet-adeptus-astartes-salamanders",
+        "helix-gauntlet-adeptus-astartes-space-wolves",
+        "helix-gauntlet-adeptus-astartes-ultramarines",
+        "helix-gauntlet-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:press-the-attack-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Press the Attack",
+    "data": {
+      "id": "press-the-attack-adeptus-astartes",
+      "name": "Press the Attack",
+      "turn": "either",
+      "phase": [
+        4
+      ],
+      "units": [
+        "Captain Titus"
+      ],
+      "status": "admin-reviewed",
+      "window": "act",
+      "faction": "Space Marines",
+      "summary": "This unit’s melee attacks gain Sustained Hits 1 against non-MONSTER/non-VEHICLE units, or against all targets while Assault Doctrine is active.",
+      "timings": [
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "act"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Captain-Titus",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Captain Titus",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "press-the-attack-adeptus-astartes-ultramarines"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  },
+  {
+    "key": "rule:psychic-hood-adeptus-astartes",
+    "kind": "rule",
+    "faction": "Space Marines",
+    "name": "Psychic Hood",
+    "data": {
+      "id": "psychic-hood-adeptus-astartes",
+      "name": "Psychic Hood",
+      "turn": "either",
+      "phase": [
+        2,
+        4
+      ],
+      "units": [
+        "Librarian",
+        "Librarian in Phobos Armour",
+        "Librarian in Terminator Armour"
+      ],
+      "status": "admin-reviewed",
+      "window": "react",
+      "faction": "Space Marines",
+      "summary": "This unit gains Feel No Pain 4+ against psychic attacks.",
+      "timings": [
+        {
+          "turn": "opponent",
+          "phase": [
+            2
+          ],
+          "window": "react"
+        },
+        {
+          "turn": "either",
+          "phase": [
+            4
+          ],
+          "window": "react"
+        }
+      ],
+      "category": "ability",
+      "expanded": true,
+      "sourceIds": [
+        "admin"
+      ],
+      "sourceUrl": "https://wahapedia.ru/wh40k11ed/factions/space-marines/Librarian",
+      "conditions": [],
+      "detachment": "",
+      "targetText": "Librarian / Librarian in Phobos Armour / Librarian in Terminator Armour",
+      "enhancement": null,
+      "memberships": [
+        {
+          "faction": "Black Templars",
+          "detachments": []
+        },
+        {
+          "faction": "Blood Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": []
+        },
+        {
+          "faction": "Deathwatch",
+          "detachments": []
+        },
+        {
+          "faction": "Imperial Fists",
+          "detachments": []
+        },
+        {
+          "faction": "Iron Hands",
+          "detachments": []
+        },
+        {
+          "faction": "Raven Guard",
+          "detachments": []
+        },
+        {
+          "faction": "Salamanders",
+          "detachments": []
+        },
+        {
+          "faction": "Space Marines",
+          "detachments": []
+        },
+        {
+          "faction": "Space Wolves",
+          "detachments": []
+        },
+        {
+          "faction": "Ultramarines",
+          "detachments": []
+        },
+        {
+          "faction": "White Scars",
+          "detachments": []
+        }
+      ],
+      "sourceLabel": "Wahapedia 11th edition · reviewed 16 November 2026",
+      "triggerText": "",
+      "adminManaged": true,
+      "referenceOnly": false,
+      "sharedRuleIds": [
+        "psychic-hood-adeptus-astartes-black-templars",
+        "psychic-hood-adeptus-astartes-blood-angels",
+        "psychic-hood-adeptus-astartes-dark-angels",
+        "psychic-hood-adeptus-astartes-deathwatch",
+        "psychic-hood-adeptus-astartes-imperial-fists",
+        "psychic-hood-adeptus-astartes-iron-hands",
+        "psychic-hood-adeptus-astartes-raven-guard",
+        "psychic-hood-adeptus-astartes-salamanders",
+        "psychic-hood-adeptus-astartes-space-wolves",
+        "psychic-hood-adeptus-astartes-ultramarines",
+        "psychic-hood-adeptus-astartes-white-scars"
+      ],
+      "bearerKeywords": [],
+      "timingOverride": true,
+      "bearerRestrictions": [],
+      "enhancementUpgrade": false,
+      "leadingUnitRequired": false
+    },
+    "enabled": true,
+    "revision": 5
+  }
+]

@@ -17,7 +17,7 @@
   add(records.find(r=>r.key==='step:'+active.id),'Core sequence',{summary:active.body,window:active.window});
   return {context:{faction,phase:state.phase,turn:state.turn,window:active.window||'act',stepId:active.id,stepTitle:active.title,unitNames:[...names].sort(),detachments:Array.isArray(state.army.detachments)?state.army.detachments:[state.army.detachment].filter(Boolean)},options:[...options.values()].sort((a,b)=>a.group.localeCompare(b.group)||a.name.localeCompare(b.name))};
  }
- function practiceContext(question,records,key=question.id){
+ function practiceContext(question,records,key=question.id,practice={}){
   const options=[],snapshot=question.review||{},unit=snapshot.units?.[0],rule=snapshot.rule;
   function add(row,observed){if(!row||options.some(o=>o.key===row.key))return;options.push({key:row.key,name:row.name,kind:row.kind,group:row.kind==='unit'?'Units':'Abilities',revision:row.revision,observed:{name:row.name,...observed},timing:reportTiming(row.data)});}
   const matchingRules=records.filter(r=>r.kind==='rule'&&!r.data.sharedRuleId&&(r.data.memberships||[{faction:r.faction}]).some(m=>m.faction==='*'||norm(m.faction)===norm(question.faction)));
@@ -30,7 +30,7 @@
   for(const related of snapshot.units||[])if(related!==unit)add(findUnit(related),{summary:question.explanation.summary,ability:rule?.name||''});
   const preferred=['stats','units'].includes(question.mode)?unitRow:ruleRow;
   const currentRule=ruleRow?M.enrich(ruleRow.data):null,snapshotChanged=!!currentRule&&['summary','targetText','phase','turn','window','timings','units','conditions'].some(key=>!(rule.allied&&key==='units')&&(key==='timings'||rule[key]!==undefined)&&JSON.stringify(rule[key])!==JSON.stringify(currentRule[key]));
-  return {title:'Are we wrong?',defaultKey:preferred?.key||options[0]?.key||'',defaultIssue:(preferred||options[0])?.kind==='unit'?'other':'summary',context:{origin:'practice',snapshotChanged,faction:question.faction,stepId:'practice:'+key,stepTitle:'Practice — '+question.prompt,questionId:question.id,questionType:question.mode,correctAnswer:question.options.find(o=>o.id===question.correct)?.label||'',ability:rule?.name||''},options:options.sort((a,b)=>a.group.localeCompare(b.group)||a.name.localeCompare(b.name))};
+  return {title:'Are we wrong?',defaultKey:preferred?.key||options[0]?.key||'',defaultIssue:(preferred||options[0])?.kind==='unit'?'other':'summary',context:{origin:'practice',snapshotChanged,faction:question.faction,stepId:'practice:'+key,stepTitle:'Practice'+(practice.perspective==='opponent'?' (opponent)':practice.scope==='list'?' (saved list)':practice.scope==='faction'?' (whole faction)':'')+' — '+question.prompt,questionId:question.id,questionType:question.mode,correctAnswer:question.options.find(o=>o.id===question.correct)?.label||'',ability:rule?.name||''},options:options.sort((a,b)=>a.group.localeCompare(b.group)||a.name.localeCompare(b.name))};
  }
  function validateSubmission(payload){
   if(!payload||!Object.hasOwn(types,payload.issue_type)||typeof payload.change_text!=='string'||!payload.change_text.trim()||payload.change_text.length>5000)throw Error('Describe what should change (up to 5000 characters).');
