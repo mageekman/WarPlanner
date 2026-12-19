@@ -88,6 +88,17 @@
   }
   for(const u of views)u.abilities=u.abilities.map(a=>map.has(a.id)?{...a,id:map.get(a.id)}:a);catalog.units.push(...views);
  }
+ function projectDrukhari(catalog,rules){
+  const host=catalog.factions.find(f=>norm(f.name)==='drukhari');if(!host)return;
+  const sourceRules=rules.filter(r=>norm(r.faction)==='aeldari'&&!r.allied),blocked=new Set(sourceRules.filter(r=>r.category==='army').flatMap(r=>[r.id,r.sourceRuleId].filter(Boolean)));
+  const native=catalog.units.filter(u=>!u.allied&&u.enabled!==false&&norm(u.faction)==='aeldari'&&(has(u,'Harlequins')||has(u,'Anhrathe'))&&!u.legend&&!((u.importSource?.record?.game_modes||[]).length&&u.importSource.record.game_modes.every(m=>m==='combat-patrol'))),ids=new Set(native.map(u=>u.id)),id=x=>'drukhari-outcast-'+x;
+  const views=native.map(u=>({...u,id:id(u.id),faction:host.name,originFaction:u.faction,sourceUnitId:u.id,sourceCatalogKey:u.sourceCatalogKey||'unit:'+u.id,allied:true,alliedKind:'drukhari-outcasts',bodyguardIds:(u.bodyguardIds||[]).filter(b=>ids.has(b)).map(id),abilities:u.abilities.filter(a=>!blocked.has(a.id)).map(a=>({...a}))}));
+  const map=new Map();for(const r of sourceRules){if(r.detachment||r.enhancement||!['ability','core'].includes(r.category)||blocked.has(r.id)||blocked.has(r.sourceRuleId))continue;
+   const owners=views.filter(u=>u.abilities.some(a=>a.id===r.id||a.id===r.sourceRuleId));if(!owners.length)continue;
+   const view={...r,id:id(r.id),sourceRuleId:r.sourceRuleId||r.id,sourceCatalogKey:r.sourceCatalogKey||'rule:'+r.id,faction:host.name,originFaction:r.faction,allied:true,alliedKind:'drukhari-outcasts',alliedUnitIds:owners.map(u=>u.id),units:owners.map(u=>u.name),detachment:'',memberships:undefined,membershipFaction:undefined};map.set(r.id,view.id);if(r.sourceRuleId)map.set(r.sourceRuleId,view.id);rules.push(view);catalog.rules.push({...view});
+  }
+  for(const u of views)u.abilities=u.abilities.map(a=>map.has(a.id)?{...a,id:map.get(a.id)}:a);catalog.units.push(...views);
+ }
  function assessDaemons(army,catalog){if(!csm(army.faction))return null;
   const entries=army.units.map(entry=>({entry,source:resolve(catalog,entry,army.faction)})),allies=entries.filter(x=>x.source?.alliedKind==='daemons'),limit=Number(army.limit)||2000,cap=limit<=1000?250:limit<=2000?500:750,notes=[],known=allies.filter(x=>Number(x.entry.points)>0),points=known.reduce((n,x)=>n+Number(x.entry.points),0),gods={};
   if(points>cap)notes.push('Allied Daemons exceed the '+cap+'-point allowance.');
@@ -96,6 +107,14 @@
   if(allies.length)for(const {entry,source} of entries){if(!source)notes.push('Confirm the datasheet source of '+entry.name+'.');else if(!source.allied&&!has(source,'Heretic Astartes'))notes.push('Check Daemonic Pact army eligibility for '+entry.name+'; the host army must have HERETIC ASTARTES.');}
   for(const {entry,source} of allies){if(entry.warlord||(entry.details||[]).some(d=>/^warlord$/i.test(d)))notes.push(source.name+' cannot be your Warlord.');if(entry.enhancementId||(entry.details||[]).some(d=>/^enhancement\s*:/i.test(d)))notes.push(source.name+' cannot take enhancements as an allied Daemon.');}
   return {kind:'daemons',alliedCount:allies.length,points,cap,unknown:allies.length-known.length,gods,notes:[...new Set(notes)]};
+ }
+ // Corsairs and Travelling Players: https://wahapedia.ru/wh40k11ed/factions/drukhari/
+ function assessDrukhari(army,catalog){if(norm(army.faction)!=='drukhari')return null;
+  const allies=army.units.map(entry=>({entry,source:resolve(catalog,entry,army.faction)})).filter(x=>x.source?.alliedKind==='drukhari-outcasts'),limit=Number(army.limit)||2000,cap=limit<=1000?250:limit<=2000?500:750,known=allies.filter(x=>Number(x.entry.points)>0),points=known.reduce((n,x)=>n+Number(x.entry.points),0),notes=[];
+  if(points>cap)notes.push('Harlequin and Corsair allies exceed their shared '+cap+'-point allowance.');
+  if(known.length<allies.length)notes.push('Enter current points for every Harlequin and Corsair ally; the shared allowance is not yet verified.');
+  for(const {entry,source} of allies){if(entry.warlord||(entry.details||[]).some(d=>/^warlord$/i.test(d)))notes.push(source.name+' cannot be your Warlord.');if(entry.enhancementId||(entry.details||[]).some(d=>/^enhancements?\s*:/i.test(d)))notes.push(source.name+' cannot take enhancements as an allied unit.');}
+  return {kind:'drukhari-outcasts',alliedCount:allies.length,points,cap,unknown:allies.length-known.length,notes};
  }
  // Detachment allies use the same source datasheets as their native armies.
  const knightRetinues=[
@@ -148,7 +167,7 @@
    }
   }
  }
- function project(catalog,rules){projectAgents(catalog,rules);projectGsc(catalog,rules);projectDaemons(catalog,rules);projectKnightRetinues(catalog,rules);projectKnights(catalog,rules);}
+ function project(catalog,rules){projectAgents(catalog,rules);projectGsc(catalog,rules);projectDaemons(catalog,rules);projectDrukhari(catalog,rules);projectKnightRetinues(catalog,rules);projectKnights(catalog,rules);}
  function hostTarget(rule,source){const id=rule.sourceRuleId||rule.id,keys=ks=>ks.every(k=>has(source,k));
   if(id==='a-dark-network-brood-brothers-auxilia-genestealer-cults')return (has(source,'Astra Militarum')||has(source,'Genestealer Cults'))&&!has(source,'Monster')&&!has(source,'Vehicle');
   if(id==='regimental-reinforcements-brood-brothers-auxilia-genestealer-cults')return keys(['Astra Militarum','Infantry','Regiment'])&&!has(source,'Artillery')&&!has(source,'Character');
@@ -172,6 +191,7 @@
   if(!eligible(catalog,source,army))return false;
   if(source?.alliedKind==='knight-retinue'&&!rule.allied&&norm(rule.faction)===norm(army.faction)){const target=knightRetinueTarget(rule,source);if(target!==null)return target;}
   if(gsc(army.faction)&&source&&!rule.allied&&rule.faction!=='*'){const target=hostTarget(rule,source);if(target!==null)return target;}
+  if(source?.alliedKind==='drukhari-outcasts'&&!rule.allied&&norm(rule.faction)==='drukhari'&&has(source,'Harlequins')){const id=rule.sourceRuleId||rule.id;if(id==='dance-macabre-reapers-wager-drukhari')return has(source,'Infantry');if(['callous-competition-drukhari','fateful-role-reapers-wager-drukhari','malicious-frenzy-reapers-wager-drukhari','murderers-circus-reapers-wager-drukhari','scintillating-tempo-reapers-wager-drukhari','shorten-the-odds-reapers-wager-drukhari'].includes(id))return true;}
   if(rule.allied)return !!source&&rule.alliedUnitIds.includes(source.id);
   if(source?.allied)return rule.faction==='*';return true;
  }
@@ -184,7 +204,7 @@
   for(const {entry,source} of entries)if(!source)notes.push('Confirm the datasheet source and allied eligibility of '+entry.name+'.');
   return {kind:'gsc',title:'GSC allied units',totals,cap,notes:[...new Set(notes)],alliedCount:allies.length};
  }
- function assess(army,catalog){return assessKnightRetinues(army,catalog)||assessDaemons(army,catalog)||assessGsc(army,catalog)||assessAgents(army,catalog);}
+ function assess(army,catalog){return assessDrukhari(army,catalog)||assessKnightRetinues(army,catalog)||assessDaemons(army,catalog)||assessGsc(army,catalog)||assessAgents(army,catalog);}
  function grantsDeepStrike(catalog,army,member){if(!member.group||!['leader','support'].includes(member.role))return false;const source=resolve(catalog,member,army.faction);if(!has(source,'Inquisitor'))return false;return army.units.some(b=>b.group===member.group&&b.role==='bodyguard'&&(resolve(catalog,b,army.faction)?.abilities||[]).some(a=>a.id.endsWith('rites-of-teleportation-agents-of-the-imperium')));}
  const api={bearerRestrictionMatches,invalidate,grantsDeepStrike,policy,imperial,resolve,project,assess,eligible,allowsRule,allowsEnhancement,gscModes};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WarPlannerAllies=api;
 })(typeof window!=='undefined'?window:globalThis);
