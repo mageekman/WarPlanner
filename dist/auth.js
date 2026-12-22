@@ -59,14 +59,19 @@
   showLoading('Opening your study space…','Verifying your account…');
   request.promise=loadAccount(request).finally(()=>{if(pendingAccount===request)pendingAccount=null;});return request.promise;
  }
+ const startupNow=()=>window.performance?.now?.()??Date.now();
+ function startupTiming(name,start){try{window.performance?.measure?.('lyr.startup.'+name,{start,duration:startupNow()-start});}catch{}}
  async function loadAccount(request){
+  const totalStart=startupNow();let stageStart=totalStart;
   const current=()=>pendingAccount===request&&sessionRevision===request.revision&&(request.eventVersion===authEventVersion||latestAuthUser===request.id);
   try{
    const {data:identity,error:identityError}=await client.auth.getUser();
    if(!current())return;
    if(identityError||!identity.user||identity.user.id!==request.id)throw new Error('Please sign in again.');
+   startupTiming('verify-account',stageStart);stageStart=startupNow();
    showLoading('Loading your study space…','Your account is verified. Opening the app…');
    await window.loadWarPlannerApp?.();if(!current())return;
+   startupTiming('app-scripts',stageStart);stageStart=startupNow();
    showLoading('Loading your study space…','Your account is verified. Loading your lists and rules…');
    request.service=window.WarPlannerCloudLists.create(client,identity.user.id,{status:(status,detail)=>window.setWarPlannerCloudStatus?.(status,detail),saved:result=>window.applyWarPlannerCloudSave?.(result),deleted:id=>window.applyWarPlannerCloudDeletion?.(id)});
    if(window.WarPlannerContent)request.content=window.WarPlannerContent.create(client,identity.user.id,{runtime:true});
@@ -74,6 +79,7 @@
    const local=window.getWarPlannerLocalLists?.(identity.user)||[];
    const [{lists,idMap}]=await Promise.all([request.service.load(local),request.content?.load(),request.personal?.load()]);
    if(!current()){request.personal?.dispose();request.service.dispose();request.content?.dispose();return;}
+   startupTiming('account-data',stageStart);stageStart=startupNow();
    window.WarPlannerAccount?.setService(window.WarPlannerAccountService?.create({client,createClient:window.supabase.createClient,config,getAccountId:()=>accountId,onDeleted:async user=>{
     await client.auth.signOut({scope:'local'}).catch(()=>{});setMode('signin');showSession(null);
     try{const prefix='warplanner.account.'+user.id+'.';for(const key of Object.keys(localStorage))if(key.startsWith(prefix)||key==='warplanner.onboarding.'+user.id+'.v1')localStorage.removeItem(key);}catch{}
@@ -82,7 +88,7 @@
    }}),identity.user);
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
    report('');
-   clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();
+   clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();startupTiming('apply-and-render',stageStart);startupTiming('total',totalStart);
   }catch(error){request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
  }
  showLoading('Restoring your session…','Checking whether you are already signed in…');

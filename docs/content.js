@@ -251,28 +251,40 @@
    for(const row of rows){validate(row);if(!row.enabled||row.data.sharedRuleId||row.data.sharedUnitId||siteExcluded(row)||excluded.has(row.key))throw Error('Invalid runtime catalog entry.');}
   }
   async function readRuntime(){
+   const started=root.performance?.now?.();let requestedPages=0;
+   const report=(cacheHit,pages)=>{try{if(started!==undefined)root.performance?.measure?.('lyr.catalog.load',{start:started,duration:root.performance.now()-started,detail:{cacheHit,pages,rows:records.length}});}catch{}};
    for(let attempt=0;attempt<2;attempt++){
     check();const [response,cached]=await Promise.all([client.rpc('runtime_catalog_manifest'),cacheCall('get',cacheKey)]);const manifest=result(response);check();
     if(manifest?.format!==1||typeof manifest.version!=='string'||!Number.isInteger(manifest.count)||manifest.count<0||!Array.isArray(manifest.excludedKeys)||manifest.excludedKeys.some(k=>typeof k!=='string'))throw Error('Invalid runtime catalog manifest.');
-    let all;
+    let all,cacheHit=false;
     if(cached?.format===1&&cached.version===manifest.version&&Array.isArray(cached.rows)&&cached.rows.length===manifest.count){
-     try{validateRuntime(cached.rows,manifest);all=cached.rows;}catch{await cacheCall('remove',cacheKey);}
+     try{validateRuntime(cached.rows,manifest);all=cached.rows;cacheHit=true;}catch{await cacheCall('remove',cacheKey);}
     }
     try{
      if(!all){
-      all=[];const pageSize=500;
-      for(let start=0;start<manifest.count;start+=pageSize*3){
-       const starts=[start,start+pageSize,start+pageSize*2].filter(n=>n<manifest.count);
-       const pages=await Promise.all(starts.map(async page_start=>{
-        const page=result(await client.rpc('runtime_catalog_page',{expected_version:manifest.version,page_start,page_size:pageSize}));check();
-        if(page?.version!==manifest.version||!Array.isArray(page.rows))throw Error('Invalid runtime catalog page.');return page.rows;
-       }));
-       for(const page of pages)all.push(...page);
+      // The RPC permits up to 1000 rows. Keep only three requests active,
+      // replacing each finished request immediately instead of waiting for a batch.
+      const pageSize=1000,pageCount=Math.ceil(manifest.count/pageSize),pages=new Array(pageCount);
+      let nextPage=0,failure=null;
+      async function worker(){
+       while(!failure&&nextPage<pageCount){
+        const index=nextPage++,page_start=index*pageSize;
+        try{
+         check();requestedPages++;const page=result(await client.rpc('runtime_catalog_page',{expected_version:manifest.version,page_start,page_size:pageSize}));check();
+         if(page?.version!==manifest.version||!Array.isArray(page.rows)||page.rows.length!==Math.min(pageSize,manifest.count-page_start))throw Error('Invalid runtime catalog page.');
+         pages[index]=page.rows;
+        }catch(error){failure=failure||error;}
+       }
       }
+      // Drain in-flight requests before retrying a changed version or reporting
+      // failure, so old and new loads cannot multiply database concurrency.
+      await Promise.all(Array.from({length:Math.min(3,pageCount)},()=>worker()));
+      if(failure)throw failure;
+      all=pages.flat();
       validateRuntime(all,manifest);check();
       void cacheCall('put',cacheKey,{format:1,version:manifest.version,rows:all});
      }
-     await root.WarPlannerAeldariAudit?.ensure?.(all);check();records=all;excludedKeys=manifest.excludedKeys;workshopReady=false;version++;return;
+     await root.WarPlannerAeldariAudit?.ensure?.(all);check();records=all;excludedKeys=manifest.excludedKeys;workshopReady=false;version++;report(cacheHit,requestedPages);return;
     }catch(error){if(attempt===0&&error.code==='40001')continue;throw error;}
    }
   }

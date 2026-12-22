@@ -45,3 +45,17 @@ test('catalog publication waits for required compatibility data, including cache
  }finally{if(prior===undefined)delete global.WarPlannerAeldariAudit;else global.WarPlannerAeldariAudit=prior;}
 });
 test('an unresponsive cache cannot hang account loading',async()=>{const h=setup();const service=C.create(h.client,'timeout',{runtime:true,cache:{get:()=>new Promise(()=>{}),put:async()=>{}}});await service.load();assert.equal(service.records.length,1);assert.ok(h.calls.includes('runtime_catalog_page'));service.dispose();});
+
+test('cold catalog uses 1000-row pages, keeps three requests active and preserves order',async()=>{
+ const h=setup(),rows=Array.from({length:3501},(_,i)=>make('synthetic-'+String(i).padStart(5,'0')));h.rows=rows;
+ const original=h.client.rpc,started=[],pending=new Map();let active=0,maxActive=0;
+ h.client.rpc=async(name,args)=>{if(name!=='runtime_catalog_page')return original(name,args);started.push(args.page_start);active++;maxActive=Math.max(maxActive,active);assert.equal(args.page_size,1000);await new Promise(resolve=>pending.set(args.page_start,resolve));active--;return original(name,args);};
+ const loading=h.service.load();while(pending.size<3)await new Promise(r=>setImmediate(r));assert.deepEqual(started,[0,1000,2000]);pending.get(1000)();while(!pending.has(3000))await new Promise(r=>setImmediate(r));assert.equal(active,3);pending.get(3000)();pending.get(2000)();pending.get(0)();await loading;assert.equal(maxActive,3);assert.equal(started.length,4);assert.deepEqual(h.service.records.map(r=>r.key),rows.map(r=>r.key));
+});
+test('a failed page stops queued work and drains active requests without caching a partial catalog',async()=>{
+ const h=setup();h.rows=Array.from({length:5001},(_,i)=>make('synthetic-'+i));const original=h.client.rpc,pending=new Map(),started=[];
+ h.client.rpc=async(name,args)=>{if(name!=='runtime_catalog_page')return original(name,args);started.push(args.page_start);await new Promise(r=>pending.set(args.page_start,r));return args.page_start===0?{error:{code:'NETWORK',message:'Synthetic failure'}}:original(name,args);};
+ let done=false;const loading=h.service.load().catch(error=>{done=true;return error;});while(pending.size<3)await new Promise(r=>setImmediate(r));pending.get(0)();await new Promise(r=>setImmediate(r));assert.equal(done,false);assert.deepEqual(started,[0,1000,2000]);pending.get(1000)();pending.get(2000)();assert.match((await loading).message,/Synthetic failure/);assert.equal(h.cache.size,0);assert.deepEqual(h.service.records,[]);
+});
+
+test('local performance entries record aggregate load information without account data',async()=>{const {performance}=require('node:perf_hooks');performance.clearMeasures('lyr.catalog.load');const h=setup();await h.service.load();const entry=performance.getEntriesByName('lyr.catalog.load').at(-1);assert.deepEqual(entry.detail,{cacheHit:false,pages:1,rows:1});await new Promise(r=>setImmediate(r));await h.service.load();assert.deepEqual(performance.getEntriesByName('lyr.catalog.load').at(-1).detail,{cacheHit:true,pages:0,rows:1});performance.clearMeasures('lyr.catalog.load');});
