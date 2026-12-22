@@ -3,6 +3,7 @@
  'use strict';
  const version='1.0.2';
  const entries=[{date:'2026-12-22',label:'December 22, 2026',version,title:'Core Rules practice is here',items:[
+  ['Performance improvements','Made a few behind-the-scenes improvements to help the site load more efficiently.'],
   ['Core Rules quiz','You can now practise the core rules without an army list. Pick from 56 questions on keywords, core Stratagems, tabletop situations and rules that are easy to mix up. Every answer has an explanation and a source link, and you can retry the ones you missed.']
  ]},{date:'2026-12-16',label:'December 16, 2026',version,title:'Google sign-in is here',items:[
   ['Google sign-in','You can now sign in with Google! Already have an account? Connect Google from My Account to keep using your saved lists and rules.']
