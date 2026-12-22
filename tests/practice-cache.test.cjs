@@ -52,3 +52,5 @@ test('core setup hides army controls and preserves the other quiz focuses',()=>{
 
 test('core preview is hidden and cannot be selected or started by non-admins',()=>{const h=harness();h.admin.canAccess=false;assert.doesNotMatch(h.render(),/value="core"/);h.change({practice_goal:'core'});assert.doesNotMatch(h.render(),/CORE RULES · ADMIN PREVIEW/);h.start({practice_goal:'core'});assert.doesNotMatch(h.render(),/CORE RULES · ADMIN PREVIEW/);});
 test('losing admin access closes the core preview and restores ordinary practice',()=>{const h=harness();h.render();h.change({practice_goal:'core'});assert.match(h.render(),/CORE RULES · ADMIN PREVIEW/);h.admin.canAccess=false;assert.match(h.render(),/Know it by heart/);assert.doesNotMatch(h.render(),/value="core"/);});
+
+test('admin core setup offers all five categories with the new categories selected by default',()=>{const h=harness();h.render();h.change({practice_goal:'core'});const html=h.render();for(const id of ['rules','situations','keywords','stratagems','common'])assert.match(html,new RegExp('value="'+id+'" checked'));assert.match(html,/Core Stratagems/);assert.match(html,/Common misconceptions/);});

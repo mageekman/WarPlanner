@@ -174,32 +174,683 @@
   for(const q of questions){q.clue=redact(q.clue);if(q.mode==='effects')q.options=q.options.map(o=>({...o,label:redact(o.label)}));}
   return {...base,perspective:'opponent',detachment:chosen?.name||'',invalidDetachment:!!detachment&&!chosen,questions,counts:Object.fromEntries(Object.keys(opponentModes).filter(m=>m!=='mixed').map(m=>[m,questions.filter(q=>q.mode===m).length]))};
  }
- const coreModes={mixed:'Mixed core rules',rules:'Rules recall',situations:'Tabletop situations'};
+ const coreModes={mixed:'Mixed core rules',rules:'Rules recall',situations:'Tabletop situations',keywords:'Keyword effects',stratagems:'Core Stratagems',common:'Common misconceptions'};
  const coreQuestions=[
-["rules","Can one unit control more than one objective at the same time?",["Yes, if it meets the control requirements for each objective.","No, a unit must choose one objective.","Only if it is a Character unit.","Only during the Command phase."],"A unit can control multiple objectives. A model’s OC can count toward each objective it is within range of.","Objectives"],
-["rules","What happens to a unit’s keywords when its only model with a particular keyword is destroyed?",["That destroyed model no longer contributes the keyword.","The unit keeps the keyword until the battle ends.","The keyword transfers to the nearest model.","The keyword remains until the end of the next battle round."],"Destroyed models stop contributing keywords to their former unit. Models awaiting a fight-on-death ability remain an exception until they are removed.","Units and models · 01.02"],
-["rules","Can an attached unit have an Upgrade?",["Yes. Upgrades are a type of enhancement.","No. Only independent Characters can have Upgrades.","Only if the unit has no bodyguard models.","Only if every model is a Vehicle."],"An attached unit can have an Upgrade. Upgrades count as enhancements, so a unit cannot have both an Upgrade and another enhancement.","Enhancements and Upgrades"],
-["rules","When are Feel No Pain rolls made?",["During Resolve Damage within Inflict Damage.","Before the Hit roll.","Immediately after a successful Wound roll, before saves.","At the end of the phase."],"Feel No Pain is resolved during the Resolve Damage step of Inflict Damage.","Attack sequence · 05.04"],
-["rules","When a rule tells you to draw a line, what shape does that line have unless stated otherwise?",["A straight line with no thickness.","A curved line with no thickness.","A straight line as wide as a model’s base.","A path following the shortest route around terrain."],"Unless a rule says otherwise, the line is straight and has no thickness.","Drawing a line"],
-["rules","Which source takes priority if the Munitorium Field Manual lists different attachment options from a datasheet?",["The Munitorium Field Manual.","The older datasheet always takes priority.","The unit’s points value decides.","The player can choose either set of options."],"The Core Rules FAQ says to use the Munitorium Field Manual when its attachment options differ from the datasheet.","Attachment options"],
-["rules","Do players alternate resolving Scouts and other pre-battle rules when both players have them?",["Yes, starting with the player taking the first turn.","Yes, starting with the player taking the second turn.","No, the first player resolves every rule before the second player.","No, both players must resolve them simultaneously."],"Players alternate resolving pre-battle rules, starting with the player who will take the first turn.","Pre-battle abilities"],
-["rules","Can a model be in range of a weapon without being visible?",["Yes. Range and visibility are separate requirements.","No. Being in range automatically makes the model visible.","Only if the model is a Character.","Only in the Fight phase."],"A model can be in range without being visible. An attack still needs to meet its own targeting requirements.","Range and visibility"],
-["rules","How is line of sight checked between models?",["From any part of the observing model to any part of the observed model.","Only from the centre of one base to the centre of the other.","Only from the observing model’s weapon barrel.","Only between the models’ bases."],"Line of sight uses any part of the observing model and any part of the observed model, subject to applicable visibility rules.","Visibility"],
-["rules","What does the X mean in Lone Operative X\"?",["It is a placeholder for a distance in inches.","It is the number of models the unit can contain.","It is the number of attacks the unit can ignore.","It is a fixed distance of 10 inches."],"X is replaced by the distance stated in that particular rule, such as Lone Operative 15 inches.","Lone Operative"],
-["situations","Your Warlord has Strategic Commander but is destroyed at the start of a battle round. Do you gain its 1CP?",["No. That CP is not gained while the Warlord is destroyed.","Yes, because it is still listed as your Warlord.","Only on a roll of 4+.","Only if you spent no CP in the previous round."],"The December update clarifies that Strategic Commander does not generate its CP while the Warlord is destroyed.","CP generated by a Warlord"],
-["situations","A rule gives a unit +1 OC until the end of the turn. Does that bonus still apply at the end of that turn?",["Yes. It expires after that end-of-turn window.","No. It expires before any end-of-turn rules are resolved.","Only if the unit has not moved.","Only if the unit is Battleline."],"Effects lasting until the end of a phase or turn still apply at the end of that period. They no longer apply at the start of the next one.","Effect duration"],
-["situations","An enemy increases a Stratagem’s CP cost, and you no longer have enough CP. What happens?",["No CP are spent and no effects resolve, but it counts as used that phase.","You spend your remaining CP and resolve the Stratagem.","You may borrow CP from the next battle round.","The cost increase is ignored."],"Insufficient CP means the Stratagem’s effects do not resolve and no CP are spent. It still counts as having been used that phase.","Stratagem cost increases"],
-["situations","An enemy increases your Stratagem’s CP cost and you can still afford it. Can you cancel that use just because its cost increased?",["No. You must continue using it at the increased cost.","Yes. All increased costs can be declined.","Only if your Warlord is alive.","Only during the Shooting phase."],"The FAQ requires continuing with the selected Stratagem at the increased cost when you have the necessary CP.","Stratagem cost increases"],
-["situations","A Stratagem explicitly targets two units, but only one eligible unit is available. Can you use it on that one unit?",["No. You need the stated number of eligible units.","Yes. One eligible unit is always sufficient.","Yes, if you pay twice its CP cost.","Yes, but its effects last only half as long."],"A Stratagem that specifically requires a stated number of units cannot be used with fewer eligible targets.","Stratagem targets"],
-["situations","An attached unit is split into two units. Which new unit benefits from its Character’s while-leading abilities?",["Only the new unit containing that Character.","Both new units for the rest of the battle.","Neither unit, even if the Character remains attached.","Whichever unit has the higher points value."],"While-leading and this-unit abilities follow the Character into the new unit that actually includes it.","Splitting attached units · 01.02.06"],
-["situations","An attack with Ignores Cover targets a unit that has Stealth. What does Ignores Cover do?",["It has no effect against that unit.","It removes Stealth and the benefit of cover.","It grants an automatic hit.","It improves the attack’s AP by 1."],"The December update specifies that Ignores Cover has no effect if the target unit has Stealth.","Ignores Cover · 24.18"],
-["situations","A unit performing an action becomes Battle-shocked and has no rule allowing it to act while Battle-shocked. What happens?",["It stops performing the action.","It completes the action immediately.","It continues automatically because it already started.","It transfers the action to a nearby unit."],"Becoming Battle-shocked stops the action unless a rule allowing actions while Battle-shocked permits it to continue.","Actions and Battle-shock"],
-["situations","A rule explicitly allows a unit to start an action while Battle-shocked. It becomes Battle-shocked after starting that action. Can it continue?",["Yes. That permission also allows it to continue.","No. Every action always stops when Battle-shock occurs.","Only if the unit makes no attacks next turn.","Only after paying 1CP."],"Permission to start an action while Battle-shocked also lets the unit continue that action if it becomes Battle-shocked after starting.","Actions and Battle-shock"],
-["situations","A unit is selected to shoot but makes no attacks. Does that selection alone make it lose hidden?",["No. It remains hidden.","Yes. Selection alone always removes hidden.","Only if it is Infantry.","Only if an enemy can see it."],"The Core Rules FAQ confirms that selecting a unit to shoot without making attacks does not remove hidden.","Shooting and hidden"]
-]
-;
+ [
+  "rules",
+  "Can one unit control more than one objective at the same time?",
+  [
+   "Yes, if it meets the control requirements for each objective.",
+   "No, a unit must choose one objective.",
+   "Only if it is a Character unit.",
+   "Only during the Command phase."
+  ],
+  "A unit can control multiple objectives. A model’s OC can count toward each objective it is within range of.",
+  "Objectives"
+ ],
+ [
+  "rules",
+  "What happens to a unit’s keywords when its only model with a particular keyword is destroyed?",
+  [
+   "That destroyed model no longer contributes the keyword.",
+   "The unit keeps the keyword until the battle ends.",
+   "The keyword transfers to the nearest model.",
+   "The keyword remains until the end of the next battle round."
+  ],
+  "Destroyed models stop contributing keywords to their former unit. Models awaiting a fight-on-death ability remain an exception until they are removed.",
+  "Units and models · 01.02"
+ ],
+ [
+  "rules",
+  "Can an attached unit have an Upgrade?",
+  [
+   "Yes. Upgrades are a type of enhancement.",
+   "No. Only independent Characters can have Upgrades.",
+   "Only if the unit has no bodyguard models.",
+   "Only if every model is a Vehicle."
+  ],
+  "An attached unit can have an Upgrade. Upgrades count as enhancements, so a unit cannot have both an Upgrade and another enhancement.",
+  "Enhancements and Upgrades"
+ ],
+ [
+  "rules",
+  "When are Feel No Pain rolls made?",
+  [
+   "During Resolve Damage within Inflict Damage.",
+   "Before the Hit roll.",
+   "Immediately after a successful Wound roll, before saves.",
+   "At the end of the phase."
+  ],
+  "Feel No Pain is resolved during the Resolve Damage step of Inflict Damage.",
+  "Attack sequence · 05.04"
+ ],
+ [
+  "rules",
+  "When a rule tells you to draw a line, what shape does that line have unless stated otherwise?",
+  [
+   "A straight line with no thickness.",
+   "A curved line with no thickness.",
+   "A straight line as wide as a model’s base.",
+   "A path following the shortest route around terrain."
+  ],
+  "Unless a rule says otherwise, the line is straight and has no thickness.",
+  "Drawing a line"
+ ],
+ [
+  "rules",
+  "Which source takes priority if the Munitorium Field Manual lists different attachment options from a datasheet?",
+  [
+   "The Munitorium Field Manual.",
+   "The older datasheet always takes priority.",
+   "The unit’s points value decides.",
+   "The player can choose either set of options."
+  ],
+  "The Core Rules FAQ says to use the Munitorium Field Manual when its attachment options differ from the datasheet.",
+  "Attachment options"
+ ],
+ [
+  "rules",
+  "Do players alternate resolving Scouts and other pre-battle rules when both players have them?",
+  [
+   "Yes, starting with the player taking the first turn.",
+   "Yes, starting with the player taking the second turn.",
+   "No, the first player resolves every rule before the second player.",
+   "No, both players must resolve them simultaneously."
+  ],
+  "Players alternate resolving pre-battle rules, starting with the player who will take the first turn.",
+  "Pre-battle abilities"
+ ],
+ [
+  "rules",
+  "Can a model be in range of a weapon without being visible?",
+  [
+   "Yes. Range and visibility are separate requirements.",
+   "No. Being in range automatically makes the model visible.",
+   "Only if the model is a Character.",
+   "Only in the Fight phase."
+  ],
+  "A model can be in range without being visible. An attack still needs to meet its own targeting requirements.",
+  "Range and visibility"
+ ],
+ [
+  "rules",
+  "How is line of sight checked between models?",
+  [
+   "From any part of the observing model to any part of the observed model.",
+   "Only from the centre of one base to the centre of the other.",
+   "Only from the observing model’s weapon barrel.",
+   "Only between the models’ bases."
+  ],
+  "Line of sight uses any part of the observing model and any part of the observed model, subject to applicable visibility rules.",
+  "Visibility"
+ ],
+ [
+  "rules",
+  "What does the X mean in Lone Operative X\"?",
+  [
+   "It is a placeholder for a distance in inches.",
+   "It is the number of models the unit can contain.",
+   "It is the number of attacks the unit can ignore.",
+   "It is a fixed distance of 10 inches."
+  ],
+  "X is replaced by the distance stated in that particular rule, such as Lone Operative 15 inches.",
+  "Lone Operative"
+ ],
+ [
+  "situations",
+  "Your Warlord has Strategic Commander but is destroyed at the start of a battle round. Do you gain its 1CP?",
+  [
+   "No. That CP is not gained while the Warlord is destroyed.",
+   "Yes, because it is still listed as your Warlord.",
+   "Only on a roll of 4+.",
+   "Only if you spent no CP in the previous round."
+  ],
+  "The December update clarifies that Strategic Commander does not generate its CP while the Warlord is destroyed.",
+  "CP generated by a Warlord"
+ ],
+ [
+  "situations",
+  "A rule gives a unit +1 OC until the end of the turn. Does that bonus still apply at the end of that turn?",
+  [
+   "Yes. It expires after that end-of-turn window.",
+   "No. It expires before any end-of-turn rules are resolved.",
+   "Only if the unit has not moved.",
+   "Only if the unit is Battleline."
+  ],
+  "Effects lasting until the end of a phase or turn still apply at the end of that period. They no longer apply at the start of the next one.",
+  "Effect duration"
+ ],
+ [
+  "situations",
+  "An enemy increases a Stratagem’s CP cost, and you no longer have enough CP. What happens?",
+  [
+   "No CP are spent and no effects resolve, but it counts as used that phase.",
+   "You spend your remaining CP and resolve the Stratagem.",
+   "You may borrow CP from the next battle round.",
+   "The cost increase is ignored."
+  ],
+  "Insufficient CP means the Stratagem’s effects do not resolve and no CP are spent. It still counts as having been used that phase.",
+  "Stratagem cost increases"
+ ],
+ [
+  "situations",
+  "An enemy increases your Stratagem’s CP cost and you can still afford it. Can you cancel that use just because its cost increased?",
+  [
+   "No. You must continue using it at the increased cost.",
+   "Yes. All increased costs can be declined.",
+   "Only if your Warlord is alive.",
+   "Only during the Shooting phase."
+  ],
+  "The FAQ requires continuing with the selected Stratagem at the increased cost when you have the necessary CP.",
+  "Stratagem cost increases"
+ ],
+ [
+  "situations",
+  "A Stratagem explicitly targets two units, but only one eligible unit is available. Can you use it on that one unit?",
+  [
+   "No. You need the stated number of eligible units.",
+   "Yes. One eligible unit is always sufficient.",
+   "Yes, if you pay twice its CP cost.",
+   "Yes, but its effects last only half as long."
+  ],
+  "A Stratagem that specifically requires a stated number of units cannot be used with fewer eligible targets.",
+  "Stratagem targets"
+ ],
+ [
+  "situations",
+  "An attached unit is split into two units. Which new unit benefits from its Character’s while-leading abilities?",
+  [
+   "Only the new unit containing that Character.",
+   "Both new units for the rest of the battle.",
+   "Neither unit, even if the Character remains attached.",
+   "Whichever unit has the higher points value."
+  ],
+  "While-leading and this-unit abilities follow the Character into the new unit that actually includes it.",
+  "Splitting attached units · 01.02.06"
+ ],
+ [
+  "situations",
+  "An attack with Ignores Cover targets a unit that has Stealth. What does Ignores Cover do?",
+  [
+   "It has no effect against that unit.",
+   "It removes Stealth and the benefit of cover.",
+   "It grants an automatic hit.",
+   "It improves the attack’s AP by 1."
+  ],
+  "The December update specifies that Ignores Cover has no effect if the target unit has Stealth.",
+  "Ignores Cover · 24.18"
+ ],
+ [
+  "situations",
+  "A unit performing an action becomes Battle-shocked and has no rule allowing it to act while Battle-shocked. What happens?",
+  [
+   "It stops performing the action.",
+   "It completes the action immediately.",
+   "It continues automatically because it already started.",
+   "It transfers the action to a nearby unit."
+  ],
+  "Becoming Battle-shocked stops the action unless a rule allowing actions while Battle-shocked permits it to continue.",
+  "Actions and Battle-shock"
+ ],
+ [
+  "situations",
+  "A rule explicitly allows a unit to start an action while Battle-shocked. It becomes Battle-shocked after starting that action. Can it continue?",
+  [
+   "Yes. That permission also allows it to continue.",
+   "No. Every action always stops when Battle-shock occurs.",
+   "Only if the unit makes no attacks next turn.",
+   "Only after paying 1CP."
+  ],
+  "Permission to start an action while Battle-shocked also lets the unit continue that action if it becomes Battle-shocked after starting.",
+  "Actions and Battle-shock"
+ ],
+ [
+  "situations",
+  "A unit is selected to shoot but makes no attacks. Does that selection alone make it lose hidden?",
+  [
+   "No. It remains hidden.",
+   "Yes. Selection alone always removes hidden.",
+   "Only if it is Infantry.",
+   "Only if an enemy can see it."
+  ],
+  "The Core Rules FAQ confirms that selecting a unit to shoot without making attacks does not remove hidden.",
+  "Shooting and hidden"
+ ],
+ [
+  "keywords",
+  "What does Lethal Hits let you do when an attack scores a critical hit?",
+  [
+   "Choose for that attack to wound automatically, without a Wound roll.",
+   "Inflict mortal wounds equal to the weapon’s Damage immediately.",
+   "Automatically hit with every other attack from that weapon.",
+   "Ignore the target’s saving throw."
+  ],
+  "Lethal Hits lets you choose an automatic wound on a critical hit. Taking that option means there is no Wound roll, so it cannot generate a critical wound.",
+  "Lethal Hits · 24.23"
+ ],
+ [
+  "keywords",
+  "A weapon has Sustained Hits 2. How many hits does one critical hit generate in total?",
+  [
+   "Three: the original hit and two additional hits.",
+   "Two hits in total.",
+   "Four hits in total.",
+   "One hit with its Damage doubled."
+  ],
+  "Sustained Hits X adds X hits to the original critical hit. It does not replace the original hit.",
+  "Sustained Hits · 24.36"
+ ],
+ [
+  "keywords",
+  "What does Twin-linked allow you to re-roll?",
+  [
+   "The Wound roll for that attack.",
+   "The Damage roll for that attack.",
+   "The Hit roll for that attack.",
+   "The target’s successful saving throw."
+  ],
+  "Twin-linked permits re-rolling the attack’s Wound roll; it does not grant a Hit or Damage re-roll.",
+  "Twin-linked · 24.38"
+ ],
+ [
+  "keywords",
+  "How does Torrent resolve the Hit step?",
+  [
+   "The attack hits automatically.",
+   "The attack automatically scores a critical hit.",
+   "You roll to hit twice and keep the higher result.",
+   "The attack wounds automatically."
+  ],
+  "Torrent attacks hit automatically. An automatic hit is not a rolled critical hit, and you still resolve the subsequent attack steps.",
+  "Torrent · 24.37"
+ ],
+ [
+  "keywords",
+  "A Rapid Fire 2 weapon has 3 Attacks and targets a unit within half range. How many attack dice do you gather?",
+  [
+   "Five.",
+   "Six.",
+   "Three.",
+   "Two."
+  ],
+  "Rapid Fire X adds X attack dice at half range. Here, 3 plus 2 gives 5; it does not double the Attacks characteristic.",
+  "Rapid Fire · 24.30"
+ ],
+ [
+  "keywords",
+  "A Blast 2 weapon with 3 Attacks targets a unit of 12 models. How many attack dice do you gather?",
+  [
+   "Seven.",
+   "Five.",
+   "Nine.",
+   "Fifteen."
+  ],
+  "Blast 2 adds two attack dice for each full group of five models in the target at target selection. Twelve models gives two groups: 3 + 4 = 7.",
+  "Blast · 24.05"
+ ],
+ [
+  "keywords",
+  "Which set of conditions grants Heavy its +1 to Hit in your Shooting phase?",
+  [
+   "The unit is unengaged, was not set up this turn, and no model moved more than 3 inches this turn.",
+   "The attacking model did not move, regardless of what the rest of its unit did.",
+   "The target is a Monster or Vehicle within half range.",
+   "The unit Advanced and is within range of an objective."
+  ],
+  "Heavy checks the whole attacking unit: it must be unengaged, not set up this turn, and have no model that moved more than 3 inches. Remaining completely stationary is not required.",
+  "Heavy · 24.16"
+ ],
+ [
+  "keywords",
+  "If every model in a unit has Stealth, what does it grant against ranged attacks?",
+  [
+   "The benefit of cover.",
+   "A -1 modifier to every incoming Hit roll.",
+   "An automatic successful saving throw.",
+   "Immunity to ranged attacks beyond 6 inches."
+  ],
+  "In these 11th-edition rules, Stealth grants the benefit of cover against ranged attacks when every model has the ability.",
+  "Stealth · 24.33"
+ ],
+ [
+  "keywords",
+  "When a Devastating Wounds attack scores a critical wound, what happens?",
+  [
+   "Its attack sequence ends and it inflicts mortal wounds equal to its Damage, affecting at most one model for that attack.",
+   "The target makes only an invulnerable saving throw, with no other change.",
+   "Its Damage is doubled and applied as normal damage.",
+   "Its mortal wounds always spill over to every model in the target."
+  ],
+  "Devastating Wounds converts that critical wound into mortal wounds equal to the weapon’s Damage, resolved after normal damage. Those wounds can damage only one model per critical wound; excess wounds from that attack are lost.",
+  "Devastating Wounds · 24.10"
+ ],
+ [
+  "keywords",
+  "What does One Shot limit?",
+  [
+   "Each individual weapon can be selected to attack only once per battle.",
+   "The entire unit can shoot only once per battle.",
+   "The model can make only one attack with any weapon each turn.",
+   "The weapon can fire once each battle round."
+  ],
+  "One Shot applies to each weapon, not the whole unit. A model with two copies of that weapon can use each once per battle.",
+  "One Shot · 24.26"
+ ],
+ [
+  "keywords",
+  "When do you make the hazard rolls required by Hazardous weapons?",
+  [
+   "After the selected unit has resolved all its attacks, one roll per Hazardous weapon selected.",
+   "Before selecting targets, once for the whole army.",
+   "After every failed Hit roll.",
+   "Only at the end of the battle round."
+  ],
+  "After a unit selected to shoot or fight resolves all its attacks, Hazardous requires a hazard roll for each Hazardous weapon selected in Select Weapons.",
+  "Hazardous · 24.15"
+ ],
+ [
+  "keywords",
+  "What must be true for a unit to count as a Fights First unit through the Fights First ability?",
+  [
+   "Every model in the unit must have the ability.",
+   "At least one Character in the unit must have it.",
+   "The unit must have more models than its opponent.",
+   "The unit must be within range of an objective."
+  ],
+  "The Fights First ability makes a unit a Fights First unit while every model in it has that ability. Other rules can separately affect fight order.",
+  "Fights First · 24.13"
+ ],
+ [
+  "stratagems",
+  "When can you use Rapid Ingress?",
+  [
+   "At the end of the opponent’s Movement phase, but not during the first battle round.",
+   "At the start of your Command phase, including round one.",
+   "Whenever an enemy unit declares a charge.",
+   "Immediately after any friendly unit is destroyed."
+  ],
+  "Rapid Ingress costs 1CP and lets a friendly unit in Strategic Reserves, excluding Aircraft, make an ingress move at the end of the opponent’s Movement phase. Its own first-round restriction still applies.",
+  "Rapid Ingress · 15.07"
+ ],
+ [
+  "stratagems",
+  "What kind of shooting does Fire Overwatch allow?",
+  [
+   "Snap shooting at the end of the opponent’s Movement phase.",
+   "Normal shooting at the start of your next Shooting phase.",
+   "An automatic hit with every ranged weapon during the opponent’s Charge phase.",
+   "A full shooting attack whenever an enemy model moves."
+  ],
+  "Fire Overwatch costs 1CP and targets a friendly unengaged, non-Titanic unit at the end of the opponent’s Movement phase. It shoots using the snap-shooting rules.",
+  "Fire Overwatch · 15.08–15.09"
+ ],
+ [
+  "stratagems",
+  "You use Command Re-roll on a charge roll. What must you re-roll?",
+  [
+   "The whole charge roll.",
+   "Only the lowest die.",
+   "Only the highest die.",
+   "One die of your choice, keeping the other."
+  ],
+  "Command Re-roll normally selects one die when several are rolled together, but charge rolls are the explicit exception: re-roll them in full.",
+  "Command Re-roll · 15.02"
+ ],
+ [
+  "stratagems",
+  "Which roll is NOT listed as eligible for Command Re-roll?",
+  [
+   "A Battle-shock roll.",
+   "A Charge roll.",
+   "A Save roll.",
+   "A roll for a weapon’s number of attacks."
+  ],
+  "The permitted list includes Advance, Charge, Damage, hazard, Hit, Save and Wound rolls, and rolls for weapon attack counts. Battle-shock rolls are not on that list.",
+  "Command Re-roll · 15.02"
+ ],
+ [
+  "stratagems",
+  "What does Epic Challenge grant to the selected Character model’s melee weapons?",
+  [
+   "Precision until the end of the phase.",
+   "Devastating Wounds until the end of the battle.",
+   "An extra 3 Damage against every target.",
+   "Torrent until the end of the phase."
+  ],
+  "For 1CP, just after a friendly Character unit is selected to fight, Epic Challenge lets you choose one Character model in it whose melee weapons gain Precision for the phase.",
+  "Epic Challenge · 15.03"
+ ],
+ [
+  "stratagems",
+  "When must you use Insane Bravery?",
+  [
+   "In the Battle-shock step of your Command phase, before making that unit’s Battle-shock roll.",
+   "After failing any Battle-shock roll in either player’s turn.",
+   "At the end of the Fight phase on any Battle-shocked unit.",
+   "Whenever a unit loses a model."
+  ],
+  "Insane Bravery costs 1CP and makes the chosen Battle-shock roll automatically successful. Use it before the roll in your Command phase’s Battle-shock step, at most once per battle.",
+  "Insane Bravery · 15.04"
+ ],
+ [
+  "stratagems",
+  "Which older Stratagem name refers to the same Stratagem as Explosives?",
+  [
+   "Grenades.",
+   "Tank Shock.",
+   "Smokescreen.",
+   "Epic Challenge."
+  ],
+  "The December clarification says Grenades and Explosives are the same Stratagem. They are not separate Stratagems to use independently.",
+  "Explosives / Grenades · 15.05"
+ ],
+ [
+  "stratagems",
+  "Which older Stratagem name refers to the same Stratagem as Crushing Impact?",
+  [
+   "Tank Shock.",
+   "Grenades.",
+   "Fire Overwatch.",
+   "Rapid Ingress."
+  ],
+  "Tank Shock and Crushing Impact are the same Stratagem under the December clarification.",
+  "Crushing Impact / Tank Shock · 15.06"
+ ],
+ [
+  "stratagems",
+  "How does Explosives resolve its damage roll after selecting a legal target?",
+  [
+   "Roll six D6; each 4+ inflicts one mortal wound.",
+   "Roll one D6; the target suffers that many mortal wounds.",
+   "Roll six D6; each 6 inflicts three mortal wounds.",
+   "Automatically inflict six mortal wounds."
+  ],
+  "Explosives selects an eligible Explosives/Grenades model and an unengaged enemy visible to and within 8 inches of it. Roll six D6, inflicting one mortal wound per 4+.",
+  "Explosives · 15.05"
+ ],
+ [
+  "stratagems",
+  "What determines the number of dice rolled for Crushing Impact?",
+  [
+   "The Toughness of the selected friendly model engaged with the selected enemy unit.",
+   "The Strength of that model’s strongest melee weapon.",
+   "The number of wounds the enemy has remaining.",
+   "The distance the charging unit moved."
+  ],
+  "After the friendly Monster/Vehicle unit charges, select an engaged enemy and a friendly model engaged with it. Roll dice equal to that model’s Toughness: 1s harm your unit, 5+ results harm the enemy, capped at six mortal wounds per unit.",
+  "Crushing Impact · 15.06"
+ ],
+ [
+  "stratagems",
+  "Which unit can be selected as the target of Smokescreen?",
+  [
+   "A friendly Smoke unit at the start of the opponent’s Shooting phase.",
+   "Any friendly unit immediately after it is wounded.",
+   "An enemy Vehicle at the start of your Shooting phase.",
+   "Only a friendly Character during your Command phase."
+  ],
+  "Smokescreen costs 1CP and targets a friendly Smoke unit at the start of the opponent’s Shooting phase. Its cover effect also considers other units obscured by models in that Smoke unit.",
+  "Smokescreen · 15.10"
+ ],
+ [
+  "stratagems",
+  "Heroic Intervention’s Into the Fray mode adds 1CP to its 1CP base cost. What is the original cost of that use before modifiers?",
+  [
+   "2CP.",
+   "1CP, because the extra CP is a modifier.",
+   "0CP, because it is a reactive Stratagem.",
+   "3CP."
+  ],
+  "An optional additional CP cost is part of the original cost, not a cost modifier. Into the Fray therefore starts at 2CP before actual modifiers apply.",
+  "Heroic Intervention · 15.11; additional CP costs FAQ"
+ ],
+ [
+  "common",
+  "A Torrent attack hits automatically. Does that automatic hit trigger Sustained Hits?",
+  [
+   "No. An automatic hit is not a critical hit.",
+   "Yes. Every automatic hit counts as an unmodified 6.",
+   "Only if the target is Infantry.",
+   "Only at half range."
+  ],
+  "Sustained Hits needs a critical hit. Automatically hitting with Torrent does not supply a critical Hit roll.",
+  "Torrent · 24.37; Sustained Hits · 24.36"
+ ],
+ [
+  "common",
+  "You choose Lethal Hits’ automatic wound. Can that same attack trigger Devastating Wounds from a critical Wound roll?",
+  [
+   "No. There is no Wound roll for that automatic wound.",
+   "Yes. An automatic wound is always a critical wound.",
+   "Yes, but only against Vehicles.",
+   "Only if you re-roll the original Hit roll."
+  ],
+  "Choosing to wound automatically skips the Wound roll, so the attack cannot produce the critical wound needed for Devastating Wounds.",
+  "Lethal Hits · 24.23"
+ ],
+ [
+  "common",
+  "A snap-shooting attack rolls an unmodified 6 to hit. Does that hit normally trigger Lethal Hits or Sustained Hits?",
+  [
+   "No. Snap-shooting hits are not critical hits.",
+   "Yes. Every unmodified 6 is critical in every shooting type.",
+   "Only Sustained Hits triggers.",
+   "Only Lethal Hits triggers."
+  ],
+  "Snap shooting hits only on unmodified 6s, but those hits are explicitly not critical hits. It also prohibits re-rolling Hit rolls.",
+  "Snap shooting · 15.09"
+ ],
+ [
+  "common",
+  "During snap shooting, can you re-roll failed Hit rolls using an ordinary Hit re-roll ability?",
+  [
+   "No. Snap shooting prohibits Hit re-rolls.",
+   "Yes. A re-roll ability always overrides snap shooting.",
+   "Only rolls of 1 can be re-rolled.",
+   "Only if the weapon has Heavy."
+  ],
+  "The snap-shooting rules prohibit Hit re-rolls. A normal re-roll ability does not remove that restriction.",
+  "Snap shooting · 15.09"
+ ],
+ [
+  "common",
+  "A Rapid Fire D6+3 weapon rolls its extra attacks. Can Command Re-roll re-roll the die, and is the +3 a modifier?",
+  [
+   "The die can be re-rolled; the +3 is not a modifier.",
+   "The die cannot be re-rolled because Rapid Fire is an ability.",
+   "The +3 is a modifier and must be removed before re-rolling.",
+   "You re-roll the die and then add another +3 on top of the original total."
+  ],
+  "The FAQ treats this as a roll for a weapon’s number of attacks, so Command Re-roll is available. The +3 is part of the random value, not a modifier.",
+  "Rapid Fire random values FAQ"
+ ],
+ [
+  "common",
+  "A model with a used One Shot weapon is destroyed and then returned to its unit. Can it fire that weapon again?",
+  [
+   "No. Returning that model does not reset its used One Shot weapons.",
+   "Yes. Every returned model resets all once-per-battle weapons.",
+   "Only if it returns in a different phase.",
+   "Only if the weapon has Rapid Fire."
+  ],
+  "A returned destroyed model retains the used status of its One Shot weapons. Adding a genuinely new unit is treated separately by the rule.",
+  "One Shot · 24.26"
+ ],
+ [
+  "common",
+  "A Transport uses Firing Deck to equip an embarked unit’s weapon. Do the embarked unit’s weapon bonuses automatically apply to that weapon on the Transport?",
+  [
+   "No. Bonuses applying while equipped by the embarked unit do not transfer that way.",
+   "Yes. All embarked models’ abilities apply to the Transport.",
+   "Only the embarked unit’s enhancements transfer.",
+   "Only bonuses to Damage transfer."
+  ],
+  "Firing Deck equips the Transport with selected weapons. Abilities that affect those weapons while equipped by the embarked unit do not automatically affect them on the Transport.",
+  "Firing Deck · 24.14; embarked weapons FAQ"
+ ],
+ [
+  "common",
+  "A weapon’s Damage characteristic is changed to 0 when its attack is allocated to a model. Is that change made before or after save rolls?",
+  [
+   "After save rolls.",
+   "Before selecting a target.",
+   "Before rolling to hit.",
+   "Only at the end of the phase."
+  ],
+  "The Core Rules FAQ specifies that changing Damage to 0 at allocation occurs after save rolls.",
+  "Damage-to-zero allocation FAQ"
+ ],
+ [
+  "common",
+  "Your unit is automatically successful on Desperate Escape tests. Does that automatically pass the Battle-shock roll for a desperate-escape fall-back?",
+  [
+   "No. Automatic success on those tests does not automatically pass that Battle-shock roll.",
+   "Yes. Both rolls are always passed automatically.",
+   "Only if every model has Fly.",
+   "Only if the unit contains a Character."
+  ],
+  "The FAQ distinguishes the hazard rolls covered by automatic Desperate Escape success from the separate Battle-shock roll, which is not automatically passed.",
+  "Desperate Escape FAQ"
+ ],
+ [
+  "common",
+  "An ordinary rule says a unit can embark after disembarking this turn. Does that permission override the set-up restriction on embarking?",
+  [
+   "Yes. That explicit permission overrides the restriction for that turn.",
+   "No. A disembarked unit can never embark again that turn.",
+   "Only if it starts an action first.",
+   "Only if the Transport has no other passengers."
+  ],
+  "The FAQ confirms that explicit permission to embark in the same turn as disembarking overrides the set-up-move restriction. Other embarkation requirements still apply.",
+  "Embarking after disembarking FAQ · 18.02"
+ ],
+ [
+  "common",
+  "A destroyed Character returns as a new independent unit. Do its while-leading abilities apply to it just because it led a unit earlier?",
+  [
+   "No. It is no longer leading that former unit.",
+   "Yes, until the end of the battle.",
+   "Only if it returns with full wounds.",
+   "Only if its former bodyguards are still alive."
+  ],
+  "While-leading abilities require the Character to be leading a unit now. Returning as an independent new unit does not keep that condition satisfied.",
+  "Revived Characters FAQ"
+ ],
+ [
+  "common",
+  "A model is destroyed but remains on the battlefield awaiting its fight-on-death ability. Do its keywords still contribute to its unit until it is removed?",
+  [
+   "Yes. That model still counts for those rules until removal.",
+   "No. Its keywords vanish immediately in every case.",
+   "Only its faction keyword remains.",
+   "Only while its controlling player is taking their turn."
+  ],
+  "Models awaiting fight-on-death resolution remain on the battlefield for rules purposes, including their keywords, until removed. This is distinct from an ordinary destroyed model already removed from play.",
+  "Fight on death · 05.04.05 FAQ"
+ ]
+];
  function buildCoreBank({random=Math.random}={}){
-  const faction='Core Rules',questions=coreQuestions.map(([mode,prompt,answers,summary,section],i)=>({id:'core-rules:'+i,mode,category:'core',faction,prompt,clue:'',correct:'answer-0',options:shuffle(answers.map((label,index)=>({id:'answer-'+index,label,faction})),random),explanation:{summary,conditions:[],sourceUrl:'https://40k-rules.warhammer-community.com/en/core-rules',sourceLabel:'Official Core Rules · v1.7, December 9, 2026 · '+section}}));
+  const faction='Core Rules',questions=coreQuestions.map(([mode,prompt,answers,summary,section],i)=>({id:'core-rules:'+i,mode,category:mode==='stratagems'?'core-stratagem':'core',faction,prompt,clue:'',correct:'answer-0',options:shuffle(answers.map((label,index)=>({id:'answer-'+index,label,faction})),random),explanation:{summary,conditions:[],sourceUrl:'https://40k-rules.warhammer-community.com/en/core-rules',sourceLabel:'Official Core Rules · v1.7, December 9, 2026 · '+section}}));
   return {perspective:'core',scope:'core',faction,questions,unmatchedUnits:[],counts:Object.fromEntries(Object.keys(coreModes).filter(k=>k!=='mixed').map(k=>[k,questions.filter(q=>q.mode===k).length]))};
  }
  function createSession(bank,{mode='mixed',types,count=10,random=Math.random}={}){
