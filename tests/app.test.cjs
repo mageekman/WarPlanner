@@ -751,6 +751,15 @@ test('session-specific save messages remain visible across navigation without em
 
 test('homepage game switch is admin only, and the AoS shell does not expose 40K tools',()=>{
  const ordinary=app(undefined,{setup:true});ordinary.account({id:'ordinary'},[]);ordinary.click({view:'overview'});assert.doesNotMatch(ordinary.html(),/data-action="switch-game"/);
- const admin=app([['lyr.game-system.admin','aos']],{setup:true,admin:true});admin.run('window.WarPlannerAdminPage.setService=()=>{};');admin.account({id:'admin'},[]);assert.match(admin.html(),/Switch to Warhammer 40,000/);assert.match(admin.html(),/A new realm/);assert.match(admin.html(),/Seraphon and Stormcast Eternals/);assert.doesNotMatch(admin.html(),/11th Edition|id="guide-panel"|Core Rules practice is here|data-view="guide"/);admin.click({view:'practice'});assert.match(admin.html(),/A new realm/);admin.clearAccount();assert.equal(admin.run('currentGame()'),'wh40k');
+ const admin=app([['lyr.game-system.admin','aos']],{setup:true,admin:true});admin.run('window.WarPlannerAdminPage.setService=()=>{};');admin.account({id:'admin'},[]);assert.match(admin.html(),/Switch to Warhammer 40,000/);assert.match(admin.html(),/A new realm/);assert.match(admin.html(),/Seraphon and Stormcast Eternals/);assert.doesNotMatch(admin.html(),/11th Edition|id="guide-panel"|Core Rules practice is here/);admin.click({view:'practice'});assert.match(admin.html(),/A new realm/);admin.clearAccount();assert.equal(admin.run('currentGame()'),'wh40k');
  const other=app([['lyr.game-system.ordinary','aos']],{setup:true});other.account({id:'ordinary'},[]);other.click({view:'overview'});assert.doesNotMatch(other.html(),/Switch to Warhammer 40,000|A new realm/);
+});
+
+
+test('AoS guide routes to its own admin module and cannot alter the 40K army',()=>{
+ const a=app([['lyr.game-system.admin','aos']],{setup:true,admin:true});
+ a.run("window.WarPlannerAdminPage.setService=()=>{};window.WarPlannerAosGuide={render:()=>'<h1>AoS guide test marker</h1>',chooseList:id=>id==='aos-one',reset:()=>{window.aosGuideReset=true}};window.WarPlannerAosLists={canLeave:()=>true,reset(){}};");
+ a.account({id:'admin'},[]);const before=a.run('JSON.stringify(state.army)');
+ assert.match(a.html(),/href="#\/guide" data-view="guide"/);a.click({view:'guide'});assert.match(a.html(),/AoS guide test marker/);assert.doesNotMatch(a.html(),/id="guide-panel"/);assert.equal(a.run('JSON.stringify(state.army)'),before);
+ a.run("window.openWarPlannerAosGuide('aos-one')");assert.match(a.html(),/AoS guide test marker/);a.clearAccount();assert.equal(a.run('window.aosGuideReset'),true);
 });

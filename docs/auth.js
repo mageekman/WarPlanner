@@ -83,11 +83,12 @@
    window.WarPlannerAccount?.setService(window.WarPlannerAccountService?.create({client,createClient:window.supabase.createClient,config,getAccountId:()=>accountId,onDeleted:async user=>{
     await client.auth.signOut({scope:'local'}).catch(()=>{});setMode('signin');showSession(null);
     try{const prefix='warplanner.account.'+user.id+'.';for(const key of Object.keys(localStorage))if(key.startsWith(prefix)||key==='warplanner.onboarding.'+user.id+'.v1')localStorage.removeItem(key);}catch{}
-    try{localStorage.removeItem('lyr.aos.draft.'+user.id);localStorage.removeItem('lyr.aos.import.'+user.id);localStorage.removeItem('lyr.game-system.'+user.id);}catch{}
+    try{localStorage.removeItem('lyr.aos.draft.'+user.id);localStorage.removeItem('lyr.aos.import.'+user.id);localStorage.removeItem('lyr.aos.guide.'+user.id);localStorage.removeItem('lyr.game-system.'+user.id);}catch{}
     await window.WarPlannerRuntimeCache?.remove('runtime-v1:'+config.supabaseUrl+':'+user.id).catch(()=>{});
     report('Your account has been deleted.');
    }}),identity.user);
    window.WarPlannerAosLists?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
+   window.WarPlannerAosGuide?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
    report('');
    clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();startupTiming('apply-and-render',stageStart);startupTiming('total',totalStart);

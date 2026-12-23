@@ -840,3 +840,47 @@ html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#
 
 .aos-roster-notes{white-space:pre-wrap;overflow-wrap:anywhere}
 .aos-roster-groups [hidden]{display:none}
+
+/* Shared guide presentation, with AoS-only colors and independently scoped controls. */
+.aos-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.aos-guide:not(.aos-guide-active){max-width:1100px;margin:0 auto}
+.aos-guide-notice{border-left:3px solid var(--teal);padding:8px 12px;margin:8px 0;background:var(--panel);border-radius:0 8px 8px 0}
+.aos-guide-notice p{margin:4px 0;font-size:12px}
+.aos-guide-active .guide-frame,.aos-guide-active .guide-fixed-header,.aos-guide-active .guide-phase-navigation{background:var(--panel);border-color:var(--line)}
+.aos-guide-active .guide-slide{background:linear-gradient(135deg,#202b35,#171f28 75%);scrollbar-color:#776b4b transparent}
+.aos-guide-active .guide-fixed-header{position:relative;padding-top:6px}
+.aos-guide-session{font-size:10px;color:var(--muted);text-align:center;padding:2px 42px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aos-guide-active .guide-settings{top:5px}
+.aos-guide-active .guide-settings-menu{background:#1b242d;max-height:min(420px,calc(100dvh - 180px));overflow-y:auto;overscroll-behavior:contain}
+.aos-guide-settings p{font-size:11px;line-height:1.6;margin:8px 12px;max-width:240px;color:var(--muted)}
+.aos-guide-active .guide-turn-toggle{margin-bottom:2px;padding-bottom:2px}
+.aos-guide-active .turn-controls button.selected{background:#51462d;color:#f5dfaa;border-color:#998050}
+.aos-guide-active .turn-controls button:disabled{cursor:default}
+.aos-guide-active .phase-nav{justify-content:flex-start;gap:4px;scrollbar-width:thin;scrollbar-color:#776b4b transparent}
+.aos-guide-active .phase-nav button{white-space:nowrap;min-height:40px;min-width:50px;padding-inline:5px}
+.aos-guide-active .phase-nav button:disabled:not(.active){opacity:.4;cursor:default}
+.aos-guide-active .guide-title-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.aos-guide-active .guide-title-row h2{margin:0}
+.aos-guide-active .lesson-kind{font-size:9px;color:var(--muted)}
+.aos-guide-active .aos-guide-card{border-color:#514b3d;border-top-color:var(--rule-color);background:#19232c}
+.aos-guide-card .flash-summary{padding:12px 26px 12px 12px;min-height:80px}
+.aos-guide-card .rule-badge{color:var(--rule-color);max-width:38%;white-space:normal;text-align:right}
+.aos-guide-card .flash-title-row{align-items:flex-start}
+.aos-guide-card .flash-preview{margin-top:6px}
+.aos-guide-card .flash-expanded{padding:0 12px 12px;font-size:11px}
+.aos-guide-card dl{display:grid;grid-template-columns:65px minmax(0,1fr);gap:5px 8px;line-height:1.6}
+.aos-guide-card dt{color:var(--muted)}
+.aos-guide-card dd{margin:0}
+.aos-guide-card .reminder-review input{accent-color:var(--rule-color)}
+.aos-guide-active .aos-reference-card{grid-template-columns:minmax(0,1fr)}
+.aos-guide-use-row{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap;border-top:1px solid var(--line);padding:4px 8px}
+.aos-guide-use-row button{font-size:10px;padding:4px;min-height:30px}
+.aos-guide-use-row>span{font-size:9px;color:var(--muted)}
+.aos-guide-active .guide-anytime>summary{color:var(--gold)}
+.aos-guide-active .guide-phase-navigation button{max-width:42%}
+.aos-guide-active .guide-frame>.practice-error{flex-shrink:0;margin:4px 12px;font-size:12px}
+.aos-guide-coverage{margin:8px 0}
+.aos-guide-coverage li{margin-bottom:8px;overflow-wrap:anywhere}
+.aos-guide select,.aos-guide textarea{width:100%;max-width:100%;color-scheme:dark}
+.aos-guide [data-aos-guide-action=clear]{margin:4px 0;font-size:11px;min-height:40px}
+@media(max-width:650px){.aos-guide-active .phase-nav button{min-width:62px;flex:0 0 auto;font-size:10px}.aos-guide-active .guide-title-row{gap:2px}.aos-guide-active .guide-title-row .lesson-kind{width:100%}.aos-guide-active .guide-phase-navigation button{font-size:10px}.aos-guide-active .guide-anytime>summary{font-size:12px}.aos-guide-active .guide-slide>.focus-layout{padding:14px 12px}}
