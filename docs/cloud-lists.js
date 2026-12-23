@@ -12,9 +12,11 @@
  const fromRow=row=>({id:row.list_id,army:row.army,warnings:row.warnings,renames:row.renames,cloudRevision:row.revision,cloudBase:fingerprint(row)});
  function hash(text){let a=2166136261,b=5381;for(let i=0;i<text.length;i++){a=Math.imul(a^text.charCodeAt(i),16777619);b=Math.imul(b,33)^text.charCodeAt(i);}return (a>>>0).toString(16)+(b>>>0).toString(16);}
  function create(client,userId,callbacks={}){
+  const aos=callbacks.storageScope==='aos';if(callbacks.storageScope&&!['aos','wh40k'].includes(callbacks.storageScope))throw Error('Unknown list storage scope.');
+  const listTable=aos?'aos_army_lists':'saved_army_lists',deletedTable=aos?'aos_deleted_army_lists':'deleted_army_lists';
   const known=new Map(),pending=new Map(),deleted=new Set(),deleting=new Set(),aliases=new Map();let activeWrite=null,running=null,refreshing=null,lastToken=null,failedToken=null,closed=false,failed=false,loaded=false;
   const notify=(state,error)=>{if(!closed)callbacks.status?.(state,error?.code==='LIST_SESSION_REQUIRED'?error.message:'');};
-  function table(){return client.from('saved_army_lists');}
+  function table(){return client.from(listTable);}
   const sessionError=()=>Object.assign(new Error('Your session needs to be restored before your lists can save. Keep this page open and retry, or reload to sign in again.'),{code:'LIST_SESSION_REQUIRED'});
   function checkOwner(session){if(closed||session?.user?.id&&session.user.id!==userId)throw new Error('Account changed');}
   const usable=session=>typeof session?.access_token==='string'&&!!session.access_token&&!session.access_token.startsWith('sb_')&&session.user?.id===userId&&(!session.expires_at||session.expires_at>Date.now()/1000+30);
@@ -43,7 +45,7 @@
   async function read(id){const {data,error}=await request(()=>table().select(fields).eq('user_id',userId).eq('list_id',id).maybeSingle());if(error)throw error;return data?fromRow(data):null;}
   async function isDeleted(id){
    if(deleted.has(id))return true;
-   const {data,error}=await request(()=>client.from('deleted_army_lists').select('list_id').eq('user_id',userId).eq('list_id',id).maybeSingle());
+   const {data,error}=await request(()=>client.from(deletedTable).select('list_id').eq('user_id',userId).eq('list_id',id).maybeSingle());
    if(error)throw error;if(data)deleted.add(id);return !!data;
   }
   async function insert(list){
@@ -77,7 +79,7 @@
   function forget(id){deleted.add(id);known.delete(id);pending.delete(id);if(!closed)callbacks.deleted?.(id);}
   async function load(local=[]){
    for(let offset=0;;offset+=200){
-    const {data,error}=await request(()=>client.from('deleted_army_lists').select('list_id').eq('user_id',userId).order('list_id').range(offset,offset+199));if(error)throw error;if(closed)throw new Error('Account changed');
+    const {data,error}=await request(()=>client.from(deletedTable).select('list_id').eq('user_id',userId).order('list_id').range(offset,offset+199));if(error)throw error;if(closed)throw new Error('Account changed');
     for(const row of data||[])deleted.add(row.list_id);if((data||[]).length<200)break;
    }
    for(let offset=0;;offset+=200){

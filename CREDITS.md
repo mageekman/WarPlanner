@@ -151,3 +151,7 @@ DM Sans and Manrope are distributed unmodified under the SIL Open Font License 1
 ### Legends metadata import
 
 Prepared from Wahapedia's 11th-edition CSV exports, retrieved December 12, 2026 (Wisconsin). Datasheet identities, publication IDs, keywords, numeric profiles and ability names are recorded with per-entry source links and file fingerprints in `audits/legends-import/`. Full background text and effect descriptions are not copied into this batch. Missing ability summaries/timings are reference-only and await review. Five datasheets cite a publication whose edition is unset and are explicitly flagged. Export availability is not treated as permission for underlying third-party material; unresolved rights scope remains as described above.
+
+### Age of Sigmar pilot unit-name index
+
+The admin-only pilot includes a curated starter index of 27 Seraphon and 32 Stormcast Eternals unit names with individual reference links, checked against the faction indexes at https://wahapedia.ru/aos4/factions/seraphon/ and https://wahapedia.ru/aos4/factions/stormcast-eternals/. Only names, faction identifiers and reference URLs are included: no rules text, images, points, model counts, keywords or legality claims were imported. This is not a complete warscroll catalog or an official endorsement. Public access to a reference is not treated as a licence to reproduce its underlying rules content.
