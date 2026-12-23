@@ -50,3 +50,14 @@ AoS now shares the 40K guide’s framed viewport, compact turn controls, phase-t
 
 
 Rule-type color follow-up: reuses the existing 40K CSS tokens. Army and formation abilities use purple (Army/Detachment); unit abilities, spells and prayers use mint (Ability); core rules, references and universal commands use blue (Core/Core Stratagem); army commands use amber (Stratagem). Enhancement types map to pink when present; no new enhancement rules are inferred or added. AoS rule labels stay unchanged. Borders, badges, expand indicators and review checkboxes follow the rule category while navigation stays gold. A compact legend appears inside core help.
+
+
+## Learn to Play admin-only release
+
+- Added a Quick guide / Learn to play picker at setup and in guide settings. Existing saved sessions without a mode restore as Quick guide; no content-version reset is required.
+- Learning mode adds an original teaching panel for all nine sequence pages (deployment, round start and seven turn phases): introduction, perspective, numbered actions, worked example, quick question with a separately revealed answer, key terms and core-reference section labels.
+- Own/opponent-turn teaching differs. Enemy movement instructions explicitly distinguish Redeploy from a reaction to each enemy move; combat teaches alternating fights and does not import 40K charge/Fights First assumptions.
+- The current phase, round, player order, roster snapshot, review marks, notes and ability-use records survive mode switching. Existing scoped progress is shared between modes, not erased or duplicated.
+- Core-only learning uses a separate local virtual session, with an explicitly empty core-learning roster. It generates only core reminders, never faction or unit rules, is unavailable in Quick guide, and is never saved to either game's army-list tables. A loading/retry page also offers core-only learning when list storage is unavailable.
+- The admin gate remains unchanged. Learning chapters load with the existing guide scripts, with no new network requests, database schema, profile imports or external analytics.
+- Tests cover complete chapter data, both player perspectives, core-only validation, legacy sessions, progress preservation, and desktop/mobile learning flows for both factions, including mode changes, answer reveals, reload and ordinary-user denial. Existing application/auth/import regressions remain part of verification.
