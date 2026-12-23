@@ -83,7 +83,7 @@
    window.WarPlannerAccount?.setService(window.WarPlannerAccountService?.create({client,createClient:window.supabase.createClient,config,getAccountId:()=>accountId,onDeleted:async user=>{
     await client.auth.signOut({scope:'local'}).catch(()=>{});setMode('signin');showSession(null);
     try{const prefix='warplanner.account.'+user.id+'.';for(const key of Object.keys(localStorage))if(key.startsWith(prefix)||key==='warplanner.onboarding.'+user.id+'.v1')localStorage.removeItem(key);}catch{}
-    try{localStorage.removeItem('lyr.aos.draft.'+user.id);localStorage.removeItem('lyr.game-system.'+user.id);}catch{}
+    try{localStorage.removeItem('lyr.aos.draft.'+user.id);localStorage.removeItem('lyr.aos.import.'+user.id);localStorage.removeItem('lyr.game-system.'+user.id);}catch{}
     await window.WarPlannerRuntimeCache?.remove('runtime-v1:'+config.supabaseUrl+':'+user.id).catch(()=>{});
     report('Your account has been deleted.');
    }}),identity.user);
