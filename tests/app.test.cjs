@@ -26,7 +26,7 @@ function app(saved,options={}){
  vm.runInContext(fs.readFileSync(require.resolve('../dist/list-builder.js'),'utf8'),context);
  context.WarPlannerListBuilder=context.window.WarPlannerListBuilder;
  if(options.admin)context.window.WarPlannerAdminPage={canAccess:true,openGuideRules:rules=>context.window.openedGuideRules=rules};
- for(const name of ['dispositions.js','navigation.js','unit-profiles.js','study-cards.js','practice.js','practice-ui.js','import-review.js'])vm.runInContext(fs.readFileSync(require.resolve('../dist/'+name),'utf8'),context);
+ for(const name of ['game-system.js','dispositions.js','navigation.js','unit-profiles.js','study-cards.js','practice.js','practice-ui.js','import-review.js'])vm.runInContext(fs.readFileSync(require.resolve('../dist/'+name),'utf8'),context);
  vm.runInContext(fs.readFileSync(require.resolve('../dist/app.js'),'utf8'),context);
  // Existing navigation tests explicitly enter an active guide; setup tests opt out.
  if(!options.setup)vm.runInContext('state.guideStarted=true;render();',context);
@@ -748,3 +748,9 @@ test('homepage reset ends the guide, hides its card and persists setup-only navi
 
 test('restored sessions resume only the matching account’s list service',async()=>{const sample=require('../dist/core.js').sample,calls=[],a=app(undefined,{hosted:true});a.cloudAccount({id:'owner'},[{id:'one',army:structuredClone(sample),renames:{},warnings:[]}],{schedule(){},dispose(){},resume:async session=>calls.push(session.user.id)});await a.run("window.resumeWarPlannerLists({user:{id:'other'},access_token:'other'})");assert.deepEqual(calls,[]);await a.run("window.resumeWarPlannerLists({user:{id:'owner'},access_token:'restored'})");assert.deepEqual(calls,['owner']);a.clearAccount();await a.run("window.resumeWarPlannerLists({user:{id:'owner'},access_token:'late'})");assert.deepEqual(calls,['owner']);});
 test('session-specific save messages remain visible across navigation without embedding error markup',()=>{const sample=require('../dist/core.js').sample,a=app(undefined,{hosted:true});a.cloudAccount({id:'owner'},[{id:'one',army:structuredClone(sample),renames:{},warnings:[]}],{schedule(){},dispose(){}});a.run("window.setWarPlannerCloudStatus('error','Restore your session <test> and retry.')");a.click({view:'army'});assert.match(a.html(),/Restore your session &lt;test&gt; and retry/);assert.match(a.html(),/data-action="retry-list-save"/);assert.ok(savedState(a.store,'warplanner.account.owner.v1').savedLists.length);});
+
+test('homepage game switch is admin only, and the AoS shell does not expose 40K tools',()=>{
+ const ordinary=app(undefined,{setup:true});ordinary.account({id:'ordinary'},[]);ordinary.click({view:'overview'});assert.doesNotMatch(ordinary.html(),/data-action="switch-game"/);
+ const admin=app([['lyr.game-system.admin','aos']],{setup:true,admin:true});admin.run('window.WarPlannerAdminPage.setService=()=>{};');admin.account({id:'admin'},[]);assert.match(admin.html(),/Switch to Warhammer 40,000/);assert.match(admin.html(),/A new realm/);assert.match(admin.html(),/Seraphon and Stormcast Eternals/);assert.doesNotMatch(admin.html(),/11th Edition|id="guide-panel"|Core Rules practice is here|data-view="army"/);admin.click({view:'practice'});assert.match(admin.html(),/A new realm/);admin.clearAccount();assert.equal(admin.run('currentGame()'),'wh40k');
+ const other=app([['lyr.game-system.ordinary','aos']],{setup:true});other.account({id:'ordinary'},[]);other.click({view:'overview'});assert.doesNotMatch(other.html(),/Switch to Warhammer 40,000|A new realm/);
+});

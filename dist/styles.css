@@ -813,3 +813,23 @@ main:has(#admin-content-page){padding-left:24px;padding-right:24px}
 .account-menu{display:grid;gap:12px}.account-menu-link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--teal);text-decoration:none;min-height:76px}.account-menu-link:hover,.account-menu-link:focus-visible{border-color:var(--teal)}.account-menu-link strong{display:block;font-size:18px}.account-menu-link small{display:block;margin-top:7px;color:var(--muted);line-height:1.5}.account-back{display:inline-block;margin-bottom:20px}.account-delete-link{color:#efb5a2}
 
 .home-milestone-banner{padding:18px 44px 18px 20px}.home-milestone-banner h2{font-size:20px;margin:0 0 8px}.home-milestone-banner p{margin:0}
+
+/* Game identity changes interface accents; rule-type --rule-color values stay fixed. */
+html[data-game-system="aos"]{--teal:#e3c276;--bg:#151c24;--panel:#202933;--line:#3b4146}
+html[data-game-system="aos"] .nav :is(button,a).active{background:#3c3527;color:var(--teal)}
+html[data-game-system="aos"] .nav :is(button,a):hover{background:#2c3035}
+html[data-game-system="aos"] .primary{color:#2b2517}
+html[data-game-system="aos"] .primary:hover{background:#f0d69c}
+html[data-game-system="aos"] .home-action-primary{border-color:#78653c;background:linear-gradient(145deg,#393329,#252b2f)}
+html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#655638;color:var(--teal)}
+.game-switch-row{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:-6px 0 26px;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.game-context{color:var(--teal);font-size:12px;font-weight:650}
+.game-switch-button{display:flex;align-items:center;justify-content:center;gap:16px;color:var(--teal);min-height:44px}
+.game-switch-button:disabled{opacity:.65;cursor:wait}
+.aos-preview-notice{border-left:3px solid var(--teal);border-radius:10px;background:#292a29;padding:20px 22px;margin:0 0 24px}
+.aos-preview-notice h2{font-size:20px;margin:8px 0}
+.aos-preview-notice p{font-size:14px}
+.aos-soon{display:inline-block;font-size:10px;color:var(--teal);border:1px solid #655638;border-radius:20px;padding:3px 8px;margin-bottom:12px}
+.aos-coming-soon{cursor:default}
+.aos-home-note{font-size:13px;margin-top:24px;max-width:640px}
+@media(max-width:650px){.game-switch-row{align-items:stretch;flex-direction:column;gap:12px}.game-switch-button{width:100%}.aos-preview-notice{padding:18px}.aos-home .home-action{padding:22px}.aos-home .home-heading h1{font-size:32px}}
