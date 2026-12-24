@@ -185,3 +185,7 @@ Skaven, Nighthaunt, Ironjawz and Kruleboyz add 104 curated unit names and refere
 ### Expanded AoS pilot unit summaries
 
 Seraphon and Stormcast Eternals unit reminders use original concise study summaries, with factual ability names and individual AoS 4 Wahapedia reference links. The 24 December 2026 UTC review covers the 59 units in the current pilot indexes, not complete battletomes or an official-PDF audit. See [coverage inventory](reports/aos-foundation-unit-coverage.json) and [review scope](reports/aos-foundation-expansion.md). Source prose, lore, imagery, profiles and points are not imported by this expansion. Existing source-licensing qualifications still apply.
+
+### Further AoS pilot unit summaries
+
+Slaves to Darkness, Soulblight Gravelords and Gloomspite Gitz now have original study summaries for the 95 units in their current pilot indexes. Individual AoS 4 Wahapedia references were checked on 24 December 2026 UTC. See the [coverage inventory](reports/aos-second-unit-coverage.json) and [review scope](reports/aos-second-expansion.md). This is partial battletome coverage, not an official-PDF audit or a change to source-licensing qualifications. No source prose, lore, imagery, points or full profiles are imported by this expansion.

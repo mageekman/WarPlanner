@@ -1,0 +1,970 @@
+{
+  "reviewedOn": "2026-12-24 UTC",
+  "scope": "95 currently indexed units; community references, not full battletomes or official-PDF audit.",
+  "units": [
+    {
+      "unit": "Archaon the Everchosen",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Archaon-the-Everchosen",
+      "sha256": "e01a831b919ad8d41fb10ea751de01d1cde680f9d28af8286da77b87ac8eeee0",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "THREE-HEADED TITAN",
+        "THE SLAYER OF KINGS",
+        "THE EYE OF SHEERIAN"
+      ]
+    },
+    {
+      "unit": "Be’lakor, the Dark Master",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Be-lakor-the-Dark-Master",
+      "sha256": "22bb8c41dc47f85962762e32f9574eb3dcf3121f7066ef6d34028d07100546c5",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "ENFEEBLE FOE",
+        "SHADOW FORM",
+        "DEADLY TRAP",
+        "THE DARK MASTER"
+      ]
+    },
+    {
+      "unit": "Abraxia, Spear of the Everchosen",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Abraxia-Spear-of-the-Everchosen",
+      "sha256": "fb51860b3b22018a415a376576ce1a31c9070a3247d7bb51b797171bfc815645",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WARLORD OF THE FIRST CIRCLE",
+        "ROAR OF DOMINATION",
+        "GORBOLGA THE ACCURS’D",
+        "BLOOD OF MOLTEN VARANITE"
+      ]
+    },
+    {
+      "unit": "Daemon Prince",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Daemon-Prince",
+      "sha256": "d4312718781847a9599758bef8cea16d4646d76fb75d4eedd861b9bb1a559d25",
+      "abilities": [
+        "THE MOUNTED SKULLS OF THE FALLEN",
+        "AIRBORNE HORROR",
+        "IMMORTAL CHAMPION"
+      ]
+    },
+    {
+      "unit": "Eternus",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Eternus-Blade-of-the-First-Prince",
+      "sha256": "db89fb517dffbd4d3cf9b311bf91397aa66bdda4b2ea7d9be9c8163780afe2d6",
+      "abilities": [
+        "VEINS OF BLACK LIGHTNING",
+        "NETWORK OF SPIES"
+      ]
+    },
+    {
+      "unit": "Chaos Lord",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Lord",
+      "sha256": "91da04aac7400d89271c7d5a02d1dd98d3ad0b55aef600c6592251de759fda64",
+      "abilities": [
+        "GLORY IN BATTLE"
+      ]
+    },
+    {
+      "unit": "Chaos Lord on Daemonic Mount",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Lord-on-Daemonic-Mount",
+      "sha256": "66f356ee53f4b78f6449714cdbf3ce478aff904dea1625f4550b2c29674fdcd6",
+      "abilities": [
+        "THE KNIGHTS OF CHAOS"
+      ]
+    },
+    {
+      "unit": "Chaos Lord on Karkadrak",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Lord-on-Karkadrak",
+      "sha256": "adcb49e835a3a522661ae062cd3300a1292235616d0a59762d8de8a88631afe5",
+      "abilities": [
+        "DRIVE THE LEGIONS FORWARD",
+        "BRUTISH RAMPAGE"
+      ]
+    },
+    {
+      "unit": "Chaos Sorcerer Lord",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Sorcerer-Lord",
+      "sha256": "d48f3576db99b230b5032b73ab66dc4935131677fec01bd4b00714eb88880cf5",
+      "abilities": [
+        "ORACULAR VISIONS"
+      ]
+    },
+    {
+      "unit": "Gaunt Summoner",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Gaunt-Summoner",
+      "sha256": "054321c2b31df619dde36b52a518ac0c9fc3269b8013b9864cd25fe6aa3b3f59",
+      "abilities": [
+        "MINIONS OF THE SILVER TOWER",
+        "BOOK OF PROFANE SECRETS",
+        "DIVERT REALMGATE"
+      ]
+    },
+    {
+      "unit": "Darkoath Chieftain",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkoath-Chieftain",
+      "sha256": "d7f30f5f15694222bffede39c9ac36838d81f9b2cacd7c8e24d40774c85046e9",
+      "abilities": [
+        "TRIBAL WARLEADER",
+        "OATH OF MURDER"
+      ]
+    },
+    {
+      "unit": "Darkoath Chieftain on Warsteed",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkoath-Chieftain-on-Warsteed",
+      "sha256": "8e65b9ddcaa7b30309e0aa19ea9bab05ca467f2385bb578b332973a82dbdf40c",
+      "abilities": [
+        "CAVALRY WARLEADER",
+        "OATH OF MURDER"
+      ]
+    },
+    {
+      "unit": "Darkoath Warqueen",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkoath-Warqueen",
+      "sha256": "84de3367c4dba4b0ad973c8e4a250ecea815cc9436a1b6ec25f26372cc92b2de",
+      "abilities": [
+        "RUIN-BLESSED CONQUEROR",
+        "OATH OF SUPREMACY"
+      ]
+    },
+    {
+      "unit": "Exalted Hero of Chaos",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Exalted-Hero-of-Chaos",
+      "sha256": "309d174ef7d08825b4b1062b702acd2b2dd4a6abbe539068d0fce1b35967c028",
+      "abilities": [
+        "GLORY-SEEKER"
+      ]
+    },
+    {
+      "unit": "Ogroid Myrmidon",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Ogroid-Myrmidon",
+      "sha256": "3660ad4c4fb21977d6d7657d00df5b8e43984ab521a38113a15c88cd902174cf",
+      "abilities": [
+        "PIT MASTER",
+        "MYRMIDON RAGE"
+      ]
+    },
+    {
+      "unit": "Chaos Warriors",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Warriors",
+      "sha256": "c9819cc7f32bc1af2ec9f806509f8aee4eafd227a5125fc85c50ea5e65dcbc23",
+      "abilities": [
+        "BRINGERS OF DESOLATION"
+      ]
+    },
+    {
+      "unit": "Chaos Chosen",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Chosen",
+      "sha256": "de0ba7773b20853c379a1e552796ca63a8221036f4ecfdd8a2b56d85b6695714",
+      "abilities": [
+        "HERALDS OF RUINATION"
+      ]
+    },
+    {
+      "unit": "Chaos Knights",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Knights",
+      "sha256": "88be157cb73cc3ff961053bbcd202b96ba02ac29e3494a7f9563912ba8ea07ac",
+      "abilities": [
+        "IMPALING CHARGE"
+      ]
+    },
+    {
+      "unit": "Varanguard",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Varanguard",
+      "sha256": "203536e4237c930b570c7b4b0d58219aa8eb2fd6ccfb3907d28368067bea3569",
+      "abilities": [
+        "RELENTLESS KILLERS"
+      ]
+    },
+    {
+      "unit": "Ogroid Theridons",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Ogroid-Theridons",
+      "sha256": "8655ac95c45290dd0f19287994eea6b2daebd85ec8c0afd79536e6ceda3c50e3",
+      "abilities": [
+        "UNLEASHED SAVAGERY"
+      ]
+    },
+    {
+      "unit": "Darkoath Marauders",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkoath-Marauders",
+      "sha256": "ca29ff0a3499f20da63c0b31d5ad795c989ee30950e5d83e6ae8cb4304554081",
+      "abilities": [
+        "OATH OF THE MARAUDER",
+        "GLORIOUS DEATH"
+      ]
+    },
+    {
+      "unit": "Fellriders",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkoath-Fellriders",
+      "sha256": "ca9530bbb9a4dcabcee7076036ae53fd994e984b24b7a07be71a18d453ca0919",
+      "abilities": [
+        "OATH OF THE RAIDER",
+        "SWIFT ATTACKERS"
+      ]
+    },
+    {
+      "unit": "Wilderfiend",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkoath-Wilderfiend",
+      "sha256": "5b5775e873ebb02714482e4bb1153baa89b3fca895e7321b2208bf82d316c7bb",
+      "abilities": [
+        "BEAST",
+        "FEED ON FLESH",
+        "PRIMAL SORCERY"
+      ]
+    },
+    {
+      "unit": "Chaos Legionnaires",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Legionnaires",
+      "sha256": "5c4fe103514a032edd50128eb206509935f8f072fcad0b76e3ba36b8d5738230",
+      "abilities": [
+        "SOW CONFUSION"
+      ]
+    },
+    {
+      "unit": "Chaos Furies",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Furies",
+      "sha256": "ebbf1f6fe86e8569ca2d399e07c1eac88f1c9b29c97aa12b9eed70ee2e59476a",
+      "abilities": [
+        "SNEAKY LITTLE DEVILS"
+      ]
+    },
+    {
+      "unit": "Chaos Chariot",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Chariot",
+      "sha256": "13ef7c8793c70ff818090f4ae7b58b5515126068817e0170338e1d0790a4274c",
+      "abilities": [
+        "SWIFT DEATH"
+      ]
+    },
+    {
+      "unit": "Gorebeast Chariot",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Gorebeast-Chariot",
+      "sha256": "805e04157e36e477397dc4fc362f87720dabb6bab6d7e2d71a59787d2ed8cdf1",
+      "abilities": [
+        "BRUTAL MOMENTUM"
+      ]
+    },
+    {
+      "unit": "Fomoroid Crusher",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Fomoroid-Crusher",
+      "sha256": "9768f63fb083af5b695dab205d9fa91e182fe0981404f8263ee5875b15b05fbc",
+      "abilities": [
+        "CURSED DESTROYERS"
+      ]
+    },
+    {
+      "unit": "Mindstealer Sphiranx",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Mindstealer-Sphiranx",
+      "sha256": "a7130209ca8425b16e074aa58e6457656a399d1e16f6fb38db2ec1239a7249ed",
+      "abilities": [
+        "DOMINATE MIND"
+      ]
+    },
+    {
+      "unit": "Mutalith Vortex Beast",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Mutalith-Vortex-Beast",
+      "sha256": "225fb8e89df153ae0b3d75f3cf3dd01db05d4d0e51bf84c31ad281031e06dbfa",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "MUTANT REGENERATION",
+        "AURA OF MUTATION"
+      ]
+    },
+    {
+      "unit": "Slaughterbrute",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Slaughterbrute",
+      "sha256": "147a1976f8694e4e3b62eb67e86b8615a815ff5d13609564ba2943edccae23cf",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "SIGILS OF  DOMINATION",
+        "RAMPAGING CHARGE"
+      ]
+    },
+    {
+      "unit": "Nexus Chaotica",
+      "faction": "Slaves to Darkness",
+      "source": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Nexus-Chaotica",
+      "sha256": "d5310ee35037dcb65184b1dd00ddd5b863d292a088b3c760b32f3f5485221b71",
+      "abilities": [
+        "DRAW POWER",
+        "INFERNAL SORCERY",
+        "CORRUPT THE REALMS"
+      ]
+    },
+    {
+      "unit": "Nagash, Supreme Lord of the Undead",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Nagash-Supreme-Lord-of-the-Undead",
+      "sha256": "b5082401a16ae5edf6934003ccafe3e406a5b855ddb8d4e9be2e27f2b0518f7b",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "THE STAFF OF POWER",
+        "HAND OF DUST",
+        "INVOCATION OF NAGASH",
+        "SUPREME LORD OF THE UNDEAD"
+      ]
+    },
+    {
+      "unit": "Neferata, Mortarch of Blood",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Neferata-Mortarch-of-Blood",
+      "sha256": "cf827a046b9bb1533ea7a8603ffe56f987ea7e592dc0862cf56f39ac0653465a",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "THE ADEVORE",
+        "DARK MIST",
+        "THE MORTARCH OF BLOOD",
+        "TWILIGHT’S ALLURE"
+      ]
+    },
+    {
+      "unit": "Mannfred von Carstein, Mortarch of Night",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Mannfred-von-Carstein-Mortarch-of-Night",
+      "sha256": "ef2519843e603632e8eb6e39481790222927f689089de07ee18b4cce3c9ed560",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WIND OF DEATH",
+        "THE MORTARCH OF NIGHT",
+        "THE SWORD OF UNHOLY POWER",
+        "ASHIGAROTH’S HUNGER"
+      ]
+    },
+    {
+      "unit": "Prince Vhordrai",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Prince-Vhordrai",
+      "sha256": "83e4ec9bdcdea713dca495bfb90633f68fbaf3bcd4a5703b1a3a34262cca141c",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "SAINT OF SLAUGHTER",
+        "TRAIL OF CRIMSON",
+        "QUICKBLOOD"
+      ]
+    },
+    {
+      "unit": "Lauka Vai, Mother of Nightmares",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Lauka-Vai-Mother-of-Nightmares",
+      "sha256": "e81167ff24678b3fb9d42efb9856afd56d9aa46f427bc2872ee5f35706251978",
+      "abilities": [
+        "NIGHTMARE’S MIASMA",
+        "THE QUEEN’S DICTAT",
+        "IMPALING TALONS"
+      ]
+    },
+    {
+      "unit": "Vengorian Lord",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vengorian-Lord",
+      "sha256": "05ec6900ab4b428827cd4ab692c85e6875a86d1cd53d9fbcb138ea94a0b0ce21",
+      "abilities": [
+        "NIGHTMARE’S MIASMA",
+        "FESTERING FEAST",
+        "SCYTHING TALONS"
+      ]
+    },
+    {
+      "unit": "Vampire Lord",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vampire-Lord",
+      "sha256": "cc3ba58953f2d627c47cf4c57353e93e6a88a234258eeb0b61e7b54e3f6a6bb0",
+      "abilities": [
+        "SANGUINE BLUR"
+      ]
+    },
+    {
+      "unit": "Vampire Lord on Nightmare Steed",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vampire-Lord-on-Nightmare-Steed",
+      "sha256": "208c69cb9dcdf4cd20ccbc8d550870c04b9bbc8059e0403291cad3f5c5f41b5e",
+      "abilities": [
+        "’FOR GLORY! FOR BLOOD!’",
+        "STRIKE AT THE HEART"
+      ]
+    },
+    {
+      "unit": "Sekhar, Fang of Nulahmia",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Sekhar-Fang-of-Nulahmia",
+      "sha256": "bbad24bb6b92613407f2c9b8a793573637fe483e8ee4bb0050c4e081a473ec51",
+      "abilities": [
+        "THE TIME-SWALLOWER’S MAW",
+        "SERPENTINE AGILITY",
+        "DEATH’S CONSTRUCTION"
+      ]
+    },
+    {
+      "unit": "Necromancer",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Necromancer",
+      "sha256": "81553759ef878c21111937a0ce3c24339f2b4908225bb598619f444becb2f4c4",
+      "abilities": [
+        "UNDEAD MINIONS",
+        "VANHEL’S DANSE MACABRE"
+      ]
+    },
+    {
+      "unit": "Wight King",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Wight-King",
+      "sha256": "6593f87f5a06657a1e8a21d80c6274f36303f3324eaf572221694c1cb7d6beaf",
+      "abilities": [
+        "KING OF SHAMBLING BONES",
+        "ANCIENT STRATEGIES"
+      ]
+    },
+    {
+      "unit": "Wight Lord on Skeletal Steed",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Wight-Lord-on-Skeletal-Steed",
+      "sha256": "d3b650144e0582a8d6fd3fe5b846a0fb9773edde97bae6e90a0190bb62df3efa",
+      "abilities": [
+        "LORD OF TRAMPLING BONES",
+        "ROYAL COMPANIONS"
+      ]
+    },
+    {
+      "unit": "Blood Knights",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Blood-Knights",
+      "sha256": "3bf0b45fa8b7877cce66299ef09c968dbb1d03769d15a44c07a0d5f338392f60",
+      "abilities": [
+        "RIDERS OF RUIN",
+        "TRAMPLED TO DUST"
+      ]
+    },
+    {
+      "unit": "Barrow Knights",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Barrow-Knights",
+      "sha256": "61b01208647672cc31bd16acec5d73344f02f646e973968406edb546da9f70d5",
+      "abilities": [
+        "KNIGHTS OF THE KING",
+        "CURSED TO RISE ONCE MORE"
+      ]
+    },
+    {
+      "unit": "Barrow Guard",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Barrow-Guard",
+      "sha256": "f7aa2f01be004aba53bb33c52c2046ee7ad711b123d2e9f455a92ed321dca35c",
+      "abilities": [
+        "GUARDIANS OF THE KING"
+      ]
+    },
+    {
+      "unit": "Deathrattle Skeletons",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Deathrattle-Skeletons",
+      "sha256": "20af7f149148655d47e052a14357a03dd4411878bb5d3027e3701cb3d9982bb9",
+      "abilities": [
+        "SKELETON LEGION"
+      ]
+    },
+    {
+      "unit": "Deadwalker Zombies",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Deadwalker-Zombies",
+      "sha256": "819e0f417b182c8bc59905a7e845d20b293c18c12d39d6c28b7b86b7ec1577e0",
+      "abilities": [
+        "MINDLESS FEROCITY"
+      ]
+    },
+    {
+      "unit": "Dire Wolves",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Dire-Wolves",
+      "sha256": "7a5e57180f6b05e0310b410bcc835a74abdeb58f07683cea4f3d7e691d5d78de",
+      "abilities": [
+        "BEAST",
+        "ON THE HUNT"
+      ]
+    },
+    {
+      "unit": "Fell Bats",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Fell-Bats",
+      "sha256": "2181491907d5890da5c620027c3ea5395a6a41d955d31f683e9f7b2bdd0466df",
+      "abilities": [
+        "FLEET AND FELL",
+        "BEAST"
+      ]
+    },
+    {
+      "unit": "Vargheists",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vargheists",
+      "sha256": "340abbb46c3680ea535910685a0422b2ae8582b57b93684ac2557f7d0d17b484",
+      "abilities": [
+        "DEATH’S DESCENT"
+      ]
+    },
+    {
+      "unit": "Revenant Draconith",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Revenant-Draconith",
+      "sha256": "4fee8b0c72c6c1d5bbb90e187edb1057d5e9f16c59a1e9366715a77a81d1eb5c",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "DEATH ON TATTERED WINGS",
+        "LOATHSOME DESCENT",
+        "RED RUIN"
+      ]
+    },
+    {
+      "unit": "Corpse Cart",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Corpse-Cart",
+      "sha256": "681d5223214db86c845ff10547a0728f4935926db654dc9fbd6f9b28191647dc",
+      "abilities": [
+        "LOCUS OF UNDEATH"
+      ]
+    },
+    {
+      "unit": "Mortis Engine",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Mortis-Engine",
+      "sha256": "c27e42b8fa863782e951cee5f987acc7bf63309fdebd67cc0ddef5dff5af5754",
+      "abilities": [
+        "THE RELIQUARY",
+        "NEXUS OF DEATH ENERGY",
+        "WAVE OF POWER"
+      ]
+    },
+    {
+      "unit": "Coven Throne",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Coven-Throne",
+      "sha256": "02efadc0a89ce30cfcb7af087bceb3db7be2626af7c3d55d17c17ca20f0122f4",
+      "abilities": [
+        "TACTICAL INSIGHT",
+        "SCRYING POOL",
+        "A PROMISING CONCOCTION"
+      ]
+    },
+    {
+      "unit": "Askurgan Trueblades",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Askurgan-Trueblades",
+      "sha256": "6a9c99ce99fa6f6f080b05ef747118d4cf9df3f3e9530303e1008123f29cc6cb",
+      "abilities": [
+        "GUT-WRENCHING HOWL",
+        "CREED OF THE ASKURGA RENKAI"
+      ]
+    },
+    {
+      "unit": "Cursed Sepulchre",
+      "faction": "Soulblight Gravelords",
+      "source": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Cursed-Sepulchre",
+      "sha256": "9a49bfdc871f06dede1ab942e7002c8e2a640700da68d2083f0cfa8cfb6362be",
+      "abilities": [
+        "LOCUS OF SHYISH",
+        "LEECHING SOIL"
+      ]
+    },
+    {
+      "unit": "Skragrott, the Loonking",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Skragrott-the-Loonking",
+      "sha256": "8e1a98cbbb9167211b57b8058843d04bcad86dfec45a8c8a55351b52e128ae26",
+      "abilities": [
+        "THE LOONKING’S ENTREATY",
+        "FANGZ OF DA BAD MOON",
+        "BABBLING WAND"
+      ]
+    },
+    {
+      "unit": "Droggz da Sunchompa",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Droggz-Da-Sunchompa",
+      "sha256": "b2b6f2c50f71b2e1acb387f56544f56df21190a6a2101394308d954970879d51",
+      "abilities": [
+        "DA FRAZZLEFANGZ",
+        "TIME TA SCARPER",
+        "RIP ’EM TA BITS"
+      ]
+    },
+    {
+      "unit": "Trugg the Troggoth King",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Trugg-the-Troggoth-King",
+      "sha256": "35c7add00eed0d158211a6b9e6e9bc03f9842622a0aca409ce0089c872b1fbf1",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "MALFUNCTIONING LEYSTONE",
+        "GREATER REGENERATION",
+        "CRUSHING GRIP"
+      ]
+    },
+    {
+      "unit": "Dankhold Troggboss",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Dankhold-Troggboss",
+      "sha256": "03e05c03395b065439d9fe90cd273505c6bddcf09915522d5d3b9df18baf49d5",
+      "abilities": [
+        "GREATER REGENERATION",
+        "MAGICAL RESISTANCE",
+        "SHEPHERD OF DESTRUCTION"
+      ]
+    },
+    {
+      "unit": "Fungoid Cave-Shaman",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Fungoid-Cave-Shaman",
+      "sha256": "8237b1145bbc3f40b4fbac1016263a94ffc622516c9d831a041fcbd4b1ea04e7",
+      "abilities": [
+        "DEFFCAP MUSHROOM"
+      ]
+    },
+    {
+      "unit": "Loonboss",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Loonboss",
+      "sha256": "32231adc6fdcc70b323f87841b97788fd4a14f0014f206457ac2bffad57892f3",
+      "abilities": [
+        "LET’S GET STABBIN’!",
+        "I’M DA BOSS"
+      ]
+    },
+    {
+      "unit": "Loonboss on Giant Cave Squig",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Loonboss-on-Giant-Cave-Squig",
+      "sha256": "c4a9e9adb933fdde89d2083ae7f1f40918cd8988dd61ab57822eb6f4fc613b00",
+      "abilities": [
+        "LET’S GET BOUNCIN’!"
+      ]
+    },
+    {
+      "unit": "Squigboss with Gnasha-Squig",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Squigboss-with-Gnasha-Squig",
+      "sha256": "a4fbb904800fa8e5da50c9872b50b410893971987c368f9a8eda54db193ab3c1",
+      "abilities": [
+        "FEEDIN’ TIME"
+      ]
+    },
+    {
+      "unit": "Rabble-Rowza",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Rabble-Rowza",
+      "sha256": "ecb114d819b86ddc1e3e9f32a84d91579b9cede2faac0b3ccbfc290058e091e6",
+      "abilities": [
+        "SECRET TUNNELS",
+        "EMERGE FROM THE DEPTHS",
+        "’NEH NEH NA-NEH NEH! CAN’T CATCH ME!’"
+      ]
+    },
+    {
+      "unit": "Webspinner Shaman",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Webspinner-Shaman",
+      "sha256": "67436cda407465f84f9417da307fc60570eb4d262bbbeca481a13dde47fe2038",
+      "abilities": [
+        "SPEED OF THE SPIDER GOD",
+        "WEB SLINGSHOT"
+      ]
+    },
+    {
+      "unit": "Webspinner Shaman on Arachnarok Spider",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Webspinner-Shaman-on-Arachnarok-Spider",
+      "sha256": "50715c8935bceca12181009861e44dcd65243c9fce13e75aa60b763913042fc5",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WALL CRAWLER",
+        "CATCHWEB SPIDERSHRINE",
+        "ENSNARING WEBBING"
+      ]
+    },
+    {
+      "unit": "Moonclan Stabbas",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Moonclan-Stabbas",
+      "sha256": "b1e9ca39eeb9ace27faf5dfcc3ecbd35d41e32bedd6abb5b34992d6318a1baec",
+      "abilities": [
+        "NETTERS"
+      ]
+    },
+    {
+      "unit": "Moonclan Shootas",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Moonclan-Shootas",
+      "sha256": "6b5c959c0b304a6ced2c4ef193e0dad3e945315242b7fa833239f61d0e5c72c4",
+      "abilities": [
+        "NETTERS"
+      ]
+    },
+    {
+      "unit": "Gobbapalooza",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Gobbapalooza",
+      "sha256": "6b5cba840680dfbba210f02b0b30b34d83b518d761fe7bba581c28373f7d63cc",
+      "abilities": [
+        "HALLUCINOGENIC FUNGUS BREWS",
+        "GOBBAPALOOZA KNOW-WOTZ"
+      ]
+    },
+    {
+      "unit": "Loonsmasha Fanatics",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Loonsmasha-Fanatics",
+      "sha256": "f30495eb55c20d3e5a3b2c37b854d0bcb67c1b3561aa2987a90fbcbd3ca727bc",
+      "abilities": [
+        "HIDDEN LOONS",
+        "RELEASE THE FANATICS!",
+        "WHIRLING DEATH"
+      ]
+    },
+    {
+      "unit": "Sporesplatta Fanatics",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Sporesplatta-Fanatics",
+      "sha256": "0cc2279fd25dc35f3f0926c764f6bdeecc6f4751af2f945827b9fb1169d7865d",
+      "abilities": [
+        "A PROD IN THE RIGHT DIRECTION",
+        "PUFFSHROOM FRENZY"
+      ]
+    },
+    {
+      "unit": "Sneaky Snufflers",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Sneaky-Snufflers",
+      "sha256": "d512ca73c329347280431ecebe481097eb304e3776891bab9000728c9e5c3462",
+      "abilities": [
+        "LOONCAP MUSHROOMS"
+      ]
+    },
+    {
+      "unit": "Squig Herd",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Squig-Herd",
+      "sha256": "cdb858478599eaa69885192b0aeef2311b5e626559c106f647a173d6ea550d51",
+      "abilities": [
+        "HERDING SQUIGS",
+        "SQUIGS GONE WILD",
+        "BEAST"
+      ]
+    },
+    {
+      "unit": "Squig Hoppers",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Squig-Hoppers",
+      "sha256": "47b0d6f89d2611fca7b8ad4a5a5c4e6432c9763c2cb135f3bcc518403dd2e1df",
+      "abilities": [
+        "BOING! BOING! BOING!"
+      ]
+    },
+    {
+      "unit": "Boingrot Bounderz",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Boingrot-Bounderz",
+      "sha256": "53077b13627ab89dda0e489133f73022f803a9704e3986ced7320130523212c7",
+      "abilities": [
+        "BOING! SMASH!"
+      ]
+    },
+    {
+      "unit": "Mangler Squigs",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Mangler-Squigs",
+      "sha256": "ceaca6bd860f6b6afabfbae072a0f31046c8fd964c53fa87947fbcdbfe2abc19",
+      "abilities": [
+        "SQUIG RAGE",
+        "WATCH OUT!",
+        "GIANT BOING!"
+      ]
+    },
+    {
+      "unit": "Rockgut Troggoths",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Rockgut-Troggoths",
+      "sha256": "32d93c1a6c963a927ac1173f1b49706d04be3b8d19fad62b7d4b56810cfb9d2f",
+      "abilities": [
+        "REGENERATION"
+      ]
+    },
+    {
+      "unit": "Fellwater Troggoths",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Fellwater-Troggoths",
+      "sha256": "a355362bc2c03458a49ca92e48ec70b181c8d27b8090fd8cb32d6838bfc66d2a",
+      "abilities": [
+        "REGENERATION",
+        "NOXIOUS VOMIT"
+      ]
+    },
+    {
+      "unit": "Dankhold Troggoth",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Dankhold-Troggoth",
+      "sha256": "6b71a9cf96e47df27c83a8c8079e4b3c72b5dedbf95d60751243e7a3412e897d",
+      "abilities": [
+        "REGENERATION",
+        "MAGICAL RESISTANCE",
+        "WADE AND SMASH"
+      ]
+    },
+    {
+      "unit": "Spider Riders",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Spider-Riders",
+      "sha256": "98e2ead58ccce6862b487d59338f4793eb4bc8402d3e9704edb44025416afdcc",
+      "abilities": [
+        "WALL CRAWLER"
+      ]
+    },
+    {
+      "unit": "Arachnarok Spider with Flinger",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Arachnarok-Spider-with-Flinger",
+      "sha256": "f9bf774ff59c323b4252276b41ca1ab06f6e5f4cb1f960a31a1bfa1eaee2b5b8",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WALL CRAWLER",
+        "FLINGER",
+        "BEAST-BINDING WEBBING"
+      ]
+    },
+    {
+      "unit": "Arachnarok Spider with Spiderfang Warparty",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Arachnarok-Spider-with-Spiderfang-Warparty",
+      "sha256": "a0bac4d35502bb8bbe3440be50f461dae9c16a9325be570fc04217ea5b570611",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WALL CRAWLER",
+        "VORACIOUS PREDATOR"
+      ]
+    },
+    {
+      "unit": "Skitterstrand Arachnarok",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Skitterstrand-Arachnarok",
+      "sha256": "ffab8787ac8922e63bb26661e7b5b7d75b4798d292f460ca0bf0876adaf88bea",
+      "abilities": [
+        "WALL CRAWLER",
+        "REALMWEB LURKER",
+        "AMBUSH FROM BEYOND",
+        "SCUTTLING TERROR"
+      ]
+    },
+    {
+      "unit": "Snarlboss",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Snarlboss",
+      "sha256": "b921bcde593700fea843ddff48cd49b65803753cd0ad3fe0b236757c4816dc4c",
+      "abilities": [
+        "BOSS SNARLFANG",
+        "VICIOUS SNARLS AND GREAT HOWLS"
+      ]
+    },
+    {
+      "unit": "Frazzlegit Shaman on War-Wheela",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Frazzlegit-Shaman-on-War-Wheela",
+      "sha256": "9df9832fa178f658798dae2bf19fb13649ddfe1849036ddccc3d0a442b9904de",
+      "abilities": [
+        "GIMME ALL DA LIGHT",
+        "FRAZZLEMIST"
+      ]
+    },
+    {
+      "unit": "Snarlboss on War-Wheela",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Snarlboss-on-War-Wheela",
+      "sha256": "0523ecaa7a924462db9a193e97af3064c51fc3d22f649abff66f527712d49c4a",
+      "abilities": [
+        "KEEPIN’ UP WIV DA BOSS",
+        "DA GLARE OF FRAZZLEGIT",
+        "FRAZZLEGIT’S FLAME STREAM"
+      ]
+    },
+    {
+      "unit": "Snarlfang Riders",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Snarlfang-Riders",
+      "sha256": "df87db5053c4775fdffbde30a9a1dae707f888f9764f2705c6cb8996bf3b810f",
+      "abilities": [
+        "CAN’T CATCH US"
+      ]
+    },
+    {
+      "unit": "Snarlpack Cavalry",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Snarlpack-Cavalry",
+      "sha256": "5a698eaad02d2e387ab455e4c8f361c649d833eeb7c7bbbe91bea36a24757340",
+      "abilities": [
+        "MARKIN’ TERRITORY",
+        "FRAZZLEBURNED SCRAP"
+      ]
+    },
+    {
+      "unit": "Wolfgit Retinue",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Wolfgit-Retinue",
+      "sha256": "40fa8b9088b21db73b241026c8da06243da152cb53c492413c73c17e70e369e1",
+      "abilities": [
+        "I GOT DIS, BOSS"
+      ]
+    },
+    {
+      "unit": "Sunsteala Wheelas",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Sunsteala-Wheelas",
+      "sha256": "99d4db44c98a2d6e0b30a52af25d6695ea13fc813b2b3f3fbf140ad101e5fa5a",
+      "abilities": [
+        "CAREENING DESTRUCTION"
+      ]
+    },
+    {
+      "unit": "Doom Diver Catapult",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Doom-Diver-Catapult",
+      "sha256": "1e88900a5697079645311f1bf38e045f220d259673071fc28fe1edf198c22be0",
+      "abilities": [
+        "SHODDY WING-LIKE GIZMOS"
+      ]
+    },
+    {
+      "unit": "Bad Moon Loonshrine",
+      "faction": "Gloomspite Gitz",
+      "source": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Bad-Moon-Loonshrine",
+      "sha256": "5bd9c8ea148b3d1022d778fee717d1cdf92f58892ab0e2a9f92a10cf3a2e0ae4",
+      "abilities": [
+        "MOONCLAN LAIRS"
+      ]
+    }
+  ]
+}

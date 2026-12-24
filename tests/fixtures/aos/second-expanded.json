@@ -1,0 +1,47 @@
+[
+  {
+    "faction": "Slaves to Darkness",
+    "formation": "Godswrath Warband",
+    "units": [
+      "Archaon the Everchosen",
+      "Be’lakor, the Dark Master",
+      "Gaunt Summoner",
+      "Eternus",
+      "Wilderfiend",
+      "Nexus Chaotica"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Gaunt Summoner",
+    "guideAbility": "Divert Realmgate"
+  },
+  {
+    "faction": "Soulblight Gravelords",
+    "formation": "Legion of Shyish",
+    "units": [
+      "Nagash, Supreme Lord of the Undead",
+      "Mannfred von Carstein, Mortarch of Night",
+      "Prince Vhordrai",
+      "Barrow Knights",
+      "Mortis Engine",
+      "Revenant Draconith"
+    ],
+    "guidePhase": "shooting",
+    "guideUnit": "Mortis Engine",
+    "guideAbility": "Wave of Power"
+  },
+  {
+    "faction": "Gloomspite Gitz",
+    "formation": "Troggherd",
+    "units": [
+      "Skragrott, the Loonking",
+      "Trugg the Troggoth King",
+      "Webspinner Shaman on Arachnarok Spider",
+      "Loonsmasha Fanatics",
+      "Sunsteala Wheelas",
+      "Doom Diver Catapult"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Trugg the Troggoth King",
+    "guideAbility": "Malfunctioning Leystone"
+  }
+]

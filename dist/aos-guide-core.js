@@ -304,6 +304,8 @@
  // original starter entries as a safe fallback during mixed-cache deployment.
  const foundation=typeof module!=='undefined'&&module.exports?require('./aos-foundation-abilities.js'):root.WarPlannerAosFoundationAbilities;
  if(foundation)for(const [name,rows] of Object.entries(foundation.units))unitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:foundation.reviewedOn}));
+ const second=typeof module!=='undefined'&&module.exports?require('./aos-second-abilities.js'):root.WarPlannerAosSecondAbilities;
+ if(second)for(const [name,rows] of Object.entries(second.units))unitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:second.reviewedOn}));
  const unitAbilityNames={
   'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
   'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
@@ -315,10 +317,13 @@
   'heralds':'Heralds of Righteousness / Dispersed Formation','loreseekers':'Indomitable Loreseekers'
  };
  const unitFactions=Object.fromEntries(index.units.filter(u=>Object.hasOwn(unitRules,u.name)).map(u=>[u.name,u.faction]));
+ // Shared names are scoped to the faction whose reference was reviewed.
+ if(second)Object.assign(unitFactions,second.unitFactions);
+ const unitSources=Object.fromEntries(index.units.map(u=>[u.faction+':'+u.name,u.sourceUrl]));
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));
-  for(const u of army.units){if(unitFactions[u.name]!==army.faction)continue;for(const r of unitRules[u.name]||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:r.abilityName||unitAbilityNames[r.id]||r.title,...(r.limitScope==='unit'?{limitId:r.id+':'+u.id}:{}),type:r.type==='Core rule'?'Unit ability':r.type,source:factionUrls[army.faction]+slug(u.name)});}
+  for(const u of army.units){if(unitFactions[u.name]!==army.faction)continue;for(const r of unitRules[u.name]||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:r.abilityName||unitAbilityNames[r.id]||r.title,...(r.limitScope==='unit'?{limitId:r.id+':'+u.id}:{}),type:r.type==='Core rule'?'Unit ability':r.type,source:unitSources[army.faction+':'+u.name]||factionUrls[army.faction]+slug(u.name)});}
   return result;
  }
  function cards(army,session){return allCards(army).filter(r=>(r.phase===session.phase||(r.phases||[]).includes(session.phase))&&(r.owner==='any'||r.owner===session.turn)&&(!r.lastTurn||session.slot===1));}
