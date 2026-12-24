@@ -1,0 +1,791 @@
+{
+  "reviewedOn": "2026-12-24 UTC",
+  "scope": "77 currently indexed units; community reference review, not complete battletomes or official-PDF audit.",
+  "units": [
+    {
+      "unit": "Tahlia Vedra, Lioness of the Parch",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Tahlia-Vedra-Lioness-of-the-Parch",
+      "sha256": "0eb7159882b866b1cb085b6a35286ad70dd72e6fd1bf5234be47ee61f04177da",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "LEAD FROM THE FRONT",
+        "PARALYSING VENOM",
+        "COMBAT TACTICIAN"
+      ]
+    },
+    {
+      "unit": "Freeguild Marshal and Relic Envoy",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Marshal-and-Relic-Envoy",
+      "sha256": "deec290480d683ceb8724e41704e5cc7411c3bc985a8a37b19c8eab5dbe01824",
+      "abilities": [
+        "ATTENDANT RELIC ENVOY",
+        "FRONT-LINE COMMANDER"
+      ]
+    },
+    {
+      "unit": "Freeguild Cavalier-Marshal",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Cavalier-Marshal",
+      "sha256": "3c79c68aa737062bdc06e2ede13e05babfddc898f94216eb75f11210557d08c9",
+      "abilities": [
+        "’FOR SIGMAR! FOR GLORY!’",
+        "RUN DOWN THE FOE"
+      ]
+    },
+    {
+      "unit": "Alchemite Warforger",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Alchemite-Warforger",
+      "sha256": "51fd41ec238073ef0ce4945160ab1c056058fc9d2b608e76a32adf8f8b016cd7",
+      "abilities": [
+        "RUNIC CRUCIBLE"
+      ]
+    },
+    {
+      "unit": "Amethyst Knellmage",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Amethyst-Knellmage",
+      "sha256": "ea3a2d608f52626808d9fb3a435d4fb1af880551789c04bbb29c93dcdb066f8a",
+      "abilities": [
+        "DEATHLY CANDLELIGHT",
+        "OMINOUS PRESENCE"
+      ]
+    },
+    {
+      "unit": "Aqshian Pyrocaster",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Aqshian-Pyrocaster",
+      "sha256": "820dce12e86a3e412e9a5d5ac23f311dada8eb103486aaf000d88416447ed16f",
+      "abilities": [
+        "INCANDESCENT INCINERATION",
+        "THE FLAMES OF AQSHY"
+      ]
+    },
+    {
+      "unit": "Fusil-Major on Ogor Warhulk",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Fusil-Major-on-Ogor-Warhulk",
+      "sha256": "c468e8b4902f53f7edcd243572bea66100e26a9a9b44d6eced982bebd3431eac",
+      "abilities": [
+        "COORDINATE ATTACKS"
+      ]
+    },
+    {
+      "unit": "Galen and Doralia ven Denst",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Galen-and-Doralia-ven-Denst",
+      "sha256": "6f5e4c4f5b5238198ec94be2ee6493eef9de50cae4295c0812ddfac63e20d1e6",
+      "abilities": [
+        "GUARDIAN AND MENTOR",
+        "WEAPONS OF BANISHMENT"
+      ]
+    },
+    {
+      "unit": "Jorvan Kreel, Heir of the Kraken",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Jorvan-Kreel-Heir-of-the-Kraken-1",
+      "sha256": "87236b3e7ac03fb2c247d98698827be3c2b60ce6a76ab21d2e73f4f0d8e76c22",
+      "abilities": [
+        "PROWLING ASH PANTHER",
+        "HARRYING ATTACKS",
+        "FLUID COMBAT STYLE"
+      ]
+    },
+    {
+      "unit": "Pontifex Zenestra, Matriarch of the Great Wheel",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Pontifex-Zenestra-Matriarch-of-the-Great-Wheel",
+      "sha256": "1be3c5bdde7a6acbb86be93be23f521cf8957da575b70f7375fcb8c89e9901c1",
+      "abilities": [
+        "THE GREAT WHEEL TURNS",
+        "VESSEL OF SIGMAR"
+      ]
+    },
+    {
+      "unit": "Callis and Toll",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Callis-and-Toll",
+      "sha256": "8e08fe811f80ea2b7ae27adaec5d7e93ea6e4f5dd53376039b713d9157382441",
+      "abilities": [
+        "RELENTLESS HUNTERS",
+        "RIGHT TOOLS FOR THE JOB"
+      ]
+    },
+    {
+      "unit": "Freeguild Marshal on Griffon",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Marshal-on-Griffon",
+      "sha256": "c860087a467adb080bfbcaa4555897b36b84de429eef511f3e6585251bbceee1",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "PIERCING BLOODROAR",
+        "TACTICAL ACUMEN"
+      ]
+    },
+    {
+      "unit": "Freeguild Cavaliers",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Cavaliers",
+      "sha256": "a2ed03a751674c25d225046fec6322c64b850e126dbe529775008e2bd70af437",
+      "abilities": [
+        "STORM OF STEEL"
+      ]
+    },
+    {
+      "unit": "Freeguild Command Corps Adjutants",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Command-Corps-Adjutants",
+      "sha256": "aa66eea9d19ac8ee22046fb1fd10be5484b1e7830af91af4b7b9761f3a2112a9",
+      "abilities": [
+        "FREEGUILD ADJUTANTS"
+      ]
+    },
+    {
+      "unit": "Freeguild Command Corps Auxiliaries",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Command-Corps-Auxiliaries",
+      "sha256": "93ac8c6ad13d3764564aff725228d87e5bd5f793329f0ee5765417b7c45296a7",
+      "abilities": [
+        "SEIZE THE SOULS",
+        "FIELD SURGERY"
+      ]
+    },
+    {
+      "unit": "Freeguild Command Corps Whisperblade",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Command-Corps-Whisperblade-1",
+      "sha256": "c8abe0c3d75c162cf064cbfb569458ed8802911e4168596a1cd24e4f7626ea24",
+      "abilities": [
+        "LURKING SPYMASTER"
+      ]
+    },
+    {
+      "unit": "Freeguild Fusiliers",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Fusiliers",
+      "sha256": "3227e6ed5577e415b071f086db58422c6e2d757b5298180fa1e4f5a1a6fea791",
+      "abilities": [
+        "FORTIFIED POSITION",
+        "BLACKPOWDER SQUIRE"
+      ]
+    },
+    {
+      "unit": "Freeguild Grenadiers",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Grenadiers-1",
+      "sha256": "0f9540ea6693013d0aca641d5725ff112bbf73b1ab357b6363032e9a98026724",
+      "abilities": [
+        "CINDERS AND ASHES"
+      ]
+    },
+    {
+      "unit": "Freeguild Steelhelms",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Steelhelms",
+      "sha256": "94a8aa5c9a6854bcdac4dd7fc21409dad5b7712c226ac7d67216622f2f577d32",
+      "abilities": [
+        "STEEL OF HELM AND HEART"
+      ]
+    },
+    {
+      "unit": "Freeguild Gallants",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Gallants-1",
+      "sha256": "82a6e2f42c6f9215c61e3ae5c132744d361f829a43984cdba7138c1734c26ed5",
+      "abilities": [
+        "NOT ONE STEP BACK",
+        "BREAK THEM UPON THE WALLS"
+      ]
+    },
+    {
+      "unit": "Toll’s Companions",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Toll-s-Companions",
+      "sha256": "22a28414e653d3c9daa5388b91bda338b65798e9729812214f8c115149bbc671",
+      "abilities": [
+        "HIDDEN AGENTS",
+        "EMERGE FROM THE SHADOWS",
+        "SAVIOURS OF CINDERFALL"
+      ]
+    },
+    {
+      "unit": "Wildercorps Hunters",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Wildercorps-Hunters",
+      "sha256": "0fd3d2cb94e1a958f73d837b53452c4b09a426b9a9a6332e25eb972ac95b3fac",
+      "abilities": [
+        "EXPERT PATHFINDERS",
+        "PREPARED ARRIVAL"
+      ]
+    },
+    {
+      "unit": "Flagellants",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Flagellants",
+      "sha256": "a61e1543ed09b2f7432b4e34417bb1c8fe63afcbe49d06ab32b23528a492f4a0",
+      "abilities": [
+        "GLORIOUS MARTYRS"
+      ]
+    },
+    {
+      "unit": "Ironweld Great Cannon",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Ironweld-Great-Cannon",
+      "sha256": "ac9ae1fca006b0000ab10bc082e17f4bd6da655bd916aa56d03ff246e1d614a5",
+      "abilities": [
+        "RELENTLESS BOMBARDMENT"
+      ]
+    },
+    {
+      "unit": "Cannonade Cogfort",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Cannonade-Cogfort",
+      "sha256": "cfe231f881a22b503a4cd840a123fce455ab4f4d0c932ea48e44dfc3d83c7af3",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "FULL POWER!",
+        "OVERHEATING",
+        "SPECIAL AMMUNITION"
+      ]
+    },
+    {
+      "unit": "Conqueror Cogfort",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Conqueror-Cogfort",
+      "sha256": "90722a9088851c4e498054518477d1759e105f92c6d2976d3298568aad9c9a90",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "ALL ABOARD!",
+        "OVERHEATING",
+        "FULL CHARGE!",
+        "SALLY FORTH"
+      ]
+    },
+    {
+      "unit": "Immolator Cogfort",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Immolator-Cogfort",
+      "sha256": "f7a91b9205eaf3d3748d9b248b6fb9ce78be7c4430387c61ec15214e20898958",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "POWER TO MAXIMUM!",
+        "OVERHEATING"
+      ]
+    },
+    {
+      "unit": "Linebreaker Cogfort",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Linebreaker-Cogfort",
+      "sha256": "3d61acba0f7ea032c55faaa03eabc212af4f74f958f0ed888bf96b8092a1bdd2",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "RIDE TO GLORY",
+        "VENTURE FORTH",
+        "OUTPUT TO MAXIMUM!",
+        "OVERHEATING"
+      ]
+    },
+    {
+      "unit": "Mallus Forgepriest",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Mallus-Forgepriest-1",
+      "sha256": "02b90bb91f05a29f5f93b80bdf9a44a8b2f56c22f3785f59c7f2f2b88f6612e2",
+      "abilities": [
+        "CONSECRATE THE LAND"
+      ]
+    },
+    {
+      "unit": "Dawners Triumph",
+      "faction": "Cities of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Dawners-Triumph",
+      "sha256": "dcfae5526346e8fa1864d6402cf7ea7fbd9403141682d1399af710e6615bdb46",
+      "abilities": [
+        "HAULED TO WAR",
+        "FURY OF THE FAITHFUL"
+      ]
+    },
+    {
+      "unit": "Alarielle the Everqueen",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Alarielle-the-Everqueen",
+      "sha256": "644c1b4dbe63c8086e295f8ff24ae62113e54ea04bac122f4b1fd6f5d7dfa592",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "SEASONS OF WAR",
+        "LIFEBLOOM",
+        "METAMORPHOSIS",
+        "THE GODDESS OF LIFE",
+        "LIVING BATTERING RAM"
+      ]
+    },
+    {
+      "unit": "Belthanos, First Thorn of Kurnoth",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Belthanos-First-Thorn-of-Kurnoth",
+      "sha256": "dcc16a56cece596e0b9a036c58606751d15bb0790c1140d12a6dce9a123ee839",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "KURNOTHI WAR-HORN",
+        "HUNTMASTER’S STRIKE",
+        "RHYTHM OF THE CHASE"
+      ]
+    },
+    {
+      "unit": "The Lady of Vines",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/The-Lady-of-Vines",
+      "sha256": "b3a417610fd4e3da7273f87bca73429f60321f3460191933245ef3d37fb0212d",
+      "abilities": [
+        "HAND OF THE EVERQUEEN",
+        "PROTECTION OF THE EVERQUEEN",
+        "VERDIAN CROWN"
+      ]
+    },
+    {
+      "unit": "Drycha Hamadreth",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Drycha-Hamadreth",
+      "sha256": "176d7a3787ed320fba6edfa210728536406cd42355b4743166b12619b7b1ab18",
+      "abilities": [
+        "TERROR OF THE DEEP WOODS",
+        "ENRAGE THE SPITES",
+        "MERCILESS AMBUSH"
+      ]
+    },
+    {
+      "unit": "Spirit of Durthu",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Spirit-of-Durthu",
+      "sha256": "39dfb09ef982e1625fcb394cbd4013eb038a0b2e6bff96a03bffd76d2b7e08e1",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "GUARDIAN OF THE GLADES",
+        "GROUNDSHAKER"
+      ]
+    },
+    {
+      "unit": "Treelord Ancient",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Treelord-Ancient",
+      "sha256": "76527b1cfc57956b36daf99aea3650df5d20a6f92f0cc02ef17e8a29c42cadb8",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "AWAKEN SLUMBERING SPIRITS",
+        "ELDEST OF ELDERS"
+      ]
+    },
+    {
+      "unit": "Treelord",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Treelord",
+      "sha256": "781c27eb6ac7fbafad121aa6c0f70a994156cc7ec6c9a701e19520320f2cc7f2",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "LASH AND TANGLE",
+        "STRANGLING GRASP"
+      ]
+    },
+    {
+      "unit": "Warsong Revenant",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Warsong-Revenant",
+      "sha256": "bd592064077d6ed2f31376e0f083407306ddb19f362877c9146be975042cd4a8",
+      "abilities": [
+        "ALARIELLE’S SONG",
+        "ROUSING ACCOMPANIMENT"
+      ]
+    },
+    {
+      "unit": "Branchwych",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Branchwych",
+      "sha256": "719903870f6e8a4d0a5ea8bb2027d2a35fe1e52d216a4f1313e5a85275c8d8e6",
+      "abilities": [
+        "SLAY THE TRESPASSERS!"
+      ]
+    },
+    {
+      "unit": "Arch-Revenant",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Arch-Revenant",
+      "sha256": "92e9da6e7387ec2876c6ba2f4de9c13a0305fc08a5fb0c95183ca24d67d2b751",
+      "abilities": [
+        "GOSSAMID COMMANDER",
+        "FIGHT AND FLY"
+      ]
+    },
+    {
+      "unit": "Grove Guardian",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Grove-Guardian",
+      "sha256": "6b9adf5be9525741de40893f88bf6a8287c697abfc5be8b820a1038b1a03d16a",
+      "abilities": [
+        "SOULSHRIEK",
+        "REGENESIS"
+      ]
+    },
+    {
+      "unit": "Kelthannor, the Forest Prince",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Kelthannor-the-Forest-Prince",
+      "sha256": "d54ee3656c00a4c9d08a8c1a39917c08f1053b52218569b65fe7bf67a24a3a18",
+      "abilities": [
+        "CLARION OF THE FOREST PRINCE",
+        "DEBILITATING SHOT"
+      ]
+    },
+    {
+      "unit": "Dryads",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Dryads",
+      "sha256": "e8fea512965f39bfb9bc18df8b04b1bfeaa348e1138d38ea8454be94a41d0fd1",
+      "abilities": [
+        "ONE WITH THE FOREST"
+      ]
+    },
+    {
+      "unit": "Tree-Revenants",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Tree-Revenants",
+      "sha256": "a66019508e4a58d1e3d7af5f5c9a87fd905b1477e8e789e4852b5c2473b39ca7",
+      "abilities": [
+        "WARRIORS OF THE WOODS"
+      ]
+    },
+    {
+      "unit": "Spite-Revenants",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Spite-Revenants",
+      "sha256": "135db95299b505215f4366f58cff19cd4e050e383d12baa74aa0218b60c98427",
+      "abilities": [
+        "SHADOWCREEP"
+      ]
+    },
+    {
+      "unit": "Gossamid Archers",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Gossamid-Archers",
+      "sha256": "9d4f437034ab1e831c48d78d2f461ea138312335f0d8121f09331004afb48bf7",
+      "abilities": [
+        "FOREST FIGHTERS",
+        "ZEPHYRSPITES"
+      ]
+    },
+    {
+      "unit": "Kurnoth Hunters with Greatbows",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Kurnoth-Hunters-with-Greatbows",
+      "sha256": "57f29ad8e406d60b4971654e886c8de85e833988850d3b3953e2a32b7935d381",
+      "abilities": [
+        "HUNTER’S ENDURANCE",
+        "STEADY AIM"
+      ]
+    },
+    {
+      "unit": "Kurnoth Hunters with Greatscythes",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Kurnoth-Hunters-with-Greatscythes",
+      "sha256": "e8b926a36ee782da5c2496a1d76dc8327892a08b42c13c3125ddb5baf7720f87",
+      "abilities": [
+        "HUNTER’S ENDURANCE",
+        "TANGLETHORN THICKETS"
+      ]
+    },
+    {
+      "unit": "Kurnoth Hunters with Greatswords",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Kurnoth-Hunters-with-Greatswords",
+      "sha256": "896f68a96057ba54391a59938a456fd53f7a81650dad21c1cd49b1b7b9f40f64",
+      "abilities": [
+        "HUNTER’S ENDURANCE",
+        "CRASHING IMPACT"
+      ]
+    },
+    {
+      "unit": "Revenant Seekers",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Revenant-Seekers",
+      "sha256": "d2e6b88a43eabc7152a6cebfe092b3c886457c2d53b2877a67f1a5c96fe2cc27",
+      "abilities": [
+        "FOREST FIGHTERS",
+        "DEAFENING DRONE"
+      ]
+    },
+    {
+      "unit": "Spiterider Lancers",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Spiterider-Lancers",
+      "sha256": "6712a9de0b57fc1fbe32d705cb0cd29824fbfa48b3cce656cf6871fb96659e97",
+      "abilities": [
+        "FOREST FIGHTERS",
+        "STRIKE AND FADE"
+      ]
+    },
+    {
+      "unit": "Awakened Wyldwood",
+      "faction": "Sylvaneth",
+      "source": "https://wahapedia.ru/aos4/factions/sylvaneth/Awakened-Wyldwood",
+      "sha256": "c901d6885ab4ef3e03602f280e1d4eee4b5fcce8ae9c341f65b0d2f5e850eb21",
+      "abilities": [
+        "BUDDING FORESTS",
+        "EVER GROWING",
+        "VENGEFUL FOREST SPIRITS"
+      ]
+    },
+    {
+      "unit": "Archmage Teclis and Celennar, Spirit of Hysh",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Archmage-Teclis-and-Celennar-Spirit-of-Hysh",
+      "sha256": "363306fe61ec5a9f4989977ca3a0e26d2ea1e1654a6960130c84630b61b22be5",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "AURA OF CELENNAR",
+        "ARCHMAGE",
+        "THE LIGHT OF TRUTH",
+        "DISCS OF THE AELEMENTIRI"
+      ]
+    },
+    {
+      "unit": "The Light of Eltharion",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/The-Light-of-Eltharion",
+      "sha256": "2fd9d05408cabba30ab42ebc84e81469361ca0af316743b96523b695ddd2ca59",
+      "abilities": [
+        "SUPREME SWORDMASTER",
+        "VALOROUS INTERVENTION"
+      ]
+    },
+    {
+      "unit": "Avalenor, The Stoneheart King",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Avalenor-The-Stoneheart-King",
+      "sha256": "1d368b5533fec33943c23223482ed167d114da16b3ffc5cc34aa3e4a67c8a72d",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "CALL OF THE MOUNTAINS",
+        "WITH THE FORCE OF A LANDSLIDE",
+        "UNBREAKABLE BULWARK"
+      ]
+    },
+    {
+      "unit": "Sevireth, Lord of the Seventh Wind",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Sevireth-Lord-of-the-Seventh-Wind",
+      "sha256": "659caf11c9e0d75c872995c0bcbe5693d07b4c20ee378c4c2a517951396117ab",
+      "abilities": [
+        "CALL OF THE WINDS",
+        "SPIRIT OF THE WIND",
+        "SEARING DESERT WINDS"
+      ]
+    },
+    {
+      "unit": "Alarith Spirit of the Mountain",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Alarith-Spirit-of-the-Mountain",
+      "sha256": "1ec6f4fdb0fd4a05b2dc923c897e666befe0d8b913c1c20547c888c5c94ffb83",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WITH THE FORCE OF A LANDSLIDE",
+        "RAIN OF STONE"
+      ]
+    },
+    {
+      "unit": "Hurakan Spirit of the Wind",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Hurakan-Spirit-of-the-Wind",
+      "sha256": "e69fb69ec0773ebe465a2342cc050f9b68c4f221407acda21648ec4c3ad1558f",
+      "abilities": [
+        "HUNTERS OF MAJESTIC BEASTS",
+        "SPIRIT OF THE WIND",
+        "HURRICANE WINDS"
+      ]
+    },
+    {
+      "unit": "Lyrior Uthralle, Warden of Ymetrica",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Lyrior-Uthralle-Warden-of-Ymetrica",
+      "sha256": "5b1532dc736cb1166a76ce0688986f9ac535a1581e75c4ff4f62c6a4b3c4f7f5",
+      "abilities": [
+        "CHAMPION OF THE LORD PHOENIX",
+        "FOCUSED FURY"
+      ]
+    },
+    {
+      "unit": "Ellania and Ellathor, Eclipsian Warsages",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Ellania-and-Ellathor-Eclipsian-Warsages",
+      "sha256": "d3cfefa866d37c07c20e62b7092749b377dba563d91395b665c10d7ed1a44c61",
+      "abilities": [
+        "EQUAL PRODIGIES",
+        "SUDDEN TRANSLOCATION",
+        "TOTAL ECLIPSE"
+      ]
+    },
+    {
+      "unit": "Alarith Stonemage",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Alarith-Stonemage",
+      "sha256": "1534eaf9aef50a3eb824008060c211af6c6f0bd6979a552f4ac2c2333a56e44a",
+      "abilities": [
+        "STRENGTH OF STONE",
+        "RAISE THE EARTH"
+      ]
+    },
+    {
+      "unit": "Hurakan Windmage",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Hurakan-Windmage",
+      "sha256": "06aa8cd7a523769f27683d97c5c0ae4f127aef7e7f5466c45b3ccfb63375cc49",
+      "abilities": [
+        "WINDLEAP",
+        "TRANSPORTING VORTEX"
+      ]
+    },
+    {
+      "unit": "Scinari Cathallar",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scinari-Cathallar",
+      "sha256": "1c377c3638b01c3b7de2a265a1e0851d63223dd4aa94b47af31af8b2ab33d4c3",
+      "abilities": [
+        "DARKNESS OF THE SOUL"
+      ]
+    },
+    {
+      "unit": "Scinari Calligrave",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scinari-Calligrave",
+      "sha256": "14d8c9787558cc1305e7194ca52d1089246db110568a3eeb0172a26d34a37142",
+      "abilities": [
+        "REALMSCRIBE"
+      ]
+    },
+    {
+      "unit": "Scinari Enlightener",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scinari-Enlightener",
+      "sha256": "66601815feb412076ed305c5a128866a38b26f8b8f4a87b5bdcb0c2c69f7f732",
+      "abilities": [
+        "RUNE OF ENTHLAI",
+        "CLARITY OF THOUGHT"
+      ]
+    },
+    {
+      "unit": "Scinari Loreseeker",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scinari-Loreseeker",
+      "sha256": "a4b4ed9085c9e19503caae3d562a6f94a92974faeac7ac2211976928f0d17ec3",
+      "abilities": [
+        "INDEPENDENT OPERATIVE",
+        "ARCANE DISCOVERY"
+      ]
+    },
+    {
+      "unit": "Vanari Bannerblade",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Bannerblade",
+      "sha256": "7264bab97b062866e56bc1f460f1db17bf8e53dbe0c69b4ee9a41f315824b95d",
+      "abilities": [
+        "WORLD BANNER"
+      ]
+    },
+    {
+      "unit": "Vanari Lord Regent",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Lord-Regent",
+      "sha256": "356f8db17a8938456bd4458fcb322609e8846f51725011d7eb9ac09710ca333c",
+      "abilities": [
+        "SHINING EXAMPLE",
+        "WALL OF BLADES"
+      ]
+    },
+    {
+      "unit": "Vanari Lord Regent on Lightcourser",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Lord-Regent-on-Lightcourser",
+      "sha256": "33bdb06263ec2d4a92516d435260ee37c09499695236d63e92b82ec9a1a530fe",
+      "abilities": [
+        "LEAD THE CHARGE",
+        "PUREST AETHERQUARTZ"
+      ]
+    },
+    {
+      "unit": "Alarith Stoneguard",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Alarith-Stoneguard",
+      "sha256": "7e9ba569df4f0885dc556981e5b20e3881df9d7b0641ff78ae23388e81f0246c",
+      "abilities": [
+        "FORTITUDE OF THE EARTH"
+      ]
+    },
+    {
+      "unit": "Vanari Auralan Sentinels",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Auralan-Sentinels",
+      "sha256": "8d9f6ffd6851380dfd0d92e81953a855b77fc2bd827f7a14166a604a7108a97e",
+      "abilities": [
+        "LOFTED SHOTS"
+      ]
+    },
+    {
+      "unit": "Vanari Auralan Wardens",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Auralan-Wardens",
+      "sha256": "eb5948970db5c9ea105488ddb47ff67ba6b5947706899cf037d09d82aa241778",
+      "abilities": [
+        "ANTICIPATED STRIKE"
+      ]
+    },
+    {
+      "unit": "Vanari Bladelords",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Bladelords",
+      "sha256": "9e088653b3b3b25189f88f54ed1522ae474c4299b1e092ad8bdfd130977534f9",
+      "abilities": [
+        "GUARDIANS OF THE SCINARI",
+        "MASTERS OF COMBAT"
+      ]
+    },
+    {
+      "unit": "Vanari Dawnriders",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Dawnriders",
+      "sha256": "c66a7288110b9f2eb1a6509c2abcde599edd2e23d7bcd7d421b81d5e79e13788",
+      "abilities": [
+        "DAWNRIDER CHARGE"
+      ]
+    },
+    {
+      "unit": "Hurakan Windchargers",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Hurakan-Windchargers",
+      "sha256": "23fe8f455d3ab86520b24dad1fd2327fc7e2c6c1a1c2173c888dbbe3e7b2b220",
+      "abilities": [
+        "GUIDED BY THE WINDS"
+      ]
+    },
+    {
+      "unit": "Vanari Starshard Ballista",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Starshard-Ballista",
+      "sha256": "aa011be3bc43558dbf392e2977d9b49d9dbd216987d7f4ca0fade7570458c1bf",
+      "abilities": [
+        "SCRYHAWKS",
+        "BLINDING BOLTS"
+      ]
+    },
+    {
+      "unit": "Shrine Luminor",
+      "faction": "Lumineth Realm-lords",
+      "source": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Shrine-Luminor",
+      "sha256": "46eb5b33dd6c43514e6055efe5da6d55987a96bb9dbb1808f76d529be0c205f9",
+      "abilities": [
+        "CLEANSING RITUALS",
+        "SHRINE GUARDIAN",
+        "ENTER THE SHRINE",
+        "EXIT THE SHRINE"
+      ]
+    }
+  ]
+}

@@ -306,6 +306,8 @@
  if(foundation)for(const [name,rows] of Object.entries(foundation.units))unitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:foundation.reviewedOn}));
  const second=typeof module!=='undefined'&&module.exports?require('./aos-second-abilities.js'):root.WarPlannerAosSecondAbilities;
  if(second)for(const [name,rows] of Object.entries(second.units))unitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:second.reviewedOn}));
+ const order=typeof module!=='undefined'&&module.exports?require('./aos-order-abilities.js'):root.WarPlannerAosOrderAbilities;
+ if(order)for(const [name,rows] of Object.entries(order.units))unitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:order.reviewedOn}));
  const unitAbilityNames={
   'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
   'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
@@ -319,6 +321,7 @@
  const unitFactions=Object.fromEntries(index.units.filter(u=>Object.hasOwn(unitRules,u.name)).map(u=>[u.name,u.faction]));
  // Shared names are scoped to the faction whose reference was reviewed.
  if(second)Object.assign(unitFactions,second.unitFactions);
+ if(order)Object.assign(unitFactions,order.unitFactions);
  const unitSources=Object.fromEntries(index.units.map(u=>[u.faction+':'+u.name,u.sourceUrl]));
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){

@@ -189,3 +189,7 @@ Seraphon and Stormcast Eternals unit reminders use original concise study summar
 ### Further AoS pilot unit summaries
 
 Slaves to Darkness, Soulblight Gravelords and Gloomspite Gitz now have original study summaries for the 95 units in their current pilot indexes. Individual AoS 4 Wahapedia references were checked on 24 December 2026 UTC. See the [coverage inventory](reports/aos-second-unit-coverage.json) and [review scope](reports/aos-second-expansion.md). This is partial battletome coverage, not an official-PDF audit or a change to source-licensing qualifications. No source prose, lore, imagery, points or full profiles are imported by this expansion.
+
+### Expanded Order pilot unit summaries
+
+Cities of Sigmar, Sylvaneth and Lumineth Realm-lords have original study summaries for the 77 units in their current pilot indexes. Individual AoS 4 Wahapedia references were reviewed on 24 December 2026 UTC. See the [coverage inventory](reports/aos-order-unit-coverage.json) and [review scope](reports/aos-order-unit-expansion.md). These are partial battletome study summaries, not an official-PDF audit or licensing clearance. No raw source prose, lore, images, points or complete profiles are imported by this expansion.

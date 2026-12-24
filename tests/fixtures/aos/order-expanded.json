@@ -1,0 +1,47 @@
+[
+  {
+    "faction": "Cities of Sigmar",
+    "formation": "Dawnbringer Crusade",
+    "units": [
+      "Tahlia Vedra, Lioness of the Parch",
+      "Freeguild Marshal and Relic Envoy",
+      "Amethyst Knellmage",
+      "Conqueror Cogfort",
+      "Freeguild Command Corps Auxiliaries",
+      "Dawners Triumph"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Amethyst Knellmage",
+    "guideAbility": "Deathly Candlelight"
+  },
+  {
+    "faction": "Sylvaneth",
+    "formation": "Lords of the Clan",
+    "units": [
+      "Alarielle the Everqueen",
+      "Belthanos, First Thorn of Kurnoth",
+      "The Lady of Vines",
+      "Grove Guardian",
+      "Kurnoth Hunters with Greatbows",
+      "Spiterider Lancers"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Grove Guardian",
+    "guideAbility": "Regenesis"
+  },
+  {
+    "faction": "Lumineth Realm-lords",
+    "formation": "Vanari Battlehost",
+    "units": [
+      "Archmage Teclis and Celennar, Spirit of Hysh",
+      "The Light of Eltharion",
+      "Sevireth, Lord of the Seventh Wind",
+      "Scinari Enlightener",
+      "Hurakan Windmage",
+      "Shrine Luminor"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Hurakan Windmage",
+    "guideAbility": "Transporting Vortex"
+  }
+]
