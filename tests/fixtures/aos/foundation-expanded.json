@@ -1,0 +1,32 @@
+[
+  {
+    "faction": "Seraphon",
+    "formation": "Swiftfeather Warhost",
+    "units": [
+      "Lord Kroak",
+      "Skink Starseer",
+      "Saurus Scar-Veteran on Aggradon",
+      "Hunters of Huanchi",
+      "Bastiladon with Solar Engine",
+      "Engine of the Gods"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Skink Starseer",
+    "guideAbility": "Astral Revelation"
+  },
+  {
+    "faction": "Stormcast Eternals",
+    "formation": "Thunderhead Host",
+    "units": [
+      "Krondys, Son of Dracothion",
+      "Ionus Cryptborn, Warden of Lost Souls",
+      "Iridan the Witness",
+      "Lord-Terminos",
+      "Knight-Draconis",
+      "Annihilators with Meteoric Grandhammers"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Krondys, Son of Dracothion",
+    "guideAbility": "Atavistic Tempest"
+  }
+]

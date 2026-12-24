@@ -300,6 +300,10 @@
   'Beast-skewer Killbow':[card('kb-skewer','Skewering Bolts','shooting','For the rest of the turn, this unit’s Beast-skewer Bolts have Damage 6 against Monster targets.',{owner:'you',frequency:'Once per turn, army'}),card('kb-bow-pick','Pick ’Em Off','shooting','If this unit has neither moved nor been set up this turn, its shooting attacks gain +1 to hit for the rest of the turn.',{owner:'you'})]
  });
 
+ // Expanded unit data is separate from the phase/session engine. Retain the
+ // original starter entries as a safe fallback during mixed-cache deployment.
+ const foundation=typeof module!=='undefined'&&module.exports?require('./aos-foundation-abilities.js'):root.WarPlannerAosFoundationAbilities;
+ if(foundation)for(const [name,rows] of Object.entries(foundation.units))unitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:foundation.reviewedOn}));
  const unitAbilityNames={
   'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
   'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
@@ -314,7 +318,7 @@
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));
-  for(const u of army.units){if(unitFactions[u.name]!==army.faction)continue;for(const r of unitRules[u.name]||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:unitAbilityNames[r.id]||r.abilityName||r.title,...(r.limitScope==='unit'?{limitId:r.id+':'+u.id}:{}),type:r.type==='Core rule'?'Unit ability':r.type,source:factionUrls[army.faction]+slug(u.name)});}
+  for(const u of army.units){if(unitFactions[u.name]!==army.faction)continue;for(const r of unitRules[u.name]||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:r.abilityName||unitAbilityNames[r.id]||r.title,...(r.limitScope==='unit'?{limitId:r.id+':'+u.id}:{}),type:r.type==='Core rule'?'Unit ability':r.type,source:factionUrls[army.faction]+slug(u.name)});}
   return result;
  }
  function cards(army,session){return allCards(army).filter(r=>(r.phase===session.phase||(r.phases||[]).includes(session.phase))&&(r.owner==='any'||r.owner===session.turn)&&(!r.lastTurn||session.slot===1));}

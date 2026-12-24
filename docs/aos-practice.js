@@ -9,12 +9,12 @@
  const signature=s=>normalize(s).toLowerCase().replace(/[^a-z0-9]/g,'');
  const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  const patternCache=new WeakMap();
- const aliases=['Slann','Starmaster','Starmasters','Kroxigor','Liberator','Liberators','Astrolith Bearer','Astrolith','Skink','Skinks','Saurus Oldblood','Oldblood','Carnosaur','Carnosaurs','Aggradon','Aggradons','Realmshaper','Engine','Vindictor','Vindictors','Relictor','Annihilator','Annihilators','Prosecutor','Prosecutors','Knight-Arcanum','Arcanum','Squig Herder','Squig Herders','Cave Squig','Cave Squigs','Dawnrider','Dawnriders','Wardens','Sentinels','Bladelord','Bladelords','Stoneguard','Cathallar','Steelhelm','Steelhelms','Fusilier','Fusiliers','Cavalier','Cavaliers','Warforger','Great Cannon','Blackpowder Squire','Clanrat','Clanrats','Rat Ogor','Rat Ogors','Chainrasp','Chainrasps','Gore-grunta','Gore-gruntas','Ardboy','Ardboyz','Boltboy','Boltboyz','Man-skewer','Beast-skewer','Killbow','Pot-grot','Stab-grot','Klutcha-grot','Gutrippa','Gutrippaz'];
+ const aliases=['Slann','Starmaster','Starmasters','Kroxigor','Liberator','Liberators','Astrolith Bearer','Astrolith','Skink','Skinks','Saurus Oldblood','Oldblood','Carnosaur','Carnosaurs','Aggradon','Aggradons','Realmshaper','Engine','Vindictor','Vindictors','Relictor','Annihilator','Annihilators','Prosecutor','Prosecutors','Knight-Arcanum','Arcanum','Squig Herder','Squig Herders','Cave Squig','Cave Squigs','Dawnrider','Dawnriders','Wardens','Sentinels','Bladelord','Bladelords','Stoneguard','Cathallar','Steelhelm','Steelhelms','Fusilier','Fusiliers','Cavalier','Cavaliers','Warforger','Great Cannon','Blackpowder Squire','Clanrat','Clanrats','Rat Ogor','Rat Ogors','Chainrasp','Chainrasps','Gore-grunta','Gore-gruntas','Ardboy','Ardboyz','Boltboy','Boltboyz','Man-skewer','Beast-skewer','Killbow','Pot-grot','Stab-grot','Klutcha-grot','Gutrippa','Gutrippaz','Kroak','Warspawned','Scar-Veteran','Troglodon','Troglodons','Starpriest','Starseer','Raptadon','Raptadons','Huanchi','Terrawing','Terrawings','Terradon','Terradons','Ripperdactyl','Ripperdactyls','Chotec','Bastiladon','Bastiladons','Stegadon','Stegadons','Yndrasta','Bastian','Carthalos','Celestant-Prime','Ionus','Cryptborn','Karazai','Krondys','Iridan','Terminos','Veritant','Imperatant','Azyros','Vexillor','Draconis','Vanquisher','Vanquishers','Vigilor','Vigilors','Praetor','Praetors','Reclusian','Reclusians','Soulsworn','Stormdrake','Stormdrakes','Longstrike','Hurricane'];
  const allRules=I.factions.flatMap(faction=>G.allCards({gameSystem:'aos',faction,battleFormation:'',units:I.units.filter(u=>u.faction===faction)})).concat(G.rules.filter(r=>r.faction));
  const ruleNames=[...new Set(allRules.map(r=>r.abilityName||r.title).filter(Boolean))];
  const unitNames=I.units.flatMap(u=>[u.name,...(u.aliases||[])]).concat(aliases);
  function mask(text,names,replacement){let patterns=patternCache.get(names);if(!patterns){patterns=[...new Set(names.map(normalize))].sort((a,b)=>b.length-a.length).map(name=>new RegExp('(?<![A-Za-z0-9])'+escape(name)+'(?![A-Za-z0-9])','gi'));patternCache.set(names,patterns);}let result=normalize(text);for(const pattern of patterns)result=result.replace(pattern,replacement);return result;}
- function redact(text){return mask(mask(text,unitNames,'[unit]'),ruleNames,'[ability]').replace(/\[unit\](?:'s|s\b)/g,'[unit]');}
+ function redact(text){return mask(mask(text,ruleNames,'[ability]'),unitNames,'[unit]').replace(/\[unit\](?:'s|s\b)/g,'[unit]');}
  // Effect-only excerpts omit the timing/trigger that is being tested. These edit
  // existing guide summaries; they do not reconstruct omitted rule text.
  const timingEffects={
@@ -89,7 +89,7 @@
   if(army&&(army.gameSystem!=='aos'||army.faction!==faction||!Array.isArray(army.units)))throw Error('Choose a saved AoS list from this faction.');
   const roster=army||{gameSystem:'aos',faction,battleFormation:'',units:I.units.filter(u=>u.faction===faction)};
   const seen=new Set(),rules=G.allCards(roster).concat(army?[]:G.rules.filter(r=>r.faction===faction&&r.formation).map(r=>({...r,key:r.id}))).filter(r=>{
-   if(r.referenceOnly||r.sourceReview||r.quizEligible===false||r.enabled===false||!(r.faction||r.unitId)||excluded.has(r.id)||!r.summary||r.summary.length<35)return false;
+   if(r.referenceOnly||r.sourceReview||r.quizEligible===false||r.enabled===false||!(r.faction||r.unitId)||(excluded.has(r.id)&&r.unitCoverageReviewed!==true)||!r.summary||r.summary.length<35)return false;
    const key=r.id+':'+(r.unitName||'');if(seen.has(key))return false;seen.add(key);return true;
   });
   const units=[...new Set(rules.map(r=>r.unitName).filter(Boolean))];
@@ -102,7 +102,7 @@
    const name=r.abilityName||r.title,effect=effects.get(r.key),time=timingLabel(r);
    if(r.unitName&&effectOwners.get(signature(effect))?.size===1){const q=question(r,'units','Which unit has this ability?',effect,r.unitName,units,rng);if(q)questions.push(q);}
    if(titleEffects.get(name)?.size===1&&!askedEffects.has(name)){const q=question(r,'effects','Which effect belongs to '+name+'?','Choose the effect, including its relevant conditions.',effect,effectChoices.filter(t=>signature(t)!==signature(effect)),rng);if(q){questions.push(q);askedEffects.add(name);}}
-   const timingEffect=timingEffects[r.id]||(r.phase==='reference'?r.summary:null);
+   const timingEffect=r.quizEffect||timingEffects[r.id]||(r.phase==='reference'?r.summary:null);
    if(time&&timingEffect&&titleTimings.get(name)?.size===1&&!askedTimings.has(name)){const q=question(r,'timing','Which timing is listed for '+name+'?',redact(timingEffect),time,times,rng);if(q){questions.push(q);askedTimings.add(name);}}
   }
   const counts=Object.fromEntries(Object.keys(modes).map(type=>[type,questions.filter(q=>q.type===type).length]));

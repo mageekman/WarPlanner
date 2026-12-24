@@ -1,0 +1,551 @@
+{
+  "reviewedOn": "2026-12-24 UTC",
+  "scope": "Current pilot indexes only; community warscroll references, not a full official battletome audit.",
+  "units": [
+    {
+      "unit": "Lord Kroak",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Lord-Kroak",
+      "sha256": "c9335b09fd173565d12da8cb9dd98ef781cee256aec65f42c687995e61270720",
+      "abilities": [
+        "ASTRAL MEDITATIONS",
+        "DEAD FOR INNUMERABLE AGES",
+        "SUPREME MASTER OF ORDER",
+        "MIGHT OF THE OLD ONES"
+      ]
+    },
+    {
+      "unit": "Slann Starmaster",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Slann-Starmaster",
+      "sha256": "e142ca89944052d907e302a53f6b5e76df7fbff5bb990b70c02f06b9d5eceff8",
+      "abilities": [
+        "PRIESTLY ATTENDANTS",
+        "GUIDED BY THE STARS",
+        "WILL OF THE SLANN"
+      ]
+    },
+    {
+      "unit": "Saurus Astrolith Bearer",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Astrolith-Bearer",
+      "sha256": "277f61ced67950f25aa49238842d4b2f803b681e7ea25309028fd5d6fb07ede1",
+      "abilities": [
+        "REVIVIFYING ENERGIES",
+        "CUPPED HANDS OF THE OLD ONES"
+      ]
+    },
+    {
+      "unit": "Saurus Oldblood on Carnosaur",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Oldblood-on-Carnosaur",
+      "sha256": "152f6b6b0e7b12734df41fd1881ae8183db868bf5251b445425f9dd3125072ac",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "BLOODROAR",
+        "INSPIRE CARNAGE",
+        "CRIMSON FRENZY"
+      ]
+    },
+    {
+      "unit": "Saurus Scar-Veteran on Carnosaur",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Scar-Veteran-on-Carnosaur",
+      "sha256": "0fa24aeda9b85abc2aadba789d9b079c8ba703a57add8d33f95600ea935fafe4",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "DEVOUR",
+        "ENFORCER OF THE GREAT PLAN"
+      ]
+    },
+    {
+      "unit": "Saurus Scar-Veteran on Aggradon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Scar-Veteran-on-Aggradon",
+      "sha256": "29206c4a703deccfe7ccdef1b32d27f99a57bf2eb3b280736989f0c7ff4af160",
+      "abilities": [
+        "LEAPING HORROR",
+        "FURY OF THE PACK"
+      ]
+    },
+    {
+      "unit": "Skink Oracle on Troglodon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skink-Oracle-on-Troglodon",
+      "sha256": "f769eac9c97b1f5cb445688683e901553b8956708df5e4d56e9ef5835cff062d",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "TROGLODON REGENERATION",
+        "NOXIOUS ROAR",
+        "GEOMANTIC DIVINATION"
+      ]
+    },
+    {
+      "unit": "Skink Starpriest",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skink-Starpriest",
+      "sha256": "22123fec94f0aa0f2cd98cfd109117a373edb7fe4632e63893513376af395e34",
+      "abilities": [
+        "WINGS OF TEPOK"
+      ]
+    },
+    {
+      "unit": "Skink Starseer",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skink-Starseer",
+      "sha256": "ada00d01e447986caeb57eb110da07ff03f5cbd20584b9645abe5d9e7eea5afc",
+      "abilities": [
+        "SCRY THE STARS",
+        "ASTRAL REVELATION"
+      ]
+    },
+    {
+      "unit": "Saurus Warriors",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Warriors",
+      "sha256": "51eadd0e6b39dbd245befa3eef251c9e2de0219aa9189d133bb6720f24e38aec",
+      "abilities": [
+        "ORDERED COHORTS"
+      ]
+    },
+    {
+      "unit": "Saurus Guard",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Guard",
+      "sha256": "22bbfb8ef30fbd21996dc6915da76b7d9985d9517dc601b4210c3d69877e9d11",
+      "abilities": [
+        "SELFLESS PROTECTORS"
+      ]
+    },
+    {
+      "unit": "Skinks",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skinks",
+      "sha256": "b95084da572a2e76e025e961e53b219cd8b1eba49c22a0159b4f62aa5c8ed7bb",
+      "abilities": [
+        "CUNNING SKIRMISHERS"
+      ]
+    },
+    {
+      "unit": "Kroxigor",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Kroxigor",
+      "sha256": "0af357b277ff4e7913d22d7b214e156720a9283cd3889cd7ed9c297593d2e6e6",
+      "abilities": [
+        "THICK SCALES",
+        "CHARGE BREAKERS"
+      ]
+    },
+    {
+      "unit": "Kroxigor Warspawned",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Kroxigor-Warspawned",
+      "sha256": "cd4dbd9ea2ed1d80d2bddd08169a800be2969e8f612f56eed98888497a475fce",
+      "abilities": [
+        "THICK SCALES",
+        "WARSPAWNED"
+      ]
+    },
+    {
+      "unit": "Aggradon Lancers",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Aggradon-Lancers",
+      "sha256": "ba946d8ee92e37b82de9a08099892004f8e4a24f05080570ddbb1862ec62c6b0",
+      "abilities": [
+        "INVIGORATED BY SLAUGHTER",
+        "SHREDDING CHARGE"
+      ]
+    },
+    {
+      "unit": "Raptadon Chargers",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Raptadon-Chargers",
+      "sha256": "e7d32aae066f6f83d734eab81fba7caf334b3e925c2957b5499c0537f04a30fb",
+      "abilities": [
+        "RESIDUAL SHOCKS"
+      ]
+    },
+    {
+      "unit": "Raptadon Hunters",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Raptadon-Hunters",
+      "sha256": "39b199b1dab2fc5b794a61d0580ab20f7b6a454129a8b82f909d61e2990acb78",
+      "abilities": [
+        "DEADLY COHESION"
+      ]
+    },
+    {
+      "unit": "Hunters of Huanchi",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Hunters-of-Huanchi",
+      "sha256": "d4c959087ae967e51ae135ca47848709120eb2da4419f200b27ac6660d61ff5a",
+      "abilities": [
+        "CHAMELEON AMBUSH",
+        "HIDDEN HUNTERS",
+        "ENVENOMED AND ENTANGLED"
+      ]
+    },
+    {
+      "unit": "Terrawings",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Terrawings",
+      "sha256": "93cca63cda3bf737c31607b70b0f13d63df0eb7fc5f39f323948c53d143a57c7",
+      "abilities": [
+        "BEAST",
+        "CIRCLING TERRAWINGS"
+      ]
+    },
+    {
+      "unit": "Terradon Riders",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Terradon-Riders",
+      "sha256": "e9b532c46b11dad57922e49564b3132e65d8fad8df24c90bc36c37321b93b9c2",
+      "abilities": [
+        "SWOOPING ASSAULT",
+        "DEADLY CARGO",
+        "DISPERSED FORMATION"
+      ]
+    },
+    {
+      "unit": "Ripperdactyl Riders",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Ripperdactyl-Riders",
+      "sha256": "b8603be6b5d711889b916496a17ec2766ba59e645b933291caea970539cb7735",
+      "abilities": [
+        "BLOT TOAD",
+        "TOAD RAGE",
+        "DISPERSED FORMATION"
+      ]
+    },
+    {
+      "unit": "Spawn of Chotec",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Spawn-of-Chotec",
+      "sha256": "556c1b09de4b23c9a7d71ba148cf0b36f42187e190d2b726e89b3b0cdaa29df9",
+      "abilities": [
+        "SUN ACOLYTES",
+        "SCORCHING SPLASH"
+      ]
+    },
+    {
+      "unit": "Bastiladon with Ark of Sotek",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Bastiladon-with-Ark-of-Sotek",
+      "sha256": "49e668b51db62bfda9c2b0f273fd07dc952017f4b237273592588a44b1ea1064",
+      "abilities": [
+        "GAUNTLET OF SERPENTS"
+      ]
+    },
+    {
+      "unit": "Bastiladon with Solar Engine",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Bastiladon-with-Solar-Engine",
+      "sha256": "84887999ee98fc3a3b7023d57ade9fdaafb37f65050dce3c112c94fee563f575",
+      "abilities": [
+        "CONCENTRATED BEAM"
+      ]
+    },
+    {
+      "unit": "Engine of the Gods",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Engine-of-the-Gods",
+      "sha256": "386ae9362f17169c93974120132890a008b28e5bc732e35d91d6603aa8ad2d07",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "COSMIC ENGINE",
+        "STARLIGHT SUMMONS"
+      ]
+    },
+    {
+      "unit": "Stegadon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Stegadon",
+      "sha256": "8d259044ba94017b1f37cf111cb122ab4e0e2f8c7ae9af309b3d4c25c752cceb",
+      "abilities": [
+        "STEGADON CHARGE",
+        "LEAD THE STAMPEDE",
+        "BATTLE DAMAGED"
+      ]
+    },
+    {
+      "unit": "Realmshaper Engine",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Realmshaper-Engine",
+      "sha256": "271591cad95a0754cefd73790a85b0e1445099453d3ac288f604f20ae2f0357c",
+      "abilities": [
+        "SACRED EDIFICE",
+        "FOCUSED REALMSHAPING"
+      ]
+    },
+    {
+      "unit": "Yndrasta, the Celestial Spear",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Yndrasta-the-Celestial-Spear",
+      "sha256": "21d977396f75c0024f4fa7fa9c46c35fcc9609eb6f0600aef7e346bfb40d167c",
+      "abilities": [
+        "THE PRIME HUNTRESS",
+        "DAZZLING RADIANCE",
+        "ON WINGS OF BRILLIANCE"
+      ]
+    },
+    {
+      "unit": "Lord-Commander Bastian Carthalos",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Commander-Bastian-Carthalos",
+      "sha256": "47a1c1a34798928efc98857d7d9c324f01f1a15b8fbc669c37c80d93bcc6f649",
+      "abilities": [
+        "VOICE OF THUNDER",
+        "CASTELLAN OF AZYR",
+        "MANTLE OF THE FIRST STORM"
+      ]
+    },
+    {
+      "unit": "Celestant-Prime, Hammer of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Celestant-Prime-Hammer-of-Sigmar",
+      "sha256": "5231f1b8f9e4292205cda85aa42661790a2e024a0bef1aab85270d3fc644d8fc",
+      "abilities": [
+        "RETRIBUTION FROM ON HIGH",
+        "COMETSTRIKE SCEPTRE"
+      ]
+    },
+    {
+      "unit": "Ionus Cryptborn, Warden of Lost Souls",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Ionus-Cryptborn-Warden-of-Lost-Souls",
+      "sha256": "1b25d7806deadc6f88f596834181e56eaac2f8e99bd8c90f240701c98e51a087",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "SPIRIT-SCOURING FLAMES",
+        "SOULBURNED",
+        "LIGHTNING TEMPEST",
+        "RUINATION CHAMBER"
+      ]
+    },
+    {
+      "unit": "Karazai the Scarred",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Karazai-the-Scarred",
+      "sha256": "ba7d8e9702b6251643c87459973ca98a2c32f403d0f7ed08a0530852dccc01e4",
+      "abilities": [
+        "FIRES OF RETRIBUTION",
+        "CALAMITOUS TAIL SWEEP",
+        "ANCIENT MASTER OF WAR"
+      ]
+    },
+    {
+      "unit": "Krondys, Son of Dracothion",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Krondys-Son-of-Dracothion",
+      "sha256": "053fb6cacce58f8c098785c6fa8188b4b17a5f2e5689c3426ff2a58829f5eb11",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "ATAVISTIC TEMPEST",
+        "SOUL-SHAKING ROAR",
+        "REGALIA FULMENTARUS"
+      ]
+    },
+    {
+      "unit": "Iridan the Witness",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Iridan-the-Witness",
+      "sha256": "4f6ea98b28d3a3f2949bb060ff04073a6839131193475bd87032b1fa3d4eb5ed",
+      "abilities": [
+        "PRAYER OF THE WITNESS",
+        "DARK FLIGHT",
+        "RUINATION CHAMBER"
+      ]
+    },
+    {
+      "unit": "Lord-Celestant",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Celestant",
+      "sha256": "1b488a2af3fa23c13d8b2c01867cf7f329d6dfcfc98260e5a2446c1300b33e01",
+      "abilities": [
+        "FURIOUS RETRIBUTION"
+      ]
+    },
+    {
+      "unit": "Lord-Relictor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Relictor",
+      "sha256": "581870985e19e347176cd7ec41d2b70d93f3181785b8cfc2c28dc4bac9ac1949",
+      "abilities": [
+        "MORTIS PRIEST"
+      ]
+    },
+    {
+      "unit": "Lord-Terminos",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Terminos",
+      "sha256": "ab704e2a1297df1fb449df79d9fb6d37e3047a0dac412ff9d9658a0546d7c448",
+      "abilities": [
+        "RUINATION CHAMBER",
+        "EARN AN HONOURABLE DEATH",
+        "MEMORIAN"
+      ]
+    },
+    {
+      "unit": "Lord-Veritant",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Veritant",
+      "sha256": "a82b06560f199ed08ec874a63e60729f7116155c3d08231d4e401dab14b50ba1",
+      "abilities": [
+        "RUINATION CHAMBER",
+        "STAFF OF ABJURATION",
+        "SENSE UNHOLY SORCERY"
+      ]
+    },
+    {
+      "unit": "Lord-Imperatant",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Imperatant",
+      "sha256": "b60263683b0fb78d187118e4ef7ce59b487aa3d0e4483d303db603822a8728af",
+      "abilities": [
+        "LOYAL GRYPH-HOUND",
+        "GUIDED BY LIGHTNING"
+      ]
+    },
+    {
+      "unit": "Knight-Arcanum",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Arcanum",
+      "sha256": "f5e5029347fd51bd446686429d21ec941c3c59bc635b826e54be1b14471a0681",
+      "abilities": [
+        "INDOMITABLE LORESEEKERS"
+      ]
+    },
+    {
+      "unit": "Knight-Azyros",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Azyros",
+      "sha256": "9893bdbbe515590dabb468583654ef1b98d38dcd484f3c9d4cfda01af8122126",
+      "abilities": [
+        "RUINATION CHAMBER",
+        "THE LIGHT OF SIGMAR",
+        "LIGHT IN THE DARK"
+      ]
+    },
+    {
+      "unit": "Knight-Questor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Questor",
+      "sha256": "92e03ebce5227e51c11a17b2eb8ab91a2e35ebacc1c55c6501ad3cc5dae6bd40",
+      "abilities": [
+        "ORDAINED QUEST",
+        "HEROIC RETRIBUTION",
+        "HIS WILL BE DONE"
+      ]
+    },
+    {
+      "unit": "Knight-Relictor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Relictor",
+      "sha256": "b575ce7712b08434bda84a780a69e5848c5bcde0d1ff5d26c44164b4e9585a40",
+      "abilities": [
+        "RELIC CENSER"
+      ]
+    },
+    {
+      "unit": "Knight-Vexillor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Vexillor",
+      "sha256": "c3fd010c2b0ec6aadcbbe801a6ce2841048dce1b7641db66f3888949a343c8fd",
+      "abilities": [
+        "THE BANNER OF THE REFORGED"
+      ]
+    },
+    {
+      "unit": "Knight-Draconis",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Draconis",
+      "sha256": "a80d66acad4e1da0e93be7c3e42041dc15979812799d34c048e8dc329408e877",
+      "abilities": [
+        "ARCANE HERITAGE",
+        "EXTREMIS CHAMBER",
+        "WRATH OF THE DRACONITH"
+      ]
+    },
+    {
+      "unit": "Liberators",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Liberators",
+      "sha256": "20d06d3a9e6d75ce110e41857debe78b4f584a06fd5a0c9e6b4bac743c82cd61",
+      "abilities": [
+        "STALWART DEFENDERS"
+      ]
+    },
+    {
+      "unit": "Vindictors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vindictors",
+      "sha256": "d7bc479fc86c9edba2db2aa100ccbe7a240935d211f21145ba7697f27c0a32db",
+      "abilities": [
+        "HOLD THE SHIELDWALL"
+      ]
+    },
+    {
+      "unit": "Vanquishers",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanquishers",
+      "sha256": "b5d41e680203cf2f6f2c1d55fe076976befbb3a8764faa6c76b1434ed3c2d02f",
+      "abilities": [
+        "LIGHTNING STRIKES"
+      ]
+    },
+    {
+      "unit": "Vigilors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vigilors",
+      "sha256": "336926a38663b68991ceb865f73e121e82b7575355a9999805315a6dfaab0de2",
+      "abilities": [
+        "NAVIGATORS OF THE STORM"
+      ]
+    },
+    {
+      "unit": "Praetors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Praetors",
+      "sha256": "b56a7be0dbd1a179388165effaf2913cab47fd6236ec3de739d8337184c89d8a",
+      "abilities": [
+        "SOUL-BONDED",
+        "SOUL-FORGED GUARDIANS"
+      ]
+    },
+    {
+      "unit": "Annihilators",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Annihilators",
+      "sha256": "8478141a128119dc0d9f086b9958606d2c1e1d3d8fa2f6cccf91a3c42ab1d310",
+      "abilities": [
+        "BLAZING IMPACT",
+        "BRACE FOR IMPACT"
+      ]
+    },
+    {
+      "unit": "Annihilators with Meteoric Grandhammers",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Annihilators-with-Meteoric-Grandhammers",
+      "sha256": "4f642febd481fcc07d7d784683c47e4286bcf78cd070c7f81bb06d2034e9ad65",
+      "abilities": [
+        "FORCE OF A FALLING STAR",
+        "BLAZING IMPACT"
+      ]
+    },
+    {
+      "unit": "Prosecutors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Prosecutors",
+      "sha256": "03d05edd38afca2ad1297c9e76dba13c6be73af050ec320d06bad7a31043d6cd",
+      "abilities": [
+        "RUINATION CHAMBER",
+        "HERALDS OF RIGHTEOUSNESS",
+        "DISPERSED FORMATION"
+      ]
+    },
+    {
+      "unit": "Reclusians",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Reclusians",
+      "sha256": "6909fd1fa582818a378c150d4637bcab09dfb3fee09939196a12459a1d99cb63",
+      "abilities": [
+        "RUINATION CHAMBER",
+        "MEMORIAN DESCENDANTS"
+      ]
+    },
+    {
+      "unit": "Questor Soulsworn",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Questor-Soulsworn",
+      "sha256": "07b7269939e7b92b463da3a6e3b85de6dd48ccd81fad3ec911092a2a99f12cb5",
+      "abilities": [
+        "RELICTOR SOULGUIDE",
+        "ORDAINED QUEST",
+        "HIS WILL BE DONE"
+      ]
+    },
+    {
+      "unit": "Stormdrake Guard",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormdrake-Guard",
+      "sha256": "aaa7c5a98097ed3006f133bc5c20f84c880112f8a5675f94383d25debe5210ce",
+      "abilities": [
+        "DISPERSED FORMATION",
+        "EXTREMIS CHAMBER",
+        "DRACONIC ONSLAUGHT"
+      ]
+    },
+    {
+      "unit": "Vanguard-Hunters",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Hunters",
+      "sha256": "a7615529632daeb704fc83e3f2fab3763dc997bb7186a81ca143254ecb753ffc",
+      "abilities": [
+        "VANGUARD CHAMBER",
+        "STAR-MARKED",
+        "ASTRAL COMPASS"
+      ]
+    },
+    {
+      "unit": "Vanguard-Raptors with Hurricane Crossbows",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Raptors-with-Hurricane-Crossbows",
+      "sha256": "2dc5efd19fbe999ceb912e6a2901a0aaab72b329c5d0e6d7120796707e1b003d",
+      "abilities": [
+        "VANGUARD CHAMBER",
+        "COORDINATED STRIKE"
+      ]
+    },
+    {
+      "unit": "Vanguard-Raptors with Longstrike Crossbows",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Raptors-with-Longstrike-Crossbows",
+      "sha256": "169babfb8c27dbeb70eeeec03c7e17f73622b9bacceb027142ecfca0cc424e91",
+      "abilities": [
+        "VANGUARD CHAMBER",
+        "HEADSHOT"
+      ]
+    }
+  ]
+}
