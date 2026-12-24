@@ -1,0 +1,634 @@
+{
+  "reviewedOn": "2026-12-24 UTC",
+  "scope": "Curated community reference review; not full battletomes or official-PDF audit.",
+  "entries": [
+    {
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/",
+      "sha256": "44b240f49f9303f3906d5649f8d980f6935b0426238e4c3d293abbf31bac556b",
+      "scope": "Army and standard battle formations; separate lores/enhancements excluded."
+    },
+    {
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/",
+      "sha256": "40b1520104c8fa7da0a6048f2becd704c828b9d925fb2bf2df3126f2811f732d",
+      "scope": "Army and standard battle formations; separate lores/enhancements excluded."
+    },
+    {
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/",
+      "sha256": "175d2de37e42187e644df3e035d822ac3a3594a2db8c57251399bb1cda058589",
+      "scope": "Army and standard battle formations; separate lores/enhancements excluded."
+    },
+    {
+      "unit": "Morathi-Khaine",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Morathi-Khaine",
+      "sha256": "6b09ccfd5caaedf7ad27ae33eb5e5d6105518dfe26df0a6b9eab94d489475a50",
+      "abilities": [
+        "THE IRON HEART OF KHAINE",
+        "DIVINE MATRIARCH",
+        "SURGE OF HATRED"
+      ]
+    },
+    {
+      "unit": "The Shadow Queen",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/The-Shadow-Queen",
+      "sha256": "4f41743c84702f0eeb85f96aa52cc184933362e8207c6e9874a2f8eaa9b9ade2",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "TWO BODIES, ONE SOUL",
+        "COILS OF THE SHADOW QUEEN",
+        "CROWN OF SERPENTS"
+      ]
+    },
+    {
+      "unit": "Melusai Ironscale",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Melusai-Ironscale",
+      "sha256": "e889745c9e679e85240a0c6863c20f9d0251174bb96e1f7264bd1b062512a2a5",
+      "abilities": [
+        "IRONSCALE’S FURY"
+      ]
+    },
+    {
+      "unit": "Bloodwrack Medusa",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Bloodwrack-Medusa",
+      "sha256": "c22cd3fe81964950a9cfd064eda50208559feb4ce3173f7fb75602c41c40a173",
+      "abilities": [
+        "EXSANGUINATING GLARE",
+        "ARCANE RESONANCE"
+      ]
+    },
+    {
+      "unit": "Hag Queen",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Hag-Queen",
+      "sha256": "6eb4e50356d7b2703172896cee48824e354d1e2af16549f71e744cb0cc566f54",
+      "abilities": [
+        "CATECHISMS OF VIOLENCE"
+      ]
+    },
+    {
+      "unit": "Slaughter Queen",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Slaughter-Queen",
+      "sha256": "89bdcb6a0d106bf82f273fa7fa8fbc5854b0603dee3d1fee43cd7defd7e1d80b",
+      "abilities": [
+        "FANATICAL BLADEMASTER"
+      ]
+    },
+    {
+      "unit": "High Gladiatrix",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/High-Gladiatrix",
+      "sha256": "87a67d705899abba172eea4cbc8fe2a856b64626692787d966577f3fa10ee50e",
+      "abilities": [
+        "PARAGON OF SLAUGHTER"
+      ]
+    },
+    {
+      "unit": "Blood Hags",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Blood-Hags",
+      "sha256": "49e2530ea4d9adb3e0bc21db4e7a3b4c93145cff6e03664e301a16d6417bd1ac",
+      "abilities": [
+        "WICKED WARDENS",
+        "CRIMSON OFFERINGS"
+      ]
+    },
+    {
+      "unit": "Krethusa the Croneseer",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Krethusa-the-Croneseer",
+      "sha256": "13c127bac738ebc116aebc3de5c1a6bbabf8a860a983217364f94850f7b47f55",
+      "abilities": [
+        "THE CRONESEER",
+        "OMENS OF DOOM"
+      ]
+    },
+    {
+      "unit": "Maleneth Witchblade",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Maleneth-Witchblade",
+      "sha256": "6772903a5f174a4dc601861724558497dc4ffcdb365b9442fd45455b991065ba",
+      "abilities": [
+        "VIAL OF SECRETS",
+        "HIDDEN AGENT",
+        "STRIKE FROM THE SHADOWS"
+      ]
+    },
+    {
+      "unit": "Hag Queen on Cauldron of Blood",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Hag-Queen-on-Cauldron-of-Blood",
+      "sha256": "31e463c805cf45ec21ffbc340cb1207b0d7420f61134ec83ca3157b083f75dc3",
+      "abilities": [
+        "WRATHFUL REPULSION",
+        "ROARING IDOL"
+      ]
+    },
+    {
+      "unit": "Slaughter Queen on Cauldron of Blood",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Slaughter-Queen-on-Cauldron-of-Blood",
+      "sha256": "2d2a2fa9cfa54fa62b0f462491f9cee84d20560441129f478b0632653756bc26",
+      "abilities": [
+        "CONSECRATED REVULSION",
+        "ICON OF SLAUGHTER"
+      ]
+    },
+    {
+      "unit": "Bloodwrack Shrine",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Bloodwrack-Shrine",
+      "sha256": "c3cc5790cae8ea1e29a93b97470c980543bf436351bd5729e1d58b0328373298",
+      "abilities": [
+        "BORN OF SLAUGHTER",
+        "AURA OF AGONY",
+        "AGONISING SPASMS"
+      ]
+    },
+    {
+      "unit": "Blood Sisters",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Blood-Sisters",
+      "sha256": "4214b900a1d1cf3e385c8aef18f08a48afde0cd474b888347bca38aabbd811de",
+      "abilities": [
+        "CRYSTAL TOUCH"
+      ]
+    },
+    {
+      "unit": "Blood Stalkers",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Blood-Stalkers",
+      "sha256": "325663be6b53be148b447bf90a2ab6a41c2bbae139e6560f7aad33c8f548aa9c",
+      "abilities": [
+        "BARBED ARROWS"
+      ]
+    },
+    {
+      "unit": "Witch Aelves",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Witch-Aelves",
+      "sha256": "cda0e1275488d9f80d455f0cf14373bded5ef5f617478b1b26899499cfd72ef1",
+      "abilities": [
+        "FRENZIED FERVOUR"
+      ]
+    },
+    {
+      "unit": "Sisters of Slaughter",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Sisters-of-Slaughter",
+      "sha256": "165d8d590b63b3df9cf7567951fbcf4fe54e9c045dabe3dd4f3ed6097ef09ad6",
+      "abilities": [
+        "DANCE OF DEATH"
+      ]
+    },
+    {
+      "unit": "Khinerai Heartrenders",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Khinerai-Heartrenders",
+      "sha256": "313c00926b52141341eb319de667189df90e581ebf0ab03cbdfb3d124a659b03",
+      "abilities": [
+        "FIRE AND FLIGHT"
+      ]
+    },
+    {
+      "unit": "Khinerai Lifetakers",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Khinerai-Lifetakers",
+      "sha256": "d2b8f614648a8b542c987c5eed46edd88a6b13bed56100159f6afe08820305d9",
+      "abilities": [
+        "FIGHT AND FLIGHT"
+      ]
+    },
+    {
+      "unit": "Doomfire Warlocks",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Doomfire-Warlocks",
+      "sha256": "bcc6076aee48d4ac59cfe4e34b45069d293646b945d1e1fb5d382a00ac9067a1",
+      "abilities": [
+        "OUTMANOEUVRE"
+      ]
+    },
+    {
+      "unit": "Khainite Shadowstalkers",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Khainite-Shadowstalkers",
+      "sha256": "ac70bfa97d5a87fb8a5537ed39115a61138d58724fdfb35b615cf7b354e09368",
+      "abilities": [
+        "SHADOW LEAP"
+      ]
+    },
+    {
+      "unit": "Shrine of Dark Tribute",
+      "faction": "Daughters of Khaine",
+      "source": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Shrine-of-Dark-Tribute",
+      "sha256": "382fe939b53a805bcdae3f07a2e3741f43957b012af5a03231713fc00afba1cc",
+      "abilities": [
+        "CALL TO MURDER",
+        "IN DARK COMMUNION"
+      ]
+    },
+    {
+      "unit": "Volturnos, High King of the Deep",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Volturnos-High-King-of-the-Deep",
+      "sha256": "4954d153a6c6451b119b26b7f5a92cfd56a27fb86668081d44701492d80183ee",
+      "abilities": [
+        "CEALITH, THE HIGH KING’S SHIELD",
+        "FIRST AMONG AKHELIANS",
+        "SUPREME LORD OF TIDES"
+      ]
+    },
+    {
+      "unit": "Eidolon of Mathlann, Aspect of the Sea",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Eidolon-of-Mathlann-Aspect-of-the-Sea",
+      "sha256": "ba4c32cdcb8b110a734ad3e129bdf71e4fb296d9bdb45376226b8fa8c67ff6bc",
+      "abilities": [
+        "DORMANT ENERGIES",
+        "TSUNAMI OF TERROR",
+        "VENGEFUL WAVES",
+        "TRANQUILITY OF THE ABYSS"
+      ]
+    },
+    {
+      "unit": "Eidolon of Mathlann, Aspect of the Storm",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Eidolon-of-Mathlann-Aspect-of-the-Storm",
+      "sha256": "c55785437bd3ac8b1871d08ac2098edea053e8a74b2b808ad4959f267280cb95",
+      "abilities": [
+        "CRASHING UPON THE FOE",
+        "PULLED INTO THE DEPTHS",
+        "DRENCH WITH HATE"
+      ]
+    },
+    {
+      "unit": "Akhelian King",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Akhelian-King",
+      "sha256": "7e7ac87881d65d4cd6558a9b3c78aa0cc44703a581ce5687542deda89c4375f0",
+      "abilities": [
+        "WAVE RIDER",
+        "CREST OF THE WAVE"
+      ]
+    },
+    {
+      "unit": "Akhelian Thrallmaster",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Akhelian-Thrallmaster",
+      "sha256": "7560f1d0effdaeab2e5a84dd208d7630d12e17f4ea0d1f079208875c63a83bbd",
+      "abilities": [
+        "AKHELIAN INSIGHTS",
+        "THRALLMASTER"
+      ]
+    },
+    {
+      "unit": "Ikon of the Sea",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Ikon-of-the-Sea",
+      "sha256": "8a7c7c70fd3938461411d8b0b7795047f484fcd89a53699cd783bb54d18e4905",
+      "abilities": [
+        "RAPID APPROACH",
+        "THE SURGING SEA"
+      ]
+    },
+    {
+      "unit": "Ikon of the Storm",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Ikon-of-the-Storm",
+      "sha256": "b22789e20c26ee8665c5667b70892ddf824623677ba3c0ae5ef77126d80e1744",
+      "abilities": [
+        "WHIRLPOOL’S FURY",
+        "STORM OF BLADES"
+      ]
+    },
+    {
+      "unit": "Isharann Soulrender",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Isharann-Soulrender",
+      "sha256": "588ce1d1396cea186bcb9460a722aca80416423a48b0328eb4d488e4cca5e571",
+      "abilities": [
+        "HANGMAN’S KNOT",
+        "LURELIGHT"
+      ]
+    },
+    {
+      "unit": "Isharann Soulscryer",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Isharann-Soulscryer",
+      "sha256": "422d6c1b949b475f29a9e7de8525e1b30f44f2dd22509cc6a36362fbb98ef722",
+      "abilities": [
+        "FINDER OF WAYS"
+      ]
+    },
+    {
+      "unit": "Isharann Tidecaster",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Isharann-Tidecaster",
+      "sha256": "212653ca61e251c258a876561869797117108f28c26ec13d8b47b1babbcc5db5",
+      "abilities": [
+        "MASTER OF THE ETHERSEA"
+      ]
+    },
+    {
+      "unit": "Lotann, Warden of the Soul Ledgers",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Lotann-Warden-of-the-Soul-Ledgers",
+      "sha256": "6ea2f95140f99d2003200033845e81c04b8024658071dd4288b903349700ad3b",
+      "abilities": [
+        "CATALOGUE OF SOULS",
+        "FOUNT OF WILLPOWER",
+        "EMPOWERED BY MEMORY"
+      ]
+    },
+    {
+      "unit": "Mathaela, Oracle of the Abyss",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Mathaela-Oracle-of-the-Abyss",
+      "sha256": "f7a3455ff8222defa0177cdddf457b0c4b717db1073dcaa8fa6a2bafc4db8480",
+      "abilities": [
+        "CRUSHING PRESSURE",
+        "SIREN SONG OF THE ABYSS"
+      ]
+    },
+    {
+      "unit": "Akhelian Allopex",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Akhelian-Allopex",
+      "sha256": "dacc754cb050379d33b93b570c734fac2df0b7d29fa643a4c6750125f232eb19",
+      "abilities": [
+        "BLOODTHIRSTY PREDATORS",
+        "ENSNARED"
+      ]
+    },
+    {
+      "unit": "Akhelian Leviadon",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Akhelian-Leviadon",
+      "sha256": "218bafc71f12c02b6b263a60489e427b5814babb26ab86939d76acfcb316edf2",
+      "abilities": [
+        "VOID DRUM",
+        "CRUSHING CHARGE",
+        "BATTLE DAMAGED"
+      ]
+    },
+    {
+      "unit": "Akhelian Ishlaen Guard",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Akhelian-Ishlaen-Guard",
+      "sha256": "7fc9712f73e8f2adda545f7da97c913890a050aa60bf942f6389447039add221",
+      "abilities": [
+        "GALV-SHIELDS",
+        "BIOVOLTAIC BARRIER"
+      ]
+    },
+    {
+      "unit": "Akhelian Morrsarr Guard",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Akhelian-Morrsarr-Guard",
+      "sha256": "a440d7d0ffe7797af080089541c0759aff11ac0f8a4e201afe785ffe733eacce",
+      "abilities": [
+        "BIOVOLTAIC BLAST"
+      ]
+    },
+    {
+      "unit": "Namarti Reavers",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Namarti-Reavers",
+      "sha256": "e8003e8c82e153940d0075b31a56b4ddfe1d8c8695c349ec58018b7950f5e9a7",
+      "abilities": [
+        "STRIKE ON THE MOVE"
+      ]
+    },
+    {
+      "unit": "Namarti Thralls",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Namarti-Thralls",
+      "sha256": "9d591c23603a5feaef67b7fc091dc8c37a4403b15b7569076844d3c06a8b4270",
+      "abilities": [
+        "SWEEPING BLOWS"
+      ]
+    },
+    {
+      "unit": "Gloomtide Shipwreck",
+      "faction": "Idoneth Deepkin",
+      "source": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Gloomtide-Shipwreck",
+      "sha256": "cb5dc5711bc966009d5956683fea8a5de3af58c6437708eec35e5f6322ad93d0",
+      "abilities": [
+        "RISE FROM THE DEPTHS",
+        "GUARDIANS OF THE DEEP",
+        "PHANTASMAL RUIN"
+      ]
+    },
+    {
+      "unit": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Brokk-Grungsson-Lord-Magnate-of-Barak-Nar",
+      "sha256": "59499a449be56636af06c7bc6278fa6d97ebd8538216b2d09b0d4cf83d700abd",
+      "abilities": [
+        "COMMAND THE FLEET",
+        "FIRST RULE OF GRUNGSSON",
+        "MOUSTACHE-MOUNTED AETHERBLASTERS"
+      ]
+    },
+    {
+      "unit": "Arkanaut Admiral",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Arkanaut-Admiral",
+      "sha256": "7700768ec41346ce2da6f391564a3d70756f1d98227730a2a4b31b367b356eb8",
+      "abilities": [
+        "THE ADMIRAL’S FLAGSHIP",
+        "BRING EVERY GUN TO BEAR!"
+      ]
+    },
+    {
+      "unit": "Endrinmaster with Dirigible Suit",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Endrinmaster-with-Dirigible-Suit",
+      "sha256": "981d764932275b1585802c2c2ac7c780dcb29c2c4cbfdaf1f02b701f58bfca54",
+      "abilities": [
+        "MOBILE REPAIRS",
+        "COMBAT ENGINEERS"
+      ]
+    },
+    {
+      "unit": "Endrinmaster with Endrinharness",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Endrinmaster-with-Endrinharness",
+      "sha256": "8cfdaabb1cf99ba6821948fd44d50d737dab0f69b3a2894aefd09c82f0a34ccf",
+      "abilities": [
+        "’AYE AYE, CAPTAIN!’",
+        "MOBILE REPAIRS"
+      ]
+    },
+    {
+      "unit": "Aether-Khemist",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Aether-Khemist",
+      "sha256": "b388f0682a93d9f7959dd886ddd6c213448f9e7664c4a15a2b0b1efa8e5c41c5",
+      "abilities": [
+        "ATMOSPHERIC ISOLATION",
+        "AETHERIC AUGMENTATION"
+      ]
+    },
+    {
+      "unit": "Codewright",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Codewright",
+      "sha256": "2b1650de0e74105629ae4c1c07af5e0e7dbb92e389488fd520c2292a8aaccfa7",
+      "abilities": [
+        "ADVISORY ROLE"
+      ]
+    },
+    {
+      "unit": "Aetheric Navigator",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Aetheric-Navigator",
+      "sha256": "e9437cc273037498c96a8ef6f4920db3dd4bc103959f7b69fd457d6082bab41a",
+      "abilities": [
+        "AETHERSIGHT",
+        "READ THE WINDS"
+      ]
+    },
+    {
+      "unit": "Grombrindal, The White Dwarf",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Grombrindal-The-White-Dwarf",
+      "sha256": "fe84bb516ac71e863403323d2b3cffe401bbfd9cdde8799d7519190626d4853f",
+      "abilities": [
+        "ARMOUR OF GLIMRIL SCALES",
+        "RUNE AXE OF GRIMNIR",
+        "AS STERN AS STONE",
+        "LIVING LEGEND"
+      ]
+    },
+    {
+      "unit": "Null-Khemist",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Null-Khemist",
+      "sha256": "93f4341b1699a58de50de3b2844ab304b960ee2dc38fbc320e5b998a7d3de498",
+      "abilities": [
+        "PROTECTION OF THE VOID",
+        "NULLSUIT"
+      ]
+    },
+    {
+      "unit": "Drekki Flynt",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Drekki-Flynt",
+      "sha256": "8e01d363530fffbe8622c79c37d01ff8cf446070b4d487b803a2b5ba8186075e",
+      "abilities": [
+        "CAPTAIN OF THE AELSLING",
+        "SHE CAN HANDLE IT!",
+        "AUXILIARY SKYHOOK"
+      ]
+    },
+    {
+      "unit": "Arkanaut Company",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Arkanaut-Company",
+      "sha256": "6b2af95ced84a38c2b3bc526527033127a8b9f57df49f1d2df888f431f0e51b6",
+      "abilities": [
+        "GRIZZLED BUCCANEERS"
+      ]
+    },
+    {
+      "unit": "Grundstok Thunderers",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Grundstok-Thunderers",
+      "sha256": "1b3e1c8003868071ee9145656c27bc8db2a11c3a22e281d71a5ec40fdf07d8fb",
+      "abilities": [
+        "SPECIALIST GRUNDSTOK AMMUNITION"
+      ]
+    },
+    {
+      "unit": "Vongrim Harpoon Crew",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Vongrim-Harpoon-Crew",
+      "sha256": "4025d726ff3ed1d7e9aa6e377016d3c2a5ad52be960d92ea837093df1be482af",
+      "abilities": [
+        "LIGHT ENDRINPACKS"
+      ]
+    },
+    {
+      "unit": "Vongrim Salvagers",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Vongrim-Salvagers",
+      "sha256": "8b0d86e81fc843571f1f7c8de81e6699d34b7cc616808e4cc7cfae250a768bf5",
+      "abilities": [
+        "SPOTTER’S FLAREGUN"
+      ]
+    },
+    {
+      "unit": "Skywardens",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Skywardens",
+      "sha256": "e63f89306f4954256a35fb71f8c2c32bc1119cbc4b018559b7eb42d40992cb01",
+      "abilities": [
+        "TIMED CHARGES"
+      ]
+    },
+    {
+      "unit": "Endrinriggers",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Endrinriggers",
+      "sha256": "51f3c2d6cc3dcf6fd4264fc958f6d1dfa5fd03e794993cfca3a3067a6469da8f",
+      "abilities": [
+        "EMERGENCY FIELD REPAIRS"
+      ]
+    },
+    {
+      "unit": "Arkanaut Ironclad",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Arkanaut-Ironclad",
+      "sha256": "95248cc0f208a2868887a53f70f8c7e5b9fdf1f2f0210a03378666c2b9a6bdfd",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "TRANSPORT CAPACITY",
+        "INCOMING!",
+        "HEAVY BOMB RACKS"
+      ]
+    },
+    {
+      "unit": "Arkanaut Frigate",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Arkanaut-Frigate",
+      "sha256": "ab788bbd6e89964d5d9f3e596561d4c060daa4ea19ab42adc183b59c2fbc4c31",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "TRANSPORT CAPACITY",
+        "ASSAULT BOAT",
+        "INCOMING!",
+        "MEDIUM BOMB RACKS"
+      ]
+    },
+    {
+      "unit": "Grundstok Gunhauler",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Grundstok-Gunhauler",
+      "sha256": "6fdf1c153bb4cb0a817ad869d624f204d7e1019c77cb1da82703c8ccdeb82b13",
+      "abilities": [
+        "TRANSPORT CAPACITY",
+        "LONG-LINE SLINGS",
+        "LIGHT BOMB RACKS",
+        "AETHERSHOT OVERWATCH"
+      ]
+    },
+    {
+      "unit": "Zontari Endrin Dock",
+      "faction": "Kharadron Overlords",
+      "source": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Zontari-Endrin-Dock",
+      "sha256": "33315994b077d83e620d3b35dee37534d4280519a8958347251b8a978fb42085",
+      "abilities": [
+        "RELEASE THE AUTO-ENDRINS",
+        "REPAIR ROUTINES",
+        "ENDRINWORKS OUTPOST"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-const fixtures=require('./fixtures/aos/expansion-pilot.json').concat(require('./fixtures/aos/order-pilot.json'),require('./fixtures/aos/third-pilot.json'),require('./fixtures/aos/fourth-pilot.json')),I=require('../dist/aos-unit-index.js'),C=require('../dist/aos-list-core.js'),P=require('../dist/aos-import.js'),G=require('../dist/aos-guide-core.js'),Q=require('../dist/aos-practice.js');
+const fixtures=require('./fixtures/aos/expansion-pilot.json').concat(require('./fixtures/aos/order-pilot.json'),require('./fixtures/aos/third-pilot.json'),require('./fixtures/aos/fourth-pilot.json'),require('./fixtures/aos/fifth-pilot.json')),I=require('../dist/aos-unit-index.js'),C=require('../dist/aos-list-core.js'),P=require('../dist/aos-import.js'),G=require('../dist/aos-guide-core.js'),Q=require('../dist/aos-practice.js');
 const roster=f=>({gameSystem:'aos',name:'Synthetic '+f.faction,faction:f.faction,battleFormation:f.formation,limit:2000,units:f.units.map((name,i)=>({id:'test-'+i,name,modelCount:1,points:100,catalogUnitId:I.units.find(u=>u.faction===f.faction&&u.name===name).id}))});
 test('new factions have isolated name indexes, valid manual rosters and lossless GW-format imports',()=>{
  assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);

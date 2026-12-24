@@ -1,0 +1,47 @@
+[
+  {
+    "faction": "Daughters of Khaine",
+    "formation": "Cold-Hearted Murderers",
+    "units": [
+      "Morathi-Khaine",
+      "The Shadow Queen",
+      "Slaughter Queen",
+      "Blood Hags",
+      "Witch Aelves",
+      "Shrine of Dark Tribute"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Slaughter Queen",
+    "guideAbility": "Fanatical Blademaster"
+  },
+  {
+    "faction": "Idoneth Deepkin",
+    "formation": "Namarti Corps",
+    "units": [
+      "Volturnos, High King of the Deep",
+      "Isharann Soulrender",
+      "Akhelian Thrallmaster",
+      "Namarti Thralls",
+      "Akhelian Allopex",
+      "Gloomtide Shipwreck"
+    ],
+    "guidePhase": "combat",
+    "guideUnit": "Isharann Soulrender",
+    "guideAbility": "Hangman’s Knot"
+  },
+  {
+    "faction": "Kharadron Overlords",
+    "formation": "Veteran Ground Troops",
+    "units": [
+      "Arkanaut Admiral",
+      "Endrinmaster with Endrinharness",
+      "Arkanaut Company",
+      "Grundstok Thunderers",
+      "Arkanaut Frigate",
+      "Zontari Endrin Dock"
+    ],
+    "guidePhase": "shooting",
+    "guideUnit": "Arkanaut Admiral",
+    "guideAbility": "Bring Every Gun to Bear!"
+  }
+]

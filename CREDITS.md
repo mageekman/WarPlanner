@@ -201,3 +201,7 @@ Skaven, Nighthaunt, Ironjawz and Kruleboyz now have original study summaries for
 ### Additional AoS factions
 
 Ossiarch Bonereapers, Flesh-eater Courts and Blades of Khorne use original concise study summaries with factual unit/ability names and individual AoS 4 Wahapedia references, reviewed on 24 December 2026 UTC. The curated indexes cover 83 units, their printed abilities and six standard formations per faction. See [source inventory](reports/aos-fourth-sources.json) and [scope and validation](reports/aos-fourth-expansion.md). This does not constitute a complete battletome, official-PDF audit or source-licensing clearance. Source prose, lore, imagery, points and complete profiles are not imported.
+
+### Additional Order faction study summaries
+
+Daughters of Khaine, Idoneth Deepkin and Kharadron Overlords use original concise study summaries with factual names and individual AoS 4 Wahapedia references, reviewed on 24 December 2026 UTC. The curated indexes cover 61 units with their printed abilities and standard formations. See the [source inventory](reports/aos-fifth-sources.json) and [scope and validation](reports/aos-fifth-expansion.md). This is not complete battletome coverage, an official-PDF audit or licensing clearance. Raw source prose, lore, imagery, points and complete profiles are not imported.

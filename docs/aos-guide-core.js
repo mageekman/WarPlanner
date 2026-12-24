@@ -314,6 +314,9 @@
  const fourth=typeof module!=='undefined'&&module.exports?require('./aos-fourth-expansion.js'):root.WarPlannerAosFourthExpansion;
  const fourthUnitRules={};
  if(fourth){for(const {name,phase,summary,...r} of fourth.rules)rules.push(card(r.id,name,phase,summary,{...r,source:factionUrls[r.faction]}));for(const [name,rows] of Object.entries(fourth.units)){fourthUnitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:fourth.reviewedOn}));unitRules[name]=fourthUnitRules[name];}}
+ const fifth=typeof module!=='undefined'&&module.exports?require('./aos-fifth-expansion.js'):root.WarPlannerAosFifthExpansion;
+ const fifthUnitRules={};
+ if(fifth){for(const {name,phase,summary,...r} of fifth.rules)rules.push(card(r.id,name,phase,summary,{...r,source:factionUrls[r.faction]}));for(const [name,rows] of Object.entries(fifth.units)){fifthUnitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:fifth.reviewedOn}));unitRules[name]=fifthUnitRules[name];}}
  const unitAbilityNames={
   'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
   'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
@@ -330,14 +333,14 @@
  if(order)Object.assign(unitFactions,order.unitFactions);
  const unitSources=Object.fromEntries(index.units.map(u=>[u.faction+':'+u.name,u.sourceUrl]));
  // Faction-specific variants (notably Nagash) must not overwrite another army.
- const unitRows=(faction,name)=>fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
+ const unitRows=(faction,name)=>fifth&&Object.hasOwn(fifth.unitFactions,name)&&fifth.unitFactions[name]===faction?fifthUnitRules[name]:fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));
   for(const u of army.units){for(const r of unitRows(army.faction,u.name)||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:r.abilityName||unitAbilityNames[r.id]||r.title,...(r.limitScope==='unit'?{limitId:r.id+':'+u.id}:{}),type:r.type==='Core rule'?'Unit ability':r.type,source:unitSources[army.faction+':'+u.name]||factionUrls[army.faction]+slug(u.name)});}
   return result;
  }
- function cards(army,session){return allCards(army).filter(r=>(r.phase===session.phase||(r.phases||[]).includes(session.phase))&&(r.owner==='any'||r.owner===session.turn)&&(!r.lastTurn||session.slot===1));}
+ function cards(army,session){return allCards(army).filter(r=>(r.phase===session.phase||(r.phases||[]).includes(session.phase))&&(!r.rounds||r.rounds.includes(session.round))&&(r.owner==='any'||r.owner===session.turn)&&(!r.lastTurn||session.slot===1));}
  function references(army){return allCards(army).filter(r=>r.phase==='reference');}
  function coverage(army){return {units:army.units.filter(u=>!unitRows(army.faction,u.name)),selections:army.units.filter(u=>u.enhancement),formation:!!army.battleFormation&&!rules.some(r=>r.formation===army.battleFormation&&r.faction===army.faction)};}
  const coreListId='aos-core-learning';
