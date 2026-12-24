@@ -1,0 +1,131 @@
+{
+  "note": "Reference fingerprints only. Raw reference pages are not bundled or published. No official PDF completeness or underlying rights clearance is claimed.",
+  "sources": [
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Dankhold-Troggboss",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "03e05c03395b065439d9fe90cd273505c6bddcf09915522d5d3b9df18baf49d5",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Fungoid-Cave-Shaman",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "8237b1145bbc3f40b4fbac1016263a94ffc622516c9d831a041fcbd4b1ea04e7",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Moonclan-Stabbas",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "b1e9ca39eeb9ace27faf5dfcc3ecbd35d41e32bedd6abb5b34992d6318a1baec",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Rockgut-Troggoths",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "32d93c1a6c963a927ac1173f1b49706d04be3b8d19fad62b7d4b56810cfb9d2f",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Squig-Herd",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "cdb858478599eaa69885192b0aeef2311b5e626559c106f647a173d6ea550d51",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Squig-Hoppers",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "47b0d6f89d2611fca7b8ad4a5a5c4e6432c9763c2cb135f3bcc518403dd2e1df",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "5c3d98e4b6b14611b0c1e0c47511c2dab66090f2d14cf2b3b4f81c95f455d983",
+      "scope": "unit names, selected army traits and standard battle formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Chosen",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "de0ba7773b20853c379a1e552796ca63a8221036f4ecfdd8a2b56d85b6695714",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Knights",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "88be157cb73cc3ff961053bbcd202b96ba02ac29e3494a7f9563912ba8ea07ac",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Lord",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "91da04aac7400d89271c7d5a02d1dd98d3ad0b55aef600c6592251de759fda64",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Sorcerer-Lord",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "d48f3576db99b230b5032b73ab66dc4935131677fec01bd4b00714eb88880cf5",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Chaos-Warriors",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "c9819cc7f32bc1af2ec9f806509f8aee4eafd227a5125fc85c50ea5e65dcbc23",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Ogroid-Theridons",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "8655ac95c45290dd0f19287994eea6b2daebd85ec8c0afd79536e6ceda3c50e3",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "47a8815f835f4a5e51a2c8335ed635e89639c84f4cc4d1a72eec7c05586e1d38",
+      "scope": "unit names, selected army traits and standard battle formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Blood-Knights",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "3bf0b45fa8b7877cce66299ef09c968dbb1d03769d15a44c07a0d5f338392f60",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Deadwalker-Zombies",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "819e0f417b182c8bc59905a7e845d20b293c18c12d39d6c28b7b86b7ec1577e0",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Deathrattle-Skeletons",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "20af7f149148655d47e052a14357a03dd4411878bb5d3027e3701cb3d9982bb9",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Dire-Wolves",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "7a5e57180f6b05e0310b410bcc835a74abdeb58f07683cea4f3d7e691d5d78de",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Necromancer",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "81553759ef878c21111937a0ce3c24339f2b4908225bb598619f444becb2f4c4",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vampire-Lord",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "cc3ba58953f2d627c47cf4c57353e93e6a88a234258eeb0b61e7b54e3f6a6bb0",
+      "scope": "selected unit abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "5f5ae6aa6d1873c38e70c7344e39ac50912395410721c0d7c04efba4cb606d2d",
+      "scope": "unit names, selected army traits and standard battle formations"
+    }
+  ]
+}

@@ -9,13 +9,16 @@ const army={gameSystem:'aos',name:'Synthetic roster',faction:'Seraphon',units:[{
 async function as(user,sql,params=[]){await db.exec('begin;set local role authenticated;');try{await db.query("select set_config('request.jwt.claims',$1,true)",[JSON.stringify({sub:user,role:'authenticated'})]);const value=await db.query(sql,params);await db.exec('commit');return value;}catch(e){await db.exec('rollback');throw e;}}
 await as(u,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[u,'aos-test',army]);
 assert.equal((await as(u,'select * from public.aos_army_lists')).rows.length,1);
+await db.exec(fs.readFileSync(path.resolve(__dirname,'../supabase/migrations/20261224044030_aos_three_more_factions.sql'),'utf8'));
+for(const faction of ['Slaves to Darkness','Soulblight Gravelords','Gloomspite Gitz']){const id='aos-new-'+faction;await as(u,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[u,id,{...army,faction}]);await assert.rejects(as(ordinary,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[ordinary,id,{...army,faction}]),/row-level security/);await as(u,'delete from public.aos_army_lists where list_id=$1',[id]);}
+assert.equal((await as(u,'select * from public.aos_army_lists')).rows.length,1);
 assert.equal((await as(v,'select * from public.aos_army_lists')).rows.length,0);
 assert.equal((await as(ordinary,'select * from public.aos_army_lists')).rows.length,0);
 await assert.rejects(as(v,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[u,'aos-stolen',army]),/row-level security/);
 await assert.rejects(as(ordinary,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[ordinary,'aos-nonadmin',army]),/row-level security/);
 await assert.rejects(as(u,'update public.aos_army_lists set user_id=$1 where list_id=$2',[v,'aos-test']),/row-level security/);
 assert.equal((await as(u,'update public.aos_army_lists set revision=2 where list_id=$1 and revision=999 returning revision',['aos-test'])).rows.length,0);
-await as(u,'delete from public.aos_army_lists where list_id=$1',['aos-test']);assert.equal((await as(u,'select * from public.aos_deleted_army_lists')).rows.length,1);
+await as(u,'delete from public.aos_army_lists where list_id=$1',['aos-test']);assert.equal((await as(u,'select * from public.aos_deleted_army_lists')).rows.length,4);
 await assert.rejects(as(u,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[u,'aos-test',army]),/saved_list_deleted/);
 await assert.rejects(as(u,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[u,'aos-wronggame',{...army,gameSystem:'wh40k'}]),/check constraint/);
 await db.exec('begin;set local role anon;');try{await assert.rejects(db.query('select * from public.aos_army_lists'),/permission denied/);}finally{await db.exec('rollback');}

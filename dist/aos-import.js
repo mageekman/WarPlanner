@@ -10,7 +10,7 @@
   const header=lines[0]?.match(/^(.+?)\s+(\d+(?:[,.]\d{3})*)\s*\/\s*(\d+(?:[,.]\d{3})*)\s*(?:pts\.?|points)\s*$/i);
   if(!header)throw Error('Paste the full GW AoS app text export, starting with its list name and used/limit points.');
   const factionText=String(lines[1]||'').replace(/^(?:Army\s+)?Faction\s*:\s*/i,''),faction=C.factions.find(f=>norm(f)===norm(factionText));
-  if(!faction)throw Error('This AoS pilot supports Seraphon and Stormcast Eternals exports.');
+  if(!faction)throw Error('This AoS pilot supports exports for: '+C.factions.join(', ')+'.');
   const army=C.newArmy(faction),warnings=[],notes=[];army.name=header[1].trim();army.limit=points(header[3]);army.importedPoints=points(header[2]);army.origin='aos-gw-import';army.originalExport=raw;army.version='GW AoS app text export';
   let regiment='',current=null,terrain=false,formationRead=false,footer=false;
   function add(name,value,models=null,reinforced=false){if(army.units.length>=200)throw Error('Import no more than 200 unit entries.');name=name.trim();const match=I.units.find(u=>u.faction===faction&&norm(u.name)===norm(name));current={id:'aos-import-unit-'+(army.units.length+1),name:match?.name||name,catalogUnitId:match?.id||null,points:value,modelCount:models,regiment,enhancement:'',notes:'',general:false,reinforced,...(terrain?{unitType:'faction-terrain'}:{})};army.units.push(current);}
