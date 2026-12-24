@@ -1,0 +1,62 @@
+[
+  {
+    "faction": "Skaven",
+    "formation": "Claw-horde",
+    "units": [
+      "Vizzik Skour, Prophet of the Horned Rat",
+      "Warlock Galvaneer",
+      "Stormfiends",
+      "Warp-Grinder",
+      "Hell Pit Abomination",
+      "Gnawhole"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Vizzik Skour, Prophet of the Horned Rat",
+    "guideAbility": "The Death Frenzy"
+  },
+  {
+    "faction": "Nighthaunt",
+    "formation": "Death Stalkers",
+    "units": [
+      "Nagash, Supreme Lord of the Undead",
+      "Lady Olynder, Mortarch of Grief",
+      "Awlrach the Drowner",
+      "Lord Vitriolic",
+      "Myrmourn Banshees",
+      "Nexus of Grief"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Nagash, Supreme Lord of the Undead",
+    "guideAbility": "Invocation of Nagash"
+  },
+  {
+    "faction": "Ironjawz",
+    "formation": "Ironjawz Brawl",
+    "units": [
+      "Gordrakk, the Fist of Gork",
+      "Kragnos, the End of Empires",
+      "Zoggrok Anvilsmasha",
+      "Tuskboss on Maw-grunta",
+      "Maw-grunta Gougers",
+      "Bossrokk Tower"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Zoggrok Anvilsmasha",
+    "guideAbility": "Power of Da Great Green God"
+  },
+  {
+    "faction": "Kruleboyz",
+    "formation": "Kruleboyz Klaw",
+    "units": [
+      "Gobsprakk, the Mouth of Mork",
+      "Kragnos, the End of Empires",
+      "Hobgrot Slittaboss",
+      "Snatchaboss on Sludgeraker Beast",
+      "Marshcrawla Sloggoth",
+      "Skaregob Totem"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Gobsprakk, the Mouth of Mork",
+    "guideAbility": "Strangle Hex"
+  }
+]

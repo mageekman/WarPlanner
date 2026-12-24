@@ -193,3 +193,7 @@ Slaves to Darkness, Soulblight Gravelords and Gloomspite Gitz now have original 
 ### Expanded Order pilot unit summaries
 
 Cities of Sigmar, Sylvaneth and Lumineth Realm-lords have original study summaries for the 77 units in their current pilot indexes. Individual AoS 4 Wahapedia references were reviewed on 24 December 2026 UTC. See the [coverage inventory](reports/aos-order-unit-coverage.json) and [review scope](reports/aos-order-unit-expansion.md). These are partial battletome study summaries, not an official-PDF audit or licensing clearance. No raw source prose, lore, images, points or complete profiles are imported by this expansion.
+
+### Expanded remaining AoS pilot units
+
+Skaven, Nighthaunt, Ironjawz and Kruleboyz now have original study summaries for 104 faction/unit entries in their current pilot indexes, including faction-scoped Nagash and shared Kragnos coverage. Individual AoS 4 Wahapedia community references were reviewed on 24 December 2026 UTC. See the [coverage inventory](reports/aos-final-unit-coverage.json) and [review scope](reports/aos-final-unit-expansion.md). These are partial battletome study summaries, not an official-PDF audit or licensing clearance. Raw source prose, lore, imagery, points and complete profiles are not imported.

@@ -1,0 +1,1058 @@
+{
+  "reviewedOn": "2026-12-24 UTC",
+  "scope": "104 indexed faction/unit entries, with shared Kragnos data and faction-scoped Nagash; community references, not full battletomes or an official-PDF audit.",
+  "units": [
+    {
+      "unit": "Vizzik Skour, Prophet of the Horned Rat",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Vizzik-Skour-Prophet-of-the-Horned-Rat",
+      "sha256": "2685a7a0674bd517b0b0419020c5a2affdcb433492bb62dee58c75f5df2c7692",
+      "abilities": [
+        "THE DEATH FRENZY",
+        "PROPHET OF THE HORNED RAT",
+        "GAZE OF THE GNAW",
+        "FISSURES IN REALITY"
+      ]
+    },
+    {
+      "unit": "Thanquol on Boneripper",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Thanquol-on-Boneripper",
+      "sha256": "af0d0c3e1ac4b73655b274e193caa66e85024b988dec19aa1f928fa2d180519d",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "STAFF OF THE HORNED RAT",
+        "TERRIBLE MADNESS",
+        "BONERIPPER RAMPAGE",
+        "WARP-AMULET"
+      ]
+    },
+    {
+      "unit": "Lord Skreech Verminking",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Lord-Skreech-Verminking",
+      "sha256": "87d9af24489c02adeeaf7e1bcd8bd7044ec2d7becf5845a541bbfc9096243b88",
+      "abilities": [
+        "THE THIRTEEN-HEADED ONE",
+        "THE DREADED THIRTEENTH SPELL",
+        "TERRIFYING MONSTROSITY"
+      ]
+    },
+    {
+      "unit": "Verminlord Corruptor",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Verminlord-Corruptor",
+      "sha256": "bff971c62c978072477e0352a1969df46af98299d44acba92fbe0919195232fb",
+      "abilities": [
+        "LORD OF GREAT PLAGUES",
+        "PLAGUEMASTER"
+      ]
+    },
+    {
+      "unit": "Verminlord Warbringer",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Verminlord-Warbringer",
+      "sha256": "14be7b2623d96b67433724131b7d7f11ad4a16b6adfac1420768c142afdb8207",
+      "abilities": [
+        "KILLING BLOW",
+        "TYRANT OF BATTLE"
+      ]
+    },
+    {
+      "unit": "Verminlord Deceiver",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Verminlord-Deceiver",
+      "sha256": "031298cf048aa414ea41b6f60b04b46e871e375f91bf0911eb8ee2433654cd55",
+      "abilities": [
+        "LORD OF ASSASSINS",
+        "BURST FROM THE SHADOWS"
+      ]
+    },
+    {
+      "unit": "Verminlord Warpseer",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Verminlord-Warpseer",
+      "sha256": "d2b3bea1c75e8d2513872ed42321c85700a688f7d6ec1ad16740eafda0c981de",
+      "abilities": [
+        "TECTONIC SPLINTERING",
+        "DIVINE THE FUTURE",
+        "HURL SCRY-ORB",
+        "ARCH-MANIPULATOR"
+      ]
+    },
+    {
+      "unit": "Clawlord on Gnaw-beast",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Clawlord-on-Gnaw-beast",
+      "sha256": "62a8279793e428b1997f144ba1b525cf1696eb2c051e0afa5b1c92328c2e8e31",
+      "abilities": [
+        "CORNERED RAT",
+        "CRUEL COMMANDER"
+      ]
+    },
+    {
+      "unit": "Arch-Warlock",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Arch-Warlock",
+      "sha256": "31762702d8266b339d052fbe195d2af1f17f590d0cf5841f38556b7efd391f31",
+      "abilities": [
+        "OVERSEERS OF THE ENGINECOVENS"
+      ]
+    },
+    {
+      "unit": "Clawlord",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Clawlord",
+      "sha256": "d7b655950b2e1118c16abb6fb1f81028062430496ea9e5f547d0d8b17d0a4f5c",
+      "abilities": [
+        "CORNERED RAT",
+        "GNASH-GNAW ON THEIR BONES!"
+      ]
+    },
+    {
+      "unit": "Deathmaster",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Deathmaster",
+      "sha256": "2ae2a26ac2dad2dc6a35a5c7608776ebb9e4d767e23f9957725952061b766741",
+      "abilities": [
+        "SHADOWY KILLERS",
+        "RUNNING DEATH"
+      ]
+    },
+    {
+      "unit": "Grey Seer",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Grey-Seer",
+      "sha256": "87f08edc28a3662ef1dbc5075a0ec0ac461f8e4cf355bbc2c831736ce96186b5",
+      "abilities": [
+        "WARPSTONE SHARDS"
+      ]
+    },
+    {
+      "unit": "Krittok Foulblade",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Krittok-Foulblade",
+      "sha256": "5222dcb1819202e6719100833c5e305e79563b6827652a1247ab5b4b5a35b7d1",
+      "abilities": [
+        "DOOMFANG",
+        "A REPUTATION FOR CUNNING",
+        "FOSTER COMPETITION"
+      ]
+    },
+    {
+      "unit": "Master Moulder",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Master-Moulder",
+      "sha256": "5b58d61ffe8f4842c37c5c6ad53cba2a7ca12b08e5e370538cf2f548d4f1885b",
+      "abilities": [
+        "LORD OF FLESH-GRAFTING",
+        "TYRANNICAL PACKMASTER"
+      ]
+    },
+    {
+      "unit": "Warlock Bombardier",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warlock-Bombardier",
+      "sha256": "f0cea20e3b598222eba1dd703b627444d7193507e45c920c1479dd1a1d908a38",
+      "abilities": [
+        "EXPLOSIVE PAYLOAD",
+        "MORE-MORE DOOM!"
+      ]
+    },
+    {
+      "unit": "Warlock Engineer",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warlock-Engineer",
+      "sha256": "191ad909fa7ed65979c27dd4d59a3f71bcd31282e29af00ad43bb2b5a8834beb",
+      "abilities": [
+        "SNIPER-MASTER",
+        "MORE-MORE WARP ENERGY!"
+      ]
+    },
+    {
+      "unit": "Warlock Galvaneer",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warlock-Galvaneer",
+      "sha256": "6693455fd6bbca82cffa7e2bbe573e916410a978628861b17f175c44d739e37a",
+      "abilities": [
+        "LIGHTNING MASTER",
+        "MORE-MORE WARPVOLT DOOM!"
+      ]
+    },
+    {
+      "unit": "Grey Seer on Screaming Bell",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Grey-Seer-on-Screaming-Bell",
+      "sha256": "8a5b8c76986d99bbda836fa2d5a88e7553b670261ba51c02dd4ac61935b18b07",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "ALTAR OF THE HORNED RAT",
+        "PEAL OF DOOM",
+        "CRACKS CALL"
+      ]
+    },
+    {
+      "unit": "Plague Priest on Plague Furnace",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Plague-Priest-on-Plague-Furnace",
+      "sha256": "9de03f0cb5a55477092f3ae9146eda9daa5d857a51b48986781762977595940e",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "ALTAR OF THE GREAT CORRUPTOR",
+        "CORRUPTING INFLUENCE"
+      ]
+    },
+    {
+      "unit": "Acolyte Globadiers",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Acolyte-Globadiers",
+      "sha256": "7ad13f4980f6dbe6beda4230073817fc825f9883becd0bbe9c7b10edb57e21e3",
+      "abilities": [
+        "GAS CLOUDS",
+        "HIDDEN WEAPON TEAM"
+      ]
+    },
+    {
+      "unit": "Clanrats",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Clanrats",
+      "sha256": "946f8ea53fa148753b2ca6c0da6f472551bb3ab4c7534e413d2f2772805b538a",
+      "abilities": [
+        "SEETHING SWARM"
+      ]
+    },
+    {
+      "unit": "Plague Monks",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Plague-Monks",
+      "sha256": "5df3923782e25b1b813200ce17294753c581cf6cf5019d75117448b22f080c44",
+      "abilities": [
+        "SPREADERS OF FILTH AND DISEASE"
+      ]
+    },
+    {
+      "unit": "Plaguepack",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Plaguepack",
+      "sha256": "7fe37d5ec71680de28b9e513ff8a81b2176c74fa9b52edf4939ee97b0f47f160",
+      "abilities": [
+        "ENSHROUDING FUMES",
+        "PLAGUE RAT"
+      ]
+    },
+    {
+      "unit": "Rat Ogors",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Rat-Ogors",
+      "sha256": "12dad1728622a9f228cb773859393033b24c2008114679945d79eff2418410df",
+      "abilities": [
+        "UNLEASHED WARP-FURY"
+      ]
+    },
+    {
+      "unit": "Ratling Guns",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Ratling-Guns",
+      "sha256": "ddecd1dbc9efc61d850c6a1c15b4bf71600234e451ea19781a15cc0bece6e012",
+      "abilities": [
+        "HIDDEN WEAPON TEAM"
+      ]
+    },
+    {
+      "unit": "Stormfiends",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Stormfiends",
+      "sha256": "480152353eb3e7fc8cbc763c1fc3640ee95fafd1445d1b2d542fca39f27f5dee",
+      "abilities": [
+        "GRINDERFIST TUNNELLERS",
+        "SHOCK GAUNTLETS"
+      ]
+    },
+    {
+      "unit": "Stormvermin",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Stormvermin",
+      "sha256": "8ebc632c3a3d390ce679f5e9e4147903c3b2fe0e299804917a3932f55240b127",
+      "abilities": [
+        "ELITE BODYGUARD"
+      ]
+    },
+    {
+      "unit": "Warpfire Throwers",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warpfire-Throwers",
+      "sha256": "649fb7f2b12342e834eebbbe35cf3e9930983befe4701d32a35fc12aa0361385",
+      "abilities": [
+        "HIDDEN WEAPON TEAM"
+      ]
+    },
+    {
+      "unit": "Warplock Jezzails",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warplock-Jezzails",
+      "sha256": "ef900c5835db8831c78a8622097131e5c29759759323c50ef081ec4dfe835a36",
+      "abilities": [
+        "WARPSTONE SNIPERS"
+      ]
+    },
+    {
+      "unit": "Warpvolt Scourgers",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warpvolt-Scourgers",
+      "sha256": "37fe411ae434bdabc6138ce0ace5e592a1fa4d0c98de455f294b884a1c6f8b21",
+      "abilities": [
+        "HIDDEN WEAPON TEAM"
+      ]
+    },
+    {
+      "unit": "Doom-Flayers",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Doom-Flayers",
+      "sha256": "cfd8237e6c4b3d972dd788f2c76e1594100be1b466d0acca62f834ff6a1449f5",
+      "abilities": [
+        "WHIRLING DOOM"
+      ]
+    },
+    {
+      "unit": "Doomwheel",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Doomwheel",
+      "sha256": "bc11bf85934495193a1b9887d91d095143de454119ed19e84aad4a8aafca70e6",
+      "abilities": [
+        "ROLLING DOOM"
+      ]
+    },
+    {
+      "unit": "Plagueclaw",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Plagueclaw",
+      "sha256": "76c39c01a2a668594dc7901d62d6d7c2ccbd8f6d07755b8ff9d453d32d00f20f",
+      "abilities": [
+        "BUBONIC BARRAGE"
+      ]
+    },
+    {
+      "unit": "Ratling Warpblaster",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Ratling-Warpblaster",
+      "sha256": "9a4a8e6c7579ea77ea70c8fecbd5336b0d7ca2452a3488e311403747b99ecce2",
+      "abilities": [
+        "OVERWHELMING FIRE",
+        "MORE-MORE WARPSTONE BULLETS!"
+      ]
+    },
+    {
+      "unit": "Warp Lightning Cannon",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warp-Lightning-Cannon",
+      "sha256": "35c539a79a6f0d5a7cd5fe817609102c3c52cef192af74be860490d75cfb7a49",
+      "abilities": [
+        "MORE-MORE WARP LIGHTNING!",
+        "WARP LIGHTNING BLAST"
+      ]
+    },
+    {
+      "unit": "Warp-Grinder",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Warp-Grinder",
+      "sha256": "9a4de7352f9c87ec05a0ff0666f38bd8a4fba6e451b2a6df9ba0110faa6c33f4",
+      "abilities": [
+        "TUNNEL SKULKERS",
+        "WARP-AMBUSH"
+      ]
+    },
+    {
+      "unit": "Brood Terror",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Brood-Terror",
+      "sha256": "b1cf101352e5ff66750652295daf81584ed2c08ae7b620aefe33ef1f16a61e97",
+      "abilities": [
+        "REGENERATING TERROR",
+        "WARPSTONE FUMES"
+      ]
+    },
+    {
+      "unit": "Hell Pit Abomination",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Hell-Pit-Abomination",
+      "sha256": "eecacbc708d86b9eb1c700a9627478cfbf3ef5d40958e8c49ed24763a741ab79",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "REGENERATING MONSTROSITY",
+        "AVALANCHE OF FLESH",
+        "TOO HORRIBLE TO DIE"
+      ]
+    },
+    {
+      "unit": "Gnawhole",
+      "faction": "Skaven",
+      "source": "https://wahapedia.ru/aos4/factions/skaven/Gnawhole",
+      "sha256": "2cfe681eeb18ed327e2a082a84abfc9779d0bbc9d4b1432cd75368a700658923",
+      "abilities": [
+        "VOLATILE GROUND",
+        "TUNNELS THROUGH REALITY",
+        "THE ENDLESS VERMINTIDE"
+      ]
+    },
+    {
+      "unit": "Nagash, Supreme Lord of the Undead",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Nagash-Supreme-Lord-of-the-Undead",
+      "sha256": "1e61692a5b7c7060ecaa4d1cb8cc8bfc8797030e969eb0c4a2c2ae8308abbef6",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "THE STAFF OF POWER",
+        "HAND OF DUST",
+        "INVOCATION OF NAGASH",
+        "SUPREME LORD OF THE UNDEAD"
+      ]
+    },
+    {
+      "unit": "Lady Olynder, Mortarch of Grief",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Lady-Olynder-Mortarch-of-Grief",
+      "sha256": "bfd0c07ba2b29fe127c5d4f614351d20bfbb623fd6a61ebac41accf7c4c23a60",
+      "abilities": [
+        "MORTARCH OF GRIEF",
+        "NO REST FOR THE WICKED",
+        "GRIEF-STRICKEN"
+      ]
+    },
+    {
+      "unit": "Kurdoss Valentian, the Craven King",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Kurdoss-Valentian-the-Craven-King",
+      "sha256": "58cdea7638f3a1e9b27e5d3094a9a3edb08e5a9193b51ab9bf5d72483149e089",
+      "abilities": [
+        "HAIL KURDOSS! KING OF NOTHING!",
+        "IF I CANNOT RULE, NONE SHALL RULE!"
+      ]
+    },
+    {
+      "unit": "Reikenor the Grimhailer",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Reikenor-the-Grimhailer",
+      "sha256": "cb183e1cd97fa31a576cb40373017519ee67307891247076db5fc65e68b12374",
+      "abilities": [
+        "WRAITHSTORM",
+        "CORPSE CANDLES",
+        "GRIM JUSTICE"
+      ]
+    },
+    {
+      "unit": "Awlrach the Drowner",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Awlrach-the-Drowner",
+      "sha256": "12c02eb1c2bf5aa95f80121e3b7dece94d44b89aeba7792f4489c5ada6b693c3",
+      "abilities": [
+        "PASSAGE THROUGH THE UNDERWORLDS",
+        "DRIFTING ON SPECTRAL TIDES"
+      ]
+    },
+    {
+      "unit": "Guardian of Souls",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Guardian-of-Souls",
+      "sha256": "c0b1f8b9bba4849525cad10f07b97b970860f13fe818e8f42b426f08b1ede5b8",
+      "abilities": [
+        "NIGHTMARE LANTERN"
+      ]
+    },
+    {
+      "unit": "Knight of Shrouds",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Knight-of-Shrouds",
+      "sha256": "0a7b1e934f931552c8e62d3b01434aeef6a291442122874ac9024f499d102798",
+      "abilities": [
+        "STOLEN HOURS",
+        "INFANTRY OVERSEER"
+      ]
+    },
+    {
+      "unit": "Knight of Shrouds on Ethereal Steed",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Knight-of-Shrouds-on-Ethereal-Steed",
+      "sha256": "80782565fc147484b79c0b9e850b70a593e7d4e5680b6ca7e558272208355ee9",
+      "abilities": [
+        "STOLEN HOURS",
+        "CAVALRY OVERSEER"
+      ]
+    },
+    {
+      "unit": "Krulghast Cruciator",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Krulghast-Cruciator",
+      "sha256": "05e37f2e8d806c55b43eac2b9e0e8bf46a8dc8e4bd6f9d152a64cc11b42743e2",
+      "abilities": [
+        "EMPOWERED THROUGH EXCRUCIATION"
+      ]
+    },
+    {
+      "unit": "Lord Executioner",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Lord-Executioner",
+      "sha256": "99d9126516ac77ce733a0fd2245614c9474639aa75e666bb27dc0d5b38a8b4c8",
+      "abilities": [
+        "STARING DEATH IN THE FACE",
+        "GHASTLY DESCENT"
+      ]
+    },
+    {
+      "unit": "Lord Vitriolic",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Lord-Vitriolic",
+      "sha256": "513edf4185accf3e63e03657e6ee448b03e404b51bb9d8c5451d0cbf0e1412a6",
+      "abilities": [
+        "SPECTRAL ALCHEMY"
+      ]
+    },
+    {
+      "unit": "Scriptor Mortis",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Scriptor-Mortis",
+      "sha256": "43c16a45644ea52c4d07a99a0caa4178156949f65c209187578fcab632185e34",
+      "abilities": [
+        "SENTENCED TO ETERNAL TORMENT",
+        "JUDGE, JURY AND EXECUTIONER"
+      ]
+    },
+    {
+      "unit": "Spirit Torment",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Spirit-Torment",
+      "sha256": "0bca0b2dd06ab695a261ae5fe5d8d4f11ab49e2091f2eb678e7c0b7537e7f0e7",
+      "abilities": [
+        "CAPTURED SOUL ENERGY"
+      ]
+    },
+    {
+      "unit": "Cairn Wraith",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Cairn-Wraith",
+      "sha256": "f4c09d1cc85a5b9f5f0a640ca88659106792caadbb31f7cf5ff961c46dcbf36f",
+      "abilities": [
+        "EAGER DEATH-DEALERS"
+      ]
+    },
+    {
+      "unit": "Tomb Banshee",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Tomb-Banshee",
+      "sha256": "81232ebc21bf80935ad3db0b5e6d007d7617c8d00f8d92b9f0ff9a9aa1503d10",
+      "abilities": [
+        "GHOSTLY HOWL",
+        "CACOPHONY OF SORROW"
+      ]
+    },
+    {
+      "unit": "Dreadblade Harrows",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Dreadblade-Harrows",
+      "sha256": "2327000556aa705b2e1e3bfb34d208c110f02ca818065bb00263bbfa6e9c6143",
+      "abilities": [
+        "CURSE OF LOYALTY",
+        "PHANTASMAL DISCORPORATION"
+      ]
+    },
+    {
+      "unit": "Hexwraiths",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Hexwraiths",
+      "sha256": "f33523bf851e5e8f54b1e28265091c8d450da12ded2bddaf50d219ae64b78062",
+      "abilities": [
+        "SPECTRAL HUNTERS"
+      ]
+    },
+    {
+      "unit": "Bladegheist Revenants",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Bladegheist-Revenants",
+      "sha256": "1ecc17dc325ebf4ef4da9db355c5478de8af819d35aa7c4065b4507253ebdadb",
+      "abilities": [
+        "THRASHING DESPERATION"
+      ]
+    },
+    {
+      "unit": "Chainghasts",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Chainghasts",
+      "sha256": "99cc0ef1525b35430ea448f9970d0eb9cb6c94a22a1c88f847eed4c809a2993f",
+      "abilities": [
+        "ANOTHER LINK IN THE CHAIN"
+      ]
+    },
+    {
+      "unit": "Chainrasps",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Chainrasps",
+      "sha256": "ed5d7d8c46d35aab2beca4e765c8668a1990995b5f9f70a0a612f2c1cbee04ce",
+      "abilities": [
+        "CHILLING HORDE"
+      ]
+    },
+    {
+      "unit": "Craventhrone Guard",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Craventhrone-Guard",
+      "sha256": "fc900d670ebe134389b9483de499a67f29c18aa13ec01ee4d319683ac40330f3",
+      "abilities": [
+        "BLACK-HEARTED LACKEYS"
+      ]
+    },
+    {
+      "unit": "Dreadscythe Harridans",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Dreadscythe-Harridans",
+      "sha256": "68e859067a46b619107c7645f0648b566b647e579364b95b729d4c9bd25ee8e4",
+      "abilities": [
+        "HARROWING SHRIEKS"
+      ]
+    },
+    {
+      "unit": "Grimghast Reapers",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Grimghast-Reapers",
+      "sha256": "b6436a9f85b2f573baa2040cd4080a18ac82a05f6139266d8d1574fdf43ab58d",
+      "abilities": [
+        "REAPED LIKE CORN"
+      ]
+    },
+    {
+      "unit": "Myrmourn Banshees",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Myrmourn-Banshees",
+      "sha256": "827f3ee6577b8bc2893006f20d4bb1475f0e4c0efdaf130d7c5bbdb27c74e10f",
+      "abilities": [
+        "SPELL-EATERS"
+      ]
+    },
+    {
+      "unit": "Pyregheists",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Pyregheists",
+      "sha256": "321cbe49837c41d44a10a8723e9eb025ce643f1e38475c72932f4655ca096a56",
+      "abilities": [
+        "LIGHT A PYRE"
+      ]
+    },
+    {
+      "unit": "Spirit Hosts",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Spirit-Hosts",
+      "sha256": "0adcba48e739666c077c2a67f332f369ba78d45c201b4982579378b4df61d6de",
+      "abilities": [
+        "DRAWN TO WAR"
+      ]
+    },
+    {
+      "unit": "Glaivewraith Stalkers",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Glaivewraith-Stalkers",
+      "sha256": "71ccdb1708dc1d2f4aa28ea39ac61b7151d5700c9331f839389c86d6de049b6b",
+      "abilities": [
+        "UNERRING HUNTERS"
+      ]
+    },
+    {
+      "unit": "Black Coach",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Black-Coach",
+      "sha256": "92473a1aa9c40a4af0a589d9b9f32e1e2ba2e577fd49f2995821e46c7793a5ed",
+      "abilities": [
+        "RUNAWAY COACH",
+        "NIMBUS OF POWER",
+        "EVOCATION OF DEATH"
+      ]
+    },
+    {
+      "unit": "Nexus of Grief",
+      "faction": "Nighthaunt",
+      "source": "https://wahapedia.ru/aos4/factions/nighthaunt/Nexus-of-Grief",
+      "sha256": "cd6c000ebaccc9741d56c14db8ccdaea6c8e9a7353b0bf2d0b7693967ebbea94",
+      "abilities": [
+        "HUNGRY CRYPTS",
+        "SCREAMS OF THE PENITENT",
+        "AWFUL REFASHIONING"
+      ]
+    },
+    {
+      "unit": "Ardboy Big Boss",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Ardboy-Big-Boss",
+      "sha256": "0b972592d182c02fb24f5fd11e8767bf128563b62a67258df57303a9707f4bcc",
+      "abilities": [
+        "IRON-FISTED COMMANDER",
+        "GET BASHIN’!"
+      ]
+    },
+    {
+      "unit": "Megaboss",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Megaboss",
+      "sha256": "da23bb165bdd535322dec28a87660ac3228f6f4a86403ec91d788fe607008a07",
+      "abilities": [
+        "STRENGTH FROM VICTORY",
+        "LEAD DA BRUTES"
+      ]
+    },
+    {
+      "unit": "Warchanter",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Warchanter",
+      "sha256": "6840b0a47ea866cebea15b64b5f0f51206c25b80c0da50703c95fb7c92556486",
+      "abilities": [
+        "RHYTHM OF DESTRUCTION"
+      ]
+    },
+    {
+      "unit": "Weirdnob Shaman",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Weirdnob-Shaman",
+      "sha256": "2dd60a918dc6460c5d1cb7d058df2c3749a682786894b38b50eb15bd878f63b8",
+      "abilities": [
+        "BRUTAL POWER"
+      ]
+    },
+    {
+      "unit": "Megaboss on Maw-Krusha",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Megaboss-on-Maw-Krusha",
+      "sha256": "1b954b0858f2cf6c42e416926f384178a52dfb04bb79541ea30e201e45cced1e",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "STRENGTH FROM VICTORY",
+        "DESTRUCTIVE BULK"
+      ]
+    },
+    {
+      "unit": "Tuskboss on Maw-grunta",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Tuskboss-on-Maw-grunta",
+      "sha256": "a700d5c635dc880d8935f784188983cd6e5000c13a95fd07b5a0a173b76394a5",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "HEAD OF THE STAMPEDE",
+        "UNSTOPPABLE MOMENTUM"
+      ]
+    },
+    {
+      "unit": "Zoggrok Anvilsmasha",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Zoggrok-Anvilsmasha",
+      "sha256": "adfcfc6ac0d2e940be1e4e14570f817a674d99f32efc47346edae29d66ccb54b",
+      "abilities": [
+        "POWER OF DA GREAT GREEN GOD",
+        "KLONK",
+        "WARD-SMASHING CHOPPA"
+      ]
+    },
+    {
+      "unit": "Gordrakk, the Fist of Gork",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Gordrakk-the-Fist-of-Gork",
+      "sha256": "ba863a53a221951210c9da1a2e116ac3ff8db922d06a258298698a30808995ad",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "STRENGTH FROM VICTORY",
+        "VOICE OF GORK",
+        "MONSTER GRAPPLE"
+      ]
+    },
+    {
+      "unit": "Kragnos, the End of Empires",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Kragnos-the-End-of-Empires",
+      "sha256": "b543c2c3284e597b702ee95f579a5d791c6a1c461ab324d76c492ea629155136",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "RAMPAGING DESTRUCTION",
+        "THE END OF EMPIRES",
+        "THE SHIELD INVIOLATE",
+        "AVATAR OF DESTRUCTION"
+      ]
+    },
+    {
+      "unit": "Dakkbad Grotkicker",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Dakkbad-Grotkicker",
+      "sha256": "286969ac9d8c7ebb76625f35dcdc93349f7c099ddb9b02bb115de21fd798e99a",
+      "abilities": [
+        "WUN OF DA BOYZ",
+        "BATTLE DAMAGED",
+        "GROTKICKER",
+        "SHOW’EM WHO’S DA OVERBOSS"
+      ]
+    },
+    {
+      "unit": "Gore-gruntas",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Gore-gruntas",
+      "sha256": "0628c67ff28633aa0c51c48ff01c8528cae5e22c2a268e7b4ecaa7b8fab44cb6",
+      "abilities": [
+        "GORE-GRUNTA CHARGE"
+      ]
+    },
+    {
+      "unit": "Ardboyz",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Ardboyz",
+      "sha256": "c28e1f81588d7da55ea1bb62a79ebe8befeb4b3fe56c34bc0fd75ceca15d6e3a",
+      "abilities": [
+        "SHIELD BASH"
+      ]
+    },
+    {
+      "unit": "Brute Ragerz",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Brute-Ragerz",
+      "sha256": "ad5b59fc1b2abb572a9e42445306d3469c01a2fd255e4eb6022107f6c0f36411",
+      "abilities": [
+        "UNLEASHED RAGE",
+        "BERSERKERS"
+      ]
+    },
+    {
+      "unit": "Brutes",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Brutes",
+      "sha256": "d1faa330aa7cd3c7a48adaf9591ecd0cb56566b894590fdaa7047361adc1ad35",
+      "abilities": [
+        "YOU MESSIN’?"
+      ]
+    },
+    {
+      "unit": "Weirdbrute Wrekkaz",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Weirdbrute-Wrekkaz",
+      "sha256": "281b1af71160fc6638c602d0fe83517abbf207f136a672ffa11e156cf0b766ca",
+      "abilities": [
+        "BERSERKERS"
+      ]
+    },
+    {
+      "unit": "Maw-grunta Gougers",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Maw-grunta-Gougers",
+      "sha256": "ebd97cd82ea114107f82e601bcc6b6a88c1b2e0cf24c8e964cd0f4a54069aefa",
+      "abilities": [
+        "UNSTOPPABLE MOMENTUM",
+        "FLATTENED INTO THE MUD"
+      ]
+    },
+    {
+      "unit": "Maw-grunta with Hakkin’ Krew",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Maw-grunta-with-Hakkin-Krew",
+      "sha256": "0ed22638f0d2c8ef6bdf64d16c1a91f8a7542ffa1c6e2a97dac9a429b0c7e455",
+      "abilities": [
+        "CARVE A PATH",
+        "UNSTOPPABLE MOMENTUM"
+      ]
+    },
+    {
+      "unit": "Bossrokk Tower",
+      "faction": "Ironjawz",
+      "source": "https://wahapedia.ru/aos4/factions/ironjawz/Bossrokk-Tower",
+      "sha256": "7cd9364b24332e3b7306b951810e8ca9ea61260de0bd8c8f2233b5b8b757efd2",
+      "abilities": [
+        "MAN DA TOWER!",
+        "UP WE GO!",
+        "I’M OFF!",
+        "AGGRESSIVELY BOSSY"
+      ]
+    },
+    {
+      "unit": "Hobgrot Slittaboss",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Hobgrot-Slittaboss",
+      "sha256": "786bdf73767390efe45c6d7b8d8d69c1352d5c2f852eccdf023ed6ed6dfa8246",
+      "abilities": [
+        "KOMPANY TAKTIKZ",
+        "TOXIC STASH"
+      ]
+    },
+    {
+      "unit": "Killaboss with Stab-grot",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Killaboss-with-Stab-grot",
+      "sha256": "2a9ee44a1fb35951024a038c3d7876c86977855fc299b8ada9596919820acf70",
+      "abilities": [
+        "STAB-GROT",
+        "UNLEASH THE STAB-GROT!",
+        "KEEP ’EM IN LINE"
+      ]
+    },
+    {
+      "unit": "Murknob with Belcha-banna",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Murknob-with-Belcha-banna",
+      "sha256": "023bddd483c1f593b7d2b8d7ec6c2230bff074506be7da8ecc954e46b327509d",
+      "abilities": [
+        "POWER OF KRAGNOS",
+        "BREATH OF THE MIRE-DRAKES"
+      ]
+    },
+    {
+      "unit": "Swampcalla Shaman with Pot-grot",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Swampcalla-Shaman-with-Pot-grot",
+      "sha256": "08e1e4feaba448b584f735e73c91a974d922e95ee4ff60e10f5ede6373a6e24a",
+      "abilities": [
+        "FOUL ELIXIRS",
+        "POT-GROT"
+      ]
+    },
+    {
+      "unit": "Gutrippaz",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Gutrippaz",
+      "sha256": "178716f9fe8e62a7ce4ff8eed6519b82bb5aaf19321ae303e630042217a70a1a",
+      "abilities": [
+        "SCARE TAKTIKZ"
+      ]
+    },
+    {
+      "unit": "Hobgrot Slittaz",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Hobgrot-Slittaz",
+      "sha256": "bd65cdf37d5969c05ce400aea6d5a13541639451f33ae0d9ea4c10cf319f6489",
+      "abilities": [
+        "SCRAP-BANG"
+      ]
+    },
+    {
+      "unit": "Man-skewer Boltboyz",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Man-skewer-Boltboyz",
+      "sha256": "1d2897893ed27189c2a642291759355800f9a4265c7731a994c4331ed083fd19",
+      "abilities": [
+        "MAN-SKEWER CROSSBOWS",
+        "PICK ’EM OFF"
+      ]
+    },
+    {
+      "unit": "Monsta-killaz",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Monsta-killaz",
+      "sha256": "84c7e1a27843687d88bc0aa129ad4af7bd39c1c29f7b34f45f937c02433c2993",
+      "abilities": [
+        "KLUTCHA-GROT",
+        "BAIT AND TRAP",
+        "A TOUGH GROT TO SWALLOW"
+      ]
+    },
+    {
+      "unit": "Killaboss on Great Gnashtoof",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Killaboss-on-Great-Gnashtoof",
+      "sha256": "04a95581c94132a0c312ba6da0e92f540c2b44b736fff8cca36b1206372d8302",
+      "abilities": [
+        "ALL PART OF DA PLAN",
+        "THAT’S OURS, YA GITZ!"
+      ]
+    },
+    {
+      "unit": "Breaka-boss on Mirebrute Troggoth",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Breaka-boss-on-Mirebrute-Troggoth",
+      "sha256": "8f9fdc6ba40ad7e525a7562a0160a323555c61491568b16b9ee3d28a479cc3f7",
+      "abilities": [
+        "TEAR LIMB FROM LIMB",
+        "REGENERATION",
+        "BREAKA-HARNESS"
+      ]
+    },
+    {
+      "unit": "Gobsprakk, the Mouth of Mork",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Gobsprakk-the-Mouth-of-Mork",
+      "sha256": "dae31a54e51f5361f8b63013f4a466010649d26a8a9201ae178f47e2a3372d3a",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "STRANGLE HEX",
+        "CRUSH TO DEATH",
+        "MORK SEZ NO!",
+        "SCREAMIN’ MANDRAKK"
+      ]
+    },
+    {
+      "unit": "Killaboss on Corpse-rippa Vulcha",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Killaboss-on-Corpse-rippa-Vulcha",
+      "sha256": "be77cde74385bd60904d0060eac5e54f4a8866c531439b9ed6c7d9c2d261eddd",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "VULCHA DIVE",
+        "COMMANDING VIEW"
+      ]
+    },
+    {
+      "unit": "Kragnos, the End of Empires",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Kragnos-the-End-of-Empires-1",
+      "sha256": "78d67547d8b742118fead561bfedd647a36a4ff6639391363c45650a338b9c04",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "AVATAR OF DESTRUCTION",
+        "THE SHIELD INVIOLATE",
+        "RAMPAGING DESTRUCTION",
+        "THE END OF EMPIRES"
+      ]
+    },
+    {
+      "unit": "Snatchaboss on Sludgeraker Beast",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Snatchaboss-on-Sludgeraker-Beast",
+      "sha256": "dcea7cadb7a3439b19eee7845a8fda8110285752dbe5090a52770c601eb4113b",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "SLUDGERAKER VENOM",
+        "FESTERING WOUNDS"
+      ]
+    },
+    {
+      "unit": "Swampboss Skumdrekk",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Swampboss-Skumdrekk",
+      "sha256": "6a27a7845e5345be692c9088c57fd6b980c79c8c62b6342937bee9b9acfaf44e",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "BET-MASTER",
+        "KOUNTIN’ KREW",
+        "AGGRAVATE WOUNDS"
+      ]
+    },
+    {
+      "unit": "Beast-skewer Killbow",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Beast-skewer-Killbow",
+      "sha256": "340e436059cd6eea01a7bc13210747088de6e639f93565ab4391f6ce25cab469",
+      "abilities": [
+        "SKEWERING BOLTS",
+        "PICK ’EM OFF"
+      ]
+    },
+    {
+      "unit": "Marshcrawla Sloggoth",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Marshcrawla-Sloggoth",
+      "sha256": "6f3d1da88beda15a91672f75be2982b78f813272093ae775ee5a3d4ac20be68c",
+      "abilities": [
+        "ON DA MARCH",
+        "REGENERATION"
+      ]
+    },
+    {
+      "unit": "Skaregob Totem",
+      "faction": "Kruleboyz",
+      "source": "https://wahapedia.ru/aos4/factions/kruleboyz/Skaregob-Totem",
+      "sha256": "0ef9acad12cf286fe27d810d5a694c2d832828a0f9613d6c96206ffc5daac666",
+      "abilities": [
+        "MAN DA TOWER!",
+        "SINISTER STARE",
+        "UP WE GO!",
+        "I’M OFF!"
+      ]
+    }
+  ]
+}

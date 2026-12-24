@@ -10,7 +10,7 @@ test('all 95 indexed units match their source ability-name inventory and individ
 });
 test('shared named units are scoped to the reviewed faction, not whichever index entry comes last',()=>{
  const name='Nagash, Supreme Lord of the Undead';assert.ok(C.allCards(army('Soulblight Gravelords',[name])).some(r=>r.id==='sb-invocation'));
- assert.ok(!C.allCards(army('Nighthaunt',[name])).some(r=>r.id==='sb-invocation'));assert.equal(C.coverage(army('Nighthaunt',[name])).units.length,1);
+ assert.ok(!C.allCards(army('Nighthaunt',[name])).some(r=>r.id==='sb-invocation'));assert.ok(C.allCards(army('Nighthaunt',[name])).some(r=>r.id==='nh-invocation'));assert.equal(C.coverage(army('Nighthaunt',[name])).units.length,0);
 });
 test('limits, command costs, passive placement and off-turn abilities follow the reviewed source',()=>{
  const rows=Object.values(F.units).flat(),find=id=>rows.find(r=>r.id===id);
