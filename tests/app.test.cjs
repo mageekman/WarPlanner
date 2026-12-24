@@ -751,7 +751,7 @@ test('session-specific save messages remain visible across navigation without em
 
 test('homepage game switch is admin only, and the AoS shell does not expose 40K tools',()=>{
  const ordinary=app(undefined,{setup:true});ordinary.account({id:'ordinary'},[]);ordinary.click({view:'overview'});assert.doesNotMatch(ordinary.html(),/data-action="switch-game"/);
- const admin=app([['lyr.game-system.admin','aos']],{setup:true,admin:true});admin.run('window.WarPlannerAdminPage.setService=()=>{};');admin.account({id:'admin'},[]);assert.match(admin.html(),/Switch to Warhammer 40,000/);assert.match(admin.html(),/A new realm/);assert.match(admin.html(),/Cities of Sigmar, Sylvaneth, and Lumineth Realm-lords/);assert.doesNotMatch(admin.html(),/11th Edition|id="guide-panel"|Core Rules practice is here/);admin.click({view:'practice'});assert.match(admin.html(),/AoS practice is unavailable/);admin.clearAccount();assert.equal(admin.run('currentGame()'),'wh40k');
+ const admin=app([['lyr.game-system.admin','aos']],{setup:true,admin:true});admin.run('window.WarPlannerAdminPage.setService=()=>{};');admin.account({id:'admin'},[]);assert.match(admin.html(),/Switch to Warhammer 40,000/);assert.match(admin.html(),/A new realm/);assert.match(admin.html(),/Skaven, Nighthaunt, Ironjawz, and Kruleboyz/);assert.doesNotMatch(admin.html(),/11th Edition|id="guide-panel"|Core Rules practice is here/);admin.click({view:'practice'});assert.match(admin.html(),/AoS practice is unavailable/);admin.clearAccount();assert.equal(admin.run('currentGame()'),'wh40k');
  const other=app([['lyr.game-system.ordinary','aos']],{setup:true});other.account({id:'ordinary'},[]);other.click({view:'overview'});assert.doesNotMatch(other.html(),/Switch to Warhammer 40,000|A new realm/);
 });
 

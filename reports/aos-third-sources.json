@@ -1,0 +1,185 @@
+{
+  "note": "Reference fingerprints only; raw pages are not bundled. No full official PDF comparison or underlying redistribution rights clearance is claimed.",
+  "sources": [
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/Ardboyz",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "c28e1f81588d7da55ea1bb62a79ebe8befeb4b3fe56c34bc0fd75ceca15d6e3a",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/Brute-Ragerz",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "ad5b59fc1b2abb572a9e42445306d3469c01a2fd255e4eb6022107f6c0f36411",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/Brutes",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "d1faa330aa7cd3c7a48adaf9591ecd0cb56566b894590fdaa7047361adc1ad35",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/Gore-gruntas",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "0628c67ff28633aa0c51c48ff01c8528cae5e22c2a268e7b4ecaa7b8fab44cb6",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/Megaboss",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "da23bb165bdd535322dec28a87660ac3228f6f4a86403ec91d788fe607008a07",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/Warchanter",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "6840b0a47ea866cebea15b64b5f0f51206c25b80c0da50703c95fb7c92556486",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/ironjawz/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "ea3a77dc762c49415e2e81f6b5013ab4445ab1b36e603e257ae13bddd829c3cd",
+      "scope": "curated names, selected army traits and formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/Beast-skewer-Killbow",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "340e436059cd6eea01a7bc13210747088de6e639f93565ab4391f6ce25cab469",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/Gutrippaz",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "178716f9fe8e62a7ce4ff8eed6519b82bb5aaf19321ae303e630042217a70a1a",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/Killaboss-with-Stab-grot",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "2a9ee44a1fb35951024a038c3d7876c86977855fc299b8ada9596919820acf70",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/Man-skewer-Boltboyz",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "1d2897893ed27189c2a642291759355800f9a4265c7731a994c4331ed083fd19",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/Monsta-killaz",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "84c7e1a27843687d88bc0aa129ad4af7bd39c1c29f7b34f45f937c02433c2993",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/Swampcalla-Shaman-with-Pot-grot",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "08e1e4feaba448b584f735e73c91a974d922e95ee4ff60e10f5ede6373a6e24a",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/kruleboyz/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "2da267a52ce75f88bd7694242453c1f2449fb4231a38f881c5833abb3a9b48e8",
+      "scope": "curated names, selected army traits and formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Bladegheist-Revenants",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "1ecc17dc325ebf4ef4da9db355c5478de8af819d35aa7c4065b4507253ebdadb",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Chainrasps",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "ed5d7d8c46d35aab2beca4e765c8668a1990995b5f9f70a0a612f2c1cbee04ce",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Grimghast-Reapers",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "b6436a9f85b2f573baa2040cd4080a18ac82a05f6139266d8d1574fdf43ab58d",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Guardian-of-Souls",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "c0b1f8b9bba4849525cad10f07b97b970860f13fe818e8f42b426f08b1ede5b8",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Knight-of-Shrouds",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "0a7b1e934f931552c8e62d3b01434aeef6a291442122874ac9024f499d102798",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Nexus-of-Grief",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "cd6c000ebaccc9741d56c14db8ccdaea6c8e9a7353b0bf2d0b7693967ebbea94",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/Spirit-Hosts",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "0adcba48e739666c077c2a67f332f369ba78d45c201b4982579378b4df61d6de",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/nighthaunt/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "ff32b866d1a935b1dbc4abacb8b3a89f8a39b87aff3d43e82a387e07dbaef93d",
+      "scope": "curated names, selected army traits and formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Clanrats",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "946f8ea53fa148753b2ca6c0da6f472551bb3ab4c7534e413d2f2772805b538a",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Clawlord",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "d7b655950b2e1118c16abb6fb1f81028062430496ea9e5f547d0d8b17d0a4f5c",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Gnawhole",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "2cfe681eeb18ed327e2a082a84abfc9779d0bbc9d4b1432cd75368a700658923",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Grey-Seer",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "87f08edc28a3662ef1dbc5075a0ec0ac461f8e4cf355bbc2c831736ce96186b5",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Rat-Ogors",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "12dad1728622a9f228cb773859393033b24c2008114679945d79eff2418410df",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Stormvermin",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "8ebc632c3a3d390ce679f5e9e4147903c3b2fe0e299804917a3932f55240b127",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/Warlock-Engineer",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "191ad909fa7ed65979c27dd4d59a3f71bcd31282e29af00ad43bb2b5a8834beb",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/skaven/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "44a77fd0850aa8478aee626d93ccf444e0c575a7d627cea43a4aa1afce3ef448",
+      "scope": "curated names, selected army traits and formations"
+    }
+  ]
+}

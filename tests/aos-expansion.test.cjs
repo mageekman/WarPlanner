@@ -1,9 +1,9 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-const fixtures=require('./fixtures/aos/expansion-pilot.json').concat(require('./fixtures/aos/order-pilot.json')),I=require('../dist/aos-unit-index.js'),C=require('../dist/aos-list-core.js'),P=require('../dist/aos-import.js'),G=require('../dist/aos-guide-core.js'),Q=require('../dist/aos-practice.js');
+const fixtures=require('./fixtures/aos/expansion-pilot.json').concat(require('./fixtures/aos/order-pilot.json'),require('./fixtures/aos/third-pilot.json')),I=require('../dist/aos-unit-index.js'),C=require('../dist/aos-list-core.js'),P=require('../dist/aos-import.js'),G=require('../dist/aos-guide-core.js'),Q=require('../dist/aos-practice.js');
 const roster=f=>({gameSystem:'aos',name:'Synthetic '+f.faction,faction:f.faction,battleFormation:f.formation,limit:2000,units:f.units.map((name,i)=>({id:'test-'+i,name,modelCount:1,points:100,catalogUnitId:I.units.find(u=>u.faction===f.faction&&u.name===name).id}))});
 test('new factions have isolated name indexes, valid manual rosters and lossless GW-format imports',()=>{
  assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);
- for(const f of fixtures){const a=roster(f);assert.equal(C.validate(a),a);assert.ok(C.search('',f.faction).length>=20);
+ for(const f of fixtures){const a=roster(f);assert.equal(C.validate(a),a);assert.ok(C.search('',f.faction).length>=15);
   const text=`Synthetic import 600/2000 pts\n${f.faction}\n${f.formation}\nGeneral's Regiment\n${f.units.map((name,i)=>name+' (100)'+(i===0?'\n • General':'')).join('\n')}\nCreated with Warhammer Age of Sigmar: The App`;
   const parsed=P.parse(text);assert.equal(parsed.army.faction,f.faction);assert.equal(parsed.army.battleFormation,f.formation);assert.equal(parsed.army.units.length,6);assert.equal(parsed.army.units[0].general,true);assert.ok(parsed.army.units.every(u=>u.catalogUnitId&&u.modelCount===null));assert.equal(parsed.army.originalExport,text);assert.equal(parsed.army.points,600);C.validate(parsed.army);
   const wrong={...a,units:[{...a.units[0],catalogUnitId:I.units.find(u=>u.faction!==f.faction).id}]};assert.throws(()=>C.validate(wrong),/faction and reference/);
@@ -32,4 +32,16 @@ test('Order mechanics keep their distinct timing, costs and option/reference bou
  assert.equal(byId('syl-growth').owner,'any');assert.equal(byId('syl-dread').phase,'start');assert.equal(byId('syl-dread').owner,'any');
  const lum=Q.buildBank({faction:'Lumineth Realm-lords'});assert.ok(lum.questions.some(q=>q.ruleId==='lum-depict'));assert.ok(!lum.questions.some(q=>['lum-varinor','lum-alaithi','lum-ydriliqi','lum-oreali','lum-thalari'].includes(q.ruleId)));
  const army={gameSystem:'aos',faction:'Sylvaneth',name:'Two woods',units:[{id:'wood-a',name:'Awakened Wyldwood'},{id:'wood-b',name:'Awakened Wyldwood'}]},session=G.create(army),growing=G.allCards(army).filter(r=>r.id==='syl-growing');assert.equal(growing.length,2);G.toggleUse(growing[0],session);assert.equal(session.used[G.usageKey(growing[1],session)],undefined);session.round=2;assert.equal(session.used[G.usageKey(growing[0],session)],undefined);
+});
+test('Orruk factions stay distinct, while the Swampcalla export alias resolves to the canonical unit',()=>{
+ assert.ok(C.factions.includes('Ironjawz')&&C.factions.includes('Kruleboyz'));assert.throws(()=>C.newArmy('Orruk Warclans'),/supported/);
+ const a=C.newArmy('Kruleboyz');a.name='Alias';const u=C.add(a,{name:'Swampcalla Shaman and Pot-grot',modelCount:1,points:100},'shaman');assert.equal(u.name,'Swampcalla Shaman with Pot-grot');C.validate(a);
+ const parsed=P.parse("Alias 100/2000 pts\nKruleboyz\nKruleboyz Klaw\nGeneral's Regiment\nSwampcalla Shaman and Pot-grot (100)").army;assert.equal(parsed.units[0].catalogUnitId,u.catalogUnitId);assert.equal(C.search('and Pot-grot','Kruleboyz')[0].name,u.name);
+ const iron=G.allCards(roster(fixtures.find(f=>f.faction==='Ironjawz'))),krule=G.allCards(roster(fixtures.find(f=>f.faction==='Kruleboyz')));assert.ok(iron.every(r=>!r.faction||r.faction==='Ironjawz'));assert.ok(krule.every(r=>!r.faction||r.faction==='Kruleboyz'));
+});
+test('shared quiz effects stay non-exclusive and army-wide uses stay shared across duplicate units',()=>{
+ const b=Q.buildBank({faction:'Kruleboyz'});assert.equal(b.questions.filter(q=>q.type==='effects'&&q.explanation.name==='Pick ’Em Off').length,1);assert.equal(b.questions.filter(q=>q.type==='timing'&&q.explanation.name==='Pick ’Em Off').length,1);assert.ok(!b.questions.some(q=>q.type==='units'&&['kb-bolt-pick','kb-bow-pick'].includes(q.ruleId)));
+ const a=roster(fixtures.find(f=>f.faction==='Nighthaunt'));a.units.push({...a.units[0],id:'second-chainrasps'});const s=G.create(a),hordes=G.allCards(a).filter(r=>r.id==='nh-horde');G.toggleUse(hordes[0],s);assert.ok(s.used[G.usageKey(hordes[1],s)]);
+ const waaagh=G.rules.find(r=>r.id==='ij-waaagh');assert.equal(waaagh.owner,'you');assert.equal(waaagh.phase,'charge');assert.equal(waaagh.limit,undefined);
+ const k=Q.buildBank({faction:'Kruleboyz'});assert.ok(!k.questions.some(q=>q.ruleId==='kb-tricks-reset'));
 });

@@ -1,6 +1,6 @@
 /* Synthetic expansion checks. No production credentials, accounts or saved-list writes. */
 const fs=require('fs'),path=require('path'),assert=require('node:assert/strict'),{chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
-const base=path.resolve(__dirname,'..'),fixtures=require('../tests/fixtures/aos/expansion-pilot.json').concat(require('../tests/fixtures/aos/order-pilot.json'));
+const base=path.resolve(__dirname,'..'),fixtures=require('../tests/fixtures/aos/expansion-pilot.json').concat(require('../tests/fixtures/aos/order-pilot.json'),require('../tests/fixtures/aos/third-pilot.json')).filter(f=>!process.env.AOS_TEST_BATCH||process.env.AOS_TEST_BATCH!=='third'||['Skaven','Nighthaunt','Ironjawz','Kruleboyz'].includes(f.faction));
 (async()=>{const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']});try{
  for(const width of [390,1440])for(const fixture of fixtures){
   const context=await browser.newContext({viewport:{width,height:1000}}),p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));

@@ -1,0 +1,6 @@
+[
+ {"faction":"Skaven","formation":"Claw-horde","units":["Clanrats","Stormvermin","Rat Ogors","Grey Seer","Clawlord","Warlock Engineer"],"guidePhase":"combat","guideUnit":"Rat Ogors","guideAbility":"Unleashed Warp-fury"},
+ {"faction":"Nighthaunt","formation":"Death Stalkers","units":["Chainrasps","Grimghast Reapers","Bladegheist Revenants","Spirit Hosts","Guardian of Souls","Knight of Shrouds"],"guidePhase":"combat","guideUnit":"Guardian of Souls","guideAbility":"Nightmare Lantern"},
+ {"faction":"Ironjawz","formation":"Ironjawz Brawl","units":["Ardboyz","Brutes","Brute Ragerz","Gore-gruntas","Megaboss","Warchanter"],"guidePhase":"combat","guideUnit":"Ardboyz","guideAbility":"Shield Bash"},
+ {"faction":"Kruleboyz","formation":"Kruleboyz Klaw","units":["Gutrippaz","Man-skewer Boltboyz","Monsta-killaz","Killaboss with Stab-grot","Swampcalla Shaman with Pot-grot","Beast-skewer Killbow"],"guidePhase":"hero","guideUnit":"Swampcalla Shaman with Pot-grot","guideAbility":"Foul Elixirs"}
+]
