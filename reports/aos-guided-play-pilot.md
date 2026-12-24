@@ -61,3 +61,11 @@ Rule-type color follow-up: reuses the existing 40K CSS tokens. Army and formatio
 - Core-only learning uses a separate local virtual session, with an explicitly empty core-learning roster. It generates only core reminders, never faction or unit rules, is unavailable in Quick guide, and is never saved to either game's army-list tables. A loading/retry page also offers core-only learning when list storage is unavailable.
 - The admin gate remains unchanged. Learning chapters load with the existing guide scripts, with no new network requests, database schema, profile imports or external analytics.
 - Tests cover complete chapter data, both player perspectives, core-only validation, legacy sessions, progress preservation, and desktop/mobile learning flows for both factions, including mode changes, answer reveals, reload and ordinary-user denial. Existing application/auth/import regressions remain part of verification.
+
+
+## Core-task presentation follow-up (admin-only release)
+
+Core cards now focus on concrete reminders: battle setup, first-player/priority decisions, gaining CP, expiring effects, conditional battle-tactic decisions, unbinding, scoring and discarding unspent CP. Generic cards explaining how to move, shoot, charge, cast or alternate fights were removed from the reminder deck; the Learn to Play chapters retain that teaching. Core commands use their actual AoS names (Rally, Redeploy, Counter-charge, etc.). The battle-tactic reminder is conditional on the chosen battlepack and does not import 40K Secondary Mission drawing or invent a universal AoS tactic-selection timing. Army/unit effects and progress keys for retained cards remain unchanged.
+
+
+Army-card naming follow-up (admin-only release): army abilities, army commands and battle-formation cards now use their actual rule names as the title, including Coils of Sotek, Heed the Stars, Scions of the Storm, Heavens-sent and Agile Skirmishers. Effects, filters, costs, conditions, usage keys and color categories are unchanged. Core-task reminders remain action-based, and unit cards retain unit-name titles.

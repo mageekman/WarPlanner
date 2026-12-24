@@ -41,3 +41,13 @@ test('the supplied Seraphon roster has unit prompts for each entry and reactive 
  s.phase='combat';assert.ok(C.cards(army,s).some(r=>r.id==='skirmishers'));assert.ok(C.cards(army,s).some(r=>r.id==='inspire'));assert.ok(C.cards(army,s).some(r=>r.id==='edifice'));
  s.phase='end';s.slot=0;assert.ok(!C.cards(army,s).some(r=>r.id==='round-end'));s.slot=1;assert.ok(C.cards(army,s).some(r=>r.id==='round-end'));
 });
+
+
+test('core guide cards focus on concrete game tasks while teaching stays in Learn to Play',()=>{
+ const tasks=C.rules.filter(r=>r.type==='Core rule').map(r=>r.id);
+ assert.deepEqual(tasks,['deploy','priority','cp','start-turn','battle-tactics','unbind','end-turn','round-end']);
+ const a=seraphon();assert.ok(C.cards(a,{phase:'round',turn:'you',slot:0}).some(r=>r.title==='Gain command points'));
+ assert.ok(C.cards(a,{phase:'start',turn:'you',slot:0}).some(r=>r.id==='battle-tactics'));assert.ok(!C.cards(a,{phase:'start',turn:'opponent',slot:1}).some(r=>r.id==='battle-tactics'));
+ assert.ok(C.cards(a,{phase:'movement',turn:'opponent',slot:1}).some(r=>r.title==='Redeploy'));
+ const L=require('../dist/aos-learning.js');assert.match(L.lesson({phase:'movement',turn:'you'}).actions.join(' '),/normal move, run or retreat/);assert.match(L.lesson({phase:'combat',turn:'you'}).actions.join(' '),/alternate/);
+});
