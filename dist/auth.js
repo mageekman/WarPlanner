@@ -89,6 +89,7 @@
    }}),identity.user);
    window.WarPlannerAosLists?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
    window.WarPlannerAosGuide?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
+   window.WarPlannerAosPracticePage?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
    report('');
    clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();startupTiming('apply-and-render',stageStart);startupTiming('total',totalStart);

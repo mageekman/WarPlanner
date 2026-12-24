@@ -164,3 +164,8 @@ Original short study prompts in `aos-guide-core.js` were prepared by comparing t
 ### Age of Sigmar Learn to Play
 
 `aos-learning.js` adds nine original teaching chapters for deployment, priority and the seven turn phases, using the same fourth-edition community-reference baseline described above. They provide action lists, opponent-turn explanations, short examples, glossary entries and questions with answers. The chapters link to the core rules and identify the relevant sections. This is an introduction to the core sequence, not complete coverage of all battlepacks, magic, warscrolls or exceptions. No source prose, art or profiles are reproduced in the lessons.
+
+
+### Age of Sigmar practice pilot
+
+`aos-practice.js` derives the admin-only Seraphon and Stormcast Eternals quiz bank from the already reviewed AoS guide summaries and timing metadata above. Adaptations include original question prompts, name/alias redaction, shortened effect-only excerpts for timing questions, four-choice construction and post-answer references. Combined, incomplete or explicitly unreviewed entries are excluded; no unit profiles, points or missing rules are inferred. The source links and existing rights limitations remain those of the guide. The pilot is partial coverage, not a complete battletome question bank.

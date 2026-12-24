@@ -921,3 +921,19 @@ html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#
 .aos-import-actions .outline{min-height:44px}
 .aos-import-dialog [role=alert]{font-size:13px;overflow-wrap:anywhere}
 @media(max-width:650px){.aos-import-dialog{padding:18px;max-height:calc(100dvh - 24px);scroll-padding:18px}.aos-import-dialog textarea{font-size:16px}.aos-import-dialog .import-review{padding:12px}.aos-import-dialog .import-review dl{grid-template-columns:1fr;gap:3px}.aos-import-dialog .import-review dd{margin-bottom:8px}.aos-import-actions{position:sticky;bottom:-18px;background:var(--panel);padding:12px 0 max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}}
+
+/* AoS practice shares the 40K quiz layout; game chrome keeps its gold theme. */
+.aos-practice .practice-setup,.aos-practice .practice-card{background:var(--panel);border-color:var(--line)}
+.aos-practice .practice-setup select{background:var(--bg);border-color:var(--line);color:var(--ink);color-scheme:dark}
+.aos-practice .practice-option{background:#18232d;border-color:#4d514d}
+.aos-practice .practice-option:hover:not(:disabled){border-color:var(--teal);background:#333128}
+.aos-practice .practice-option.practice-correct{border-color:#96c9ad;background:#244438}
+.aos-practice .practice-option.practice-incorrect{border-color:#c99885;background:#482f2b}
+.aos-practice .practice-type-picker,.aos-practice .practice-type-options label,.aos-practice .practice-review,.aos-practice .practice-review article{border-color:var(--line)}
+.aos-practice .practice-type-options label:has(input:checked){border-color:var(--teal);background:#3c3528}
+.aos-practice .practice-type-options input{accent-color:var(--teal)}
+.aos-practice .practice-explanation h3{font-size:16px;margin:14px 0 8px;line-height:1.5}
+.aos-practice .practice-explanation p{margin:8px 0}
+.aos-practice .practice-list-actions a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+
+.aos-practice .practice-coverage{color:var(--teal)}
