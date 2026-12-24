@@ -311,6 +311,9 @@
  const final=typeof module!=='undefined'&&module.exports?require('./aos-final-abilities.js'):root.WarPlannerAosFinalAbilities;
  const finalUnitRules={};
  if(final)for(const [name,rows] of Object.entries(final.units)){finalUnitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:final.reviewedOn}));if(!second?.units[name])unitRules[name]=finalUnitRules[name];}
+ const fourth=typeof module!=='undefined'&&module.exports?require('./aos-fourth-expansion.js'):root.WarPlannerAosFourthExpansion;
+ const fourthUnitRules={};
+ if(fourth){for(const {name,phase,summary,...r} of fourth.rules)rules.push(card(r.id,name,phase,summary,{...r,source:factionUrls[r.faction]}));for(const [name,rows] of Object.entries(fourth.units)){fourthUnitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:fourth.reviewedOn}));unitRules[name]=fourthUnitRules[name];}}
  const unitAbilityNames={
   'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
   'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
@@ -327,7 +330,7 @@
  if(order)Object.assign(unitFactions,order.unitFactions);
  const unitSources=Object.fromEntries(index.units.map(u=>[u.faction+':'+u.name,u.sourceUrl]));
  // Faction-specific variants (notably Nagash) must not overwrite another army.
- const unitRows=(faction,name)=>final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
+ const unitRows=(faction,name)=>fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));

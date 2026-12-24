@@ -1,0 +1,47 @@
+[
+  {
+    "faction": "Ossiarch Bonereapers",
+    "formation": "Ruthless Legion",
+    "units": [
+      "Liege-Kavalos",
+      "Mortisan Boneshaper",
+      "Mortek Guard",
+      "Kavalos Deathriders",
+      "Morghast Archai",
+      "Bone-tithe Nexus"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Mortisan Boneshaper",
+    "guideAbility": "Boneshaper"
+  },
+  {
+    "faction": "Flesh-eater Courts",
+    "formation": "Knightly Echelon",
+    "units": [
+      "Ushoran, Mortarch of Delusion",
+      "Abhorrant Archregent",
+      "Crypt Ghouls",
+      "Cryptguard",
+      "Crypt Horrors",
+      "Charnel Throne"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Abhorrant Archregent",
+    "guideAbility": "Countless Servants"
+  },
+  {
+    "faction": "Blades of Khorne",
+    "formation": "Khornate Legion",
+    "units": [
+      "Mighty Lord of Khorne",
+      "Slaughterpriest",
+      "Blood Warriors",
+      "Bloodletters",
+      "Mighty Skullcrushers",
+      "Skull Altar"
+    ],
+    "guidePhase": "hero",
+    "guideUnit": "Slaughterpriest",
+    "guideAbility": "Blood Sacrifice"
+  }
+]

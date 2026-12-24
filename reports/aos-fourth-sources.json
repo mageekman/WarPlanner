@@ -1,0 +1,864 @@
+{
+  "reviewedOn": "2026-12-24 UTC",
+  "scope": "Community references, not full battletomes or an official-PDF audit.",
+  "entries": [
+    {
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/",
+      "sha256": "b0d4781963552522a3a830595b9ac54efb97f361c1869c92b334282bb0f1f12d",
+      "scope": "Army and six standard battle formations; lores/enhancements excluded."
+    },
+    {
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/",
+      "sha256": "3c22c122d5941b8c333f50b9cf74ed3260af3ec2adc7a9e1ba6a824c9fb3a62f",
+      "scope": "Army and six standard battle formations; lores/enhancements excluded."
+    },
+    {
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/",
+      "sha256": "bb210b7997ec375d92b33821501413426c01ba09d0bbc895f2895ccab618e18f",
+      "scope": "Army and six standard battle formations; lores/enhancements excluded."
+    },
+    {
+      "unit": "Katakros, Mortarch of the Necropolis",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Katakros-Mortarch-of-the-Necropolis",
+      "sha256": "02aaa813969ef9be1f9c8bdb34d211cf2875d15d2afe00c9dd8eb4e456bc52a7",
+      "abilities": [
+        "FRACTURED COMMAND",
+        "MORTARCH OF THE NECROPOLIS",
+        "SUPREME LORD OF THE BONEREAPER LEGIONS",
+        "YOU DARE?!",
+        "AVIARCH SPYMASTER"
+      ]
+    },
+    {
+      "unit": "Arkhan the Black, Mortarch of Sacrament",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Arkhan-the-Black-Mortarch-of-Sacrament",
+      "sha256": "bd0630553c58243b096bf4e564a70b0c13652f18322009cdc4f572744c363adf",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "THE STAFF OF SPIRITS",
+        "THE DOOM OF TRAITORS",
+        "MORTARCH OF SACRAMENT",
+        "CURSE OF YEARS"
+      ]
+    },
+    {
+      "unit": "Arch-Kavalos Zandtos",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Arch-Kavalos-Zandtos",
+      "sha256": "af51ad13be6b29244dac6b1fba8824fd6deae29a13f1ec3ddf1f043919c90253",
+      "abilities": [
+        "UNSTOPPABLE CHARGE",
+        "STILL THEIR BREATH!"
+      ]
+    },
+    {
+      "unit": "Vokmortian, Master of the Bone-tithe",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Vokmortian-Master-of-the-Bone-tithe",
+      "sha256": "396d5ccdf8634f6b638fe578f1bd38b9d162114c4c83cbe2d5b23840f227c4f8",
+      "abilities": [
+        "VOICE OF NAGASH",
+        "MORTAL CONTRACT"
+      ]
+    },
+    {
+      "unit": "Liege-Kavalos",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Liege-Kavalos",
+      "sha256": "768f662924b8417e8aea0afdc20b695858c43eeccf396c896e22e4098c27db3b",
+      "abilities": [
+        "MASTER OF CAVALRY",
+        "DEATHRIDER COMMANDER"
+      ]
+    },
+    {
+      "unit": "Liege-Kavalos on War Chariot",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Liege-Kavalos-on-War-Chariot",
+      "sha256": "a062fb36fcec5805c8c9ac5c4a04e921529068ad3d469159f1f521b320175316",
+      "abilities": [
+        "GRIND THEM TO DUST",
+        "MASTERFUL CHARIOTEER"
+      ]
+    },
+    {
+      "unit": "Liege-Mortek",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Liege-Mortek",
+      "sha256": "f03004627aefcd9a3c969f235c8630d80b06bf4dfcdd73aa8759ede01a094a19",
+      "abilities": [
+        "CLINICAL EFFICIENCY"
+      ]
+    },
+    {
+      "unit": "Mortisan Boneshaper",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortisan-Boneshaper",
+      "sha256": "e0eae22b44019d18824568f5bfd3abb536a37d3a189111c86538444053c0b111",
+      "abilities": [
+        "BONESHAPER",
+        "LEGION QUARTERMASTER"
+      ]
+    },
+    {
+      "unit": "Mortisan Ossifector",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortisan-Ossifector",
+      "sha256": "2716035eab6e0bdee892246fab5ceba107f8df1021a714fb91f9d75e3c355f10",
+      "abilities": [
+        "REFINED CREATIONS"
+      ]
+    },
+    {
+      "unit": "Mortisan Soulmason",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortisan-Soulmason",
+      "sha256": "ca1369712c95de56beb88e535006b6e5cdb05c1603f573cc7cd3b575814d67b4",
+      "abilities": [
+        "SOUL-GUIDE"
+      ]
+    },
+    {
+      "unit": "Mortisan Soulreaper",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortisan-Soulreaper",
+      "sha256": "a43012174433004bf59e8e4aedff9efa5fcd2ec4f38179849285feff9c2da7b1",
+      "abilities": [
+        "SOULREAPER",
+        "NECROTIC BLAST"
+      ]
+    },
+    {
+      "unit": "The Grand Necromystic",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/The-Grand-Necromystic",
+      "sha256": "f66d3769f1f4bb7fc5a9682278c747591019464c8a2b89be385c7afdcdfb28a9",
+      "abilities": [
+        "BATTLEFIELD ENHANCEMENTS",
+        "CRUSHING BONEBULK"
+      ]
+    },
+    {
+      "unit": "Mortek Guard",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortek-Guard",
+      "sha256": "7e4b454a1b8226077c3aa2f2bf069fc1d113d45af33a6431050a9f3741e92992",
+      "abilities": [
+        "SHIELDS OF THE LEGION"
+      ]
+    },
+    {
+      "unit": "Mortek Triaxes",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortek-Triaxes",
+      "sha256": "5561626db99e91dd06e765c3c3868af38880ea5474a6c35845380709b216cb8a",
+      "abilities": [
+        "BALEFIRE BRAZIERS",
+        "CURSED FLAMES",
+        "ATAVISTIC NIGHTMARES"
+      ]
+    },
+    {
+      "unit": "Mortis Reapers",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortis-Reapers",
+      "sha256": "67b1a48098e34e57ca093c7b81004db91c3b94cb8211897b2b96d18be36098db",
+      "abilities": [
+        "NECROCACHES",
+        "NO ESCAPING THE TITHE"
+      ]
+    },
+    {
+      "unit": "Kavalos Deathriders",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Kavalos-Deathriders",
+      "sha256": "30a3109b39d3f1d070792265b03102c68a0bcb93dc85b499f32e9dd1dde5aef4",
+      "abilities": [
+        "DEATHRIDER WEDGE"
+      ]
+    },
+    {
+      "unit": "Kavalos War Chariot",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Kavalos-War-Chariot",
+      "sha256": "710fa1a59da54e27b94802eb5513899ca7c8265796963e75d686a5fdb53f9214",
+      "abilities": [
+        "SCYTHING ASSAULT",
+        "PINNING ATTACKS"
+      ]
+    },
+    {
+      "unit": "Immortis Guard",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Immortis-Guard",
+      "sha256": "8653f6ac4d6b4110d7e3dd67da82aed9c6f1670ed9bd52d8136e53480d5ca51e",
+      "abilities": [
+        "IMMORTAL BULWARK"
+      ]
+    },
+    {
+      "unit": "Necropolis Stalkers",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Necropolis-Stalkers",
+      "sha256": "7c156c7a996d6be1de6c9d7ebf43577f0ebb29a8ac9d3da3d6a032f02f24013d",
+      "abilities": [
+        "FOURFOLD SLAYERS"
+      ]
+    },
+    {
+      "unit": "Morghast Archai",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Morghast-Archai",
+      "sha256": "45c3ab238da2d3c0db6df7bff191779035dbc1750b5ee9a9d9d91e2723805ce5",
+      "abilities": [
+        "EBON-WROUGHT ARMOUR",
+        "DISCHARGE ARMOUR"
+      ]
+    },
+    {
+      "unit": "Morghast Harbingers",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Morghast-Harbingers",
+      "sha256": "c44b86c1f2f3a5f1d07eb545829948cea80e1dc9882b10566bbd6bdd93f71c6b",
+      "abilities": [
+        "HARBINGERS OF DEATH"
+      ]
+    },
+    {
+      "unit": "Teratic Cohort",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Teratic-Cohort",
+      "sha256": "c8da806c5a1a2d997e29c586971097f79c1fff60e48ba8e27c9b5ddd3fe92417",
+      "abilities": [
+        "BEAST",
+        "HUNTERS UNLEASHED",
+        "BONE-DEEP SAVAGERY"
+      ]
+    },
+    {
+      "unit": "Gothizzar Harvester",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Gothizzar-Harvester",
+      "sha256": "c0d6d71f3e010780cd9e9a02434332c7381a15a343623e25d30253d382ec73b6",
+      "abilities": [
+        "BONE CAGE",
+        "BONE HARVEST",
+        "REPAIR CONSTRUCT"
+      ]
+    },
+    {
+      "unit": "Mortek Crawler",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Mortek-Crawler",
+      "sha256": "8a9ea0f87f132d53ddcc14c05d33f47d420ce75123132a4bfbeb9e83932a1fe0",
+      "abilities": [
+        "DEATHLY BARRAGE",
+        "CURSED STELE"
+      ]
+    },
+    {
+      "unit": "Bone-tithe Nexus",
+      "faction": "Ossiarch Bonereapers",
+      "source": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Bone-tithe-Nexus",
+      "sha256": "731bc8b0140131cd168b5f83572c83c9673760f9d5193193fdcedc7d6e24da26",
+      "abilities": [
+        "DEATHLY AURA"
+      ]
+    },
+    {
+      "unit": "Ushoran, Mortarch of Delusion",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Ushoran-Mortarch-of-Delusion",
+      "sha256": "5bd6da84e3fb6870bbc3f9deed708a001ebfa2a1540241a172c53345618ea72f",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "THE ONE TRUE KING",
+        "EPICENTRE OF DELUSION",
+        "GLIMPSE OF DELUSION",
+        "SHROUDCAGE FRAGMENT"
+      ]
+    },
+    {
+      "unit": "Abhorrant Archregent",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Abhorrant-Archregent",
+      "sha256": "568b2f07b6e9bddb3d06ecba9e4fe8989b939e2d5e782893432ca1a218e21efc",
+      "abilities": [
+        "MUSICIANS, PLAY!",
+        "COUNTLESS SERVANTS"
+      ]
+    },
+    {
+      "unit": "Abhorrant Ghoul King",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Abhorrant-Ghoul-King",
+      "sha256": "668d2b19ecebf1b3b2f92e0cb5bbbadcf1e279d57f86976a169a11e6c86dfabf",
+      "abilities": [
+        "CODE OF HONOUR",
+        "VASSALS, TO ARMS!"
+      ]
+    },
+    {
+      "unit": "Abhorrant Gorewarden",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Abhorrant-Gorewarden",
+      "sha256": "b8b4c42239b883f4947c38871dd1bb19a21669f008a93691bf3a8144f4b7fbb8",
+      "abilities": [
+        "LORD OF THE MARCHES",
+        "TRESPASSERS!",
+        "DEFENDERS OF THE KINGDOM"
+      ]
+    },
+    {
+      "unit": "Abhorrant Cardinal",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Abhorrant-Cardinal",
+      "sha256": "4286df00dca6fd102a4715f44c29aea21839dccdcab6a2686a2a7dd973269efc",
+      "abilities": [
+        "INSULAR CONTEMPLATIONS",
+        "BANISHING LITURGY"
+      ]
+    },
+    {
+      "unit": "Abhorrant Ghoul King on Royal Terrorgheist",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Abhorrant-Ghoul-King-on-Royal-Terrorgheist",
+      "sha256": "c490f3521d4745926e428856bf7993ffc46b2b0330df26e5263accb7c9495c75",
+      "abilities": [
+        "NECROMANTIC LIMITS",
+        "FEROCIOUS HUNGER",
+        "A MAJESTIC MENAGERIE",
+        "WICKED PREDATOR"
+      ]
+    },
+    {
+      "unit": "Abhorrant Ghoul King on Royal Zombie Dragon",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Abhorrant-Ghoul-King-on-Royal-Zombie-Dragon",
+      "sha256": "82c58b26f1257a3625635d2b4116435d3c62b10836950cbeadc67ad1f58e1d52",
+      "abilities": [
+        "NECROMANTIC LIMITS",
+        "FOR THE KINGDOM!",
+        "MONSTROUS HUNGER",
+        "DRACONIC TERROR"
+      ]
+    },
+    {
+      "unit": "Grand Justice Gormayne",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Grand-Justice-Gormayne",
+      "sha256": "5968e0e0c61c46d18d337e28a73217e87645d4cdedaffeb3d361cb480f54ad6f",
+      "abilities": [
+        "ARREST THOSE MISCREANTS!",
+        "ACCUSATIONS OF REGICIDE"
+      ]
+    },
+    {
+      "unit": "Varghulf Courtier",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Varghulf-Courtier",
+      "sha256": "a0d9c358e25a5ddfed5c05222ed5a21d1c636ac15c23f3c6ccd27f132d6b4def",
+      "abilities": [
+        "BEAST",
+        "VICTORY FEAST"
+      ]
+    },
+    {
+      "unit": "High Falconer Felgryn",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/High-Falconer-Felgryn",
+      "sha256": "39c4ee1ede713c2f4071acd263c4e1599464fa0285dab970d5ed0d269660b655",
+      "abilities": [
+        "BE MINE EYES",
+        "WINGED RECONNOITRER",
+        "SIR FELGRYN IS ABROAD!"
+      ]
+    },
+    {
+      "unit": "Marrowscroll Herald",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Marrowscroll-Herald",
+      "sha256": "863e4303fad27b884c42db0445f4a45615b5d8fa707f0c0e99ea7ec41286eef6",
+      "abilities": [
+        "THE KING’S ENTREATY",
+        "INFECTED"
+      ]
+    },
+    {
+      "unit": "Royal Decapitator",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Royal-Decapitator",
+      "sha256": "43d14d65c6ab4695bb401c55c8775fe561f070c382b063d1867ec3fbefe5ddf4",
+      "abilities": [
+        "EXECUTIONER’S ENTOURAGE",
+        "OFF WITH THEIR HEAD!"
+      ]
+    },
+    {
+      "unit": "Crypt Haunter Courtier",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Crypt-Haunter-Courtier",
+      "sha256": "01e7e6bf70de43d41f13554f624d1d671474983facd856b7ed9cfe2cfd369256",
+      "abilities": [
+        "BLESSED BLOOD",
+        "KNIGHTLY EXEMPLAR"
+      ]
+    },
+    {
+      "unit": "Crypt Infernal Courtier",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Crypt-Infernal-Courtier",
+      "sha256": "4a524f058f68d13b054670f1de4b558fc7d10c4abf7178979441945a73f66559",
+      "abilities": [
+        "ON WINGED STEEDS",
+        "MIND-SHATTERING CACOPHONY"
+      ]
+    },
+    {
+      "unit": "Crypt Ghast Courtier",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Crypt-Ghast-Courtier",
+      "sha256": "7f36adb41eacd748db3fd6ffeb01f77e3ebce601a1d0883b1ca742ddad3cb009",
+      "abilities": [
+        "MARSHAL OF THE PEASANTRY"
+      ]
+    },
+    {
+      "unit": "Crypt Ghouls",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Crypt-Ghouls",
+      "sha256": "0c28e648fd4c4180982d44424005d73945624ce39b5e0d0108d32ac6ce3af895",
+      "abilities": [
+        "ROYAL APPROVAL"
+      ]
+    },
+    {
+      "unit": "Cryptguard",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Cryptguard",
+      "sha256": "f3560a7f06983d2d240c8ab3cb743bbb49c60e85bf2176f2c3b00b454e49f122",
+      "abilities": [
+        "ROYAL BODYGUARD",
+        "ELITE GUARDIANS"
+      ]
+    },
+    {
+      "unit": "Crypt Horrors",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Crypt-Horrors",
+      "sha256": "3cbe39dd6aed2f4c7e9e1a78bac0f2fcddfc3b8099251563b54489b2f1cdfeda",
+      "abilities": [
+        "HOLY BLADES OF BONE"
+      ]
+    },
+    {
+      "unit": "Crypt Flayers",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Crypt-Flayers",
+      "sha256": "4de7500f5455de735042ae175a6ac40b212b6d7625a0fa36bded704d30b7f694",
+      "abilities": [
+        "TO OUR LIEGE!"
+      ]
+    },
+    {
+      "unit": "Morbheg Knights",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Morbheg-Knights",
+      "sha256": "16df7023fbf768c4e6c731bbd79df30e02cf9a82dd4d2c1eb09c9339d82f98fc",
+      "abilities": [
+        "PREDATOR KNIGHTS"
+      ]
+    },
+    {
+      "unit": "Royal Beastflayers",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Royal-Beastflayers",
+      "sha256": "35185dde6aeec870cd97beb50a1fbf789269e3179041bb96ba60b2fc60937ad8",
+      "abilities": [
+        "HUNTER’S INSTINCTS"
+      ]
+    },
+    {
+      "unit": "Royal Terrorgheist",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Royal-Terrorgheist",
+      "sha256": "2abbd34f8784441d697bbf617b40b6cf52344960e681e8f173a9159c0dda2eae",
+      "abilities": [
+        "NECROMANTIC LIMITS",
+        "SHRIEK OF TERROR",
+        "WICKED PREDATOR"
+      ]
+    },
+    {
+      "unit": "Royal Zombie Dragon",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Royal-Zombie-Dragon",
+      "sha256": "de711572fdd3221c614fc0edb1cdd43979a016c6862fae4b9bf5e5f159b1e7f4",
+      "abilities": [
+        "NECROMANTIC LIMITS",
+        "ON ROTTEN WINGS",
+        "SOARING TERROR"
+      ]
+    },
+    {
+      "unit": "Charnel Throne",
+      "faction": "Flesh-eater Courts",
+      "source": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Charnel-Throne",
+      "sha256": "022489a1f23f4345cb071c2c1ea38bb2dc2d503bc32df202d6a5e0b3f1e7dbe3",
+      "abilities": [
+        "REIGNING CHAMPION",
+        "DUTY CALLS",
+        "RULER OF ALL THEY SURVEY",
+        "STEWARD OF THE REALM"
+      ]
+    },
+    {
+      "unit": "Skarbrand",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skarbrand",
+      "sha256": "4ce628865f65366c8a1acbdf51ecc0d02dcebcd8e8f6fa2d8a237189fee68e45",
+      "abilities": [
+        "SKARBRAND’S RAGE",
+        "INESCAPABLE WRATH",
+        "ROAR OF TOTAL RAGE"
+      ]
+    },
+    {
+      "unit": "Korghos Khul",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Korghos-Khul",
+      "sha256": "08359ae84d5530d4df5909a9200be833b26abeceb7d03c6e982e13c2a709285e",
+      "abilities": [
+        "MASTER OF THE GORETIDE",
+        "REALITY-SPLITTING AXE",
+        "RETINUE OF BLOOD"
+      ]
+    },
+    {
+      "unit": "Khul Ascended",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Khul-Ascended",
+      "sha256": "5a5707c4ce90fe1ab1ad90df990ab3eae7ab61dd246553104340e990a47fd5a2",
+      "abilities": [
+        "ASCENDED WARLORD",
+        "REALITY SPLITTING AXE",
+        "LOATHE THE ARCANE"
+      ]
+    },
+    {
+      "unit": "Skarr Bloodwrath",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skarr-Bloodwrath",
+      "sha256": "533fc92831827526777c8c0235cd8f93c110bac608d1e247f6051d8af83318d3",
+      "abilities": [
+        "THE SLAUGHTERBORN",
+        "MURDEROUS PARAGON"
+      ]
+    },
+    {
+      "unit": "Scyla Anfingrimm",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Scyla-Anfingrimm",
+      "sha256": "f92b477eb64ada921cce5c1536ee8396be673292dfae2b26c51692238509ce2c",
+      "abilities": [
+        "BRASS COLLAR OF KHORNE",
+        "BESTIAL LEAP"
+      ]
+    },
+    {
+      "unit": "Valkia The Bloody",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Valkia-The-Bloody",
+      "sha256": "c207819b271a3081186786e6f1180a76f8c93e4739f541b8a6776d0aaa796b3f",
+      "abilities": [
+        "BORNE ON WINGS OF BLOOD",
+        "THE RED ANGEL OF SLAUGHTER",
+        "THE GAZE OF KHORNE"
+      ]
+    },
+    {
+      "unit": "Mighty Lord of Khorne",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Mighty-Lord-of-Khorne",
+      "sha256": "027391fb7594ed735e35aa7ad388b52b029b0362163d27b570f7432294be18a2",
+      "abilities": [
+        "LORD OF THE BLOODBOUND",
+        "’BRING ME THEIR SKULL!’"
+      ]
+    },
+    {
+      "unit": "Lord of Khorne on Juggernaut",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Lord-of-Khorne-on-Juggernaut",
+      "sha256": "cfc970a3fe755db4c82c2724e06e6e0a5bc238f47811550de4c109fd048c366f",
+      "abilities": [
+        "LORD OF THE BRASS STAMPEDE",
+        "SLAUGHTEROUS CHARGE"
+      ]
+    },
+    {
+      "unit": "Slaughterpriest",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Slaughterpriest",
+      "sha256": "445cf41bbb8ba5bc85f62bd7cb089d8953a2dc7e6460540acece0a86864ec25b",
+      "abilities": [
+        "BLOOD SACRIFICE",
+        "SCORN OF SORCERY"
+      ]
+    },
+    {
+      "unit": "Bloodsecrator",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodsecrator",
+      "sha256": "d1d18fc992a9be76e1de1ac85bfe17cd26a315eb3ac16d635d69f4c2bba79e27",
+      "abilities": [
+        "ICON OF THE BLOOD GOD",
+        "RAGE OF KHORNE"
+      ]
+    },
+    {
+      "unit": "Bloodstoker",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodstoker",
+      "sha256": "eddaad801454c41c3ffec86b0a31532d0e6dd05433b742e4242b6ffaaf6b63fb",
+      "abilities": [
+        "WHIPPED TO FURY"
+      ]
+    },
+    {
+      "unit": "Realmgore Ritualist",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Realmgore-Ritualist",
+      "sha256": "a92433555b5f5ae3a3ecde4a1a926681975a1932b876a9ff9616e8590f892762",
+      "abilities": [
+        "DESECRATING BLOOD RUNES"
+      ]
+    },
+    {
+      "unit": "Skullgrinder",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skullgrinder",
+      "sha256": "e70194048fc3d88837a574106c021e902b28881fb68cd0d8e00b689915654f6d",
+      "abilities": [
+        "TEMPERED BY FURY",
+        "BONE-CRUSHING STRIKES"
+      ]
+    },
+    {
+      "unit": "Deathbringer",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Deathbringer",
+      "sha256": "6512b79ded4afe7abf27e2f75d9d5e2d730ab84b0ef493e387f2124f2052bb70",
+      "abilities": [
+        "TROPHIES OF GLORIOUS DEATHS",
+        "KILLER OF KINGS"
+      ]
+    },
+    {
+      "unit": "Blood Warriors",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Blood-Warriors",
+      "sha256": "6d88cb58b31b0dcf3b5923cf53415177cfb9cb760ac4aeee39145db16eb06f47",
+      "abilities": [
+        "NO RESPITE"
+      ]
+    },
+    {
+      "unit": "Bloodreavers",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodreavers",
+      "sha256": "ee00e1de99f98f92dc5d98f476e274cda200cbb2e5d1e5bc7e2982f6ae1a54a5",
+      "abilities": [
+        "BLOOD FOR THE BLOOD GOD!"
+      ]
+    },
+    {
+      "unit": "Mighty Skullcrushers",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Mighty-Skullcrushers",
+      "sha256": "e556267ce70dd418579480cbfde594cc7deb484850b980b4358de92639441b2a",
+      "abilities": [
+        "SLAUGHTEROUS CHARGE"
+      ]
+    },
+    {
+      "unit": "Skullreapers",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skullreapers",
+      "sha256": "1bfc2a01aba86988c493e32483979e5d2aaa1903257315e024b4a77021400c16",
+      "abilities": [
+        "TRIAL OF SKULLS"
+      ]
+    },
+    {
+      "unit": "Wrathmongers",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Wrathmongers",
+      "sha256": "775529e20cf241be40e3ebaca0b4c7cc78ca7eced2e8be5483364472ba153850",
+      "abilities": [
+        "CRIMSON HAZE",
+        "BLOODFURY"
+      ]
+    },
+    {
+      "unit": "Claws of Karanak",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Claws-of-Karanak",
+      "sha256": "655e481bc7531484a89014690886f864b763952f88b246dc30b7e17efb638c70",
+      "abilities": [
+        "THE SCENT OF BLOOD",
+        "PACK HUNTERS"
+      ]
+    },
+    {
+      "unit": "Khorgorath",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Khorgorath",
+      "sha256": "527f32943a138a38a3c2c7b6280f4f707bf001debda376f7ad5d2a3525116104",
+      "abilities": [
+        "HORRIFIC PREDATORS",
+        "FEAST UPON THEIR BONES"
+      ]
+    },
+    {
+      "unit": "Karanak",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Karanak",
+      "sha256": "cd8f3576af47a7a951b8ca4d0e7605359c50647f2669e330445328cd5a17a74b",
+      "abilities": [
+        "FIRST OF THE PACK",
+        "PREY OF THE BLOOD GOD",
+        "STALK THE PREY"
+      ]
+    },
+    {
+      "unit": "Skulltaker",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skulltaker",
+      "sha256": "287395cbca07cd19769c576fbb1fbd65b39c6f8f8aabd68a04fa8698c0bc3cb6",
+      "abilities": [
+        "HEROES’ BANE",
+        "THE ETERNAL DUEL",
+        "DRAWN BY BLOOD"
+      ]
+    },
+    {
+      "unit": "Skullmaster, Herald of Khorne",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skullmaster-Herald-of-Khorne",
+      "sha256": "bedf2f2ca4b2d9cec02d3a0d989be8043d31d0f11a6211d87a69707200def285",
+      "abilities": [
+        "SLAUGHTEROUS CHARGE",
+        "HERALD OF TRAMPLING DEATH"
+      ]
+    },
+    {
+      "unit": "Bloodmaster, Herald of Khorne",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodmaster-Herald-of-Khorne",
+      "sha256": "47f84e2f1dfd8f2f4a9611d14cf88d7635085938a8aea33f4deff4a48013c488",
+      "abilities": [
+        "THE BLOOD MUST FLOW"
+      ]
+    },
+    {
+      "unit": "Herald of Khorne on Blood Throne",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Herald-of-Khorne-on-Blood-Throne",
+      "sha256": "c706c32aea17558747b3ac3b6604cb47a48e7be3086b2d907a3ad514bf6d6686",
+      "abilities": [
+        "OFFERING OF BLOOD",
+        "BLOOD MARKED"
+      ]
+    },
+    {
+      "unit": "Flesh Hounds",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Flesh-Hounds",
+      "sha256": "d00b39925a6e90bb18ccf21028d99c593e25e7db596a42435538603d533aff1f",
+      "abilities": [
+        "BEAST",
+        "HUNTERS OF MYSTICS"
+      ]
+    },
+    {
+      "unit": "Bloodletters",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodletters",
+      "sha256": "6dbfd75e60de264fac05de245f16137741dc7b90b51f414ab9959731278606f1",
+      "abilities": [
+        "CEASELESS VIOLENCE"
+      ]
+    },
+    {
+      "unit": "Bloodcrushers",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodcrushers",
+      "sha256": "69fa67c2ecc4ee96004f0fdfebba2a01949009acdc1310ca7f9df772060dc4d2",
+      "abilities": [
+        "CRUSHING ONSLAUGHT"
+      ]
+    },
+    {
+      "unit": "Skull Cannon",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skull-Cannon",
+      "sha256": "695e8c816a8983b24f1e79d7c1868813427518ba4c280dc0769732a552e045ae",
+      "abilities": [
+        "GRIND THEIR BONES, SEIZE THEIR SKULLS",
+        "GRUESOME BOMBARDMENT"
+      ]
+    },
+    {
+      "unit": "Bloodthirster of Insensate Rage",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodthirster-of-Insensate-Rage",
+      "sha256": "ba14508035af862f01ff8ed256e8cb7d7e2b4c26e5830d08470cb39c6b5b92d0",
+      "abilities": [
+        "OUTRAGEOUS CARNAGE",
+        "BATTLE DAMAGED",
+        "SHATTERING CHARGE"
+      ]
+    },
+    {
+      "unit": "Bloodthirster of Unfettered Fury",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bloodthirster-of-Unfettered-Fury",
+      "sha256": "402fae7377429726522fb926f460ed56aae24a2cf2eba153b09819b025756b31",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "BECKON THE HUNT",
+        "ENSNARING LASH"
+      ]
+    },
+    {
+      "unit": "Wrath of Khorne Bloodthirster",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Wrath-of-Khorne-Bloodthirster",
+      "sha256": "332a66a109b8c7191ba510b5333757eff2aec3161c1bf8b95c1b8612d4c9fa89",
+      "abilities": [
+        "BATTLE DAMAGED",
+        "WRATHFUL DOMINANCE",
+        "VENGEANCE OF KHORNE",
+        "COMMANDER OF TYRANTS"
+      ]
+    },
+    {
+      "unit": "Skull Altar",
+      "faction": "Blades of Khorne",
+      "source": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Skull-Altar",
+      "sha256": "9b4b7921a2ad477afd2c388510872b47b80263a864e10f599a5a279d101c8338",
+      "abilities": [
+        "WORDS OF HATE",
+        "ASCEND THE ALTAR",
+        "HATRED OF SORCERY",
+        "DESCEND THE ALTAR"
+      ]
+    }
+  ]
+}

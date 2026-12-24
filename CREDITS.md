@@ -197,3 +197,7 @@ Cities of Sigmar, Sylvaneth and Lumineth Realm-lords have original study summari
 ### Expanded remaining AoS pilot units
 
 Skaven, Nighthaunt, Ironjawz and Kruleboyz now have original study summaries for 104 faction/unit entries in their current pilot indexes, including faction-scoped Nagash and shared Kragnos coverage. Individual AoS 4 Wahapedia community references were reviewed on 24 December 2026 UTC. See the [coverage inventory](reports/aos-final-unit-coverage.json) and [review scope](reports/aos-final-unit-expansion.md). These are partial battletome study summaries, not an official-PDF audit or licensing clearance. Raw source prose, lore, imagery, points and complete profiles are not imported.
+
+### Additional AoS factions
+
+Ossiarch Bonereapers, Flesh-eater Courts and Blades of Khorne use original concise study summaries with factual unit/ability names and individual AoS 4 Wahapedia references, reviewed on 24 December 2026 UTC. The curated indexes cover 83 units, their printed abilities and six standard formations per faction. See [source inventory](reports/aos-fourth-sources.json) and [scope and validation](reports/aos-fourth-expansion.md). This does not constitute a complete battletome, official-PDF audit or source-licensing clearance. Source prose, lore, imagery, points and complete profiles are not imported.
