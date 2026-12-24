@@ -84,6 +84,16 @@
   const validArmy=!army||!!roster.length&&!!norm(army.faction)&&(norm(army.faction)===norm(faction)||L?.factionMatches(army.faction,faction));
   const factionUnits=units.filter(matches),listUnits=validArmy?factionUnits.filter(u=>!army||roster.some(entry=>{const choices=factionUnits.filter(v=>norm(v.name)===norm(entry.name));return entry.catalogUnitId?u.id===entry.catalogUnitId:choices.length===1&&choices[0]===u;})):[];
   for(const d of catalogDetachments.filter(matches))if(detachments.has(norm(d.name)))for(const id of [d.id,d.importSource?.sourceId,d.importSource?.record?.id])if(id)detachments.add(norm(id));
+  // Houndpack grants Strategic Commander only to three selected War Dogs.
+  // Saved rosters do not reliably record that selection. Potential recipients
+  // must never be wrong choices, but are not confirmed owners either.
+  const houndpackIds=new Set(['houndpacklance',...catalogDetachments.filter(d=>norm(d.name)==='houndpacklance').flatMap(d=>[d.id,d.importSource?.sourceId,d.importSource?.record?.id]).filter(Boolean).map(norm)]);
+  const houndpackPossible=norm(faction)==='chaosknights'&&(!army||[...detachments].some(id=>houndpackIds.has(id)));
+  function possiblyHasRule(u,r){
+   if(hasRule(u,r))return true;
+   const strategic=[r.id,r.sourceRuleId].includes('strategic-commander-chaos-knights');
+   return houndpackPossible&&strategic&&!r.personalRule&&(norm(u.name).startsWith('wardog')||(u.keywords||[]).some(k=>norm(k)==='wardog'));
+  }
   const detachmentOf=r=>r.detachment||r.importSource?.record?.detachment_id||'';
   function equipped(r){if(r.automaticForDetachment)return roster.some(u=>L.enhancementEquipped(r,u,army));const name=r.enhancement||r.name,ids=new Set([r.id,r.sourceRuleId,r.importSource?.sourceId,...(r.sharedRuleIds||[]),...Object.keys(L?.aliases||{}).filter(id=>L.aliases[id]===r.id)].filter(Boolean));return roster.some(u=>u.enhancementId?ids.has(u.enhancementId):(u.details||[]).some(d=>/^enhancement\s*:/i.test(d)&&norm(d.replace(/^enhancement\s*:/i,''))===norm(name)));}
   function relevant(r){
@@ -118,11 +128,11 @@
   const meaningful=value=>value.replace(/\[REDACTED\]/g,'').replace(/[^a-z0-9]/gi,'').length>=12;
   for(const u of selectedUnits){
    const owned=all.filter(r=>['ability','core'].includes(r.category)&&hasRule(u,r));
-   const evidence=scoped.filter(r=>hasRule(u,r)),ownedNames=new Set(evidence.map(r=>norm(r.name))),ownedSummaries=new Set(evidence.map(r=>norm(r.summary))),ownedEffects=new Set(evidence.map(r=>norm(effectFor(r)))),ownedSources=new Set(evidence.flatMap(r=>[r.id,r.sourceRuleId].filter(Boolean)));
+   const evidence=scoped.filter(r=>possiblyHasRule(u,r)),ownedNames=new Set(evidence.map(r=>norm(r.name))),ownedSummaries=new Set(evidence.map(r=>norm(r.summary))),ownedEffects=new Set(evidence.map(r=>norm(effectFor(r)))),ownedSources=new Set(evidence.flatMap(r=>[r.id,r.sourceRuleId].filter(Boolean)));
    const asked=new Set();
    for(const r of owned){
     const description=effectFor(r),key=norm(description);if(!meaningful(description)||asked.has(key))continue;
-    const seen=new Set(),other=all.filter(a=>{const description=effectFor(a),key=norm(description);if(a.category!==r.category||!meaningful(description)||ownedNames.has(norm(a.name))||ownedSummaries.has(norm(a.summary))||ownedEffects.has(key)||[a.id,a.sourceRuleId].some(id=>id&&ownedSources.has(id))||hasRule(u,a)||seen.has(key))return false;seen.add(key);return true;});
+    const seen=new Set(),other=all.filter(a=>{const description=effectFor(a),key=norm(description);if(a.category!==r.category||!meaningful(description)||ownedNames.has(norm(a.name))||ownedSummaries.has(norm(a.summary))||ownedEffects.has(key)||[a.id,a.sourceRuleId].some(id=>id&&ownedSources.has(id))||possiblyHasRule(u,a)||seen.has(key))return false;seen.add(key);return true;});
     if(other.length<3)continue;asked.add(key);
     questions.push({id:'unit-rule:'+u.id+':'+r.id,mode:'abilities',category:r.category,prompt:'Which ability is listed for '+u.name+'?',clue:'Choose the effect this unit has. Names that could give away the answer are redacted; normal conditions still apply.',correct:r.id,options:choices({id:r.id,label:description},other.map(a=>({id:a.id,label:effectFor(a)}))),review:{kind:'ability',rule:ruleView(r),units:[unitView(u)]},explanation:{...explain(r),summary:u.name+' — '+r.name+'\n'+r.summary}});
    }
@@ -132,7 +142,7 @@
   for(const r of all.filter(r=>['ability','core'].includes(r.category))){
    const owners=selectedUnits.filter(u=>hasRule(u,r));
    const equivalent=scoped.filter(a=>norm(a.name)===norm(r.name)||norm(a.summary)===norm(r.summary)||norm(clueFor(a))===norm(clueFor(r))||(a.sourceRuleId||a.id)===(r.sourceRuleId||r.id));
-   const allOwners=selectedUnits.filter(u=>equivalent.some(a=>hasRule(u,a)));
+   const allOwners=selectedUnits.filter(u=>equivalent.some(a=>possiblyHasRule(u,a)));
    const others=selectedUnits.filter(u=>!allOwners.includes(u));
    if(!owners.length||others.length<3||unitClues.has(norm(clueFor(r))))continue;
    unitClues.add(norm(clueFor(r)));
