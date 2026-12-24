@@ -14,6 +14,7 @@ await db.exec(fs.readFileSync(path.resolve(__dirname,'../supabase/migrations/'+f
 await db.exec(fs.readFileSync(path.resolve(__dirname,'../supabase/migrations/'+fs.readdirSync(path.resolve(__dirname,'../supabase/migrations')).find(n=>n.endsWith('_aos_skaven_nighthaunt_orruks.sql'))),'utf8'));
 await db.exec(fs.readFileSync(path.resolve(__dirname,'../supabase/migrations/'+fs.readdirSync(path.resolve(__dirname,'../supabase/migrations')).find(n=>n.endsWith('_aos_bonereapers_courts_khorne.sql'))),'utf8'));
 await db.exec(fs.readFileSync(path.resolve(__dirname,'../supabase/migrations/'+fs.readdirSync(path.resolve(__dirname,'../supabase/migrations')).find(n=>n.endsWith('_aos_khaine_deepkin_kharadron.sql'))),'utf8'));
+await db.exec(fs.readFileSync(path.resolve(__dirname,'../supabase/migrations/'+fs.readdirSync(path.resolve(__dirname,'../supabase/migrations')).find(n=>n.endsWith('_aos_remaining_current_factions.sql'))),'utf8'));
 const addedFactions=require('../dist/aos-unit-index.js').factions.slice(2);
 for(const faction of addedFactions){const id='aos-new-'+faction;await as(u,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[u,id,{...army,faction}]);await assert.rejects(as(ordinary,'insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',[ordinary,id,{...army,faction}]),/row-level security/);await as(u,'delete from public.aos_army_lists where list_id=$1',[id]);}
 assert.equal((await as(u,'select * from public.aos_army_lists')).rows.length,1);

@@ -21,8 +21,8 @@ test('command costs, usage scopes and tokens preserve their printed distinctions
  const a=army('Nighthaunt',['Chainrasps','Chainrasps']),s=C.create(a),cards=C.allCards(a).filter(r=>r.id==='nh-horde');C.toggleUse(cards[0],s);assert.ok(s.used[C.usageKey(cards[1],s)]);
  assert.equal(find('kb-unleash').limitScope,'unit');assert.equal(find('kb-tough').frequency,'Once per turn, unit');assert.match(find('ij-momentum').summary,/capped at three/);assert.match(find('kb-stab-token').summary,/cannot attack/);
 });
-test('shared effects cannot create exclusive-owner quiz questions and every pilot unit now has guide coverage',()=>{
+test('shared effects cannot create exclusive-owner quiz questions and every fully expanded pilot unit has guide coverage',()=>{
  for(const [f,ids] of [['Skaven',['sk-hidden','sk-cornered','sk-payload','sk-overwhelming','sk-regenerating-terror','sk-regenerating-monstrosity']],['Nighthaunt',['nh-hours','nh-spectral','nh-runaway']],['Ironjawz',['ij-victory','ij-momentum','ij-berserkers']],['Kruleboyz',['kb-bolt-pick','kb-bow-pick','kb-regeneration']]]){const b=Q.buildBank({faction:f});assert.ok(Object.values(b.counts).every(n=>n>0));assert.ok(!b.questions.some(q=>q.type==='units'&&ids.includes(q.ruleId)));assert.equal(b.coveredUnits.length,I.units.filter(u=>u.faction===f).length);}
- for(const f of I.factions)assert.equal(C.coverage(army(f,I.units.filter(u=>u.faction===f).map(u=>u.name))).units.length,0);
+ for(const f of I.factions.filter(f=>!require('../dist/aos-sixth-expansion.js').factions.includes(f)))assert.equal(C.coverage(army(f,I.units.filter(u=>u.faction===f).map(u=>u.name))).units.length,0);
  assert.doesNotMatch(Q.redact('Boneripper joins Gordrakk, Olynder, Kragnos and Gobsprakk.'),/Boneripper|Gordrakk|Olynder|Kragnos|Gobsprakk/i);
 });

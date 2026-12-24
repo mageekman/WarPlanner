@@ -205,3 +205,7 @@ Ossiarch Bonereapers, Flesh-eater Courts and Blades of Khorne use original conci
 ### Additional Order faction study summaries
 
 Daughters of Khaine, Idoneth Deepkin and Kharadron Overlords use original concise study summaries with factual names and individual AoS 4 Wahapedia references, reviewed on 24 December 2026 UTC. The curated indexes cover 61 units with their printed abilities and standard formations. See the [source inventory](reports/aos-fifth-sources.json) and [scope and validation](reports/aos-fifth-expansion.md). This is not complete battletome coverage, an official-PDF audit or licensing clearance. Raw source prose, lore, imagery, points and complete profiles are not imported.
+
+### Additional AoS faction pilots — 24 December 2026
+
+Initial original study summaries for Fyreslayers, Disciples of Tzeentch, Hedonites of Slaanesh, Maggotkin of Nurgle, Ogor Mawtribes, Sons of Behemat and Helsmiths of Hashut were checked against individually linked Wahapedia AoS 4 community references. The source manifest at `reports/aos-sixth-sources.json` separates factual name/link inventory from reviewed ability coverage; `reports/aos-sixth-expansion.md` records limitations. The remaining index-only entries do not supply inferred abilities. No source prose, lore, images or complete profiles are included by this addition. These references do not establish official verification or a licence to redistribute third-party rules; the existing content-rights qualifications still apply.

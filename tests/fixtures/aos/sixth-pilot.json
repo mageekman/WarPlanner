@@ -1,0 +1,107 @@
+[
+  {
+    "faction": "Fyreslayers",
+    "formation": "Warrior Kinband",
+    "guidePhase": "hero",
+    "guideUnit": "Auric Flamekeeper",
+    "guideAbility": "Masterflame Rune",
+    "units": [
+      "Auric Flamekeeper",
+      "Auric Runefather",
+      "Auric Runemaster",
+      "Auric Runesmiter",
+      "Auric Hearthguard",
+      "Vulkite Berzerkers with Fyresteel Weapons"
+    ]
+  },
+  {
+    "faction": "Disciples of Tzeentch",
+    "formation": "Masters of Fate",
+    "guidePhase": "combat",
+    "guideUnit": "Magister",
+    "guideAbility": "Imbued with Arcane Fire",
+    "units": [
+      "Kairic Acolytes",
+      "Fatemaster",
+      "Changecaster, Herald of Tzeentch",
+      "Magister",
+      "Screamers of Tzeentch",
+      "Tzaangors"
+    ]
+  },
+  {
+    "faction": "Hedonites of Slaanesh",
+    "formation": "Invaders",
+    "guidePhase": "combat",
+    "guideUnit": "Daemonettes",
+    "guideAbility": "Lithe and Swift",
+    "units": [
+      "Daemonettes",
+      "Lord of Pain",
+      "Blissbarb Seekers",
+      "Seekers",
+      "Slickblade Seekers",
+      "Blissbarb Archers"
+    ]
+  },
+  {
+    "faction": "Maggotkin of Nurgle",
+    "formation": "Plague Cyst",
+    "guidePhase": "combat",
+    "guideUnit": "Lord of Blights",
+    "guideAbility": "Festering Bulwark",
+    "units": [
+      "Beasts of Nurgle",
+      "Plague Drones",
+      "Lord of Blights",
+      "Putrid Blightkings",
+      "Rotmire Creed",
+      "Plaguebearers"
+    ]
+  },
+  {
+    "faction": "Ogor Mawtribes",
+    "formation": "Hinterland Hunters",
+    "guidePhase": "movement",
+    "guideUnit": "Butcher",
+    "guideAbility": "Trogg-guts",
+    "units": [
+      "Bloodpelt Hunter",
+      "Butcher",
+      "Tyrant",
+      "Gluttons",
+      "Ironguts",
+      "Leadbelchers"
+    ]
+  },
+  {
+    "faction": "Sons of Behemat",
+    "formation": "Conquering Stomp",
+    "guidePhase": "combat",
+    "guideUnit": "Mancrusher Gargant",
+    "guideAbility": "Excitable Followers",
+    "units": [
+      "Mancrusher Gargant",
+      "Warstomper Mega-Gargant",
+      "Beast-smasher Mega-Gargant",
+      "Gatebreaker Mega-Gargant",
+      "Kraken-eater Mega-Gargant",
+      "Boss-Stompers"
+    ]
+  },
+  {
+    "faction": "Helsmiths of Hashut",
+    "formation": "Castigation Battery",
+    "guidePhase": "hero",
+    "guideUnit": "Daemonsmith",
+    "guideAbility": "Molten Mending",
+    "units": [
+      "Ashen Elder",
+      "Hobgrot Vandalz",
+      "Deathshrieker Rocket Battery",
+      "Tormentor Bombard",
+      "Daemonsmith",
+      "Bull Centaurs"
+    ]
+  }
+]

@@ -317,6 +317,9 @@
  const fifth=typeof module!=='undefined'&&module.exports?require('./aos-fifth-expansion.js'):root.WarPlannerAosFifthExpansion;
  const fifthUnitRules={};
  if(fifth){for(const {name,phase,summary,...r} of fifth.rules)rules.push(card(r.id,name,phase,summary,{...r,source:factionUrls[r.faction]}));for(const [name,rows] of Object.entries(fifth.units)){fifthUnitRules[name]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:fifth.reviewedOn}));unitRules[name]=fifthUnitRules[name];}}
+ const sixth=typeof module!=='undefined'&&module.exports?require('./aos-sixth-expansion.js'):root.WarPlannerAosSixthExpansion;
+ const sixthUnitRules={};
+ if(sixth){for(const {name,phase,summary,...r} of sixth.rules)rules.push(card(r.id,name,phase,summary,{...r,source:factionUrls[r.faction]}));for(const [key,rows] of Object.entries(sixth.units))sixthUnitRules[key]=rows.map(({name:abilityName,quizEffect,...r})=>card(r.id,abilityName,r.phase,r.summary,{...r,abilityName,quizEffect,unitCoverageReviewed:true,reviewedOn:sixth.reviewedOn}));}
  const unitAbilityNames={
   'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
   'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
@@ -333,7 +336,7 @@
  if(order)Object.assign(unitFactions,order.unitFactions);
  const unitSources=Object.fromEntries(index.units.map(u=>[u.faction+':'+u.name,u.sourceUrl]));
  // Faction-specific variants (notably Nagash) must not overwrite another army.
- const unitRows=(faction,name)=>fifth&&Object.hasOwn(fifth.unitFactions,name)&&fifth.unitFactions[name]===faction?fifthUnitRules[name]:fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
+ const unitRows=(faction,name)=>Object.hasOwn(sixthUnitRules,faction+':'+name)?sixthUnitRules[faction+':'+name]:sixth?.factions.includes(faction)?null:fifth&&Object.hasOwn(fifth.unitFactions,name)&&fifth.unitFactions[name]===faction?fifthUnitRules[name]:fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));

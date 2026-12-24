@@ -1,0 +1,2516 @@
+{
+  "reviewedOn": "2026-12-24",
+  "qualification": "Community source inventory and initial study-summary review; not official verification or licence clearance.",
+  "factionSources": [
+    {
+      "faction": "Fyreslayers",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/",
+      "sha256": "c7152e301d1d217828af0850db732a9adb308c9d1f8f7a4c34d2227660524a28",
+      "abilities": [
+        "Rune of Fury",
+        "Rune of Farsight",
+        "Rune of Fiery Determination",
+        "Rune of Relentless Zeal",
+        "Rune of Searing Heat",
+        "Berserk Kindred",
+        "Ancient Bloodlines",
+        "Bulwark of Molten Stone",
+        "Martial Pride and Stubborn Will"
+      ]
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/",
+      "sha256": "265ccc5e1471077d22109f87391e36a216b05a7ca62b8e937f4918f2a5ac97ac",
+      "abilities": [
+        "Eldritch Illusions",
+        "Smoke and Mirrors",
+        "Silver Simulacrum",
+        "All Part of the Plan",
+        "Destined to Serve",
+        "Destined Arcana",
+        "Destined for Battle",
+        "Cometh the Hour",
+        "Twist of Fate",
+        "Inevitable Ending",
+        "Hideous Unpredictability",
+        "Symbiotic Madness",
+        "Sorcerers of War"
+      ]
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/",
+      "sha256": "899d99972141d0dddef031e3189b9f57fbaf38c1facf5920ff56cfaf698f6eea",
+      "abilities": [
+        "Paragons of Slaanesh",
+        "Fall from Grace",
+        "Sensuous Arcana",
+        "Cutting Barbs",
+        "Beguiling Glance",
+        "Chief of Revels",
+        "Enthralling Vanity",
+        "Excess of Agility",
+        "In Search of Sin",
+        "Sadistic Tendencies",
+        "Godly Spoor",
+        "Amidst the Phantasmagoria",
+        "Prodigy of Excess",
+        "Ecstatic Revellers"
+      ]
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/",
+      "sha256": "74d5407d01833aed2cf311472095e610a9b691535c767c6d5bebb10e8a7fcdcc",
+      "abilities": [
+        "Blighted Regrowth",
+        "Blessed by the Plaguefather",
+        "Wracked with Disease",
+        "Ceaseless Infectors",
+        "Burst Pustules",
+        "Desperate Remedies",
+        "Plague Progenitor",
+        "Vectors of Contagion",
+        "Denizens of the Garden",
+        "Filth-laden Daemonic Blooms"
+      ]
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/",
+      "sha256": "f3f326a7c7a4dd0771a17998a9b0fc5f77ab7b6abc085d57233fd2b03b60fcb5",
+      "abilities": [
+        "Eat ’Em Alive",
+        "Jaws of the Beast",
+        "Bull Charge",
+        "Closing the Jaws",
+        "Feast of Bloodshed",
+        "Prowling Predators",
+        "Smash and Grab",
+        "Grub’s Up, Mateys!",
+        "Fixated on Feeding",
+        "Postprandial Warfare"
+      ]
+    },
+    {
+      "faction": "Sons of Behemat",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/",
+      "sha256": "db968c9857722449f25faba4f2f940f40b88825df9f6dfd40998382cb7c64a4c",
+      "abilities": [
+        "Take a Run at It",
+        "Argy-Bargy",
+        "Wrathful Rampaging",
+        "Haring Back",
+        "The Big One",
+        "Arrogant Big ’Uns",
+        "Ten-league Strides",
+        "Brute Spirituality",
+        "Get to the Goods",
+        "Strike! Hur Hur!",
+        "Lofty Louts"
+      ]
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/",
+      "sha256": "f63881444b720dd4ac1403c34796450d43c6ec2c0598dd6b9e1cf8df853338a9",
+      "abilities": [
+        "Harness Daemonic Power",
+        "Reserves of Daemonic Power",
+        "Leave the Land in Ruin",
+        "Amassed Legions",
+        "Bulls of the Ziggurat",
+        "Experimental Munitions",
+        "Arcane Dominance",
+        "Dominion Hexes",
+        "Smog and Smoke"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runefather on Magmadroth",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runefather-on-Magmadroth",
+      "sha256": "9ec33fd8826ba871f94573958dafd005b105c4dc3cb74931b24b44f50fc13b16",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "RAGING INFERNO",
+        "WARRIOR-KINGS",
+        "VOLCANIC BLOOD"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Grombrindal, The White Dwarf",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Grombrindal-The-White-Dwarf",
+      "sha256": "844daa71642b1907a596ac062c6d559c54c89020bc61cc0ddf1df0f66907eb55",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ARMOUR OF GLIMRIL SCALES",
+        "RUNE AXE OF GRIMNIR",
+        "AS STERN AS STONE",
+        "LIVING LEGEND"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Flamekeeper",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Flamekeeper",
+      "sha256": "b04057132d564a44618d7c6a4e00f76d1522a110950bcf5400db47bb7ec5e90f",
+      "reviewedAbilities": [
+        "Masterflame Rune"
+      ],
+      "nativeAbilityInventory": [
+        "MASTERFLAME RUNE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runefather",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runefather",
+      "sha256": "8db86f4e2228b4fa3343147fcdfa52417d12548f163fc5e78ea6eba89a543bb6",
+      "reviewedAbilities": [
+        "Royal Retinue",
+        "Commanding Presence"
+      ],
+      "nativeAbilityInventory": [
+        "ROYAL RETINUE",
+        "COMMANDING PRESENCE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runemaster",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runemaster",
+      "sha256": "27adde0199e79352e2b5d7120e6b1ddcc186cc2fc3157b47ef6952f1974c4189",
+      "reviewedAbilities": [
+        "High Priest of the Zharrgrim",
+        "Master of the Runes"
+      ],
+      "nativeAbilityInventory": [
+        "HIGH PRIEST OF THE ZHARRGRIM",
+        "MASTER OF THE RUNES"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runesmiter",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runesmiter",
+      "sha256": "279ca79c96c519023db8f0025157553ef3dd215a78f4202b890dd60a639b4f0f",
+      "reviewedAbilities": [
+        "Magmic Tunnelling",
+        "Emergence"
+      ],
+      "nativeAbilityInventory": [
+        "MAGMIC TUNNELLING",
+        "EMERGENCE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runeson",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runeson",
+      "sha256": "203ec7f5310efd1f1671282ead89c883ee07895220bcde99417471acc4459365",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DAUNTLESS ASSAULT",
+        "FEARLESS CHARGE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Battlesmith",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Battlesmith",
+      "sha256": "ed5dcc305f229fe683eca265e4f84ca62e1d8924350c858edfaad58a459af86f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ICON OF GRIMNIR",
+        "BARD OF THE LODGE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Doomseeker",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Doomseeker",
+      "sha256": "c6f111210ed31323f64aabca1642f25c05e4ea9be92be8db96e7c1bcfed70e29",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "OATHBOUND",
+        "RUNIC POWER"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Grimhold Exile",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Grimhold-Exile",
+      "sha256": "0293e9a1691138256d614fbe42658da1e8e856615f0f8b14c4f4d159e61da430",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "LAST OF THE LODGE-FIRE",
+        "HONOUR TO GRIMNIR!"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Grimwrath Berzerker",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Grimwrath-Berzerker",
+      "sha256": "d3d0f3241010834c0f7a798921d021b7ee03718a2b3c96942066ac584ecd67e8",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "GRIMWRATH OATHS",
+        "BATTLE-FURY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Hearthguard",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Hearthguard",
+      "sha256": "63e038e21c74191b860edda6ebcca73a538f4cb27f7eb625f915b1e2ca3e6b02",
+      "reviewedAbilities": [
+        "Molten Rockbolts"
+      ],
+      "nativeAbilityInventory": [
+        "MOLTEN ROCKBOLTS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Hearthguard Berzerkers with Berzerker Broadaxes",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Hearthguard-Berzerker-with-Berzerker-Broadaxes",
+      "sha256": "4bb1b28e8354323673a49ce3bcd021bc35f9047cf264b9fd56bfa64adf95ecb6",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DUTY UNTO DEATH",
+        "FIRES OF VENGEANCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Hearthguard Berzerkers with Flamestrike Poleaxes",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Hearthguard-Berzerkers-with-Flamestrike-Poleaxes",
+      "sha256": "59ef8bff95e794e887af5d3f102603c1fb3303e317ee65527f5a53f53ea6194d",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DUTY UNTO DEATH",
+        "SMOULDERING BRAZIERS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Vulkite Berzerkers with Bladed Slingshields",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Vulkite-Berzerkers-with-Bladed-Slingshields",
+      "sha256": "8c5610f46574d81a5cda025ee3275eacb05dd3df4b5c509610f2c19e34eb324e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BERSERK FURY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Vulkite Berzerkers with Fyresteel Weapons",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Vulkite-Berzerkers-with-Fyresteel-Weapons",
+      "sha256": "997f759ef80bce5c7ff2ce81eb25bce40fdf31ba730f5c4129a0ba111c6de81b",
+      "reviewedAbilities": [
+        "Whirlwind of Destruction"
+      ],
+      "nativeAbilityInventory": [
+        "WHIRLWIND OF DESTRUCTION"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Vulkyn Flameseekers",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Vulkyn-Flameseekers",
+      "sha256": "e1258cf5678bd99a7ed3c1fa77c887f3d1dbb00a67cdf1da224cc2c4897b670e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DROTHMASTERS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runesmiter on Magmadroth",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runesmiter-on-Magmadroth",
+      "sha256": "6f1874087f98c3dc6660a5a9b1857177b071962cbd7c6c6d4a5f3077ea9410b4",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "RUNIC EMPOWERMENT",
+        "LASHING TAIL",
+        "VOLCANIC BLOOD"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Auric Runeson on Magmadroth",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Auric-Runeson-on-Magmadroth",
+      "sha256": "95fd6798b6401ff1c33c9a28bc99037d6745bfa8938814e029151b169e3ad370",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "VYING FOR GLORY",
+        "DOMINATING ROAR",
+        "VOLCANIC BLOOD"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Fyreslayers",
+      "unit": "Magmic Battleforge",
+      "source": "https://wahapedia.ru/aos4/factions/fyreslayers/Magmic-Battleforge",
+      "sha256": "82b2c833aadbfaf98fd74a7188b4a50508eaffc9cdeb6351122ed50ed7fd7bdb",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SPENDING THE FORGE",
+        "MOLTEN BLESSING"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Lord of Change",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Lord-of-Change",
+      "sha256": "8866eb58710199c1f693700f61d6f34731f3dc5f25eb76cd6a114898283c2352",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "SUMMON DAEMONS OF TZEENTCH",
+        "TEMPORAL MANIPULATION",
+        "LOCUS OF IMPOSSIBILITY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Argent Shard",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Argent-Shard",
+      "sha256": "5f7e59992d1568d58e57b876c8fae093c653ebdfaf6d848ea337ecfb67993686",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MAGICAL FOCUS",
+        "SORCEROUS DUPLICATION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Jade Obelisk",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Jade-Obelisk",
+      "sha256": "d62e660888e39ca41a0b40ea56051392ed02a75263b9d8b5e8f5abff8b49e4a3",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "IDOLARC",
+        "SILVER MONOLITHS",
+        "CHOSEN BY THE STONE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Chaos Spawn of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Chaos-Spawn-of-Tzeentch",
+      "sha256": "1504c336631becebedfdbaf936c3703f0d9d149426fc1bd977a23da05e210624",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BEAST",
+        "A TWISTED FATE",
+        "WAVES OF MUTATION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Kairic Acolytes",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Kairic-Acolytes",
+      "sha256": "1353be321673912a3c6ff7bdb0b194674bbf5de10413c16019bd897fbd607f9c",
+      "reviewedAbilities": [
+        "Driven by Destiny"
+      ],
+      "nativeAbilityInventory": [
+        "DRIVEN BY DESTINY"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Fatemaster",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Fatemaster",
+      "sha256": "826d3a05c7ea8cbc404fe8e7470cd34b6c5b510786afec36337ba9f4d3387108",
+      "reviewedAbilities": [
+        "Long in the Planning",
+        "Bound Retinue"
+      ],
+      "nativeAbilityInventory": [
+        "LONG IN THE PLANNING",
+        "BOUND RETINUE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Kairos Fateweaver",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Kairos-Fateweaver",
+      "sha256": "1bd80ccda628007107d982098810b8a70aaca443fdf6aad00cfd26d1ac1566bc",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "MASTER OF DESTINY",
+        "MASTERY OF MAGIC",
+        "BEACON OF SORCERY",
+        "FATEFUL REVERSE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Gaunt Summoner on Disc of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Gaunt-Summoner-on-Disc-of-Tzeentch",
+      "sha256": "7b4758890dc31830388067520beaa438f072a205a081adcdd50c135ed107a213",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MASTERS OF THE SILVER TOWERS",
+        "ALL BELONGS TO TZEENTCH",
+        "ARCANE IMPRISONMENT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Magister on Disc of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Magister-on-Disc-of-Tzeentch",
+      "sha256": "32a2a9cc235c98a961736578f8496ac4fd642582ac1cb4e5a29fa53c454023fc",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SPELLMASTER",
+        "FATES CONVERGE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Tzaangor Shaman",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Tzaangor-Shaman",
+      "sha256": "92d05e321a74ac6f38ad96e808f693e8258b6433eca6af8a5e5efde966a62b17",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "AVIAN SWIFTNESS",
+        "WIT OF BEASTS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Fluxmaster, Herald of Tzeentch on Disc",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Fluxmaster-Herald-of-Tzeentch-on-Disc",
+      "sha256": "e5449c5dd9259a7a9e205452f45b32f84487d34d663a243315acba3941990389",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ARCANE TOME"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "The Blue Scribes",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/The-Blue-Scribes",
+      "sha256": "96470b54db19481102a61112f9c209ac7b30f536d470a4f5ee6963043a941437",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SCROLLS OF SORCERY",
+        "TREACHEROUS BOND"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Changecaster, Herald of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Changecaster-Herald-of-Tzeentch",
+      "sha256": "a848c36eb2d85abb99ab6e4857a98117c4809c8a54b1460835d7dba8ba063bcb",
+      "reviewedAbilities": [
+        "Locus of Command",
+        "Weapon Curse"
+      ],
+      "nativeAbilityInventory": [
+        "LOCUS OF COMMAND",
+        "WEAPON CURSE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Curseling, Eye of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Curseling-Eye-of-Tzeentch",
+      "sha256": "9d6b13e4c5fcdaa351a914b461632853a8c9c4c50dbe03286959a70a510d7568",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "WITH SPELL AND SWORD",
+        "ARMOUR-BANE CURSE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Gaunt Summoner",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Gaunt-Summoner",
+      "sha256": "3dfb7ebcd1b8eed8f362aa53cba5f77bab482851b47783af528164b06e327650",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MASTERS OF THE SILVER TOWERS",
+        "ALL BELONGS TO TZEENTCH",
+        "LEADEN LIMBS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Magister",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Magister",
+      "sha256": "c184aa9220d7ab3f6a25a2e9be7b4198d281c77740fe9dcbeb79cdcd242a2b6d",
+      "reviewedAbilities": [
+        "Spellmaster",
+        "Imbued with Arcane Fire"
+      ],
+      "nativeAbilityInventory": [
+        "SPELLMASTER",
+        "IMBUED WITH ARCANE FIRE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Ogroid Thaumaturge",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Ogroid-Thaumaturge",
+      "sha256": "235c9b95ebae2409768490647ad875eee031a1a25b230ee5eb21b014e42a843c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "THAUMATURGIC HUNGER",
+        "ARCANE ABSORPTION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "The Changeling",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/The-Changeling",
+      "sha256": "60ec66696168cf42068ee548d75872520de7d1a69c423d1b899b53068840fa6e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "PUCKISH MISDIRECTION",
+        "ARCH-DECEIVER",
+        "WHISPERS OF TREACHERY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Fateskimmer, Herald of Tzeentch on Burning Chariot",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Fateskimmer-Herald-of-Tzeentch-on-Burning-Chariot",
+      "sha256": "86a060c98c3dffd51ca1ddd9e742816a5dbf88bb63907367fcaba375bf20b0cf",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SPREAD THE INFERNO",
+        "FUEL FOR THE FLAMES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Fatemaster on Disc of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Fatemaster-on-Disc-of-Tzeentch-1",
+      "sha256": "d42c9149070549f265d415e9700faa6bdac774c8efdcc4ea5f5c555a94a46f32",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "LORD OF FATE",
+        "SOULBOUND SHIELD"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Pyrofane Fusil-Major on Ogor Warhulk",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Pyrofane-Fusil-Major-on-Ogor-Warhulk",
+      "sha256": "435578689d8f36c11b0ad779eaada774f3a065f1a5118abc08a77a03420d6aba",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "LIGHT UP TARGETS",
+        "FORTIFY POSITION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Screamers of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Screamers-of-Tzeentch",
+      "sha256": "f303e89b955b82438522087abc21977add3fd986f8b6ba24aa41484af699517e",
+      "reviewedAbilities": [
+        "Beast",
+        "Drawn to Magic"
+      ],
+      "nativeAbilityInventory": [
+        "BEAST",
+        "DRAWN TO MAGIC"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Tzaangor Enlightened",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Tzaangor-Enlightened",
+      "sha256": "8d808fdc023b271e25c0586eb15faf8138b9a34901f137778946c853828bfa2e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ALL TOO PREDICTABLE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Tzaangor Skyfires",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Tzaangor-Skyfires",
+      "sha256": "ff409694af9853795457f43bc0a2e3d31ae9f4fb42c8a26d7a1f553b0ba15040",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "GUIDED BY THE FUTURE",
+        "DESTINED QUARRY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Blue Horrors and Brimstone Horrors",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Blue-Horrors-and-Brimstone-Horrors",
+      "sha256": "77a20d50d5e20310e9eb3ae415d6849f810975ee3abedf718aa6f555e27d6810",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SPLIT AGAIN",
+        "IMMOLATION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Exalted Flamer of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Exalted-Flamer-of-Tzeentch",
+      "sha256": "00609daf85954c777a98a3995ed5a84ae60a2bd4064ab39573f83d2bb5391331",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "HEART OF THE INFERNO",
+        "UNNATURAL HEAT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Flamers of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Flamers-of-Tzeentch",
+      "sha256": "eb4da1ab4aa58471d2f3eded8eb044bfb97d468ef5863d616b9b77931f5aca4c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "CAPRICIOUS WYRDFLAME",
+        "LINGERING BURNS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Pink Horrors",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Pink-Horrors",
+      "sha256": "f94eec4a3c2b5853fdccae2da317728664816ed920be4590bcd7fd06add3e5cb",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "LUNATIC DEMISE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Tzaangor Enlightened on Foot",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Tzaangor-Enlightened-on-Foot",
+      "sha256": "cfdd229122cc91f42518f4248ce64b8bb5f47d0460607fa676c9bc6882b149bc",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "VICIOUS PROTECTORS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Tzaangors",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Tzaangors",
+      "sha256": "2032c09946197d6c359f509da3ece488f02252d8c229a14f368bfe09fa849741",
+      "reviewedAbilities": [
+        "Eldritch Raiders"
+      ],
+      "nativeAbilityInventory": [
+        "ELDRITCH RAIDERS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Pyrofane Fusiliers",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Pyrofane-Fusiliers",
+      "sha256": "df72c05c62d8a1e004612d48bbd5a1a31aa1437bb9eddd343e2a8735c3af9d6b",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "FUSILIERS, FIRE!",
+        "BLACKPOWDER SQUIRE",
+        "FORTIFY POSITION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Pyrofane Steelhelms",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Pyrofane-Steelhelms",
+      "sha256": "b97a98d2537ad42213c9c01ce9d7daefdc8ffb7ff1a5ab45416529405835db5c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "PYROMANIACS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Burning Chariot of Tzeentch",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Burning-Chariot-of-Tzeentch",
+      "sha256": "65805bd36c5befcf45efb01fa72811ab5967d14434e1ffc69283156af57d8814",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "FIERY DEATH FROM ABOVE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "unit": "Pyrofane Great Cannon",
+      "source": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Pyrofane-Great-Cannon-1",
+      "sha256": "078f3bd05e1221baf87d75ace81861a358003762ad2fff68a3564ceb4c3783fd",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SHOT AND SHELL",
+        "FORTIFY POSITION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Dexcessa, the Talon of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Dexcessa-the-Talon-of-Slaanesh",
+      "sha256": "31983a6604cb5296d4a256ae3768c137e6ca861f4cfa9b7e9ee2a2d326205440",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "FLEETING DANCE OF DEATH",
+        "YOU! AMUSE US!",
+        "JOYOUS BATTLE FURY",
+        "REDOLENCE OF VIOLENCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Synessa, the Voice of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Synessa-the-Voice-of-Slaanesh",
+      "sha256": "785d26bf6993efce3bb8e042cca26b74e23af64713c976103ddfeca5c80f4ded",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ARCANE SEDUCTOR",
+        "WHISPERS OF DESIRE",
+        "ENTHRALLING SPLENDOUR"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Sigvald, Prince of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Sigvald-Prince-of-Slaanesh",
+      "sha256": "c1f7de24063b43d4c70ab87eadca71f617445f1be12e3b57fda60448be88aade",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SHARDSLASH",
+        "PARAGON OF VAINGLORY",
+        "GAZE UPON MY MAGNIFICENCE AND WEEP"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Daemonettes",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Daemonettes",
+      "sha256": "29486e2a6bc17e7de3a6646e73d812f1b9957e10c7617f04cf48b7d08adff0a3",
+      "reviewedAbilities": [
+        "Lithe and Swift"
+      ],
+      "nativeAbilityInventory": [
+        "LITHE AND SWIFT"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Contorted Epitome",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Contorted-Epitome-1",
+      "sha256": "4c710fc01484504f4f3ff78e3b2660f56dbeeaefdbb492700132f7b4b5daddc3",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "THE MIRROR’S DEPTHS",
+        "SWALLOW ENERGY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Infernal Enrapturess, Herald of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Infernal-Enrapturess-Herald-of-Slaanesh",
+      "sha256": "a3267d1ddf7237d927757ce23522935a4733d3d0ae70e4695ef9c14f66917798",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SPELL-SHREDDING SYMPHONY",
+        "MAESTROS OF DISCORDANCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Lord of Hubris",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Lord-of-Hubris",
+      "sha256": "e67cb60aa3d8bc3ec999e22ecbec11fc748785f16a37c7fbbf9ebba952f6106e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "YOU FIRST, I INSIST...",
+        "ALLOW ME TO DEMONSTRATE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Lord of Hysteria",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Lord-of-Hysteria",
+      "sha256": "e43a25c8707f2c4681f199511edac2686bf0dfd9315dfab1acf9f5e75f9cf5dd",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MASTER OF THE REVELS",
+        "SLAUGHTEROUS CELEBRANTS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Lord of Pain",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Lord-of-Pain",
+      "sha256": "febe79e9139e8924ac6a43db43e2ef0c7abb7686b836d4574d849534bbee6339",
+      "reviewedAbilities": [
+        "Share the Pain",
+        "Atrocious Ministrations"
+      ],
+      "nativeAbilityInventory": [
+        "SHARE THE PAIN",
+        "ATROCIOUS MINISTRATIONS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Shardspeaker of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Shardspeaker-of-Slaanesh",
+      "sha256": "05cf04ae6d9ea592e9b198f70f5d16a841e04f2d6cf6c24c9c5288195242f1de",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "TRUTHS OF THE TWISTED MIRROR",
+        "BARGAIN WITH THE MIST-DAEMONS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Syll’Esske, the Vengeful Allegiance",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Syll-Esske-the-Vengeful-Allegiance",
+      "sha256": "8392e6567d4846fc230bee238197c4b17a36c2e1090c8f0b4d9b489509170155",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "UNHOLY SYMBIOSIS",
+        "CHAMPIONS OF THE GILDED THRONE",
+        "VIOLENT OFFERINGS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "The Masque",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/The-Masque",
+      "sha256": "eef8a1af493fa8ce2904b5f6ed5b519bada02e5bb09a0119aee374c5902c916c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "CAPTIVE AUDIENCE",
+        "THE ENDLESS DANCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Viceleader, Herald of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Viceleader-Herald-of-Slaanesh",
+      "sha256": "73ef7b4f2b39fc54a20fe348bf708e33dab1c467388ff8cece376501bff24965",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "LITHE AND SWIFT",
+        "LUST FOR VIOLENCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Keeper of Secrets",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Keeper-of-Secrets",
+      "sha256": "382679a5b077f4886545c6f77fcfb89c5fd90f2d5862866a05490a3b792e754b",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "SUPERNATURAL GRACE",
+        "LOCUS OF SLAANESH",
+        "CACOPHONIC CHOIR",
+        "DARK TEMPTATIONS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Shalaxi Helbane",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Shalaxi-Helbane",
+      "sha256": "3d71723a7dfa47b48d6f59b6cc717b7d02fd4c2e1123e097dd15c5eeb6990c87",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "SUPERNATURAL GRACE",
+        "REFINE SENSES",
+        "PARAMOUNT HUNTER",
+        "AN EXQUISITE TROPHY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Glutos Orscollion, Lord of Gluttony",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Glutos-Orscollion-Lord-of-Gluttony",
+      "sha256": "0a86c54ad69d7186b7c2863b3de213af1d4c6429b93280c961876c27de865ee8",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "CRIPPLING FAMISHMENT",
+        "PARAGON OF GLUTTONY",
+        "GORGE ON EXCESS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Bladebringer, Herald on Exalted Chariot",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Bladebringer-Herald-on-Exalted-Chariot",
+      "sha256": "438d2e2f0daa264e35fdc681a782187bc365dc01ab879044bce8ef63efa7385e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MUTILATING BLADES",
+        "SOULGORGERS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Bladebringer, Herald on Hellflayer",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Bladebringer-Herald-on-Hellflayer",
+      "sha256": "7aeac06fbb9216b4b4fd40278afae1e761beb040e45ac7c08999aa970a12981e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SOULSCENT",
+        "SLAVERING FOR SENSATION",
+        "THRESHING DOOM"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Bladebringer, Herald on Seeker Chariot",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Bladebringer-Herald-on-Seeker-Chariot",
+      "sha256": "789ba6835822a8f0bbe7aba4483cd776b46f6fa1dbd075b05ad4a3d276427996",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "THRILLSEEKING CAVALCADE",
+        "MUTILATING BLADES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Fiends",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Fiends",
+      "sha256": "d88a4822b9edb126a4564b8daf49fb35c797a14b5e23953bcc0b53b0849e307e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BEAST",
+        "ARCANE DISRUPTION",
+        "DISHARMONIOUS SONG"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Blissbarb Seekers",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Blissbarb-Seekers",
+      "sha256": "3c0acb3dcffaea2fd63ea423ef40ab183464e0aafb069c3bc4fe18fb48760958",
+      "reviewedAbilities": [
+        "Adrenaline Archers"
+      ],
+      "nativeAbilityInventory": [
+        "ADRENALINE ARCHERS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Seekers",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Seekers",
+      "sha256": "9bf25a4ad62f35e32767c0ba61e318b271fe11db4e73f777fe4e3dd1ce48d75e",
+      "reviewedAbilities": [
+        "Quicksilver Speed"
+      ],
+      "nativeAbilityInventory": [
+        "QUICKSILVER SPEED"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Slickblade Seekers",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Slickblade-Seekers",
+      "sha256": "f0e3927fd7b08d61efd3c522b19a208d1804a7c9ec075eaa93b152b8ab12eedc",
+      "reviewedAbilities": [
+        "Unrivalled Velocity"
+      ],
+      "nativeAbilityInventory": [
+        "UNRIVALLED VELOCITY"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Hellstriders",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Hellstriders",
+      "sha256": "c099ac6316527b95595bdfcf03e23208bfbd354610a1ce954835af43d5aac96f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MAIMING CHARGE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Blissbarb Archers",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Blissbarb-Archers",
+      "sha256": "030d3018c363c9df09b3f0d5c16138de52ce534453f63bcdb064f1d9ff5d94e0",
+      "reviewedAbilities": [
+        "Blissbrew Homonculus",
+        "The Thrill of Combat"
+      ],
+      "nativeAbilityInventory": [
+        "BLISSBREW HOMONCULUS",
+        "THE THRILL OF COMBAT"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Myrmidesh Painbringers",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Myrmidesh-Painbringers",
+      "sha256": "ee1c2be1d53f1dad72830c6acb459f3b4272aaa01eb7e74fad69362298a6a8c0",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "FALSE SERENITY",
+        "DANCE OF THE WAILING BLADE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Slaangor Fiendbloods",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Slaangor-Fiendbloods",
+      "sha256": "c52e3949c9570eb96ee6a4c6d77b9b8137a6a15cb70ceed2460bb8e30732918a",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "VEILED THREAT",
+        "BESTIAL ONSLAUGHT",
+        "INSTINCTIVE ADVANCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Symbaresh Twinsouls",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Symbaresh-Twinsouls",
+      "sha256": "87aab45c26145a641d2b4d47e1707a02465935de6b42385fdf6323c95076c281",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "PAH! UNWORTHY!",
+        "EGO-DRIVEN EXCESS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Hellflayer",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Hellflayer",
+      "sha256": "4cc8a5583b49629464b7cf2e92ebc08dfb3e57cbea343f43dec348e670aad437",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "THRESHING DOOM",
+        "SOULSCENT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Seeker Chariot",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Seeker-Chariot",
+      "sha256": "5da257a401113dbea0ac4fd3484c22880ca1816e58c7e1508016d4bf8fb99c16",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MUTILATING BLADES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Exalted Chariot",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Exalted-Chariot",
+      "sha256": "94fab616a4cb8cc457b1eecf372756291652283ce58b88cc6cbb9d6aa616df6d",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "EXCESS OF BLADES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "unit": "Fane of Slaanesh",
+      "source": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Fane-of-Slaanesh",
+      "sha256": "0096d357602a162b249bd6fafb5b06527ae9ed6d032fe017d2cb48993c35f339",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DAMNED CONDUIT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Contagious Catarrh",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Pox-Wretches",
+      "sha256": "bf136fcc2a64915dd952b352a53bc1cc7536b7ca5b9642e9f7beef3b0ec0cfbe",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MIRE KELPIES",
+        "CONTAGIOUS CATARRH"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Feculent Gnarlmaw",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Feculent-Gnarlmaw",
+      "sha256": "c46e3349668ddf7aa32e9f83a375443dd12bb49245a6f48f172e7b76f33257ba",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "RIDDLED WITH DISEASE",
+        "ROT-BLOSSOM",
+        "TENDRILS OF CORRUPTION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Horticulous Slimux",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Horticulous-Slimux",
+      "sha256": "f45d3e088401a4e926b751a2aa8eed391bc812f024733db03cfb08021a85ae6e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "CULTIVATING THE GARDEN OF NURGLE",
+        "BEAST HANDLER",
+        "GNARLMAW WHISPERER"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Beasts of Nurgle",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Beast-of-Nurgle",
+      "sha256": "ea33a021e5df5d0205b68300a3c20c148d136de6410d3fa250a8f22fbd50b00e",
+      "reviewedAbilities": [
+        "Beast",
+        "Attention Seekers"
+      ],
+      "nativeAbilityInventory": [
+        "BEAST",
+        "ATTENTION SEEKERS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Plague Drones",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Plague-Drones",
+      "sha256": "ca7272067b6d5c72a8b53b32b1860545992ad2176a3e902d7ce5095e978cb3ab",
+      "reviewedAbilities": [
+        "Dispersed Formation",
+        "Ripe Pastures"
+      ],
+      "nativeAbilityInventory": [
+        "DISPERSED FORMATION",
+        "RIPE PASTURES"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Harbinger of Decay",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Harbinger-of-Decay",
+      "sha256": "169c482d1d47731c9118b20dd89d0cad3a4c20f40e5c4567b609f0a105a14b25",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "KNELL OF DOOM",
+        "OMENS OF DECAY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Lord of Afflictions",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Lord-of-Afflictions",
+      "sha256": "0f2f38ab8fd95a25de21a41b7c73be9bea47d9203e9e2156b9ad38df6eb28e74",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "VECTORS OF FOULEST CONTAGION",
+        "MASTER OF ROT FLIES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Belga the Cystwitch",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Belga-the-Cystwitch",
+      "sha256": "443b15a25c3c6ed695791beb3bc428f76e3c226f440fd480a3e1378c5d38bfd5",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "RUPTURED CYSTS",
+        "SCRY THE FILTH"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Gutrot Spume",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Gutrot-Spume",
+      "sha256": "9cbecd293fa8bdca404a8c4adfec2073df9f5dcb318de322144b9b9b0c1da2b8",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MASTER OF THE SLIME FLEET",
+        "PESTILENTIAL BEACHHEAD",
+        "FLAILING TENTACLES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Lord of Blights",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Lord-of-Blights",
+      "sha256": "abc38b4064b12e9c9c7ca21f2921408f1fbcf1a30c19c38a7452bc6df1a6740a",
+      "reviewedAbilities": [
+        "Thrice-ripened Death’s Heads",
+        "Festering Bulwark"
+      ],
+      "nativeAbilityInventory": [
+        "THRICE-RIPENED DEATH’S HEADS",
+        "FESTERING BULWARK"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Lord of Plagues",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Lord-of-Plagues",
+      "sha256": "59662d531ed3cc7a6ba3861a2feff404f35095769a3d17a61875702f14787a8f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "LORD OF THE INFECTED LEGIONS",
+        "SEVENFOLD SLAUGHTER"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Rotbringer Sorcerer",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Rotbringer-Sorcerer",
+      "sha256": "ccb2e5c8b9f56ebbac29c7185473b3b7f78ce4048cc11a68d7f7084b6a1cc65e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "TAINTED SORCERIES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Shaman Foulhoof",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Shaman-Foulhoof",
+      "sha256": "d2f93cb5842a74b86236e16cb5bf30ca479b7755ac87351837bbcd3de3296539",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "PURULENT PROFUSION",
+        "RAMPANT DEFILEMENT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Doktor Festus",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Doktor-Festus",
+      "sha256": "daceaaea180d27ebd950011613b0f1261e2ac22c145acf1e4455a7d3dcffb461",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DELIGHTFUL BREWS, SPLENDID RESTORATIVES",
+        "SCUMBOIL POX"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Bloab Rotspawned",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Bloab-Rotspawned",
+      "sha256": "3041edabc0ec767d79ea2afbeb599d3aead50c5d1c5a2973dee08efaa0a98637",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "MIASMA OF PESTILENCE",
+        "DAEMON FLIES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Morbidex Twiceborn",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Morbidex-Twiceborn",
+      "sha256": "f3c05ad17377ba6e51d191e3b375a8baf159decbcf222ec9ee84553050d1e3c6",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "LORD OF NURGLINGS",
+        "TIDE OF NURGLINGS",
+        "GIGANTIC NURGLING-KIN"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Orghotts Daemonspew",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Orghotts-Daemonspew",
+      "sha256": "6031443a21db136adc0e815021a0fe25c843b99f25048e06780c185719419ae9",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "ACID ICHOR",
+        "GRASPING TONGUE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "The Glottkin",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/The-Glottkin",
+      "sha256": "5a4164f15bb710e379c4e3b21122e2bdb028f2a6ef5efb953a5806625848ea96",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "OVERGROWTH OF FLESH",
+        "HORRIFIC OPPONENT",
+        "BLIGHTED STAMPEDE",
+        "TENTACLE TRAP"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Pusgoyle Blightlords",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Pusgoyle-Blightlords",
+      "sha256": "7e3c38101850cd53fae9201935727167cccaf25c58f61d61f4a90efb5e78a43c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DISPERSED FORMATION",
+        "RELENTLESS ATTACKERS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Sloven Knights",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Sloven-Knights",
+      "sha256": "e8d645589e2f6c86fb74462f05a99dc8ee2386dd7b0407482bc282ea2ce9e8e5",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "PALL OF EXHAUSTION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Pestigors",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Pestigors",
+      "sha256": "e74067d264c43639bc134d5e3f2493cecf107ba655739de6f4e16809fb3e2c8c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BESTIAL DESECRATION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Putrid Blightkings",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Putrid-Blightkings",
+      "sha256": "24acb39557c0a1f92669012543d9ea67865fbe0c933eb12ed495468fa428b4ae",
+      "reviewedAbilities": [
+        "Discomfiting Stench"
+      ],
+      "nativeAbilityInventory": [
+        "DISCOMFITING STENCH"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Rotmire Creed",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Rotmire-Creed",
+      "sha256": "e7bb6e374978fffe4bb2c28f447a7eaa3cd6eea22f90dab2651276e522de4fcc",
+      "reviewedAbilities": [
+        "Virulent Concoctions"
+      ],
+      "nativeAbilityInventory": [
+        "VIRULENT CONCOCTIONS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Rotswords",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Rotswords",
+      "sha256": "e4b897a1d52e896dfd9340cebe8c6cd5184156a63544268a3e751df120a3e114",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SWEAT-SOAKED AND REEKING"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Cankerborn",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Cankerborn",
+      "sha256": "3ca39e4be97b1609a70a5c8392caef2d55e1e81b8dd85c5d22c418a8de27704a",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "UTTER DEFILEMENT",
+        "FROM THE TAINTED EARTH",
+        "ENTROPY ENDURES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Gelgus Pust, the Prince of Sores",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Gelgus-Pust-the-Prince-of-Sores",
+      "sha256": "2753ae1936d619e4f81d4fab578d2774c168fb1ce1fd482fac94b84870dac904",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MASTER CONTAMINATOR",
+        "POLLUTING AURA",
+        "GRIN OF THE GRANDFATHER",
+        "PARASITIC INFESTATION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Poxbringer, Herald of Nurgle",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Poxbringer-Herald-of-Nurgle",
+      "sha256": "b32ff6defd427701540051cd3cf98ae237259db29fcfe1f21c5300fbbf08b0f1",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "CAPTAIN OF THE PLAGUE LEGIONS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Sloppity Bilepiper, Herald of Nurgle",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Sloppity-Bilepiper-Herald-of-Nurgle",
+      "sha256": "8131ba156ffe8e06736249e59ed17b3dd57baa7777b08ba99e09b2525b020b09",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "JOLLY GUTPIPES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Spoilpox Scrivener, Herald of Nurgle",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Spoilpox-Scrivener-Herald-of-Nurgle",
+      "sha256": "8fdba8fbea4fd96d77702d922585804a31ca640ce63f70daf00d983bdb081762",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "KEEP COUNTING, I’M WATCHING YOU",
+        "STUPEFYING SNEEZES"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Epidemius, Tallyman of Nurgle",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Epidemius-Tallyman-of-Nurgle",
+      "sha256": "04f87cadd3a51294ffc2b83b9695af3f26298f91e84fb44405bff50a208b0d6f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "TALLYMAN OF NURGLE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Festus the Leechlord",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Festus-the-Leechlord",
+      "sha256": "b1a9f467cce60a546c6ec7bdbfe4c960006f7fa32fdd649d27eb3f92ee2a43ff",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "THE LEECHLORD'S CURSE",
+        "VILE POISONS AND DEBILITATING TOXINS",
+        "ANNELID ENGORGEMENT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Great Unclean One",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Great-Unclean-One",
+      "sha256": "32d0ee94d5f2418b6cc5d03a3510ab35584148d419f041bfe67d1ab27d9937c2",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "PLAGUE WIND",
+        "LOCUS OF NURGLE",
+        "BLOATED WITH CORRUPTION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Rotigus",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Rotigus",
+      "sha256": "20ec9e3dd953f1c27178ae9feb30557d85a7229d6cd439d207162cb18e55e361",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "BRINGER OF PLENTY",
+        "MOUNTAIN OF LOATHSOME FLESH",
+        "DELUGE OF NURGLE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Nurglings",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Nurglings",
+      "sha256": "394beccd5ba5e86b84021e55a081b50a72d527ed56c317fc6bed92ddb5a8f8ef",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BEAST",
+        "ENDLESS SWARM"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "unit": "Plaguebearers",
+      "source": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Plaguebearers",
+      "sha256": "c81685d7d3bc5f183772283f102bb69c19d165dc5ca663e51fe120c6513af634",
+      "reviewedAbilities": [
+        "Cloud of Flies"
+      ],
+      "nativeAbilityInventory": [
+        "CLOUD OF FLIES"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Hunters with Sabrefangs",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Hunters-with-Sabrefangs",
+      "sha256": "f107e8435c26792758045cdf7e2b1b940e21f8bfef7c6aedcee9d1140c316533",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "THROUGH THE FROSTS",
+        "FEROCIOUS SABREFANGS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Gorger Mawpacks",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Gorger-Mawpack",
+      "sha256": "80c60148c48f930b8221cd336ebf49d0af26c72df9976398072d6b9838f553b6",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "TROGLODYTIC LURKERS",
+        "FRENZIED HUNTERS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Great Mawpot",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Great-Mawpot",
+      "sha256": "91e93f47c884724fa4055e0d641ed2712b3e6ba6944b37df00feae512d9de65c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "THROW ’EM IN",
+        "BATTLEBROTH",
+        "VESSEL OF THE GULPING GOD"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Mawpit",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Mawpit",
+      "sha256": "c22d8ad230d8fbf574edaf28801f5c29b9fc1e53ced1889835076aa86cbd0997",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "FEED THE MAW",
+        "STEP AWAY FROM THE MAW",
+        "HUNGRY SINKHOLE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Bloodpelt Hunter",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Bloodpelt-Hunter",
+      "sha256": "696e5382cf631412712357e7cc7ec68e41391287c604e64a5389ad6d279cb830",
+      "reviewedAbilities": [
+        "Biggest-game Hunter",
+        "The First Shot’s Mine"
+      ],
+      "nativeAbilityInventory": [
+        "BIGGEST-GAME HUNTER",
+        "THE FIRST SHOT’S MINE"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Butcher",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Butcher",
+      "sha256": "31159512cf048a00665b060362f4f929dc4b085089d124a2c136c0efd6f92aa2",
+      "reviewedAbilities": [
+        "Trogg-guts",
+        "More Meat for the Pot"
+      ],
+      "nativeAbilityInventory": [
+        "TROGG-GUTS",
+        "MORE MEAT FOR THE POT"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Grell Firefist",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Grell-Firefist",
+      "sha256": "40b6a5d5e4c2f935a93b842d13143736f3509e3000d1a57dd309318e8ab8ebe8",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "OGOR-MADE AMMUNITION",
+        "THUNDEROUS DIVERSION",
+        "OI! PAY ATTENTION, SLOBS!"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Mantrapper",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Mantrapper",
+      "sha256": "431e99105abf624ac8a8774e5fbb93af61f1b71510c6f9204f80131e26ebaf2c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MANTRAPPER’S ACCOMPLICES",
+        "JUST A LITTLE CLOSER...",
+        "TRAPPED!",
+        "JUST A LITTLE CLOSER…"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Tyrant",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Tyrant",
+      "sha256": "f83460744e1d8e6a1398d6cae4e367d755b1e75d198f9b1c3dd7d9fdecd2aa72",
+      "reviewedAbilities": [
+        "Big Name",
+        "Brawlerguts"
+      ],
+      "nativeAbilityInventory": [
+        "BIG NAME",
+        "BRAWLERGUTS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Firebelly",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Firebelly",
+      "sha256": "6f3e73854c853c3b6d46252e111e58938ad773107fddad05a98282296877fd2e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "TORRENT OF FLAME"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Icebrow Hunter",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Icebrow-Hunter",
+      "sha256": "b518e5bd413fa41a38b9f757c996f5d789c76cb59c9f3ab548bdd35fa445cf98",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "MASTERS OF AMBUSH",
+        "THE HUNT IS ON"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Slaughtermaster",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Slaughtermaster",
+      "sha256": "7bc18cc69c90b19ca59c9e8f1e18d1fb0621d9ffee6818a56a5122f20bde768f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "FILL THE POT",
+        "GREAT CAULDRON"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Frostlord on Stonehorn",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Frostlord-on-Stonehorn",
+      "sha256": "56fe439a85405ebc6ab00406abc8518afa4941ba14503df6fa21c2c9d18f577d",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "STONE SKELETON",
+        "ENRAGED ROAR",
+        "EARTH-SHATTERING CHARGE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Frostlord on Thundertusk",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Frostlord-on-Thundertusk",
+      "sha256": "fc5942c4c383c6a32c7f962196096f06a099cc7d52278857bfefbedccf31bbad",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "BLESSED OF THE OLD ICE",
+        "SWEEPING TUSKS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Huskard on Stonehorn",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Huskard-on-Stonehorn",
+      "sha256": "8cd2a801125e94daf400591d8330569de993d74690d604e18cdcdf8dc28af02f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "STONE SKELETON",
+        "PRIMAL BELLOW"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Huskard on Thundertusk",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Huskard-on-Thundertusk",
+      "sha256": "8299f6204177caf864368187d91425ffe01c5ccdade1d184c364c24450989a71",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "WINTER’S CRUELTY",
+        "FREEZING AURA"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Morga The Mighty, Overtyrant",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Morga-The-Mighty-Overtyrant",
+      "sha256": "d85018cad1413075f44474e908661e559ee12b888d82f9ae70259bde1685fd4a",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "AN OGOR’S OGOR",
+        "A LIGHT SNACK",
+        "THE RIGHT MOTIVATION",
+        "BEEN THERE, ATE THAT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Tyrant on Glutthorn",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Tyrant-on-Glutthorn",
+      "sha256": "be1f5cbbfa0f45108193056a05a0db05dfdda66311caf34922904a881a706f7a",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "PITILESS WARLORD",
+        "GLUTTHORN STAMPEDE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Redd the Maw, High Slaughtermaster",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Redd-the-Maw-High-Slaughtermaster",
+      "sha256": "a3b71436e225ae3cad5e788384520f61495c1c174e6b6208c97c05399c6fc78e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "SON OF THE HUNGERING ONE",
+        "FROM THE DEPTHS OF THE CAULDRON",
+        "THE MAW OPENS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Maulbeast Cavalry",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Maulbeast-Cavalry",
+      "sha256": "32a4f1cc7ac385a5711a52010f4e1bc254813352b2881a564b14191723f238b6",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "RAVENOUS COUNTER-ATTACK",
+        "SHOCK AND GORE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Maulbeast Raiders",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Maulbeast-Raiders",
+      "sha256": "cc565b92e0512326f9a4efc28fed846b173d2d9369c56e3583277e2bff12fb8b",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "RELENTLESS PREDATORS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Mournfang Pack",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Mournfang-Pack",
+      "sha256": "9fafcc5ba8ffdf94dfd27e102483adbd1bb867e638cdc4a00d011761cd1c33ac",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ALPHA CAVALRY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Cleavers",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Cleavers",
+      "sha256": "a0303331237f5f49c0c33ee57f1357336e3e05f33fa6f6195c9818a97c48b852",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ARCANE APPETITE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Gluttons",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Gluttons",
+      "sha256": "5be222a7ae5b3f09f01de804a3ccea8bf6e7cf3a27cbdf1bc0844d94299d3ad5",
+      "reviewedAbilities": [
+        "Wall of Meat"
+      ],
+      "nativeAbilityInventory": [
+        "WALL OF MEAT"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Gutseers",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Gutseers",
+      "sha256": "b8708a2e30e0fe1566362e362756184c8eb854432c1c5acaa647c35063c4d95a",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ARCANE CONTORTIONS",
+        "CONDUITS OF GUT MAGIC"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Ironguts",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Ironguts",
+      "sha256": "0c31884fc16a4811569ee3818f31bcdc602d8083371a7f5bee0759039af7e759",
+      "reviewedAbilities": [
+        "Personal Enforcers",
+        "Displays of Might"
+      ],
+      "nativeAbilityInventory": [
+        "PERSONAL ENFORCERS",
+        "DISPLAYS OF MIGHT"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Leadbelchers",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Leadbelchers",
+      "sha256": "c58dcced0233de68f5612828d5f77168e1f91ca614e85ff03a1ed9b9942df534",
+      "reviewedAbilities": [
+        "Powder Gnoblars",
+        "Firing from the Belly"
+      ],
+      "nativeAbilityInventory": [
+        "POWDER GNOBLARS",
+        "FIRING FROM THE BELLY"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Maneaters",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Maneaters",
+      "sha256": "20212f54e7c674fba7f20d83cca513feadc59b1156a613b9d3cb3bb34317f089",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BEEN THERE, DONE THAT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Stonehorn Beastriders",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Stonehorn-Beastriders",
+      "sha256": "b374b4d5ea457278feea2381051d8169d7e1d2aa175046abbc92d70077185c12",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "STONE SKELETON",
+        "STONEHORN AVALANCHE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Thundertusk Beastriders",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Thundertusk-Beastriders",
+      "sha256": "b46342c758145a6efb39969304aec2a3a50ed7a14cb6f4e15a8ff561e0c14c0d",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "PLOUGH THE ICEPATH",
+        "CHILLING ONSLAUGHT"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Ironblaster",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Ironblaster",
+      "sha256": "8578794e1f7c75924b7512dccddc45625dbc4b95692f1b3f13d3e05538610f2f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "OBLITERATING BLAST"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Gnoblars",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Gnoblars",
+      "sha256": "0cdb2319cc470018d6249d428bac575bb786a972c5a8cc2d31b4d93e2c6f782b",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "GUTLESS",
+        "NASTY TRAPS AND TRICKS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Icefall Yhetees",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Icefall-Yhetees",
+      "sha256": "f9a78d7d08a6934e165a88ca70a8b81f4de9071fd5f4c0f98c77c0360118da66",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BOUNDING LEAPS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Frost Sabres",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Frost-Sabres",
+      "sha256": "644df0ba9494302b43c5f66ba8d3a48cbed73bb44ddb503037afa5f4453b21cf",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "GUTLESS",
+        "BEAST",
+        "HUNTERS OF THE FROZEN WILDS"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Gnoblar Scraplauncher",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Gnoblar-Scraplauncher",
+      "sha256": "3a2d0bfe2bf74756474ae691c517db01d814a931d28e3f8ecca69e766cbb8180",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "RAIN OF SCRAP"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "unit": "Kragnos, the End of Empires",
+      "source": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Kragnos-the-End-of-Empires",
+      "sha256": "4c6ffbb865568104e255b37f97555273634d72a84c33a51e8bd732d98815673e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "RAMPAGING DESTRUCTION",
+        "THE END OF EMPIRES",
+        "THE SHIELD INVIOLATE",
+        "AVATAR OF DESTRUCTION"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Mancrusher Gargant",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Mancrusher-Gargant-1",
+      "sha256": "05fa01f51cb217772754cc2ce8dedb8548352464c83ac4f975d4fa56386790d9",
+      "reviewedAbilities": [
+        "Bet You Can’t...",
+        "Excitable Followers"
+      ],
+      "nativeAbilityInventory": [
+        "BET YOU CAN’T...",
+        "EXCITABLE FOLLOWERS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Ma Maegran, Chooser of the Mighty",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Ma-Maegran-Chooser-Of-The-Mighty",
+      "sha256": "3a283488471fbcdd01810ac0d3d60205e1b7aa4a708bf9f2aeb2f8e7863de16c",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "CREEPY CANTRIPS",
+        "THE WANDERING WITCH",
+        "SHEPHERDESS",
+        "CHOOSER OF THE MIGHTY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "King Brodd",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/King-Brodd",
+      "sha256": "2487f68043320106b6944d205ef5a300fe0e80a667a36519b9a1ee26b9f4aeb7",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "OBELISK OF TOR CRANIA",
+        "POWER OF BEHEMAT",
+        "COURT OF CREEPERS",
+        "SET ’EM UP, THEN KNOCK ’EM DOWN"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Ancient Ghyrochs",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Ancient-Ghyrochs",
+      "sha256": "c9d177bac7c6e40384506a7f8612ad7e421dafea701f3721eea70f01b1e4254e",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BEAST",
+        "WELLSPRING OF LIFE ENERGY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Warstomper Mega-Gargant",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Warstomper-Mega-Gargant",
+      "sha256": "263d3c5f905d0edcf58299092e08fc2a1958f7ee6e9941c8e6855be35b1a58fb",
+      "reviewedAbilities": [
+        "Battle Damaged",
+        "Don’t Stomp Those, Stomp Them!",
+        "Almightier Stompin’",
+        "Titanic Boulderclub"
+      ],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "DON’T STOMP THOSE, STOMP THEM!",
+        "ALMIGHTIER STOMPIN’",
+        "TITANIC BOULDERCLUB"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Beast-smasher Mega-Gargant",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Beast-smasher-Mega-Gargant",
+      "sha256": "4ea958a5a563e3bf739c2f0a5a2d0f7494eb75447790fcbe91c07c7b8cca4024",
+      "reviewedAbilities": [
+        "Battle Damaged",
+        "Leader of the Pack",
+        "Primal Aura",
+        "Menhir Club"
+      ],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "LEADER OF THE PACK",
+        "PRIMAL AURA",
+        "MENHIR CLUB"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Gatebreaker Mega-Gargant",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Gatebreaker-Mega-Gargant",
+      "sha256": "64efb7d31b624d1534fd38c9f83773d2aa40a060a917c06a4c70d97e897eb01c",
+      "reviewedAbilities": [
+        "Battle Damaged",
+        "Fortcrusha Flail",
+        "Rip It Up and Chuck It",
+        "Primal Reckoning"
+      ],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "FORTCRUSHA FLAIL",
+        "RIP IT UP AND CHUCK IT",
+        "PRIMAL RECKONING"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Kraken-eater Mega-Gargant",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Kraken-eater-Mega-Gargant",
+      "sha256": "987f9e601a47ef985190aff3a7694e47e70eb363565383874af36168652316ad",
+      "reviewedAbilities": [
+        "Battle Damaged",
+        "Shipwrecka Warclub",
+        "Get Orf Me Land!",
+        "Greedy Show-offs"
+      ],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "SHIPWRECKA WARCLUB",
+        "GET ORF ME LAND!",
+        "GREEDY SHOW-OFFS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Boss-Stompers",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Boss-Stompers",
+      "sha256": "e3a763e1752e8cc2cfe3317821f172240029fe16855bfbeaa9ad964aed536a2b",
+      "reviewedAbilities": [
+        "Quit Hogging da Fun!"
+      ],
+      "nativeAbilityInventory": [
+        "QUIT HOGGING DA FUN!"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Rock-hurlers",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Rock-hurlers",
+      "sha256": "25bc377c47ec5f0b0e7a567112466d33c855c651ea2424747359a33ec3d06be5",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "DROP, TOSS OR ROLL"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Sons of Behemat",
+      "unit": "Kragnos, the End of Empires",
+      "source": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Kragnos-the-End-of-Empires",
+      "sha256": "af3634fe9e4133bfb86f6ccb49bdb85c7ad36ee03b7ec98d2518cda61edfef09",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "RAMPAGING DESTRUCTION",
+        "AVATAR OF DESTRUCTION",
+        "THE END OF EMPIRES",
+        "BATTLE DAMAGED",
+        "THE SHIELD INVIOLATE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Infernal Cohort with Hashutite Spears",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Infernal-Cohort-with-Hashutite-Spears",
+      "sha256": "dea2fb79ce4c22911e996cf5c4da8df326c2a60a6088bc6b5b584fa694bf676f",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SACRED GONGS",
+        "CONQUERED LANDS",
+        "DAEMONIC RESILIENCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Ashen Elder",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Ashen-Elder",
+      "sha256": "ecb4e409194fdf0b0286e65dadfd457cd075547b6084946b282777a72944fe2f",
+      "reviewedAbilities": [
+        "Extract Power",
+        "Stoked Fanaticism"
+      ],
+      "nativeAbilityInventory": [
+        "EXTRACT POWER",
+        "STOKED FANATICISM"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Hobgrot Vandalz",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Hobgrot-Vandalz",
+      "sha256": "c6dd72f0e316090d920c629f3b41a94e083b94184a4d3315739f18a91eb0d3e0",
+      "reviewedAbilities": [
+        "Disposable Lackeys"
+      ],
+      "nativeAbilityInventory": [
+        "DISPOSABLE LACKEYS"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Urak Taar, the First Daemonsmith",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Urak-Taar-the-First-Daemonsmith",
+      "sha256": "7d4b4c368aba1f699769e6207b68f2fcc8c776ecfeaf787f7bcb32aa23546ba3",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "PEERLESS AMONG DAEMONSMITHS",
+        "THE CURSE OF STONE",
+        "PITILESS TRAMPLING",
+        "MASTER OF DAEMONIC POWER"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Daemonsmith on Infernal Taurus",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Daemonsmith-on-Infernal-Taurus",
+      "sha256": "b0d789e9b97bc3ebe4eff7f06ee60e06a56892ebb17090dc1344fc21919a6929",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BATTLE DAMAGED",
+        "UNHOLY STAMPEDE",
+        "DAEMONIC RESILIENCE",
+        "IMMOLATING PRESENCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Deathshrieker Rocket Battery",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Deathshrieker-Rocket-Battery",
+      "sha256": "c2b03d30fe47fcc12cb65670e94f017c969f588be93cbf7f60a50950527adff8",
+      "reviewedAbilities": [
+        "Hungering Flames",
+        "Watch Them Burn"
+      ],
+      "nativeAbilityInventory": [
+        "HUNGERING FLAMES",
+        "WATCH THEM BURN"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Tormentor Bombard",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Tormentor-Bombard",
+      "sha256": "0bb8bb13797af4ae5cb10f5bbe9179dc0628fd2eec0964daebf25a11328abf58",
+      "reviewedAbilities": [
+        "Calculated Trajectory",
+        "Ruinous Bombardment"
+      ],
+      "nativeAbilityInventory": [
+        "CALCULATED TRAJECTORY",
+        "RUINOUS BOMBARDMENT"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Dominator Engine with Bane Maces",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Dominator-Engine-with-Bane-Maces",
+      "sha256": "2e06b02fe7cedca09043cc3a8401963d2ae5b776bf1995fc8450b82cc14165d7",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ENGINE OF DOMINATION",
+        "DAEMONIC STRENGTH"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Dominator Engine with Immolation Cannons",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Dominator-Engine-with-Immolation-Cannons",
+      "sha256": "6b9e35b2c5ba959b5128532f4448de3efdce7c801ede69a098cf904ecb701013",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ALL MUST BURN!",
+        "DAEMONIC STRENGTH",
+        "ALL MUST BURN"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Infernal Razers with Flamehurlers",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Infernal-Razers-with-Flamehurlers",
+      "sha256": "270959a0b55761196e04865594a6c57433ddd60b033165fa8c118a9956d12dfa",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SCORCHED REMAINS",
+        "MANGLERS OF METAL"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Infernal Razers with Blunderbusses",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Infernal-Razers-with-Blunderbusses",
+      "sha256": "02de54a3bcb931ded99b91aa3aae6aa46969d1483bb0c8b39e0d799407f84c16",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "HATEFUL HAIL",
+        "MANGLERS OF METAL"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Infernal Cohort with Hashutite Blades",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Infernal-Cohort-with-Hashutite-Blades",
+      "sha256": "d87e24490a324153ede4ac4cc61df69a33aeacf5f4d87652dfdd90aba80eb7ca",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "SACRED GONGS",
+        "DISCIPLINED MARCH",
+        "DAEMONIC RESILIENCE"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Daemonsmith",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Daemonsmith",
+      "sha256": "7aba59ce79c90c95125006b6cc8ff6c27b6bb4bd7009aeea233c371b09a4a2b3",
+      "reviewedAbilities": [
+        "Molten Mending"
+      ],
+      "nativeAbilityInventory": [
+        "MOLTEN MENDING"
+      ],
+      "status": "initial-unit-review"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "War Despot",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/War-Despot",
+      "sha256": "76b3a85b79d05452d6ed6a7ddc5ad1c666e88e29ad307aece8a49dcaef77425d",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "BLACK-HEARTED CONQUEROR",
+        "’FIGHT, YOU SCUM!\""
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Anointed Sentinels",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Anointed-Sentinels",
+      "sha256": "7564897b0ba444729caba3e56e037bcf29416e0bb729a58658915438e92d6478",
+      "reviewedAbilities": [],
+      "nativeAbilityInventory": [
+        "ZEALOUS COUNTER-ATTACK",
+        "CRUSH THE UNWORTHY"
+      ],
+      "status": "index-only"
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "unit": "Bull Centaurs",
+      "source": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Bull-Centaurs",
+      "sha256": "6bfcf816a75cd2747c91be5d194f3d7289bd3305d1b5e876e3dc5b318b7fd8c0",
+      "reviewedAbilities": [
+        "Bull-charge",
+        "Crush the Unworthy"
+      ],
+      "nativeAbilityInventory": [
+        "BULL-CHARGE",
+        "CRUSH THE UNWORTHY"
+      ],
+      "status": "initial-unit-review"
+    }
+  ]
+}
