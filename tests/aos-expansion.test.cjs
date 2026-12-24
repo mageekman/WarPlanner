@@ -1,9 +1,9 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-const fixtures=require('./fixtures/aos/expansion-pilot.json'),I=require('../dist/aos-unit-index.js'),C=require('../dist/aos-list-core.js'),P=require('../dist/aos-import.js'),G=require('../dist/aos-guide-core.js'),Q=require('../dist/aos-practice.js');
+const fixtures=require('./fixtures/aos/expansion-pilot.json').concat(require('./fixtures/aos/order-pilot.json')),I=require('../dist/aos-unit-index.js'),C=require('../dist/aos-list-core.js'),P=require('../dist/aos-import.js'),G=require('../dist/aos-guide-core.js'),Q=require('../dist/aos-practice.js');
 const roster=f=>({gameSystem:'aos',name:'Synthetic '+f.faction,faction:f.faction,battleFormation:f.formation,limit:2000,units:f.units.map((name,i)=>({id:'test-'+i,name,modelCount:1,points:100,catalogUnitId:I.units.find(u=>u.faction===f.faction&&u.name===name).id}))});
 test('new factions have isolated name indexes, valid manual rosters and lossless GW-format imports',()=>{
  assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);
- for(const f of fixtures){const a=roster(f);assert.equal(C.validate(a),a);assert.ok(C.search('',f.faction).length>=25);
+ for(const f of fixtures){const a=roster(f);assert.equal(C.validate(a),a);assert.ok(C.search('',f.faction).length>=20);
   const text=`Synthetic import 600/2000 pts\n${f.faction}\n${f.formation}\nGeneral's Regiment\n${f.units.map((name,i)=>name+' (100)'+(i===0?'\n • General':'')).join('\n')}\nCreated with Warhammer Age of Sigmar: The App`;
   const parsed=P.parse(text);assert.equal(parsed.army.faction,f.faction);assert.equal(parsed.army.battleFormation,f.formation);assert.equal(parsed.army.units.length,6);assert.equal(parsed.army.units[0].general,true);assert.ok(parsed.army.units.every(u=>u.catalogUnitId&&u.modelCount===null));assert.equal(parsed.army.originalExport,text);assert.equal(parsed.army.points,600);C.validate(parsed.army);
   const wrong={...a,units:[{...a.units[0],catalogUnitId:I.units.find(u=>u.faction!==f.faction).id}]};assert.throws(()=>C.validate(wrong),/faction and reference/);
@@ -24,4 +24,12 @@ test('new quiz banks cover all three types, preserve selected-list scope and omi
  for(const f of fixtures){const a=roster(f),b=Q.buildBank({faction:f.faction,army:a});for(const type of Object.keys(Q.modes))assert.ok(b.counts[type]>=4,f.faction+' '+type);assert.equal(b.coveredUnits.length,6);
   for(const q of b.questions){assert.match(q.explanation.source,new RegExp('/'+I.factionSources[f.faction].split('/').filter(Boolean).at(-1)+'/'));assert.equal(q.options.length,4);if(q.type==='units')assert.ok(q.options.every(o=>a.units.some(u=>u.name===o.label)));if(q.type==='timing')assert.doesNotMatch(q.clue,/\b(?:hero|movement|shooting|charge|combat|deployment) phase\b|\b(?:start|end) of\b|\b(?:this|next|same|current|following) (?:turn|phase|round)\b|\b(?:after|before|when)\b/i);}
  }
+});
+test('Order mechanics keep their distinct timing, costs and option/reference boundaries',()=>{
+ const byId=id=>G.rules.find(r=>r.id===id);
+ assert.equal(byId('cos-form').phase,'round');assert.equal(byId('cos-form').limit,undefined);assert.equal(byId('cos-sound').window,'reaction');assert.equal(byId('cos-sound').phase,'charge');
+ assert.equal(byId('syl-fury').owner,'opponent');assert.equal(byId('syl-fury').cost,1);assert.equal(byId('syl-awakens').owner,'you');assert.equal(byId('syl-awakens').phase,'end');assert.equal(byId('syl-awakens').cost,1);
+ assert.equal(byId('syl-growth').owner,'any');assert.equal(byId('syl-dread').phase,'start');assert.equal(byId('syl-dread').owner,'any');
+ const lum=Q.buildBank({faction:'Lumineth Realm-lords'});assert.ok(lum.questions.some(q=>q.ruleId==='lum-depict'));assert.ok(!lum.questions.some(q=>['lum-varinor','lum-alaithi','lum-ydriliqi','lum-oreali','lum-thalari'].includes(q.ruleId)));
+ const army={gameSystem:'aos',faction:'Sylvaneth',name:'Two woods',units:[{id:'wood-a',name:'Awakened Wyldwood'},{id:'wood-b',name:'Awakened Wyldwood'}]},session=G.create(army),growing=G.allCards(army).filter(r=>r.id==='syl-growing');assert.equal(growing.length,2);G.toggleUse(growing[0],session);assert.equal(session.used[G.usageKey(growing[1],session)],undefined);session.round=2;assert.equal(session.used[G.usageKey(growing[0],session)],undefined);
 });

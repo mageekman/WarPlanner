@@ -1,0 +1,137 @@
+{
+  "note": "Reference URLs/fingerprints only; raw pages are not bundled. No full official PDF audit or underlying redistribution rights clearance is claimed.",
+  "sources": [
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Alchemite-Warforger",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "51fd41ec238073ef0ce4945160ab1c056058fc9d2b608e76a32adf8f8b016cd7",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Cavalier-Marshal",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "3c79c68aa737062bdc06e2ede13e05babfddc898f94216eb75f11210557d08c9",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Cavaliers",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "a2ed03a751674c25d225046fec6322c64b850e126dbe529775008e2bd70af437",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Fusiliers",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "3227e6ed5577e415b071f086db58422c6e2d757b5298180fa1e4f5a1a6fea791",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Freeguild-Steelhelms",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "94a8aa5c9a6854bcdac4dd7fc21409dad5b7712c226ac7d67216622f2f577d32",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Ironweld-Great-Cannon",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "ac9ae1fca006b0000ab10bc082e17f4bd6da655bd916aa56d03ff246e1d614a5",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "7763b4f1739589ae585e24e33d7a31a3fc272b4836bd2c0f530c76b146ab404b",
+      "scope": "curated unit names, selected army traits and formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Alarith-Stoneguard",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "7e9ba569df4f0885dc556981e5b20e3881df9d7b0641ff78ae23388e81f0246c",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scinari-Cathallar",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "1c377c3638b01c3b7de2a265a1e0851d63223dd4aa94b47af31af8b2ab33d4c3",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Auralan-Sentinels",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "8d9f6ffd6851380dfd0d92e81953a855b77fc2bd827f7a14166a604a7108a97e",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Auralan-Wardens",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "eb5948970db5c9ea105488ddb47ff67ba6b5947706899cf037d09d82aa241778",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Bladelords",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "9e088653b3b3b25189f88f54ed1522ae474c4299b1e092ad8bdfd130977534f9",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Dawnriders",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "c66a7288110b9f2eb1a6509c2abcde599edd2e23d7bcd7d421b81d5e79e13788",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "7320d4ab2c1edb8628bd944852dde4ac329329eff8e0ea3eb90143c802baa13e",
+      "scope": "curated unit names, selected army traits and formations"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Arch-Revenant",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "92e9da6e7387ec2876c6ba2f4de9c13a0305fc08a5fb0c95183ca24d67d2b751",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Awakened-Wyldwood",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "c901d6885ab4ef3e03602f280e1d4eee4b5fcce8ae9c341f65b0d2f5e850eb21",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Branchwych",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "719903870f6e8a4d0a5ea8bb2027d2a35fe1e52d216a4f1313e5a85275c8d8e6",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Dryads",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "e8fea512965f39bfb9bc18df8b04b1bfeaa348e1138d38ea8454be94a41d0fd1",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Kurnoth-Hunters-with-Greatswords",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "896f68a96057ba54391a59938a456fd53f7a81650dad21c1cd49b1b7b9f40f64",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Tree-Revenants",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "a66019508e4a58d1e3d7af5f5c9a87fd905b1477e8e789e4852b5c2473b39ca7",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/Treelord",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "781c27eb6ac7fbafad121aa6c0f70a994156cc7ec6c9a701e19520320f2cc7f2",
+      "scope": "selected unit/terrain abilities"
+    },
+    {
+      "url": "https://wahapedia.ru/aos4/factions/sylvaneth/",
+      "retrievedOn": "2026-12-24 UTC",
+      "sha256": "6b301babc103e3d76d9716b242d93bcd1e4202df348cfe894b6ad59b260b9779",
+      "scope": "curated unit names, selected army traits and formations"
+    }
+  ]
+}

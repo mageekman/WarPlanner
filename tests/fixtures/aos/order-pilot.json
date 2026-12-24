@@ -1,0 +1,5 @@
+[
+ {"faction":"Cities of Sigmar","formation":"Stalwart Guardians","units":["Freeguild Steelhelms","Freeguild Fusiliers","Freeguild Cavaliers","Freeguild Cavalier-Marshal","Alchemite Warforger","Ironweld Great Cannon"],"guidePhase":"combat","guideUnit":"Freeguild Steelhelms","guideAbility":"Steel of Helm and Heart"},
+ {"faction":"Sylvaneth","formation":"Glade Defenders","units":["Dryads","Tree-Revenants","Kurnoth Hunters with Greatswords","Treelord","Branchwych","Arch-Revenant"],"guidePhase":"combat","guideUnit":"Kurnoth Hunters with Greatswords","guideAbility":"Crashing Impact"},
+ {"faction":"Lumineth Realm-lords","formation":"Aelementor Guardians","units":["Vanari Auralan Wardens","Vanari Auralan Sentinels","Vanari Dawnriders","Vanari Bladelords","Scinari Cathallar","Alarith Stoneguard"],"guidePhase":"hero","guideUnit":"Scinari Cathallar","guideAbility":"Darkness of the Soul"}
+]
