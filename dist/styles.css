@@ -901,3 +901,6 @@ html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#
 .aos-guide-setup .guide-mode-picker input[type="radio"]{appearance:auto;display:block;width:18px;height:18px;min-width:18px;min-height:0;flex:0 0 18px;margin:2px 0 0;padding:0;border:0;border-radius:50%;background:none;accent-color:var(--teal)}
 .aos-guide-setup .guide-mode-picker span{min-width:0;overflow-wrap:anywhere}
 .aos-guide .account-card select{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;color-scheme:dark}
+
+.aos-guide-card .aos-ability-name{font-size:13px;font-weight:600;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.aos-guide-card .collapsible-flash[open]>.flash-summary .aos-unit-chevron{transform:rotate(180deg)}

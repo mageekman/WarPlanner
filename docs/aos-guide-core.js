@@ -109,11 +109,21 @@
    card('loreseekers','Remember your Knight-Arcanum’s manifestation protection','reference','Indomitable Loreseekers improves this unit’s summoning casts and banishment rolls by 1. Check its restrictions on enemy manifestation movement and Ward (4+) against manifestation mortal damage.',{window:'reference'})
   ]
  };
+ const unitAbilityNames={
+  'guided-stars':'Guided by the Stars','attendants':'Priestly Attendants','will-slann':'Will of the Slann',
+  'charge-breakers':'Charge Breakers','thick-scales':'Thick Scales','stalwart':'Stalwart Defenders',
+  'revivify':'Revivifying Energies','cupped-hands':'Cupped Hands of the Old Ones','skirmishers':'Cunning Skirmishers',
+  'inspire':'Inspire Carnage','frenzy':'Crimson Frenzy','bloodroar':'Bloodroar / Battle Damaged',
+  'shredding':'Shredding Charge','slaughter-heal':'Invigorated by Slaughter','cohorts':'Ordered Cohorts',
+  'realmshaping':'Focused Realmshaping','edifice':'Sacred Edifice','shieldwall':'Hold the Shieldwall','mortis':'Mortis Priest',
+  'impact':'Blazing Impact','brace':'Brace for Impact','ruination':'Ruination Chamber',
+  'heralds':'Heralds of Righteousness / Dispersed Formation','loreseekers':'Indomitable Loreseekers'
+ };
  const unitFactions=Object.fromEntries([['Seraphon',['Slann Starmaster','Kroxigor','Saurus Astrolith Bearer','Skinks','Saurus Oldblood on Carnosaur','Aggradon Lancers','Saurus Warriors','Realmshaper Engine']],['Stormcast Eternals',['Liberators','Knight-Arcanum','Vindictors','Lord-Relictor','Annihilators','Prosecutors']]].flatMap(([faction,names])=>names.map(name=>[name,faction])));
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));
-  for(const u of army.units){if(unitFactions[u.name]!==army.faction)continue;for(const r of unitRules[u.name]||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,type:r.type==='Core rule'?'Unit ability':r.type,source:factionUrls[army.faction]+slug(u.name)});}
+  for(const u of army.units){if(unitFactions[u.name]!==army.faction)continue;for(const r of unitRules[u.name]||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:unitAbilityNames[r.id]||r.title,type:r.type==='Core rule'?'Unit ability':r.type,source:factionUrls[army.faction]+slug(u.name)});}
   return result;
  }
  function cards(army,session){return allCards(army).filter(r=>(r.phase===session.phase||(r.phases||[]).includes(session.phase))&&(r.owner==='any'||r.owner===session.turn)&&(!r.lastTurn||session.slot===1));}
