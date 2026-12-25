@@ -2,7 +2,10 @@
 (function(root){
  'use strict';
  const version='1.0.2';
- const entries=[{date:'2026-12-22',label:'December 22, 2026',version,title:'Core Rules practice is here',items:[
+ const entries=[{date:'2026-12-25',label:'December 25, 2026',version,title:'Age of Sigmar beta is live!',items:[
+  ['Age of Sigmar beta','You can now join the AoS beta from the homepage! Build or import army lists, follow Guided Play and try practice quizzes across 25 factions. Lists save to your account. It’s still a beta, so please send feedback if something looks off.'],
+  ['Happy holidays!','Merry Christmas if you celebrate, and happy holidays to everyone! Thanks for being here and helping make Learn Your Rules better.']
+ ]},{date:'2026-12-22',label:'December 22, 2026',version,title:'Core Rules practice is here',items:[
   ['Performance improvements','Made a few behind-the-scenes improvements to help the site load more efficiently.'],
   ['Core Rules quiz','You can now practise the core rules without an army list. Pick from 56 questions on keywords, core Stratagems, tabletop situations and rules that are easy to mix up. Every answer has an explanation and a source link, and you can retry the ones you missed.']
  ]},{date:'2026-12-16',label:'December 16, 2026',version,title:'Google sign-in is here',items:[
