@@ -1,5 +1,6 @@
 # Remaining AoS armies: end-to-end audit
 
+Historical snapshot: this describes the 24 December draft, subsequently published in af478eb. The later [official-source review](aos-official-flagged-review.md) supersedes the flagged-entry statuses below.
 Unpublished admin-only draft. Extends the Seraphon/Stormcast selection audit to the other 23 supported factions, and incorporates the requested grouped unit layout across all 25 factions. No production accounts, lists, database policies or schemas were changed. Existing guide session versions, per-copy keys, shared army limits and review/use records remain compatible.
 
 ## Source and coverage checks

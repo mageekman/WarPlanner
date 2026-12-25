@@ -1,0 +1,619 @@
+{
+  "reviewedOn": "2026-12-25",
+  "officialCatalog": "https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/",
+  "sources": [
+    {
+      "title": "Scourge of Ghyran - Soulblight Gravelords",
+      "updated": "24/09/2025",
+      "url": "https://assets.warhammer-community.com/eng_24-09_aos_scourge_of_ghyran_soulblight_gravelords-7qdtzfg9ac-4sjxodyk5b.pdf",
+      "slug": "scourge-of-ghyran-soulblight-gravelords",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "2159557463e20ac33614afdbebdf697ce13158d7610cf7a9ee8e74ce42f9e859",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Sylvaneth",
+      "updated": "16/12/2026",
+      "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_aqshy_sylvaneth_dec_26-4ns4iidioz-oj7frwffjw.pdf",
+      "slug": "scourge-of-aqshy-sylvaneth",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "9b5ffb5e578dbc91ae08d5ae29c0cfa65cd0e1771fc82829b6553a341669b69f",
+      "ok": true
+    },
+    {
+      "title": "Faction Pack: Seraphon",
+      "updated": "08/07/2026",
+      "url": "https://assets.warhammer-community.com/eng_08-07_warhammer_age_of_sigmar_faction_packs_seraphon-8d05bllic2-ui4hbexqif.pdf",
+      "slug": "faction-pack-seraphon",
+      "categories": [
+        "faction-packs"
+      ],
+      "sha256": "9341256d83906a6e4c044fd8145109706dea06c4dba10b7ec5e5fc664749ce18",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Blades of Khorne",
+      "updated": "30/07/2025",
+      "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_blades_of_khorne-9da0rlwtkd-1bbq27pj3d.pdf",
+      "slug": "scourge-of-ghyran-blades-of-khorne",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "42cc667c51700ab23dc859bfbaf97eb5fab3732f3fdfea3cf88834bdc751baaf",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Cities of Sigmar",
+      "updated": "30/06/2026",
+      "url": "https://assets.warhammer-community.com/eng_30-06_warhammer_age_of_sigmar_scourge_of_aqshy_cities_of_sigmar-5iinsjs17f-gcwxupc4yt.pdf",
+      "slug": "scourge-of-aqshy-cities-of-sigmar",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "f99bcf1d694e54031186c2ec423c2f28747fff0ea77aee75aac4c4f0196ee939",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Maggotkin of Nurgle",
+      "updated": "30/07/2025",
+      "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf",
+      "slug": "scourge-of-ghyran-ogor-maggotkin-of-nurgle",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "b88302276b755f75d06a9d5ba5405035b512118c9ed99461cda3faf9bb2ac3a3",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Cities of Sigmar",
+      "updated": "17/12/2025",
+      "url": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf",
+      "slug": "scourge-of-ghyran-cities-of-sigmar",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "05a37c788d639b2c8741716782d1f83fa4cd5ed1de9732f920155cb77b3863b8",
+      "ok": true
+    },
+    {
+      "title": "Battletome Supplement: Blades of Khorne",
+      "updated": "30/07/2025",
+      "url": "https://assets.warhammer-community.com/eng_30-07_aos_faction_pack_blades_of_khorne_supplement-4cwo8kiocz-on0x33plgl.pdf",
+      "slug": "battletome-supplement-blades-of-khorne",
+      "categories": [
+        "battletome-supplements"
+      ],
+      "sha256": "398637f848d69e30838d14f77d1e3e7b8dfd6387e1c7cd6bc2f613619b4b6bcb",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Soulblight Gravelords",
+      "updated": "16/12/2026",
+      "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_aqshy_soulblight_gravelords_dec_26-954uv0ivte-5cc6vc0kbq.pdf",
+      "slug": "scourge-of-aqshy-soulblight-gravelords",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "df79f3cd0ef3ed0d56bae71812b41c5df0073540f8e597c532ab383661ebaf38",
+      "ok": true
+    },
+    {
+      "title": "Battle Profiles - Seraphon",
+      "updated": "25/11/2026",
+      "url": "https://assets.warhammer-community.com/eng_aos_faction_paks_battle_profiles_seraphon-vhb31ilgun-gt5bzk4p9m.pdf",
+      "slug": "battle-profiles-seraphon",
+      "categories": [
+        "faction-packs"
+      ],
+      "sha256": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "ok": true
+    },
+    {
+      "title": "Battletome Supplement: Soulblight Gravelords",
+      "updated": "16/04/2025",
+      "url": "https://assets.warhammer-community.com/eng_16-13k65olsxx.pdf",
+      "slug": "battletome-supplement-soulblight-gravelords",
+      "categories": [
+        "battletome-supplements"
+      ],
+      "sha256": "32d78da93dbb3441406df67a13c7df040f820bb7f97abecba00a045438b3757e",
+      "ok": true
+    },
+    {
+      "title": "Rules Updates",
+      "updated": "16/12/2026",
+      "url": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf",
+      "slug": "rules-updates",
+      "categories": [
+        "core-rules-and-key-downloads"
+      ],
+      "sha256": "00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Maggotkin of Nurgle",
+      "updated": "01/07/2026",
+      "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf",
+      "slug": "scourge-of-aqshy-maggotkin-of-nurgle",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "f292a483f45c5cf431fb2d1f3435ba5df2c722e1db75ff6b03d3ca93059b9b3c",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Fyreslayers",
+      "updated": "17/05/2025",
+      "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf",
+      "slug": "scourge-of-ghyran-fyreslayers",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "3d73096eb9a9b0b9bd729796a8a7e596952fcbea1c39e3591c349bcc29f62b2d",
+      "ok": true
+    },
+    {
+      "title": "Faction Pack: Fyreslayers",
+      "updated": "26/08/2026",
+      "url": "https://assets.warhammer-community.com/eng_aos_factionpack_fyreslayers-9nsiukz8fe-g1bszwblou.pdf",
+      "slug": "faction-pack-fyreslayers",
+      "categories": [
+        "faction-packs"
+      ],
+      "sha256": "94ffcb88a694979a701ff33c8090d3dfe1fff1712e89f2c5d54748b9a54f3e61",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Lumineth Realm-lords",
+      "updated": "30/07/2025",
+      "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf",
+      "slug": "scourge-of-ghyran-lumineth-realm-lords",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "fc6f7cea3bea9bac3d88796cf7348b8fc0a4d850c9de904f403b9d20fdd69ac7",
+      "ok": true
+    },
+    {
+      "title": "Battletome Supplement: Cities of Sigmar",
+      "updated": "23/09/2026",
+      "url": "https://assets.warhammer-community.com/eng_23-09_aos_cities_of_sigmar_battletome_supplement-ncip5awe9c-tp4bjseb7j.pdf",
+      "slug": "battletome-supplement-cities-of-sigmar",
+      "categories": [
+        "battletome-supplements"
+      ],
+      "sha256": "fd5aff93778071ba9654a50c8b7ca6291b72c3e0d3946a14e80b676ab585e51e",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Lumineth Realm-lords",
+      "updated": "29/06/2026",
+      "url": "https://assets.warhammer-community.com/eng_30-06_warhammer_age_of_sigmar_scourge_of_aqshy_lumineth_realmlords-1vnpx6n9ay-rkjxiqzzb4.pdf",
+      "slug": "scourge-of-aqshy-lumineth-realm-lords",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "ea732415f11fc3b8d4953d0e710b1124fae5403f5c718e85000e48266e4f870c",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Blades of Khorne",
+      "updated": "01/07/2026",
+      "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_blades_of_khorne-z8olx2wisu-oxdgksim6x.pdf",
+      "slug": "scourge-of-aqshy-blades-of-khorne",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "3973a5056e5362e9f7659eb0721a71bcac08795a6a89ea7ffb32d3c65d45995f",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Seraphon",
+      "updated": "30/07/2025",
+      "url": "https://assets.warhammer-community.com/eng_jul25_aos_scourge_of_ghyran_seraphon-znols9ag0w-0uc2pse3au.pdf",
+      "slug": "scourge-of-ghyran-seraphon",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "482bf19382d887439dedd137d12480e6fbc58bbbfc4c32f2166414884de1db87",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Ghyran - Sylvaneth",
+      "updated": "29/04/2026",
+      "url": "https://assets.warhammer-community.com/eng_29-04_aos_scourge_of_ghyran_sylvaneth-ghwkpsrc2f-ccxtamjcyd.pdf",
+      "slug": "scourge-of-ghyran-sylvaneth",
+      "categories": [
+        "scourge-of-ghyran"
+      ],
+      "sha256": "364cd67380a60b661c16846cc47a180d9311a820c6f7a6050f41cc7bdf704de7",
+      "ok": true
+    },
+    {
+      "title": "Scourge of Aqshy - Khazalite Holds",
+      "updated": "28/10/2026",
+      "url": "https://assets.warhammer-community.com/eng_28-10_aos_scourge_of_aqshy_fyreslayers-gfqfrbwpjf-yfycxbqyny.pdf",
+      "slug": "scourge-of-aqshy-khazalite-holds",
+      "categories": [
+        "scourge-of-aqshy"
+      ],
+      "sha256": "877dd06520a22c49c276169dcec121a371e9bdc595fa78f6148fc143fe1d753c",
+      "ok": true
+    }
+  ],
+  "decisions": [
+    {
+      "faction": "Soulblight Gravelords",
+      "id": "aos-selection:soulblightgravelords:undyingtyrants:immortalego",
+      "name": "Immortal Ego",
+      "status": "resolved-by-december-errata",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Rules Updates",
+        "updated": "16/12/2026",
+        "page": 33,
+        "url": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf#page=33"
+      },
+      "metadata": {
+        "abHeader": "Passive"
+      }
+    },
+    {
+      "faction": "Sylvaneth",
+      "id": "aos-selection:sylvaneth:treasuresofthewarglade:glamourweave",
+      "name": "Glamourweave",
+      "status": "resolved-by-december-errata",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Rules Updates",
+        "updated": "16/12/2026",
+        "page": 33,
+        "url": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf#page=33"
+      },
+      "metadata": {
+        "abHeader": "Passive"
+      }
+    },
+    {
+      "faction": "Cities of Sigmar",
+      "id": "aos-selection:citiesofsigmar:casteliteveterans:cosmopolitanleader",
+      "name": "Cosmopolitan Leader",
+      "status": "requires-explicit-version",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Cities of Sigmar",
+        "updated": "17/12/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase"
+      }
+    },
+    {
+      "faction": "Cities of Sigmar",
+      "id": "aos-selection:citiesofsigmar:casteliteveterans:cosmopolitanleader:scourgeofghyran",
+      "name": "Cosmopolitan Leader (Scourge of Ghyran)",
+      "status": "verified-qualified-option",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Cities of Sigmar",
+        "updated": "17/12/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase"
+      }
+    },
+    {
+      "faction": "Cities of Sigmar",
+      "id": "aos-selection:citiesofsigmar:casteliteveterans:cosmopolitanleader:scourgeofaqshy",
+      "name": "Cosmopolitan Leader (Scourge of Aqshy)",
+      "status": "verified-qualified-option",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Aqshy - Cities of Sigmar",
+        "updated": "30/06/2026",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_30-06_warhammer_age_of_sigmar_scourge_of_aqshy_cities_of_sigmar-5iinsjs17f-gcwxupc4yt.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase"
+      }
+    },
+    {
+      "faction": "Lumineth Realm-lords",
+      "id": "aos-selection:luminethrealmlords:facetsofbrilliance:flawlesscommander",
+      "name": "Flawless Commander",
+      "status": "requires-explicit-version",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Lumineth Realm-lords",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Deployment Phase"
+      }
+    },
+    {
+      "faction": "Lumineth Realm-lords",
+      "id": "aos-selection:luminethrealmlords:facetsofbrilliance:flawlesscommander:scourgeofghyran",
+      "name": "Flawless Commander (Scourge of Ghyran)",
+      "status": "verified-qualified-option",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Lumineth Realm-lords",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Passive"
+      }
+    },
+    {
+      "faction": "Blades of Khorne",
+      "id": "aos-selection:bladesofkhorne:giftsofthebloodgod:giftofapoplexy",
+      "name": "Gift of Apoplexy (Gifts of the Blood God)",
+      "status": "resolved-by-selected-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Blades of Khorne",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_blades_of_khorne-9da0rlwtkd-1bbq27pj3d.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Blades of Khorne",
+      "id": "aos-selection:bladesofkhorne:proclamationsofmurder:giftofapoplexy",
+      "name": "Gift of Apoplexy (Proclamations of Murder)",
+      "status": "resolved-by-selected-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Aqshy - Blades of Khorne",
+        "updated": "01/07/2026",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_blades_of_khorne-z8olx2wisu-oxdgksim6x.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection-review:maggotkinofnurgle:benedictionsofsickness",
+      "name": "Review Benedictions of Sickness version",
+      "status": "requires-explicit-version",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:infectioussurge:scourgeofghyran",
+      "name": "Infectious Surge",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:agonisingvomiting:scourgeofghyran",
+      "name": "Agonising Vomiting (Scourge of Ghyran)",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:frothingmucus:scourgeofghyran",
+      "name": "Frothing Mucus",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:febrileadvance:scourgeofaqshy",
+      "name": "Febrile Advance",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Aqshy - Maggotkin of Nurgle",
+        "updated": "01/07/2026",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:bluntingblight:scourgeofaqshy",
+      "name": "Blunting Blight",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Aqshy - Maggotkin of Nurgle",
+        "updated": "01/07/2026",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "5"
+      }
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:agonisingvomiting:scourgeofaqshy",
+      "name": "Agonising Vomiting (Scourge of Aqshy)",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Aqshy - Maggotkin of Nurgle",
+        "updated": "01/07/2026",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "4"
+      }
+    },
+    {
+      "faction": "Fyreslayers",
+      "id": "aos-selection-review:fyreslayers:vulkyngifts",
+      "name": "Review Vulkyn Gifts version",
+      "status": "requires-explicit-version",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Fyreslayers",
+        "updated": "17/05/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase"
+      }
+    },
+    {
+      "faction": "Fyreslayers",
+      "id": "aos-selection:fyreslayers:vulkyngifts:ichoroftheursalamander:scourgeofghyran",
+      "name": "Ichor of the Ur-Salamander (Scourge of Ghyran)",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Fyreslayers",
+        "updated": "17/05/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "3"
+      }
+    },
+    {
+      "faction": "Fyreslayers",
+      "id": "aos-selection:fyreslayers:vulkyngifts:furyofvulcatrix:scourgeofghyran",
+      "name": "Fury of Vulcatrix (Scourge of Ghyran)",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Fyreslayers",
+        "updated": "17/05/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "4"
+      }
+    },
+    {
+      "faction": "Fyreslayers",
+      "id": "aos-selection:fyreslayers:vulkyngifts:blazingimpetus:scourgeofghyran",
+      "name": "Blazing Impetus (Scourge of Ghyran)",
+      "status": "verified-qualified-lore",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Fyreslayers",
+        "updated": "17/05/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase",
+        "abPrayerPointsN": "5"
+      }
+    },
+    {
+      "faction": "Fyreslayers",
+      "id": "aos-selection-review:fyreslayers:vulkyngifts:khazalite",
+      "name": "Review Khazalite Holds eligibility",
+      "status": "blocked-faction-mismatch",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Aqshy - Khazalite Holds",
+        "updated": "28/10/2026",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_28-10_aos_scourge_of_aqshy_fyreslayers-gfqfrbwpjf-yfycxbqyny.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Your Hero Phase"
+      }
+    },
+    {
+      "faction": "Seraphon",
+      "name": "Keeper of the Old Ways",
+      "id": "aos-selection:keeperoftheoldways",
+      "status": "verified-effect-blocked-trigger-compatibility",
+      "officialReview": {
+        "checkedOn": "2026-12-25",
+        "publication": "Scourge of Ghyran - Seraphon",
+        "updated": "30/07/2025",
+        "page": 1,
+        "url": "https://assets.warhammer-community.com/eng_jul25_aos_scourge_of_ghyran_seraphon-znols9ag0w-0uc2pse3au.pdf#page=1"
+      },
+      "metadata": {
+        "abHeader": "Once Per Turn, Reaction: You declared Further the Great Plan"
+      }
+    }
+  ],
+  "limits": [
+    "Review covers the previously flagged selection names, not every faction rule.",
+    "No current paid battletome page for the standard Flawless Commander was accessible; only the official Scourge of Ghyran option was activated.",
+    "Keeper of the Old Ways remains reference-only pending matching named-trigger context.",
+    "No automatic replacement of Human with Sigmarite, Fyreslayers with Grimmdron, or Further the Great Plan with Heed the Stars."
+  ]
+}

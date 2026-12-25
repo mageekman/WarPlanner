@@ -457,16 +457,21 @@
           "owner": "any",
           "type": "Enhancement",
           "cost": null,
-          "frequency": "Passive",
+          "frequency": "One hit, one wound and one save re-roll per turn",
           "trigger": "Passive",
           "sourceSection": "Heroic Traits",
           "selectionTable": "Undying Tyrants",
           "sourceHeader": "Passive",
-          "summary": "Conflicting phase-based and turn-based versions appear in the linked tables. Confirm the applicable publication before using this choice.",
-          "quizEffect": "Check the conflicting usage interval in the source.",
-          "referenceOnly": true,
-          "quizEligible": false,
-          "sourceReview": "Conflicting phase/turn refresh in source tables."
+          "summary": "In each turn, the bearer may re-roll one hit, one wound and one save roll. These are three separate allowances, not one shared re-roll.",
+          "quizEffect": "The bearer has separate hit, wound and save re-roll allowances.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Rules Updates",
+            "updated": "16/12/2026",
+            "page": 33,
+            "url": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf#page=33"
+          },
+          "source": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf#page=33"
         },
         {
           "name": "Frightening Vitality",
@@ -1268,11 +1273,20 @@
           "sourceSection": "Heroic Traits",
           "selectionTable": "Castelite Veterans",
           "sourceHeader": "Your Hero Phase",
-          "summary": "The linked tables contain different targets and resource requirements for this name. Confirm the applicable publication before using it.",
+          "summary": "This title is shared by different published options. Choose the source-qualified enhancement in the editor; an unqualified import does not select a version automatically.",
           "quizEffect": "Check the conflicting versions in the source.",
           "referenceOnly": true,
           "quizEligible": false,
-          "sourceReview": "Conflicting targets and resource requirements in source tables."
+          "sourceReview": "Choose the intended published version. No default version is inferred.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Scourge of Ghyran - Cities of Sigmar",
+            "updated": "17/12/2025",
+            "page": 1,
+            "url": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf#page=1"
+          },
+          "source": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf#page=1",
+          "versionGroup": "Cosmopolitan Leader"
         },
         {
           "name": "Pious Veteran",
@@ -1381,6 +1395,67 @@
           "sourceHeader": "Your Hero Phase",
           "summary": "If unengaged, pick an empty point within 1 inch and more than 3 inches from other units and terrain, plus another visible unengaged friendly Cities Infantry/Cavalry Hero wholly within 18 inches. Reposition the bearer within 1 inch of the ally, then the ally within 1 inch of the chosen point, both unengaged. Both may Move in the following movement phase despite setup.",
           "quizEffect": "Swap positions with an eligible nearby Hero while retaining the printed later-movement exception."
+        },
+        {
+          "name": "Cosmopolitan Leader (Scourge of Ghyran)",
+          "title": "Cosmopolitan Leader (Scourge of Ghyran)",
+          "abilityName": "Cosmopolitan Leader (Scourge of Ghyran)",
+          "id": "aos-selection:citiesofsigmar:casteliteveterans:cosmopolitanleader:scourgeofghyran",
+          "phase": "hero",
+          "window": "during",
+          "owner": "you",
+          "type": "Enhancement",
+          "cost": null,
+          "frequency": "Follow Rules of One.",
+          "trigger": "Your Hero Phase",
+          "sourceSection": "Heroic Traits",
+          "selectionTable": "Scourge of Ghyran",
+          "sourceHeader": "Your Hero Phase",
+          "summary": "Pick friendly Cities Infantry or Cavalry wholly within 12 inches: one target, or up to three if the bearer is Human. On 3+, until your next turn, Human targets gain +1 combat wound, Duardin +1 charge, and Aelf +3 control score. Use the printed keywords; no substitution is inferred.",
+          "quizEffect": "A successful check grants selected nearby allies different benefits according to their printed keywords.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Scourge of Ghyran - Cities of Sigmar",
+            "updated": "17/12/2025",
+            "page": 1,
+            "url": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf#page=1"
+          },
+          "source": "https://assets.warhammer-community.com/eng_17-12_aos_scourge_of_ghyran_cities_of_sigmar-mjw5yzazkz-qxnfbb87js.pdf#page=1",
+          "sourceTitle": "Cosmopolitan Leader",
+          "versionGroup": "Cosmopolitan Leader"
+        },
+        {
+          "name": "Cosmopolitan Leader (Scourge of Aqshy)",
+          "title": "Cosmopolitan Leader (Scourge of Aqshy)",
+          "abilityName": "Cosmopolitan Leader (Scourge of Aqshy)",
+          "id": "aos-selection:citiesofsigmar:casteliteveterans:cosmopolitanleader:scourgeofaqshy",
+          "phase": "hero",
+          "window": "during",
+          "owner": "you",
+          "type": "Enhancement",
+          "cost": null,
+          "frequency": "Follow Rules of One.",
+          "trigger": "Your Hero Phase",
+          "sourceSection": "Heroic Traits",
+          "selectionTable": "Scourge of Aqshy",
+          "sourceHeader": "Your Hero Phase",
+          "summary": "Choose up to three visible friendly non-War-Machine Sigmarite units wholly within 12 inches. Spend one rage die per target; if enemy fury is lower, raise it by one, maximum seven. Targets gain +1 combat wound until your next turn.",
+          "quizEffect": "Spend rage resources to improve eligible nearby allies’ combat wound rolls.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Scourge of Aqshy - Cities of Sigmar",
+            "updated": "30/06/2026",
+            "page": 1,
+            "url": "https://assets.warhammer-community.com/eng_30-06_warhammer_age_of_sigmar_scourge_of_aqshy_cities_of_sigmar-5iinsjs17f-gcwxupc4yt.pdf#page=1"
+          },
+          "source": "https://assets.warhammer-community.com/eng_30-06_warhammer_age_of_sigmar_scourge_of_aqshy_cities_of_sigmar-5iinsjs17f-gcwxupc4yt.pdf#page=1",
+          "sourceTitle": "Cosmopolitan Leader",
+          "excludedBearers": [
+            "Cannonade Cogfort",
+            "Conqueror Cogfort"
+          ],
+          "condition": "Hero only, excluding Cannonade Cogfort and Conqueror Cogfort.",
+          "versionGroup": "Cosmopolitan Leader"
         }
       ],
       "lores": [
@@ -1707,16 +1782,21 @@
           "owner": "any",
           "type": "Enhancement",
           "cost": null,
-          "frequency": "Passive",
+          "frequency": "One hit, one wound and one save re-roll per turn",
           "trigger": "Passive",
           "sourceSection": "Artefacts of Power",
           "selectionTable": "Treasures of the Warglade",
           "sourceHeader": "Passive",
-          "summary": "Two source tables disagree on whether the three re-rolls refresh each phase or each turn. Verify the applicable publication.",
-          "quizEffect": "Conflicting refresh frequency requires review.",
-          "referenceOnly": true,
-          "quizEligible": false,
-          "sourceReview": "Conflicting phase/turn versions in source."
+          "summary": "In each turn, the bearer may re-roll one hit, one wound and one save roll. These are three separate allowances, not one shared re-roll.",
+          "quizEffect": "The bearer has separate hit, wound and save re-roll allowances.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Rules Updates",
+            "updated": "16/12/2026",
+            "page": 33,
+            "url": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf#page=33"
+          },
+          "source": "https://assets.warhammer-community.com/eng_aos4-battle-profiles-and-rules-updates-december-2026-updates-jqgmhtd6gx-jv7dldgwhn.pdf#page=33"
         },
         {
           "name": "Acorn of the Ages",
@@ -2074,11 +2154,20 @@
           "sourceSection": "Heroic Traits",
           "selectionTable": "Facets of Brilliance",
           "sourceHeader": "Deployment Phase",
-          "summary": "Source tables give incompatible effects: deployment movement for three Infantry or a nearby Infantry Move bonus. Confirm the applicable version.",
+          "summary": "This title is shared by different published options. Choose the source-qualified enhancement in the editor; an unqualified import does not select a version automatically.",
           "quizEffect": "Conflicting versions require review.",
           "referenceOnly": true,
           "quizEligible": false,
-          "sourceReview": "Conflicting deployment/passive versions in source."
+          "sourceReview": "Choose the intended published version. No default version is inferred.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Scourge of Ghyran - Lumineth Realm-lords",
+            "updated": "30/07/2025",
+            "page": 1,
+            "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf#page=1"
+          },
+          "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf#page=1",
+          "versionGroup": "Flawless Commander"
         },
         {
           "name": "Aetherquartz Requisitioner",
@@ -2236,6 +2325,34 @@
           "sourceHeader": "Your Movement Phase",
           "summary": "Relocate the bearer wholly into friendly territory and more than 9 inches from enemies.",
           "quizEffect": "Reposition the bearer into friendly territory."
+        },
+        {
+          "name": "Flawless Commander (Scourge of Ghyran)",
+          "title": "Flawless Commander (Scourge of Ghyran)",
+          "abilityName": "Flawless Commander (Scourge of Ghyran)",
+          "id": "aos-selection:luminethrealmlords:facetsofbrilliance:flawlesscommander:scourgeofghyran",
+          "phase": "reference",
+          "window": "reference",
+          "owner": "any",
+          "type": "Enhancement",
+          "cost": null,
+          "frequency": "Passive",
+          "trigger": "Deployment Phase",
+          "sourceSection": "Heroic Traits",
+          "selectionTable": "Scourge of Ghyran",
+          "sourceHeader": "Passive",
+          "summary": "Friendly Lumineth Infantry wholly within 12 inches of the bearer gain two inches Move. This is the Scourge of Ghyran option, not the separate battletome entry with the same title.",
+          "quizEffect": "Nearby eligible Infantry improve their Move characteristic.",
+          "officialReview": {
+            "checkedOn": "2026-12-25",
+            "publication": "Scourge of Ghyran - Lumineth Realm-lords",
+            "updated": "30/07/2025",
+            "page": 1,
+            "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf#page=1"
+          },
+          "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_lumineth_realmlords-gsudsctyvq-i9sqd4f8ao.pdf#page=1",
+          "sourceTitle": "Flawless Commander",
+          "versionGroup": "Flawless Commander"
         }
       ],
       "lores": [
@@ -5085,12 +5202,12 @@
               "quizEffect": "An ally gains a strong ward against specified magical damage sources."
             },
             {
-              "name": "Gift of Apoplexy",
-              "title": "Gift of Apoplexy",
-              "abilityName": "Gift of Apoplexy",
+              "name": "Gift of Apoplexy (Gifts of the Blood God)",
+              "title": "Gift of Apoplexy (Gifts of the Blood God)",
+              "abilityName": "Gift of Apoplexy (Gifts of the Blood God)",
               "id": "aos-selection:bladesofkhorne:giftsofthebloodgod:giftofapoplexy",
-              "phase": "reference",
-              "window": "reference",
+              "phase": "hero",
+              "window": "during",
               "owner": "you",
               "type": "Prayer",
               "cost": null,
@@ -5099,11 +5216,17 @@
               "sourceSection": "Prayer Lore",
               "selectionTable": "Gifts of the Blood God",
               "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 3. The two source versions disagree on whether Charge abilities trigger damage. Confirm the applicable version before using this prayer.",
-              "quizEffect": "Conflicting exclusions require review.",
-              "referenceOnly": true,
-              "quizEligible": false,
-              "sourceReview": "Conflicting Charge exclusion in source versions."
+              "summary": "Chant 3. Visible enemy within 18 inches: until your next turn, each ability it resolves other than Move, Charge or Fight causes it D3 mortal damage; chanting 8+ replaces D3 with three. Charge is explicitly exempt in this version.",
+              "quizEffect": "A marked enemy suffers damage for using abilities outside the specified exceptions, with stronger enhanced damage.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Blades of Khorne",
+                "updated": "30/07/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_blades_of_khorne-9da0rlwtkd-1bbq27pj3d.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_blades_of_khorne-9da0rlwtkd-1bbq27pj3d.pdf#page=1",
+              "sourceTitle": "Gift of Apoplexy"
             }
           ]
         },
@@ -5134,12 +5257,12 @@
               "quizEffect": "An ally denies engaged enemy defensive resources and yields rage if destroyed."
             },
             {
-              "name": "Gift of Apoplexy",
-              "title": "Gift of Apoplexy",
-              "abilityName": "Gift of Apoplexy",
+              "name": "Gift of Apoplexy (Proclamations of Murder)",
+              "title": "Gift of Apoplexy (Proclamations of Murder)",
+              "abilityName": "Gift of Apoplexy (Proclamations of Murder)",
               "id": "aos-selection:bladesofkhorne:proclamationsofmurder:giftofapoplexy",
-              "phase": "reference",
-              "window": "reference",
+              "phase": "hero",
+              "window": "during",
               "owner": "you",
               "type": "Prayer",
               "cost": null,
@@ -5148,11 +5271,17 @@
               "sourceSection": "Prayer Lore",
               "selectionTable": "Proclamations of Murder",
               "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 3. The two source versions disagree on whether Charge abilities trigger damage. Confirm the applicable version before using this prayer.",
-              "quizEffect": "Conflicting exclusions require review.",
-              "referenceOnly": true,
-              "quizEligible": false,
-              "sourceReview": "Conflicting Charge exclusion in source versions."
+              "summary": "Chant 3. Visible enemy within 18 inches: until your next turn, each ability it resolves other than Move or Fight causes it D3 mortal damage; chanting 8+ replaces D3 with three. Charge is not exempt in this version.",
+              "quizEffect": "A marked enemy suffers damage for using abilities outside the specified exceptions, with stronger enhanced damage.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Aqshy - Blades of Khorne",
+                "updated": "01/07/2026",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_blades_of_khorne-z8olx2wisu-oxdgksim6x.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_blades_of_khorne-z8olx2wisu-oxdgksim6x.pdf#page=1",
+              "sourceTitle": "Gift of Apoplexy"
             },
             {
               "name": "Fetters of Blood",
@@ -6585,10 +6714,10 @@
           "role": "priest",
           "rules": [
             {
-              "name": "Ichor of the Ur-Salamander",
-              "title": "Ichor of the Ur-Salamander",
-              "abilityName": "Ichor of the Ur-Salamander",
-              "id": "aos-selection:fyreslayers:vulkyngifts:ichoroftheursalamander",
+              "name": "Review Vulkyn Gifts version",
+              "title": "Review Vulkyn Gifts version",
+              "abilityName": "Review Vulkyn Gifts version",
+              "id": "aos-selection-review:fyreslayers:vulkyngifts",
               "phase": "reference",
               "window": "reference",
               "owner": "you",
@@ -6599,55 +6728,24 @@
               "sourceSection": "Prayer Lore",
               "selectionTable": "Vulkyn Gifts",
               "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 3. Source versions differ on eligible targets or the enhanced effect. Confirm the applicable prayer table before use.",
-              "quizEffect": "Conflicting prayer versions require review.",
+              "summary": "Choose a source-qualified lore in the army editor. The unqualified choice is retained, but no version or combined set of prayers is assumed.",
+              "quizEffect": "",
               "referenceOnly": true,
               "quizEligible": false,
-              "sourceReview": "Conflicting prayer mechanics between source tables."
-            },
-            {
-              "name": "Fury of Vulcatrix",
-              "title": "Fury of Vulcatrix",
-              "abilityName": "Fury of Vulcatrix",
-              "id": "aos-selection:fyreslayers:vulkyngifts:furyofvulcatrix",
-              "phase": "reference",
-              "window": "reference",
-              "owner": "you",
-              "type": "Prayer",
-              "cost": null,
-              "frequency": "Your Hero Phase",
-              "trigger": "Your Hero Phase",
-              "sourceSection": "Prayer Lore",
-              "selectionTable": "Vulkyn Gifts",
-              "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 4. Source versions differ on eligible targets or the enhanced effect. Confirm the applicable prayer table before use.",
-              "quizEffect": "Conflicting prayer versions require review.",
-              "referenceOnly": true,
-              "quizEligible": false,
-              "sourceReview": "Conflicting prayer mechanics between source tables."
-            },
-            {
-              "name": "Blazing Impetus",
-              "title": "Blazing Impetus",
-              "abilityName": "Blazing Impetus",
-              "id": "aos-selection:fyreslayers:vulkyngifts:blazingimpetus",
-              "phase": "reference",
-              "window": "reference",
-              "owner": "you",
-              "type": "Prayer",
-              "cost": null,
-              "frequency": "Your Hero Phase",
-              "trigger": "Your Hero Phase",
-              "sourceSection": "Prayer Lore",
-              "selectionTable": "Vulkyn Gifts",
-              "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 5. Source versions differ on eligible targets or the enhanced effect. Confirm the applicable prayer table before use.",
-              "quizEffect": "Conflicting prayer versions require review.",
-              "referenceOnly": true,
-              "quizEligible": false,
-              "sourceReview": "Conflicting prayer mechanics between source tables."
+              "sourceReview": "Select Scourge of Ghyran (Fyreslayers) or Scourge of Aqshy (Khazalite Holds). The same printed lore title has different versions.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Fyreslayers",
+                "updated": "17/05/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
             }
-          ]
+          ],
+          "sourceReview": "Select Scourge of Ghyran (Fyreslayers) or Scourge of Aqshy (Khazalite Holds). The same printed lore title has different versions.",
+          "referenceOnly": true,
+          "versionGroup": "Vulkyn Gifts"
         },
         {
           "name": "Magmic Invocations",
@@ -6713,6 +6811,140 @@
               "quizEffect": "Summon the selected manifestation, checking its placement and existing-copy restrictions."
             }
           ]
+        },
+        {
+          "name": "Vulkyn Gifts (Scourge of Ghyran)",
+          "aliases": [
+            "Vulkyn Gifts (Scourge of Ghyran - Fyreslayers)"
+          ],
+          "field": "prayerLore",
+          "role": "priest",
+          "rules": [
+            {
+              "name": "Ichor of the Ur-Salamander (Scourge of Ghyran)",
+              "title": "Ichor of the Ur-Salamander (Scourge of Ghyran)",
+              "abilityName": "Ichor of the Ur-Salamander (Scourge of Ghyran)",
+              "id": "aos-selection:fyreslayers:vulkyngifts:ichoroftheursalamander:scourgeofghyran",
+              "phase": "hero",
+              "window": "during",
+              "owner": "you",
+              "type": "Prayer",
+              "cost": null,
+              "frequency": "Your Hero Phase",
+              "trigger": "Your Hero Phase",
+              "sourceSection": "Prayer Lore",
+              "selectionTable": "Vulkyn Gifts (Scourge of Ghyran)",
+              "sourceHeader": "Your Hero Phase",
+              "summary": "Chant 3. Visible friendly Fyreslayers Monster wholly within 12 inches: until your next turn, after a damage sequence in which its Volcanic Blood damaged an enemy, deal that enemy three additional mortal damage, or D3+3 on chanting 6+. Unlimited.",
+              "quizEffect": "A qualifying allied Monster’s blood damage causes additional damage, improved by an enhanced chant.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Fyreslayers",
+                "updated": "17/05/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1",
+              "sourceTitle": "Ichor of the Ur-Salamander"
+            },
+            {
+              "name": "Fury of Vulcatrix (Scourge of Ghyran)",
+              "title": "Fury of Vulcatrix (Scourge of Ghyran)",
+              "abilityName": "Fury of Vulcatrix (Scourge of Ghyran)",
+              "id": "aos-selection:fyreslayers:vulkyngifts:furyofvulcatrix:scourgeofghyran",
+              "phase": "hero",
+              "window": "during",
+              "owner": "you",
+              "type": "Prayer",
+              "cost": null,
+              "frequency": "Your Hero Phase",
+              "trigger": "Your Hero Phase",
+              "sourceSection": "Prayer Lore",
+              "selectionTable": "Vulkyn Gifts (Scourge of Ghyran)",
+              "sourceHeader": "Your Hero Phase",
+              "summary": "Chant 4. Visible friendly Fyreslayers wholly within 12 inches gains +1 combat hit, including Companions, until your next turn. On chanting 8+, also gain two Companion Attacks.",
+              "quizEffect": "Improve eligible allied combat accuracy, with enhanced extra Companion Attacks.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Fyreslayers",
+                "updated": "17/05/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1",
+              "sourceTitle": "Fury of Vulcatrix"
+            },
+            {
+              "name": "Blazing Impetus (Scourge of Ghyran)",
+              "title": "Blazing Impetus (Scourge of Ghyran)",
+              "abilityName": "Blazing Impetus (Scourge of Ghyran)",
+              "id": "aos-selection:fyreslayers:vulkyngifts:blazingimpetus:scourgeofghyran",
+              "phase": "hero",
+              "window": "during",
+              "owner": "you",
+              "type": "Prayer",
+              "cost": null,
+              "frequency": "Your Hero Phase",
+              "trigger": "Your Hero Phase",
+              "sourceSection": "Prayer Lore",
+              "selectionTable": "Vulkyn Gifts (Scourge of Ghyran)",
+              "sourceHeader": "Your Hero Phase",
+              "summary": "Chant 5. Visible friendly Fyreslayers wholly within 12 inches, not set up this turn, immediately Normal Moves using movement-phase rules. On chanting 10+, choose a second eligible target.",
+              "quizEffect": "An eligible ally gains a normal move, with an enhanced extra target.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Fyreslayers",
+                "updated": "17/05/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_17-tskydeksez-ucivtfjjyq.pdf#page=1",
+              "sourceTitle": "Blazing Impetus"
+            }
+          ],
+          "versionGroup": "Vulkyn Gifts"
+        },
+        {
+          "name": "Vulkyn Gifts (Scourge of Aqshy - Khazalite Holds)",
+          "aliases": [
+            "Vulkyn Gifts (Scourge of Aqshy)"
+          ],
+          "field": "prayerLore",
+          "role": "priest",
+          "rules": [
+            {
+              "name": "Review Khazalite Holds eligibility",
+              "title": "Review Khazalite Holds eligibility",
+              "abilityName": "Review Khazalite Holds eligibility",
+              "id": "aos-selection-review:fyreslayers:vulkyngifts:khazalite",
+              "phase": "reference",
+              "window": "reference",
+              "owner": "you",
+              "type": "Prayer",
+              "cost": null,
+              "frequency": "Your Hero Phase",
+              "trigger": "Your Hero Phase",
+              "sourceSection": "Prayer Lore",
+              "selectionTable": "Vulkyn Gifts",
+              "sourceHeader": "Your Hero Phase",
+              "summary": "The current Aqshy publication is for Khazalite Holds and requires Grimmdron casters/targets. It is not enabled for this Fyreslayers roster.",
+              "quizEffect": "",
+              "referenceOnly": true,
+              "quizEligible": false,
+              "sourceReview": "The current Aqshy publication is for Khazalite Holds and requires Grimmdron casters/targets. It is not enabled for this Fyreslayers roster.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Aqshy - Khazalite Holds",
+                "updated": "28/10/2026",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_28-10_aos_scourge_of_aqshy_fyreslayers-gfqfrbwpjf-yfycxbqyny.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_28-10_aos_scourge_of_aqshy_fyreslayers-gfqfrbwpjf-yfycxbqyny.pdf#page=1"
+            }
+          ],
+          "sourceReview": "The current Aqshy publication is for Khazalite Holds and requires Grimmdron casters/targets. It is not enabled for this Fyreslayers roster.",
+          "referenceOnly": true,
+          "versionGroup": "Vulkyn Gifts"
         }
       ],
       "formationRules": []
@@ -7849,28 +8081,10 @@
           "role": "priest",
           "rules": [
             {
-              "name": "Infectious Surge",
-              "title": "Infectious Surge",
-              "abilityName": "Infectious Surge",
-              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:infectioussurge",
-              "phase": "hero",
-              "window": "during",
-              "owner": "you",
-              "type": "Prayer",
-              "cost": null,
-              "frequency": "Your Hero Phase",
-              "trigger": "Your Hero Phase",
-              "sourceSection": "Prayer Lore",
-              "selectionTable": "Bendictions of Sickness",
-              "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 3. Visible friendly Maggotkin wholly within 12 inches gains two Move this turn; on 6+, may Charge after Retreating too. Unlimited.",
-              "quizEffect": "Improve allied movement with enhanced retreat-and-charge access."
-            },
-            {
-              "name": "Agonising Vomiting",
-              "title": "Agonising Vomiting",
-              "abilityName": "Agonising Vomiting",
-              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:agonisingvomiting",
+              "name": "Review Benedictions of Sickness version",
+              "title": "Review Benedictions of Sickness version",
+              "abilityName": "Review Benedictions of Sickness version",
+              "id": "aos-selection-review:maggotkinofnurgle:benedictionsofsickness",
               "phase": "reference",
               "window": "reference",
               "owner": "you",
@@ -7881,17 +8095,89 @@
               "sourceSection": "Prayer Lore",
               "selectionTable": "Bendictions of Sickness",
               "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 3. Source versions disagree on chanting value and damage bonuses. Confirm the intended prayer table.",
-              "quizEffect": "Conflicting prayer values and bonuses require review.",
+              "summary": "Choose a source-qualified lore in the army editor. The unqualified choice is retained, but no version or combined set of prayers is assumed.",
+              "quizEffect": "",
               "referenceOnly": true,
               "quizEligible": false,
-              "sourceReview": "Conflicting chanting value and damage conditions."
+              "sourceReview": "Select Scourge of Ghyran or Scourge of Aqshy. The same printed lore title has different versions.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+                "updated": "30/07/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+            }
+          ],
+          "sourceReview": "Select Scourge of Ghyran or Scourge of Aqshy. The same printed lore title has different versions.",
+          "referenceOnly": true,
+          "versionGroup": "Benedictions of Sickness"
+        },
+        {
+          "name": "Benedictions of Sickness (Scourge of Ghyran)",
+          "aliases": [],
+          "field": "prayerLore",
+          "role": "priest",
+          "rules": [
+            {
+              "name": "Infectious Surge",
+              "title": "Infectious Surge",
+              "abilityName": "Infectious Surge",
+              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:infectioussurge:scourgeofghyran",
+              "phase": "hero",
+              "window": "during",
+              "owner": "you",
+              "type": "Prayer",
+              "cost": null,
+              "frequency": "Your Hero Phase",
+              "trigger": "Your Hero Phase",
+              "sourceSection": "Prayer Lore",
+              "selectionTable": "Benedictions of Sickness (Scourge of Ghyran)",
+              "sourceHeader": "Your Hero Phase",
+              "summary": "Chant 3. Visible friendly Maggotkin wholly within 12 inches gains two Move this turn; on 6+, may Charge after Retreating too. Unlimited.",
+              "quizEffect": "Improve allied movement with enhanced retreat-and-charge access.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+                "updated": "30/07/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+            },
+            {
+              "name": "Agonising Vomiting (Scourge of Ghyran)",
+              "title": "Agonising Vomiting (Scourge of Ghyran)",
+              "abilityName": "Agonising Vomiting (Scourge of Ghyran)",
+              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:agonisingvomiting:scourgeofghyran",
+              "phase": "hero",
+              "window": "during",
+              "owner": "you",
+              "type": "Prayer",
+              "cost": null,
+              "frequency": "Your Hero Phase",
+              "trigger": "Your Hero Phase",
+              "sourceSection": "Prayer Lore",
+              "selectionTable": "Benedictions of Sickness (Scourge of Ghyran)",
+              "sourceHeader": "Your Hero Phase",
+              "summary": "Chant 3. Visible enemy within 18 inches: roll seven dice; on chanting 6+, add two to each die. Each 5+ deals one mortal damage.",
+              "quizEffect": "A seven-die pool inflicts mortal damage, with bonuses determined by this version’s stated conditions.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+                "updated": "30/07/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1",
+              "sourceTitle": "Agonising Vomiting"
             },
             {
               "name": "Frothing Mucus",
               "title": "Frothing Mucus",
               "abilityName": "Frothing Mucus",
-              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:frothingmucus",
+              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:frothingmucus:scourgeofghyran",
               "phase": "hero",
               "window": "during",
               "owner": "you",
@@ -7900,16 +8186,33 @@
               "frequency": "Your Hero Phase",
               "trigger": "Your Hero Phase",
               "sourceSection": "Prayer Lore",
-              "selectionTable": "Bendictions of Sickness",
+              "selectionTable": "Benedictions of Sickness (Scourge of Ghyran)",
               "sourceHeader": "Your Hero Phase",
               "summary": "Chant 3. Visible friendly Maggotkin wholly within 12 inches ignores incoming combat Charge (+1 Damage) until your next turn. On 6+, ignores all incoming combat weapon abilities except Companion instead.",
-              "quizEffect": "An ally ignores specified enemy melee weapon abilities."
-            },
+              "quizEffect": "An ally ignores specified enemy melee weapon abilities.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Ghyran - Maggotkin of Nurgle",
+                "updated": "30/07/2025",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_aos_scourge_of_ghyran_maggotkin_of_nurgle-d04dyajgfq-blza4yfj1k.pdf#page=1"
+            }
+          ],
+          "versionGroup": "Benedictions of Sickness"
+        },
+        {
+          "name": "Benedictions of Sickness (Scourge of Aqshy)",
+          "aliases": [],
+          "field": "prayerLore",
+          "role": "priest",
+          "rules": [
             {
               "name": "Febrile Advance",
               "title": "Febrile Advance",
               "abilityName": "Febrile Advance",
-              "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:febrileadvance",
+              "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:febrileadvance:scourgeofaqshy",
               "phase": "hero",
               "window": "during",
               "owner": "you",
@@ -7918,16 +8221,24 @@
               "frequency": "Your Hero Phase",
               "trigger": "Your Hero Phase",
               "sourceSection": "Prayer Lore",
-              "selectionTable": "Benedictions of Sickness",
+              "selectionTable": "Benedictions of Sickness (Scourge of Aqshy)",
               "sourceHeader": "Your Hero Phase",
               "summary": "Chant 3. Visible friendly Maggotkin wholly within 12 inches gains three inches pile-in until your next turn. On 6+, choose second eligible ally. Unlimited.",
-              "quizEffect": "Extend allied pile-in movement with an enhanced extra target."
+              "quizEffect": "Extend allied pile-in movement with an enhanced extra target.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Aqshy - Maggotkin of Nurgle",
+                "updated": "01/07/2026",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
             },
             {
               "name": "Blunting Blight",
               "title": "Blunting Blight",
               "abilityName": "Blunting Blight",
-              "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:bluntingblight",
+              "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:bluntingblight:scourgeofaqshy",
               "phase": "hero",
               "window": "during",
               "owner": "you",
@@ -7936,33 +8247,48 @@
               "frequency": "Your Hero Phase",
               "trigger": "Your Hero Phase",
               "sourceSection": "Prayer Lore",
-              "selectionTable": "Benedictions of Sickness",
+              "selectionTable": "Benedictions of Sickness (Scourge of Aqshy)",
               "sourceHeader": "Your Hero Phase",
               "summary": "Chant 5. Visible enemy within 18 inches cannot score critical hits until your next turn; treat them as normal hits. On 10+, second eligible enemy.",
-              "quizEffect": "Remove enemy critical-hit effects with an enhanced extra target."
+              "quizEffect": "Remove enemy critical-hit effects with an enhanced extra target.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Aqshy - Maggotkin of Nurgle",
+                "updated": "01/07/2026",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
             },
             {
-              "name": "Agonising Vomiting",
-              "title": "Agonising Vomiting",
-              "abilityName": "Agonising Vomiting",
-              "id": "aos-selection:maggotkinofnurgle:benedictionsofsickness:agonisingvomiting",
-              "phase": "reference",
-              "window": "reference",
+              "name": "Agonising Vomiting (Scourge of Aqshy)",
+              "title": "Agonising Vomiting (Scourge of Aqshy)",
+              "abilityName": "Agonising Vomiting (Scourge of Aqshy)",
+              "id": "aos-selection:maggotkinofnurgle:bendictionsofsickness:agonisingvomiting:scourgeofaqshy",
+              "phase": "hero",
+              "window": "during",
               "owner": "you",
               "type": "Prayer",
               "cost": null,
               "frequency": "Your Hero Phase",
               "trigger": "Your Hero Phase",
               "sourceSection": "Prayer Lore",
-              "selectionTable": "Benedictions of Sickness",
+              "selectionTable": "Benedictions of Sickness (Scourge of Aqshy)",
               "sourceHeader": "Your Hero Phase",
-              "summary": "Chant 4. Source versions disagree on chanting value and damage bonuses. Confirm the intended prayer table.",
-              "quizEffect": "Conflicting prayer values and bonuses require review.",
-              "referenceOnly": true,
-              "quizEligible": false,
-              "sourceReview": "Conflicting chanting value and damage conditions."
+              "summary": "Chant 4. Visible enemy within 18 inches: roll seven dice, adding one if it is Diseased and one if chanting 7+. Each 5+ deals one mortal damage.",
+              "quizEffect": "A seven-die pool inflicts mortal damage, with bonuses determined by this version’s stated conditions.",
+              "officialReview": {
+                "checkedOn": "2026-12-25",
+                "publication": "Scourge of Aqshy - Maggotkin of Nurgle",
+                "updated": "01/07/2026",
+                "page": 1,
+                "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1"
+              },
+              "source": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf#page=1",
+              "sourceTitle": "Agonising Vomiting"
             }
-          ]
+          ],
+          "versionGroup": "Benedictions of Sickness"
         }
       ],
       "formationRules": []

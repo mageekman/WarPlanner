@@ -1,5 +1,6 @@
 # Seraphon and Stormcast Eternals: end-to-end audit
 
+Historical snapshot: this describes the 24 December draft, subsequently published in af478eb. The later [official-source review](aos-official-flagged-review.md) supersedes the flagged-entry statuses below.
 Unpublished admin-only draft. No production lists, accounts, database policies or schema were changed. No migration is required; the existing AoS JSON storage retains the additional selection fields. Existing guide session versions and use/review identifiers remain compatible.
 
 ## What was checked
