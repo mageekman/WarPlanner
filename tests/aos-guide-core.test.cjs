@@ -45,9 +45,9 @@ test('the supplied Seraphon roster has unit prompts for each entry and reactive 
 
 test('core guide cards focus on concrete game tasks while teaching stays in Learn to Play',()=>{
  const tasks=C.rules.filter(r=>r.type==='Core rule').map(r=>r.id);
- assert.deepEqual(tasks,['deploy','priority','cp','start-turn','battle-tactics','unbind','end-turn','round-end']);
+ assert.deepEqual(tasks,['priority','cp','unbind','round-end']);
  const a=seraphon();assert.ok(C.cards(a,{phase:'round',turn:'you',slot:0}).some(r=>r.title==='Gain command points'));
- assert.ok(C.cards(a,{phase:'start',turn:'you',slot:0}).some(r=>r.id==='battle-tactics'));assert.ok(!C.cards(a,{phase:'start',turn:'opponent',slot:1}).some(r=>r.id==='battle-tactics'));
+ for(const id of ['deploy','start-turn','battle-tactics','end-turn'])assert.ok(!C.allCards(a).some(r=>r.id===id),id+' must not appear as a core rule');assert.equal(C.rules.find(r=>r.id==='unbind').title,'Unbind');
  assert.ok(C.cards(a,{phase:'movement',turn:'opponent',slot:1}).some(r=>r.title==='Redeploy'));
  const L=require('../dist/aos-learning.js');assert.match(L.lesson({phase:'movement',turn:'you'}).actions.join(' '),/normal move, run or retreat/);assert.match(L.lesson({phase:'combat',turn:'you'}).actions.join(' '),/alternate/);
 });

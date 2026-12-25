@@ -103,9 +103,9 @@
   for(const r of rules){
    const name=r.abilityName||r.title,effect=effects.get(r.key),time=timingLabel(r);
    if(r.unitName&&effectOwners.get(signature(effect))?.size===1){const q=question(r,'units','Which unit has this ability?',effect,r.unitName,units,rng);if(q)questions.push(q);}
-   if(titleEffects.get(name)?.size===1&&!askedEffects.has(name)){const q=question(r,'effects','Which effect belongs to '+name+'?','Choose the effect, including its relevant conditions.',effect,effectChoices.filter(t=>signature(t)!==signature(effect)),rng);if(q){questions.push(q);askedEffects.add(name);}}
+   if(titleEffects.get(name)?.size===1&&!askedEffects.has(name)){const q=question(r,'effects','What does '+name+' do?','Choose the effect and its conditions.',effect,effectChoices.filter(t=>signature(t)!==signature(effect)),rng);if(q){questions.push(q);askedEffects.add(name);}}
    const timingEffect=r.quizEffect||timingEffects[r.id]||(r.phase==='reference'?r.summary:null);
-   if(time&&timingEffect&&titleTimings.get(name)?.size===1&&!askedTimings.has(name)){const q=question(r,'timing','Which timing is listed for '+name+'?',redact(timingEffect),time,times,rng);if(q){questions.push(q);askedTimings.add(name);}}
+   if(time&&timingEffect&&titleTimings.get(name)?.size===1&&!askedTimings.has(name)){const q=question(r,'timing','When can you use '+name+'?',redact(timingEffect),time,times,rng);if(q){questions.push(q);askedTimings.add(name);}}
   }
   const counts=Object.fromEntries(Object.keys(modes).map(type=>[type,questions.filter(q=>q.type===type).length]));
   return {version:G.version,faction,scope:army?'list':'faction',listName:army?.name||'',questions,counts,coveredUnits:units,unmappedUnits:army?[...new Set([...G.coverage(army).units.map(u=>u.name),...army.units.map(u=>u.name).filter(name=>!units.includes(name))])]:[],unmappedFormation:!!army?.battleFormation&&G.coverage(army).formation};
