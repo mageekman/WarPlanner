@@ -33,7 +33,7 @@
   finally{busy=false;updateConfirmation();}
  }
  function showLoading(title,detail){document.querySelector('#auth-loading-title').textContent=title;document.querySelector('#auth-loading-message').textContent=detail;showView('loading');}
- function disposePending(){pendingAccount?.personal?.dispose();pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
+ function disposePending(){pendingAccount?.beta?.dispose();pendingAccount?.personal?.dispose();pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
  function setMode(value){
   clearConfirmation();mode=value;showView('entry');report('');if(googleOptions)googleOptions.hidden=!['signin','signup'].includes(mode);
   confirmPassword.value='';confirmPassword.hidden=mode!=='signup';confirmPassword.disabled=mode!=='signup';confirmPassword.required=mode==='signup';
@@ -76,9 +76,10 @@
    request.service=window.WarPlannerCloudLists.create(client,identity.user.id,{status:(status,detail)=>window.setWarPlannerCloudStatus?.(status,detail),saved:result=>window.applyWarPlannerCloudSave?.(result),deleted:id=>window.applyWarPlannerCloudDeletion?.(id)});
    if(window.WarPlannerContent)request.content=window.WarPlannerContent.create(client,identity.user.id,{runtime:true});
    if(window.WarPlannerPersonalRules&&request.content)request.personal=window.WarPlannerPersonalRules.create(client,identity.user.id,request.content);
+   if(window.WarPlannerAosBeta)request.beta=window.WarPlannerAosBeta.create({client,accountId:identity.user.id,isAdmin:()=>request.content?.isAdmin===true});
    const local=window.getWarPlannerLocalLists?.(identity.user)||[];
-   const [{lists,idMap}]=await Promise.all([request.service.load(local),request.content?.load(),request.personal?.load()]);
-   if(!current()){request.personal?.dispose();request.service.dispose();request.content?.dispose();return;}
+   const [{lists,idMap}]=await Promise.all([request.service.load(local),request.content?.load(),request.personal?.load(),request.beta?.load()]);
+   if(!current()){request.beta?.dispose();request.personal?.dispose();request.service.dispose();request.content?.dispose();return;}
    startupTiming('account-data',stageStart);stageStart=startupNow();
    window.WarPlannerAccount?.setService(window.WarPlannerAccountService?.create({client,createClient:window.supabase.createClient,config,getAccountId:()=>accountId,onDeleted:async user=>{
     await client.auth.signOut({scope:'local'}).catch(()=>{});setMode('signin');showSession(null);
@@ -87,13 +88,13 @@
     await window.WarPlannerRuntimeCache?.remove('runtime-v1:'+config.supabaseUrl+':'+user.id).catch(()=>{});
     report('Your account has been deleted.');
    }}),identity.user);
-   window.WarPlannerAosLists?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
-   window.WarPlannerAosGuide?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
-   window.WarPlannerAosPracticePage?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
-   window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal);
+   window.WarPlannerAosLists?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
+   window.WarPlannerAosGuide?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
+   window.WarPlannerAosPracticePage?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
+   window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal,request.beta);
    report('');
    clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();startupTiming('apply-and-render',stageStart);startupTiming('total',totalStart);
-  }catch(error){request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
+  }catch(error){request.beta?.dispose();request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
  }
  showLoading('Restoring your session…','Checking whether you are already signed in…');
  if(!config?.supabaseUrl||!window.supabase){showView('entry');report('Account service is unavailable. Please reload and try again.');submit.disabled=true;return;}

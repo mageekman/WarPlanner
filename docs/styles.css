@@ -952,3 +952,39 @@ html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#
 .aos-ability-review input{width:1rem;height:1rem;margin:0;accent-color:#e3c276}
 .aos-ability-instance .aos-guide-use-row{flex-basis:100%;margin:0}
 .aos-unit-ability.is-reviewed{opacity:.7}
+
+/* Optional Age of Sigmar beta enrollment. */
+.aos-beta-invite {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;margin:1rem 0;border:1px solid var(--line);border-radius:14px;}
+.aos-beta-invite p {margin:.35rem 0 0;}
+.aos-beta-invite .outline {flex-shrink:0;text-align:center;}
+.aos-beta-card {max-width:760px;}
+.aos-beta-card li {margin:.6rem 0;}
+.aos-beta-card fieldset {border:0;padding:0;margin:0;min-width:0;}
+.aos-beta-card .aos-beta-ack {display:flex;align-items:flex-start;gap:.75rem;margin:1rem 0;font-size:14px;line-height:1.5;}
+.aos-beta-card input[type=checkbox] {appearance:auto;display:block;flex:0 0 18px;width:18px;height:18px;min-height:0;margin:2px 0 0;padding:0;border:0;accent-color:var(--teal);}
+@media(max-width:600px){.aos-beta-invite{flex-direction:column;align-items:stretch;}.aos-beta-card .button-row{align-items:stretch;}.aos-beta-card button{white-space:normal;}}
+
+/* Make the optional AoS entry point easy to spot. */
+.aos-switch-cta {display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:64px;min-width:320px;max-width:100%;padding:18px 28px;border:1px solid #f1d58d;border-radius:12px;background:#e3c276;color:#251f12;font-size:17px;font-weight:750;line-height:1.35;box-shadow:0 5px 18px #e3c27626;}
+.aos-switch-cta:not(:disabled):hover {background:#f0d38e;border-color:#f8e2ad;box-shadow:0 6px 22px #e3c27640;}
+.aos-switch-cta:disabled {opacity:.65;cursor:wait;}
+.aos-switch-cta [aria-hidden] {font-size:24px;line-height:1;}
+.aos-beta-card .aos-switch-cta {width:100%;min-height:68px;}
+@media(max-width:650px){.aos-switch-cta{width:100%;min-width:0;padding:18px 20px;font-size:16px;}}
+
+/* AoS belongs alongside the other main homepage tools. */
+.home-action-aos {text-align:left;font:inherit;border-color:#8a7448;background:linear-gradient(145deg,#343025,#24292a);}
+.home-action-aos .home-action-icon {color:#e3c276;border-color:#e3c27655;background:#e3c27612;}
+.home-action-aos .home-action-arrow,.home-beta-label {color:#e3c276;}
+.home-beta-label {display:block;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;}
+.home-action-aos:not(:disabled):hover {border-color:#e3c276;background:#383427;}
+.home-action-aos:focus-visible {outline-color:#e3c276;}
+.home-action-aos:disabled {opacity:.65;cursor:wait;}
+
+/* The return tile keeps 40K teal even inside the AoS gold theme. */
+.home-action-wh40k {text-align:left;font:inherit;border-color:#476c61;background:linear-gradient(145deg,#223c38,#192d31);}
+.aos-home .home-action-wh40k .home-action-icon {color:#8cd5bd;border-color:#8cd5bd55;background:#8cd5bd12;}
+.home-action-wh40k .home-action-arrow {color:#8cd5bd;}
+.home-action-wh40k:not(:disabled):hover {border-color:#8cd5bd;background:#203c37;}
+.home-action-wh40k:focus-visible {outline-color:#8cd5bd;}
+.home-action-wh40k:disabled {opacity:.65;cursor:wait;}

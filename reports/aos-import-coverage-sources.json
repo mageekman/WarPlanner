@@ -1,0 +1,90 @@
+{
+  "checkedOn": "2026-12-25",
+  "sources": [
+    {
+      "title": "Scourge of Aqshy - Khazalite Holds",
+      "url": "https://assets.warhammer-community.com/eng_28-10_aos_scourge_of_aqshy_fyreslayers-gfqfrbwpjf-yfycxbqyny.pdf",
+      "updated": "28/10/2026",
+      "sha256": "877dd06520a22c49c276169dcec121a371e9bdc595fa78f6148fc143fe1d753c",
+      "file": "scourge-of-aqshy-khazalite-holds.txt"
+    },
+    {
+      "title": "Regiments of Renown - Khazalite Holds",
+      "url": "https://assets.warhammer-community.com/eng_14-10_aos_rules_of_renown_khazalite_holds_renown-v55yrkkfas-gm9afncetf.pdf",
+      "updated": "14/10/2026",
+      "sha256": "0361f30cff3152c0a4a8c29798bd960e27fbbe1e1cc64b634503ced9e8b5d9e6",
+      "file": "regiments-of-renown-khazalite-holds.txt"
+    },
+    {
+      "title": "Scourge of Aqshy - Stormcast Eternals",
+      "url": "https://assets.warhammer-community.com/eng_30-06_warhammer_age_of_sigmar_scourge_of_aqshy_stormcast_eternals-fvjrhzrus1-mml4oehqwo.pdf",
+      "updated": "30/06/2026",
+      "sha256": "394d53c667331fe8d4b41055f5b9e595d448bcaca0b7c84907d32befcae154ac",
+      "file": "scourge-of-aqshy-stormcast-eternals.txt"
+    },
+    {
+      "title": "Scourge of Aqshy - Maggotkin of Nurgle",
+      "url": "https://assets.warhammer-community.com/eng_01-07_warhammer_age_of_sigmar_scourge_of_aqshy_maggotkin_of_nurgle-wxaoylmlh1-juclicweqh.pdf",
+      "updated": "01/07/2026",
+      "sha256": "f292a483f45c5cf431fb2d1f3435ba5df2c722e1db75ff6b03d3ca93059b9b3c",
+      "file": "scourge-of-aqshy-maggotkin-of-nurgle.txt"
+    },
+    {
+      "title": "Regiments of Renown",
+      "url": "https://assets.warhammer-community.com/eng_14-10_aos_regiments-of-renown-eudummmnun-jnnrmmokgh.pdf",
+      "updated": "14/10/2026",
+      "sha256": "39bde41dbfd564bf3e841dee7ef7133a9c5e39cb6efc50faf16b158d861fd078",
+      "file": "regiments-of-renown.txt"
+    },
+    {
+      "title": "Universal Manifestations and Artefacts of Power",
+      "url": "https://assets.warhammer-community.com/eng_06-12_aos_universal_manifestations_and_artefacts_of_power-kr0dxuubkn-cpip1o48mi.pdf",
+      "updated": "06/12/2026",
+      "sha256": "5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6",
+      "file": "endless-spells-update.txt"
+    },
+    {
+      "title": "Battletome Supplement: Khazalite Holds",
+      "url": "https://assets.warhammer-community.com/eng_18-11_aos_battletome_supplement_khazalite_holds-dc2lycjncb-8dwixyihhn.pdf",
+      "updated": "18/11/2026",
+      "sha256": "d21d6ec661b7e4eb58606ab5a4544900adee4b02d06961f5272f796d94d8dfd2",
+      "file": "khazalite-supplement.txt"
+    },
+    {
+      "title": "Lord-Vigilant on Gryph-Stalker",
+      "url": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Vigilant-on-Gryph-Stalker",
+      "sha256": "ef9a5f60eff265d855dd63acbb9c4c93b089c8a5ab8eac76fee307c64199c4ed",
+      "checkedOn": "2026-12-25",
+      "sourceType": "community-warscroll"
+    },
+    {
+      "title": "Runewright",
+      "url": "https://wahapedia.ru/aos4/factions/khazalite-holds/Runewright",
+      "sha256": "cd21f43e576e8cb78e6bf92ff7a27eba134569a27d8162753df3066dd119974b",
+      "checkedOn": "2026-12-25",
+      "sourceType": "community-warscroll"
+    },
+    {
+      "title": "Clanshields",
+      "url": "https://wahapedia.ru/aos4/factions/khazalite-holds/Clanshields",
+      "sha256": "cfa09c054d66526d98ab51320df475ef7a128d60164f10495ef06a19b27c99b2",
+      "checkedOn": "2026-12-25",
+      "sourceType": "community-warscroll"
+    },
+    {
+      "title": "Clangunners with Thrundok Rifles",
+      "url": "https://wahapedia.ru/aos4/factions/khazalite-holds/Clangunners-with-Thrundok-Rifles",
+      "sha256": "27d2f2a4e2c4849f5641542c679db589a359e2982af784c469e30f7c94e482fc",
+      "checkedOn": "2026-12-25",
+      "sourceType": "community-warscroll"
+    },
+    {
+      "title": "Oathkeeper Cannon",
+      "url": "https://wahapedia.ru/aos4/factions/khazalite-holds/Oathkeeper-Cannon",
+      "sha256": "ef0607e58bae26065af36c8b649b6a6775d83be272152a1806e07e217f55075f",
+      "checkedOn": "2026-12-25",
+      "sourceType": "community-warscroll"
+    }
+  ],
+  "scope": "Targeted import coverage follow-up; original study summaries only; not a full battletome or army-legality audit."
+}

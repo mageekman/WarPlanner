@@ -214,6 +214,7 @@
    vanguard(),a('sce-headshot','Headshot','shooting','If this unit has neither moved nor been set up this turn, its shooting attacks can ignore Guarded Hero for the rest of the turn.','Eligible shooting attacks can ignore Guarded Hero, subject to the no-move and no-setup conditions.',{owner:'you'})
   ]
  };
- const api={reviewedOn:'2026-12-24 UTC',coverage:'The 59 units in the two pilot indexes; individual warscroll abilities only, not full battletomes.',units};
+ units['Lord-Vigilant on Gryph-Stalker']=[ruination(),a('sce-deliver-judgement','Deliver Judgement','combat','Choose friendly non-Hero Ruination Chamber wholly within 12 inches. It may Fight twice this phase; after its first Fight it has Strike-last for the rest of the turn.','An eligible nearby ally may Fight twice, with Strike-last restricting its second Fight.',{...armyBattle,source:'https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Vigilant-on-Gryph-Stalker'})];
+ const api={reviewedOn:'2026-12-24 UTC',coverage:'The 60 units in the two pilot indexes; individual warscroll abilities only, not full battletomes.',units};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WarPlannerAosFoundationAbilities=api;
 })(typeof window!=='undefined'?window:globalThis);

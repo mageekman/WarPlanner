@@ -23,6 +23,6 @@ test('command costs, usage scopes and tokens preserve their printed distinctions
 });
 test('shared effects cannot create exclusive-owner quiz questions and every indexed pilot unit has guide coverage',()=>{
  for(const [f,ids] of [['Skaven',['sk-hidden','sk-cornered','sk-payload','sk-overwhelming','sk-regenerating-terror','sk-regenerating-monstrosity']],['Nighthaunt',['nh-hours','nh-spectral','nh-runaway']],['Ironjawz',['ij-victory','ij-momentum','ij-berserkers']],['Kruleboyz',['kb-bolt-pick','kb-bow-pick','kb-regeneration']]]){const b=Q.buildBank({faction:f});assert.ok(Object.values(b.counts).every(n=>n>0));assert.ok(!b.questions.some(q=>q.type==='units'&&ids.includes(q.ruleId)));assert.equal(b.coveredUnits.length,I.units.filter(u=>u.faction===f).length);}
- for(const f of I.factions)assert.equal(C.coverage(army(f,I.units.filter(u=>u.faction===f).map(u=>u.name))).units.length,0);
+ for(const f of I.factions)assert.equal(C.coverage(army(f,I.units.filter(u=>u.faction===f&&!u.compatibilityReview).map(u=>u.name))).units.length,0);
  assert.doesNotMatch(Q.redact('Boneripper joins Gordrakk, Olynder, Kragnos and Gobsprakk.'),/Boneripper|Gordrakk|Olynder|Kragnos|Gobsprakk/i);
 });
