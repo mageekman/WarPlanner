@@ -4,6 +4,7 @@
  const screen=document.querySelector('#auth-screen'), app=document.querySelector('#app');
  const form=document.querySelector('#auth-form'), email=document.querySelector('#auth-email'), password=document.querySelector('#auth-password');
  const confirmPassword=document.querySelector('#auth-password-confirm'),google=document.querySelector('#auth-google'),googleOptions=document.querySelector('#auth-google-options');
+ const emailUpdates=document.querySelector('#auth-email-updates'),emailUpdatesRow=document.querySelector('#auth-email-updates-row');
  const message=document.querySelector('#auth-message'), submit=document.querySelector('#auth-submit');
  const loading=document.querySelector('#auth-loading'),entry=document.querySelector('#auth-entry');
  const confirmation=document.querySelector('#auth-confirmation'),resend=document.querySelector('#auth-resend'),confirmationMessage=document.querySelector('#auth-confirmation-message');
@@ -35,7 +36,7 @@
  function showLoading(title,detail){document.querySelector('#auth-loading-title').textContent=title;document.querySelector('#auth-loading-message').textContent=detail;showView('loading');}
  function disposePending(){pendingAccount?.beta?.dispose();pendingAccount?.personal?.dispose();pendingAccount?.service?.dispose();pendingAccount?.content?.dispose();pendingAccount=null;}
  function setMode(value){
-  clearConfirmation();mode=value;showView('entry');report('');if(googleOptions)googleOptions.hidden=!['signin','signup'].includes(mode);
+  clearConfirmation();mode=value;if(emailUpdates){emailUpdates.checked=false;emailUpdates.disabled=mode!=='signup';}if(emailUpdatesRow)emailUpdatesRow.hidden=mode!=='signup';showView('entry');report('');if(googleOptions)googleOptions.hidden=!['signin','signup'].includes(mode);
   confirmPassword.value='';confirmPassword.hidden=mode!=='signup';confirmPassword.disabled=mode!=='signup';confirmPassword.required=mode==='signup';
   document.querySelector('label[for="auth-password-confirm"]').hidden=mode!=='signup';
   confirmPassword.removeAttribute('aria-invalid');
@@ -95,6 +96,7 @@
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal,request.beta);
    window.LyrUsage?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
    window.recordWarPlannerUsagePage?.();
+   window.LyrEmailUpdates?.setAccount({client,userId:identity.user.id});
    report('');
    clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();startupTiming('apply-and-render',stageStart);startupTiming('total',totalStart);
   }catch(error){request.beta?.dispose();request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}
@@ -106,7 +108,7 @@
  async function signInWithGoogle(){
   if(busy||entry.hidden||!['signin','signup'].includes(mode))return;
   busy=true;submit.disabled=true;if(google)google.disabled=true;report('');password.value='';confirmPassword.value='';let leaving=false;
-  try{showLoading('Opening Google sign-in…','Choose your Google account to continue.');const {data,error}=await client.auth.signInWithOAuth({provider:'google',options:{redirectTo}});if(error)throw error;if(!data?.url)throw Error('Google sign-in could not be opened. Please try again.');leaving=true;}
+  try{showLoading('Opening Google sign-in…','Choose your Google account to continue.');let googleRedirect=redirectTo;try{window.sessionStorage?.removeItem('lyr.email-updates.signup-intent.v1');if(mode==='signup'&&emailUpdates?.checked===true&&window.crypto?.randomUUID){const nonce=window.crypto.randomUUID(),target=new URL(redirectTo);window.sessionStorage.setItem('lyr.email-updates.signup-intent.v1',JSON.stringify({nonce,createdAt:Date.now()}));target.searchParams.set('email_updates_signup',nonce);googleRedirect=target.href;}}catch{}const {data,error}=await client.auth.signInWithOAuth({provider:'google',options:{redirectTo:googleRedirect}});if(error)throw error;if(!data?.url)throw Error('Google sign-in could not be opened. Please try again.');leaving=true;}
   catch(error){if(!accountId&&!pendingAccount){showView('entry');report(error.message||'Google sign-in could not be opened. Please try again.');}}
   finally{if(!leaving){busy=false;submit.disabled=false;if(google)google.disabled=false;}}
  }
@@ -146,7 +148,7 @@
    let result;
    const credentials={email:email.value.trim(),password:password.value};
    showLoading({signin:'Signing you in…',signup:'Creating your account…',reset:'Sending reset email…',update:'Saving your password…'}[mode],'Please wait a moment…');
-   if(mode==='signup')result=await client.auth.signUp({...credentials,options:{emailRedirectTo:redirectTo}});
+   if(mode==='signup')result=await client.auth.signUp({...credentials,options:{emailRedirectTo:redirectTo,data:{email_updates_opt_in:emailUpdates?.checked===true,email_updates_consent_version:'email-updates-v1'}}});
    else if(mode==='reset')result=await client.auth.resetPasswordForEmail(credentials.email,{redirectTo});
    else if(mode==='update')result=await client.auth.updateUser({password:credentials.password});
    else result=await client.auth.signInWithPassword(credentials);

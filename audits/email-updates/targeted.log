@@ -1,0 +1,13 @@
+✔ tests/account.test.cjs (205.430805ms)
+✔ tests/app-loader.test.cjs (196.553172ms)
+✔ tests/auth.test.cjs (384.202721ms)
+✔ tests/email-updates.test.cjs (261.570134ms)
+✔ tests/navigation.test.cjs (125.619457ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1222.326775

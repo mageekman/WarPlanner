@@ -1,0 +1,2 @@
+PASS signup off/on and Google intent; unsubscribe requires confirmation, clears URL token, supports stale/invalid links: 390
+PASS signup off/on and Google intent; unsubscribe requires confirmation, clears URL token, supports stale/invalid links: 1440

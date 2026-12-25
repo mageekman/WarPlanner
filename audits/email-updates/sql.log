@@ -1,0 +1,1 @@
+PASS: default-off signup/backfill, strict metadata consent, cross-account denial, durable dismissal, opt-in/out, confirmed recipient gating, anonymous token unsubscribe, idempotence, stale-link protection and account deletion.
