@@ -213,3 +213,11 @@ Initial original study summaries for Fyreslayers, Disciples of Tzeentch, Hedonit
 ### Expanded native AoS abilities — 24 December 2026
 
 The remaining 142 indexed units in the seven additional faction pilots now have original study summaries, bringing that cohort to 184 reviewed unit identities and 423 native cards. The retained individual community snapshots, distinct ability names and factual timing/resource metadata are documented in `reports/aos-sixth-unit-coverage.json`; scope and limitations are in `reports/aos-sixth-expanded-abilities.md`. Separate lores, enhancement tables, unindexed variants, full profiles and points are not inferred by this expansion. Existing source and content-rights qualifications continue to apply.
+
+### Seraphon and Stormcast end-to-end selection review — 24 December 2026
+
+Original study notes for explicit Great Plan stages, selected enhancements, and faction spell/prayer lores were reviewed against fresh linked community references. Stormcast manifestation notes cover summoning only; their separate warscroll effects are not implied. Source hashes, factual inventories and review boundaries are in `reports/aos-foundation-audit-sources.json` and `reports/aos-foundation-end-to-end-audit.md`. Keeper of the Old Ways has an unresolved named trigger and remains reference-only. The official downloads landing page was checked, but no official-PDF verification or licence clearance is claimed. Existing content-rights qualifications remain in effect.
+
+### Remaining AoS faction selection audits — 24 December 2026
+
+Fresh community-reference snapshots for the other 23 factions and their 604 indexed units were compared with the prior native-ability reviews. Original concise notes now cover explicit standard enhancements, ship upgrades, faction lores and manifestation summoning, plus four previously unmapped formations. Factual inventories, hashes, timing/resource metadata and conflicting-version holds are recorded in `reports/aos-remaining-audit-sources.json`; scope and validation are in `reports/aos-remaining-end-to-end-audit.md`. Unindexed variants, universal lores, manifestation warscroll effects, points, legality and official-PDF verification remain outside this addition. No raw source effect prose or profiles are bundled, and the existing content-rights qualifications still apply.

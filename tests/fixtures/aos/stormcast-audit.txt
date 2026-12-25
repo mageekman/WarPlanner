@@ -1,0 +1,27 @@
+Synthetic Stormcast audit 750/2000 pts
+
+Stormcast Eternals
+Battle Formation: Sentinels of the Bleak Citadels
+General's Handbook 2026-27
+Drops: 2
+Spell Lore: Lore of the Storm
+Prayer Lore - Prayers of the Stormhosts
+Manifestation Lore
+ • Manifestations of the Storm
+
+General’s Regiment
+Lord-Relictor (120)
+ • General
+ • Mirrorshield
+ • Heroic Trait: Staunch Defender
+5x Liberators (200) (Reinforced)
+ • Warhammer and shield
+
+Regiment 1
+Knight-Arcanum (100)
+ • Artefact: Unreviewed test relic
+5x Liberators (200)
+Knight-Vexillor (130)
+
+Created with Warhammer Age of Sigmar: The App
+App: audit-fixture | Data: synthetic

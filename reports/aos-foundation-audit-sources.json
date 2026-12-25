@@ -1,0 +1,3702 @@
+{
+  "reviewedOn": "2026-12-24",
+  "qualification": "Fresh community-reference comparison, not an official-PDF or legality audit. Full source prose is not bundled.",
+  "factions": [
+    {
+      "faction": "Seraphon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/",
+      "sha256": "2e2a5619da5b2e31144cd95dd72153d5bae8fa370415d715e219d6a4a7750d2c",
+      "unindexedLinks": [
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Blessed-Tetaxi-Prophet-of-Tepok",
+          "label": "Blessed Tetaxi, Prophet of Tepok",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Ripperdactyl-Chief",
+          "label": "Ripperdactyl Chief",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Terradon-Chief",
+          "label": "Terradon Chief",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Scourge-of-Aqshy-Saurus-Scar-Veteran-on-Aggradon",
+          "label": "Scourge of Aqshy Saurus Scar-Veteran on Aggradon",
+          "status": "variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Scar-Veteran",
+          "label": "Saurus Scar-Veteran",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Sunblood-Pack",
+          "label": "Sunblood Pack",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Scourge-of-Aqshy-Slann-Starmaster",
+          "label": "Scourge of Aqshy Slann Starmaster",
+          "status": "variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Stegadon-Chief",
+          "label": "Stegadon Chief",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Scourge-of-Ghyran-Saurus-Oldblood-on-Carnosaur",
+          "label": "Scourge of Ghyran Saurus Oldblood on Carnosaur",
+          "status": "variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Ripperdactyl-Riders-2-models-",
+          "label": "Ripperdactyl Riders (2 models)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/Terradon-Riders-2-models-",
+          "label": "Terradon Riders (2 models)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/The-Jaws-of-Itzl",
+          "label": "The Jaws of Itzl",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/seraphon/The-Starblood-Stalkers",
+          "label": "The Starblood Stalkers",
+          "status": "unindexed-reference-needs-classification"
+        }
+      ],
+      "abilityHeaders": [
+        {
+          "name": "WILL OF THE OLD ONES",
+          "metadata": {
+            "abHeader": "Once Per Battle, Deployment Phase"
+          }
+        },
+        {
+          "name": "HEED THE STARS",
+          "metadata": {
+            "abHeader": "Start of Any Turn"
+          }
+        },
+        {
+          "name": "COILS OF SOTEK",
+          "metadata": {
+            "abHeader": "Once Per Battle Round (Army), Any Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "EYE OF TEPOK",
+          "metadata": {
+            "abHeader": "Once Per Battle Round (Army), Any Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RAYS OF CHOTEC",
+          "metadata": {
+            "abHeader": "Once Per Battle Round (Army), Any Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "JAWS OF ITZL",
+          "metadata": {
+            "abHeader": "Once Per Battle Round (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "LIVING BASTIONS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "EXPERT BEASTHANDLERS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "STEALTHY STALKERS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "AGILE SKIRMISHERS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Your Turn"
+          }
+        },
+        {
+          "name": "CHOSEN HUNTER",
+          "metadata": {
+            "abHeader": "Deployment Phase"
+          }
+        },
+        {
+          "name": "ARCANE RECEPTIVITY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "BEING OF THE STARS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "KEEPER OF THE OLD WAYS",
+          "metadata": {
+            "abHeader": "Once Per Turn, Reaction: You declared the \u2018 Further the Great Plan \u2019 ability"
+          }
+        },
+        {
+          "name": "CHILD OF THE STARS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CHOSEN OF QUETZL",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "ARCANE DETERMINATION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CALM AND COLLECTED",
+          "metadata": {
+            "abHeader": "Once Per Battle, End of Your Turn"
+          }
+        },
+        {
+          "name": "LORD OF SPACE AND TIME",
+          "metadata": {
+            "abHeader": "End of Your Turn"
+          }
+        },
+        {
+          "name": "COATL FAMILIAR",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Hero Phase"
+          }
+        },
+        {
+          "name": "CREST OF CHOTEC",
+          "metadata": {
+            "abHeader": "Your Shooting Phase"
+          }
+        },
+        {
+          "name": "GOLDEN ALMANAC",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase"
+          }
+        },
+        {
+          "name": "TINDERBOX CHARGE",
+          "metadata": {
+            "abHeader": "Your Shooting Phase"
+          }
+        },
+        {
+          "name": "MAGMA-TUNNEL MAP",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase"
+          }
+        },
+        {
+          "name": "RAGE RUNES",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "TITAN OF THE LAND",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ANCIENT DEFENDER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ARMOUR CRUNCHER",
+          "metadata": {
+            "abHeader": "Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ARMOUR CRUNCHER",
+          "metadata": {
+            "abHeader": "Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "TITANIC SLAM",
+          "metadata": {
+            "abHeader": "Your Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CHAMELEONIC CAMOUFLAGE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "EMPOWER CELESTITE",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CELESTIAL REINFORCEMENTS",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "COMET\u2019S CALL",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "BITE OF CHOTEC",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SPEED OF HUANCHI",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "TEACHINGS OF TEPOK",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "3",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "A DOOM FORETOLD",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "TEPOK\u2019S WRATH",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "PREVENT THE COMING DARKNESS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "GROWING HYSTERIA",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        },
+        {
+          "name": "FAVOURED BY TEPOK",
+          "metadata": {
+            "abHeader": "Once Per Turn, Reaction: You declared a PRAYER ability for a friendly ENVOYS  OF  TEPOK  PRIEST within 3\" of this unit"
+          }
+        },
+        {
+          "name": "STARFOIL HELM",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "OBSESSIVE EXCORIATION",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "5",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SLAY THE HARBINGERS",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "LET TEPOK BE OUR GUIDE",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "STELLAR CONJUNCTION",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Deployment Phase"
+          }
+        },
+        {
+          "name": "QUETZL\u2019S DEFIANCE",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SOTEK\u2019S HUNGER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "XHOLANKHA\u2019S WANDERINGS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "AVATAR OF COSMIC ORDER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "NEXUS BORE",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "CELESTIAL EPIPHANY",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "5",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "BASTION OF THE OLD ONES",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "GEOMANTIC FLARE",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CHAMELEON AMBUSH",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        },
+        {
+          "name": "VENGEANCE OF AZYR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        },
+        {
+          "name": "SCALED AEGIS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "FOLLOWERS OF HUANCHI",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Shooting Phase"
+          }
+        },
+        {
+          "name": "INSTINCTIVE COMMANDER",
+          "metadata": {
+            "abHeader": "Your Hero Phase"
+          }
+        },
+        {
+          "name": "VENOMITE SWARM",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "SAVAGE MAULING",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "BLESSED BY THE OLD ONES",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "BEAST OF THE DARK JUNGLES",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "PREDATORY FIGHTERS",
+          "metadata": {
+            "abHeader": "Once Per Phase, End of Any Turn"
+          }
+        },
+        {
+          "name": "TEMPLE-CITY GUARDIANS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SOTEK'S GAZE",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "BLADE OF REALITIES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ANCIENT STRATEGIST",
+          "metadata": {
+            "abHeader": "Once Per Battle, Enemy Movement Phase"
+          }
+        },
+        {
+          "name": "THE WRATH OF CHOTEC",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DISPERSED FORMATIONS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "HARMLESS HOPPING",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Hero Phase"
+          }
+        },
+        {
+          "name": "BLOT TOAD",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Deployment Phase"
+          }
+        },
+        {
+          "name": "CIRCLING FLOCKS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Hero Phase"
+          }
+        },
+        {
+          "name": "TOAD STINK",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "TOAD BAIT",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Reaction: You declared the \u2018Harmless Hopping\u2019 ability"
+          }
+        },
+        {
+          "name": "SHIELD OF TEPOK",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SWIFT PROGNOSTICATION",
+          "metadata": {
+            "abHeader": "Once Per Battle, Deployment Phase"
+          }
+        },
+        {
+          "name": "WRATH OF XAPATI",
+          "metadata": {
+            "abHeader": "Your Hero Phase"
+          }
+        },
+        {
+          "name": "FURY OF THE FLOCK",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "RETREAT",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "FLY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "LORD OF SPACE AND TIME",
+          "metadata": {
+            "abHeader": "End of Your Turn"
+          }
+        },
+        {
+          "name": "WARD SAVE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "MYSTIC SHIELD",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SACRED RITES",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "2",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RESURRECTION",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Hero Phase",
+            "abPrayerPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "UNBIND",
+          "metadata": {
+            "abHeader": "Reaction: Opponent declared a SPELL ability",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SEED OF REBIRTH",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CHARGE",
+          "metadata": {
+            "abHeader": "Your Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SHOOT",
+          "metadata": {
+            "abHeader": "Your Shooting Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "FIGHT",
+          "metadata": {
+            "abHeader": "Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "BANISH MANIFESTATION",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ACTIVATE PLACE OF POWER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Start of Any Turn",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ERUPTION OF FURY",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RALLY",
+          "metadata": {
+            "abHeader": "Any Hero Phase",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "NORMAL MOVE",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RUN",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RETREAT",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CHARGE",
+          "metadata": {
+            "abHeader": "Your Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CHARGE",
+          "metadata": {
+            "abHeader": "Your Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/",
+      "sha256": "26cde75644a65e0757aa56a5b8e3b4347bce5760a83cefb2a40d1b8b612f6bfd",
+      "unindexedLinks": [
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dais-Arcanum",
+          "label": "Dais Arcanum",
+          "status": "manifestation-own-warscroll-not-mapped"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Celestian-Vortex",
+          "label": "Celestian Vortex",
+          "status": "manifestation-own-warscroll-not-mapped"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Everblaze-Comet",
+          "label": "Everblaze Comet",
+          "status": "manifestation-own-warscroll-not-mapped"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Hamilcar-Bear-Eater",
+          "label": "Hamilcar Bear-Eater",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Judicator-with-Gryph-Hounds",
+          "label": "Knight-Judicator with Gryph Hounds",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Heraldor",
+          "label": "Knight-Heraldor",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Incantor",
+          "label": "Knight-Incantor",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Venator",
+          "label": "Knight-Venator",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Zephyros",
+          "label": "Knight-Zephyros",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Arcanum",
+          "label": "Lord-Arcanum",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Castellant",
+          "label": "Lord-Castellant",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Exorcist",
+          "label": "Lord-Exorcist",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Ordinator",
+          "label": "Lord-Ordinator",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormcoven",
+          "label": "Stormcoven",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Castigators",
+          "label": "Castigators",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Decimators",
+          "label": "Decimators",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Evocators",
+          "label": "Evocators",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Judicators-with-Boltstorm-Crossbows",
+          "label": "Judicators with Boltstorm Crossbows",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Judicators-with-Skybolt-Bows",
+          "label": "Judicators with Skybolt Bows",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Protectors",
+          "label": "Protectors",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Retributors",
+          "label": "Retributors",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Sequitors",
+          "label": "Sequitors",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Aquilor",
+          "label": "Lord-Aquilor",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Celestant-on-Dracoth",
+          "label": "Lord-Celestant on Dracoth",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Vigilant-on-Gryph-Stalker",
+          "label": "Lord-Vigilant on Gryph-Stalker",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vandus-Hammerhand",
+          "label": "Vandus Hammerhand",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Astreia-Solbright",
+          "label": "Astreia Solbright",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Arcanum-on-Celestial-Dracoline",
+          "label": "Lord-Arcanum on Celestial Dracoline",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Arcanum-on-Gryph-charger",
+          "label": "Lord-Arcanum on Gryph-charger",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Concussors",
+          "label": "Dracothian Guard Concussors",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Concussors-1-model-",
+          "label": "Dracothian Guard Concussors (1 model)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Desolators",
+          "label": "Dracothian Guard Desolators",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Desolators-1-model-",
+          "label": "Dracothian Guard Desolators (1 model)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Fulminators",
+          "label": "Dracothian Guard Fulminators",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Fulminators-1-model-",
+          "label": "Dracothian Guard Fulminators (1 model)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Tempestors",
+          "label": "Dracothian Guard Tempestors",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dracothian-Guard-Tempestors-1-model-",
+          "label": "Dracothian Guard Tempestors (1 model)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormstrike-Palladors",
+          "label": "Stormstrike Palladors",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Palladors-with-Shock-Handaxes",
+          "label": "Vanguard-Palladors with Shock Handaxes",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Palladors-with-Starstrike-Javelins",
+          "label": "Vanguard-Palladors with Starstrike Javelins",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Scourge-of-Aqshy-Stormstrike-Palladors",
+          "label": "Scourge of Aqshy Stormstrike Palladors",
+          "status": "variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Evocators-on-Celestial-Dracolines",
+          "label": "Evocators on Celestial Dracolines",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Tornus-the-Redeemed",
+          "label": "Tornus the Redeemed",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Vigilant-on-Morrgryph",
+          "label": "Lord-Vigilant on Morrgryph",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Scourge-of-Aqshy-Iridan-the-Witness",
+          "label": "Scourge of Aqshy Iridan the Witness",
+          "status": "variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Scourge-of-Ghyran-Iridan-the-Witness",
+          "label": "Scourge of Ghyran Iridan the Witness",
+          "status": "variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Neave-Blacktalon",
+          "label": "Neave Blacktalon",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Aetherwings",
+          "label": "Aetherwings",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/The-Emberwatch",
+          "label": "The Emberwatch",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/The-Farstriders",
+          "label": "The Farstriders",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Gardus-Steel-Soul",
+          "label": "Gardus Steel Soul",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Gavriel-Sureheart",
+          "label": "Gavriel Sureheart",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Domitan-s-Stormcoven",
+          "label": "Domitan\u2019s Stormcoven",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Steelheart-s-Champions",
+          "label": "Steelheart\u2019s Champions",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Xandire-s-Truthseekers",
+          "label": "Xandire\u2019s Truthseekers",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormstrike-Chariot",
+          "label": "Stormstrike Chariot",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Neave-s-Companions",
+          "label": "Neave\u2019s Companions",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormsire-s-Cursebreakers",
+          "label": "Stormsire\u2019s Cursebreakers",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Celestar-Ballista",
+          "label": "Celestar Ballista",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormdrake-Guard-1-model-",
+          "label": "Stormdrake Guard (1 model)",
+          "status": "reduced-model-variant-outside-pilot"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Drakesworn-Templar",
+          "label": "Drakesworn Templar",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Celestant-on-Stardrake",
+          "label": "Lord-Celestant on Stardrake",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Aventis-Firestrike-Magister-of-Hammerhal",
+          "label": "Aventis Firestrike, Magister of Hammerhal",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Arcanum-on-Tauralon",
+          "label": "Lord-Arcanum on Tauralon",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lorai-Child-of-the-Abyss",
+          "label": "Lorai, Child of the Abyss",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Gryph-hounds",
+          "label": "Gryph-hounds",
+          "status": "unindexed-reference-needs-classification"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormcast-Eternals-Hero",
+          "label": "Stormcast Eternals Hero",
+          "status": "keyword-reference-not-unit"
+        },
+        {
+          "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormreach-Portal",
+          "label": "Stormreach Portal",
+          "status": "unindexed-reference-needs-classification"
+        }
+      ],
+      "abilityHeaders": [
+        {
+          "name": "THE CELESTIAL REALM",
+          "metadata": {
+            "abHeader": "Deployment Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SCIONS OF THE STORM",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        },
+        {
+          "name": "HEAVENS-SENT",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "THEIR FINEST HOUR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "ANCIENT AURA",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Hero Phase"
+          }
+        },
+        {
+          "name": "PEERLESS MANOEUVRES",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Movement Phase"
+          }
+        },
+        {
+          "name": "SYNCHRONISED STRIKES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ONCOMING STORM",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase"
+          }
+        },
+        {
+          "name": "CYCLE OF THE STORM",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Your Turn"
+          }
+        },
+        {
+          "name": "SHOCK AND AWE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ENVOY OF THE HEAVENS",
+          "metadata": {
+            "abHeader": "Your Hero Phase"
+          }
+        },
+        {
+          "name": "STAUNCH DEFENDER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "LEGENDARY TENACITY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "HOUR OF GLORY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "INTENSE PIETY",
+          "metadata": {
+            "abHeader": "Your Hero Phase"
+          }
+        },
+        {
+          "name": "NULL PENDANT",
+          "metadata": {
+            "abHeader": "Once Per Battle, End of Any Turn"
+          }
+        },
+        {
+          "name": "QUICKSILVER DRAUGHT",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Combat Phase"
+          }
+        },
+        {
+          "name": "MIRRORSHIELD",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "BANNER OF SIGMAR",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Hero Phase"
+          }
+        },
+        {
+          "name": "SIGIL OF MORRDA",
+          "metadata": {
+            "abHeader": "Once Per Turn, Reaction: Opponent declared a command or a RAMPAGE ability for a unit in  combat with this unit"
+          }
+        },
+        {
+          "name": "BEACON OF AZYR",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Hero Phase"
+          }
+        },
+        {
+          "name": "PENNANT OF AZYRITE MAJESTY",
+          "metadata": {
+            "abHeader": "Start of Any Turn"
+          }
+        },
+        {
+          "name": "BLADE OF THE SIX SMITHS",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "FRACTURED ASTRAL JEWEL",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "TINDERBOX CHARGE",
+          "metadata": {
+            "abHeader": "Your Shooting Phase"
+          }
+        },
+        {
+          "name": "MAGMA-TUNNEL MAP",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase"
+          }
+        },
+        {
+          "name": "RAGE RUNES",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "LIGHTNING BLAST",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "5",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "THUNDERSHOCK",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "STARFALL",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SUMMON DAIS ARCANUM",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SUMMON CELESTIAN VORTEX",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SUMMON EVERBLAZE COMET",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "8",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "HEALING STORM",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "BLESS WEAPONS",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "TRANSLOCATION",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "UNCAGED LIGHTNING",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "VETERANS OF AMBERSTONE WATCH",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "PYROTECHNIC SOULS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "THRIVE ON THE ATTACK",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "LIVE OFF THE LAND",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        },
+        {
+          "name": "HUNTER\u2019S PROWESS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "TENACIOUS TRACKERS",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "CHAMPION OF URSRICHT",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "GODBEAST PLATE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "WREATHED IN THE STORM",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "STORM\u2019S WRATH",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SPEED OF THE RIGHTEOUS",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SUMMON EVERBLAZE COMET",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SHIELDS OF THE WARDEN",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "THUNDEROUS ROAR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "EXEMPLARS OF FURY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "AETHERIC CYCLONE",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "FEARLESS FLIERS",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "CELESTIUM ENSIGN",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), End of Any Turn"
+          }
+        },
+        {
+          "name": "REGAL AUTHORITY",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SIGMAR\u2019S GRACE",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SANCTIFICATION",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SUMMON EVERBLAZE COMET",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "8",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "THE CELESTIAL REALM",
+          "metadata": {
+            "abHeader": "Deployment Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SCIONS OF THE STORM",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        },
+        {
+          "name": "PUNCH THROUGH",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army) Your Charge Phase"
+          }
+        },
+        {
+          "name": "SUMMON THE STORM",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Movement Phase"
+          }
+        },
+        {
+          "name": "THEGN OF BELLICOS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SHIELD OF SKJORDAMAR",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "WREATHED IN THE STORM",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "STORM\u2019S WRATH",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SPEED OF THE RIGHTEOUS",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SUMMON EVERBLAZE COMET",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "8",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ANCIENT AURA",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army) Any Hero Phase"
+          }
+        },
+        {
+          "name": "TEMPER THE FLAW",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        },
+        {
+          "name": "HALLOWED PRESENCE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ENTROPIC SCREECH",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CORVEN LORD",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "HALLOWED SCROLLS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "MORRDA\u2019S EMBRACE",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "5",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "MURDEROUS FLOCK",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RAVEN\u2019S FLIGHT",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "EXTREMIS CHAMBER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "TRIBAL WARLEADER",
+          "metadata": {
+            "abHeader": "Your Charge Phase -4DP"
+          }
+        },
+        {
+          "name": "SNATCHED FROM THE GRAVE",
+          "metadata": {
+            "abHeader": "Passive -2DP"
+          }
+        },
+        {
+          "name": "FRESHLY FORGED",
+          "metadata": {
+            "abHeader": "Passive -2DP"
+          }
+        },
+        {
+          "name": "REDEEMED",
+          "metadata": {
+            "abHeader": "End of Any Turn -4DP"
+          }
+        },
+        {
+          "name": "FRACTURED SOUL",
+          "metadata": {
+            "abHeader": "End of Any Turn +4DP"
+          }
+        },
+        {
+          "name": "FUELLED BY HATRED",
+          "metadata": {
+            "abHeader": "Passive +4DP"
+          }
+        },
+        {
+          "name": "UNVANQUISHABLE PRIDE",
+          "metadata": {
+            "abHeader": "Passive +2DP"
+          }
+        },
+        {
+          "name": "BRASH AND IMPULSIVE",
+          "metadata": {
+            "abHeader": "Passive +4DP"
+          }
+        },
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "MIGHTY ROAR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "TITANIC DUEL",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "LOYAL COMPANION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "INDOMITABLE SOUL",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "STRENGTH OF THE TEMPEST",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "NOBLE DEFENDER",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Hero Phase"
+          }
+        },
+        {
+          "name": "LIGHTNING-WREATHED WEAPONS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "THE GOD-KING'S FAVOUR",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CELESTIAL HALO",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "BOLD TACTICIAN",
+          "metadata": {
+            "abHeader": "Reaction: You declared the \u2019 Counter-charge \u2019 command for this unit"
+          }
+        },
+        {
+          "name": "SIGMAR'S JUDGEMENT",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Combat Phase"
+          }
+        },
+        {
+          "name": "HERALDS OF THE TEMPEST",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase"
+          }
+        },
+        {
+          "name": "MIGHTY RECLAIMERS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "BLAZE OF GLORY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SPEED OF THE STORM",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "BLESSED BY AZYR",
+          "metadata": {
+            "abHeader": "Any Hero Phase"
+          }
+        },
+        {
+          "name": "DEFENSIVE MASTERY",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "LIGHTNING-WREATHED WEAPONS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "INDOMITABLE SOULS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SHIELD OF AZYR",
+          "metadata": {
+            "abHeader": "Once Per Turn, Your Hero Phase"
+          }
+        },
+        {
+          "name": "STORM CHARGE",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Charge Phase"
+          }
+        },
+        {
+          "name": "STRIKE WHERE NEEDED",
+          "metadata": {
+            "abHeader": "Once Per Battle, Reaction: You declared a RETREAT ability"
+          }
+        },
+        {
+          "name": "BLAZE OF GLORY",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Combat Phase"
+          }
+        },
+        {
+          "name": "HALLOWED SCROLLS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "QUICKSILVER DRAUGHT",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Combat Phase"
+          }
+        },
+        {
+          "name": "MORRDA'S TALON",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "NULL PENDANT",
+          "metadata": {
+            "abHeader": "Once Per Battle, End of Any Turn"
+          }
+        },
+        {
+          "name": "LIGHTNING-STRIKE ARRIVAL",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "DEFEND TO THE LAST",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DRIVE THEM BACK",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "THE PRIME HUNTRESS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DAZZLING RADIANCE",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase"
+          }
+        },
+        {
+          "name": "STRIKE WITH THE TEMPEST'S RAGE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "HAWK OF THE CELESTIAL SKIES",
+          "metadata": {
+            "abHeader": "Once Per Battle, Any Combat Phase"
+          }
+        },
+        {
+          "name": "RETREAT",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "POWER THROUGH",
+          "metadata": {
+            "abHeader": "End of Any Turn",
+            "abCommandPointsN": "1",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SEED OF REBIRTH",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "RALLY",
+          "metadata": {
+            "abHeader": "Any Hero Phase",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "WARD SAVE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CHARGE",
+          "metadata": {
+            "abHeader": "Your Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SCIONS OF THE STORM",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        },
+        {
+          "name": "FLY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "THEIR FINEST HOUR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "MYSTIC SHIELD",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SACRED RITES",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "2",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RESURRECTION",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Hero Phase",
+            "abPrayerPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "UNBIND",
+          "metadata": {
+            "abHeader": "Reaction: Opponent declared a SPELL ability",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "BANISH MANIFESTATION",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ACTIVATE PLACE OF POWER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Start of Any Turn",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ERUPTION OF FURY",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CHARGE",
+          "metadata": {
+            "abHeader": "Your Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CHARGE",
+          "metadata": {
+            "abHeader": "Your Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ALL-OUT DEFENCE",
+          "metadata": {
+            "abHeader": "Reaction: Opponent declared an ATTACK ability",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "ALL-OUT ATTACK",
+          "metadata": {
+            "abHeader": "Reaction: You declared an ATTACK ability",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "NORMAL MOVE",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RUN",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RETREAT",
+          "metadata": {
+            "abHeader": "Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "FLY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ALL-OUT DEFENCE",
+          "metadata": {
+            "abHeader": "Reaction: Opponent declared an ATTACK ability",
+            "abCommandPointsN": "1"
+          }
+        },
+        {
+          "name": "COUNTER-CHARGE",
+          "metadata": {
+            "abHeader": "Enemy Charge Phase",
+            "abCommandPointsN": "2"
+          }
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "faction": "Seraphon",
+      "unit": "Lord Kroak",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Lord-Kroak",
+      "sha256": "c9335b09fd173565d12da8cb9dd98ef781cee256aec65f42c687995e61270720",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "ASTRAL MEDITATIONS",
+        "DEAD FOR INNUMERABLE AGES",
+        "SUPREME MASTER OF ORDER",
+        "MIGHT OF THE OLD ONES"
+      ],
+      "metadata": [
+        {
+          "name": "ASTRAL MEDITATIONS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DEAD FOR INNUMERABLE AGES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SUPREME MASTER OF ORDER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "MIGHT OF THE OLD ONES",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "7",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Slann Starmaster",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Slann-Starmaster",
+      "sha256": "e142ca89944052d907e302a53f6b5e76df7fbff5bb990b70c02f06b9d5eceff8",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "PRIESTLY ATTENDANTS",
+        "GUIDED BY THE STARS",
+        "WILL OF THE SLANN"
+      ],
+      "metadata": [
+        {
+          "name": "PRIESTLY ATTENDANTS",
+          "metadata": {
+            "abHeader": "Reaction: You declared a SPELL ability for this unit in your turn"
+          }
+        },
+        {
+          "name": "GUIDED BY THE STARS",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Start of Battle Round"
+          }
+        },
+        {
+          "name": "WILL OF THE SLANN",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "6",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Saurus Astrolith Bearer",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Astrolith-Bearer",
+      "sha256": "277f61ced67950f25aa49238842d4b2f803b681e7ea25309028fd5d6fb07ede1",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "REVIVIFYING ENERGIES",
+        "CUPPED HANDS OF THE OLD ONES"
+      ],
+      "metadata": [
+        {
+          "name": "REVIVIFYING ENERGIES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CUPPED HANDS OF THE OLD ONES",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: A visible friendly SERAPHON unit wholly within 12\" of this unit was picked as the target of a non- CORE ability"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Saurus Oldblood on Carnosaur",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Oldblood-on-Carnosaur",
+      "sha256": "152f6b6b0e7b12734df41fd1881ae8183db868bf5251b445425f9dd3125072ac",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BATTLE DAMAGED",
+        "BLOODROAR",
+        "INSPIRE CARNAGE",
+        "CRIMSON FRENZY"
+      ],
+      "metadata": [
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "BLOODROAR",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "INSPIRE CARNAGE",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: You declared the \u2018Fight\u2019 ability for this unit",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "CRIMSON FRENZY",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Saurus Scar-Veteran on Carnosaur",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Scar-Veteran-on-Carnosaur",
+      "sha256": "0fa24aeda9b85abc2aadba789d9b079c8ba703a57add8d33f95600ea935fafe4",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BATTLE DAMAGED",
+        "DEVOUR",
+        "ENFORCER OF THE GREAT PLAN"
+      ],
+      "metadata": [
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DEVOUR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ENFORCER OF THE GREAT PLAN",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Saurus Scar-Veteran on Aggradon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Scar-Veteran-on-Aggradon",
+      "sha256": "29206c4a703deccfe7ccdef1b32d27f99a57bf2eb3b280736989f0c7ff4af160",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "LEAPING HORROR",
+        "FURY OF THE PACK"
+      ],
+      "metadata": [
+        {
+          "name": "LEAPING HORROR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase"
+          }
+        },
+        {
+          "name": "FURY OF THE PACK",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abCommandPointsN": "1"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Skink Oracle on Troglodon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skink-Oracle-on-Troglodon",
+      "sha256": "f769eac9c97b1f5cb445688683e901553b8956708df5e4d56e9ef5835cff062d",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BATTLE DAMAGED",
+        "TROGLODON REGENERATION",
+        "NOXIOUS ROAR",
+        "GEOMANTIC DIVINATION"
+      ],
+      "metadata": [
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "TROGLODON REGENERATION",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        },
+        {
+          "name": "NOXIOUS ROAR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "GEOMANTIC DIVINATION",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Skink Starpriest",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skink-Starpriest",
+      "sha256": "22123fec94f0aa0f2cd98cfd109117a373edb7fe4632e63893513376af395e34",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "WINGS OF TEPOK"
+      ],
+      "metadata": [
+        {
+          "name": "WINGS OF TEPOK",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Skink Starseer",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skink-Starseer",
+      "sha256": "ada00d01e447986caeb57eb110da07ff03f5cbd20584b9645abe5d9e7eea5afc",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "SCRY THE STARS",
+        "ASTRAL REVELATION"
+      ],
+      "metadata": [
+        {
+          "name": "SCRY THE STARS",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Any Hero Phase"
+          }
+        },
+        {
+          "name": "ASTRAL REVELATION",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "3",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Saurus Warriors",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Warriors",
+      "sha256": "51eadd0e6b39dbd245befa3eef251c9e2de0219aa9189d133bb6720f24e38aec",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "ORDERED COHORTS"
+      ],
+      "metadata": [
+        {
+          "name": "ORDERED COHORTS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Saurus Guard",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Saurus-Guard",
+      "sha256": "22bbfb8ef30fbd21996dc6915da76b7d9985d9517dc601b4210c3d69877e9d11",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "SELFLESS PROTECTORS"
+      ],
+      "metadata": [
+        {
+          "name": "SELFLESS PROTECTORS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Skinks",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Skinks",
+      "sha256": "b95084da572a2e76e025e961e53b219cd8b1eba49c22a0159b4f62aa5c8ed7bb",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "CUNNING SKIRMISHERS"
+      ],
+      "metadata": [
+        {
+          "name": "CUNNING SKIRMISHERS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Kroxigor",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Kroxigor",
+      "sha256": "0af357b277ff4e7913d22d7b214e156720a9283cd3889cd7ed9c297593d2e6e6",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "THICK SCALES",
+        "CHARGE BREAKERS"
+      ],
+      "metadata": [
+        {
+          "name": "THICK SCALES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CHARGE BREAKERS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Charge Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Kroxigor Warspawned",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Kroxigor-Warspawned",
+      "sha256": "cd4dbd9ea2ed1d80d2bddd08169a800be2969e8f612f56eed98888497a475fce",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "THICK SCALES",
+        "WARSPAWNED"
+      ],
+      "metadata": [
+        {
+          "name": "THICK SCALES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "WARSPAWNED",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Aggradon Lancers",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Aggradon-Lancers",
+      "sha256": "ba946d8ee92e37b82de9a08099892004f8e4a24f05080570ddbb1862ec62c6b0",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "INVIGORATED BY SLAUGHTER",
+        "SHREDDING CHARGE"
+      ],
+      "metadata": [
+        {
+          "name": "INVIGORATED BY SLAUGHTER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SHREDDING CHARGE",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Charge Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Raptadon Chargers",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Raptadon-Chargers",
+      "sha256": "e7d32aae066f6f83d734eab81fba7caf334b3e925c2957b5499c0537f04a30fb",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RESIDUAL SHOCKS"
+      ],
+      "metadata": [
+        {
+          "name": "RESIDUAL SHOCKS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Raptadon Hunters",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Raptadon-Hunters",
+      "sha256": "39b199b1dab2fc5b794a61d0580ab20f7b6a454129a8b82f909d61e2990acb78",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "DEADLY COHESION"
+      ],
+      "metadata": [
+        {
+          "name": "DEADLY COHESION",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Shooting Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Hunters of Huanchi",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Hunters-of-Huanchi",
+      "sha256": "d4c959087ae967e51ae135ca47848709120eb2da4419f200b27ac6660d61ff5a",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "CHAMELEON AMBUSH",
+        "HIDDEN HUNTERS",
+        "ENVENOMED AND ENTANGLED"
+      ],
+      "metadata": [
+        {
+          "name": "CHAMELEON AMBUSH",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        },
+        {
+          "name": "HIDDEN HUNTERS",
+          "metadata": {
+            "abHeader": "Deployment Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ENVENOMED AND ENTANGLED",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Shooting Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Terrawings",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Terrawings",
+      "sha256": "93cca63cda3bf737c31607b70b0f13d63df0eb7fc5f39f323948c53d143a57c7",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BEAST",
+        "CIRCLING TERRAWINGS"
+      ],
+      "metadata": [
+        {
+          "name": "BEAST",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CIRCLING TERRAWINGS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Terradon Riders",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Terradon-Riders",
+      "sha256": "e9b532c46b11dad57922e49564b3132e65d8fad8df24c90bc36c37321b93b9c2",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "SWOOPING ASSAULT",
+        "DEADLY CARGO",
+        "DISPERSED FORMATION"
+      ],
+      "metadata": [
+        {
+          "name": "SWOOPING ASSAULT",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        },
+        {
+          "name": "DEADLY CARGO",
+          "metadata": {
+            "abHeader": "Once Per Phase (Army), Reaction: You declared a MOVE ability for this unit"
+          }
+        },
+        {
+          "name": "DISPERSED FORMATION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Ripperdactyl Riders",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Ripperdactyl-Riders",
+      "sha256": "b8603be6b5d711889b916496a17ec2766ba59e645b933291caea970539cb7735",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BLOT TOAD",
+        "TOAD RAGE",
+        "DISPERSED FORMATION"
+      ],
+      "metadata": [
+        {
+          "name": "BLOT TOAD",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Deployment Phase"
+          }
+        },
+        {
+          "name": "TOAD RAGE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DISPERSED FORMATION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Spawn of Chotec",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Spawn-of-Chotec",
+      "sha256": "556c1b09de4b23c9a7d71ba148cf0b36f42187e190d2b726e89b3b0cdaa29df9",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "SUN ACOLYTES",
+        "SCORCHING SPLASH"
+      ],
+      "metadata": [
+        {
+          "name": "SUN ACOLYTES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SCORCHING SPLASH",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Shooting Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Bastiladon with Ark of Sotek",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Bastiladon-with-Ark-of-Sotek",
+      "sha256": "49e668b51db62bfda9c2b0f273fd07dc952017f4b237273592588a44b1ea1064",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "GAUNTLET OF SERPENTS"
+      ],
+      "metadata": [
+        {
+          "name": "GAUNTLET OF SERPENTS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: Opponent declared a CHARGE ability for a visible enemy unit within 12\" of this unit",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Bastiladon with Solar Engine",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Bastiladon-with-Solar-Engine",
+      "sha256": "84887999ee98fc3a3b7023d57ade9fdaafb37f65050dce3c112c94fee563f575",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "CONCENTRATED BEAM"
+      ],
+      "metadata": [
+        {
+          "name": "CONCENTRATED BEAM",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: You declared the \u2018Shoot\u2019 ability for this unit and all of the attacks made by this unit\u2019s Solar Engine target the same enemy unit"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Engine of the Gods",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Engine-of-the-Gods",
+      "sha256": "386ae9362f17169c93974120132890a008b28e5bc732e35d91d6603aa8ad2d07",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BATTLE DAMAGED",
+        "COSMIC ENGINE",
+        "STARLIGHT SUMMONS"
+      ],
+      "metadata": [
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "COSMIC ENGINE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "STARLIGHT SUMMONS",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Stegadon",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Stegadon",
+      "sha256": "8d259044ba94017b1f37cf111cb122ab4e0e2f8c7ae9af309b3d4c25c752cceb",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "STEGADON CHARGE",
+        "LEAD THE STAMPEDE",
+        "BATTLE DAMAGED"
+      ],
+      "metadata": [
+        {
+          "name": "STEGADON CHARGE",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Charge Phase"
+          }
+        },
+        {
+          "name": "LEAD THE STAMPEDE",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Charge Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Seraphon",
+      "unit": "Realmshaper Engine",
+      "source": "https://wahapedia.ru/aos4/factions/seraphon/Realmshaper-Engine",
+      "sha256": "271591cad95a0754cefd73790a85b0e1445099453d3ac288f604f20ae2f0357c",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "SACRED EDIFICE",
+        "FOCUSED REALMSHAPING"
+      ],
+      "metadata": [
+        {
+          "name": "SACRED EDIFICE",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "FOCUSED REALMSHAPING",
+          "metadata": {
+            "abHeader": "Your Hero Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Yndrasta, the Celestial Spear",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Yndrasta-the-Celestial-Spear",
+      "sha256": "21d977396f75c0024f4fa7fa9c46c35fcc9609eb6f0600aef7e346bfb40d167c",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "THE PRIME HUNTRESS",
+        "DAZZLING RADIANCE",
+        "ON WINGS OF BRILLIANCE"
+      ],
+      "metadata": [
+        {
+          "name": "THE PRIME HUNTRESS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DAZZLING RADIANCE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ON WINGS OF BRILLIANCE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Lord-Commander Bastian Carthalos",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Commander-Bastian-Carthalos",
+      "sha256": "47a1c1a34798928efc98857d7d9c324f01f1a15b8fbc669c37c80d93bcc6f649",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "VOICE OF THUNDER",
+        "CASTELLAN OF AZYR",
+        "MANTLE OF THE FIRST STORM"
+      ],
+      "metadata": [
+        {
+          "name": "VOICE OF THUNDER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CASTELLAN OF AZYR",
+          "metadata": {
+            "abHeader": "Deployment Phase"
+          }
+        },
+        {
+          "name": "MANTLE OF THE FIRST STORM",
+          "metadata": {
+            "abHeader": "End of Any Turn"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Celestant-Prime, Hammer of Sigmar",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Celestant-Prime-Hammer-of-Sigmar",
+      "sha256": "5231f1b8f9e4292205cda85aa42661790a2e024a0bef1aab85270d3fc644d8fc",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RETRIBUTION FROM ON HIGH",
+        "COMETSTRIKE SCEPTRE"
+      ],
+      "metadata": [
+        {
+          "name": "RETRIBUTION FROM ON HIGH",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase"
+          }
+        },
+        {
+          "name": "COMETSTRIKE SCEPTRE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Ionus Cryptborn, Warden of Lost Souls",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Ionus-Cryptborn-Warden-of-Lost-Souls",
+      "sha256": "1b25d7806deadc6f88f596834181e56eaac2f8e99bd8c90f240701c98e51a087",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BATTLE DAMAGED",
+        "SPIRIT-SCOURING FLAMES",
+        "SOULBURNED",
+        "LIGHTNING TEMPEST",
+        "RUINATION CHAMBER"
+      ],
+      "metadata": [
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SPIRIT-SCOURING FLAMES",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Shooting Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SOULBURNED",
+          "metadata": {
+            "abHeader": "Any Shooting Phase"
+          }
+        },
+        {
+          "name": "LIGHTNING TEMPEST",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "5",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Karazai the Scarred",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Karazai-the-Scarred",
+      "sha256": "ba7d8e9702b6251643c87459973ca98a2c32f403d0f7ed08a0530852dccc01e4",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "FIRES OF RETRIBUTION",
+        "CALAMITOUS TAIL SWEEP",
+        "ANCIENT MASTER OF WAR"
+      ],
+      "metadata": [
+        {
+          "name": "FIRES OF RETRIBUTION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "CALAMITOUS TAIL SWEEP",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ANCIENT MASTER OF WAR",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Krondys, Son of Dracothion",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Krondys-Son-of-Dracothion",
+      "sha256": "053fb6cacce58f8c098785c6fa8188b4b17a5f2e5689c3426ff2a58829f5eb11",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BATTLE DAMAGED",
+        "ATAVISTIC TEMPEST",
+        "SOUL-SHAKING ROAR",
+        "REGALIA FULMENTARUS"
+      ],
+      "metadata": [
+        {
+          "name": "BATTLE DAMAGED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ATAVISTIC TEMPEST",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abSpellPointsN": "8",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "SOUL-SHAKING ROAR",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "REGALIA FULMENTARUS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Iridan the Witness",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Iridan-the-Witness",
+      "sha256": "4f6ea98b28d3a3f2949bb060ff04073a6839131193475bd87032b1fa3d4eb5ed",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "PRAYER OF THE WITNESS",
+        "DARK FLIGHT",
+        "RUINATION CHAMBER"
+      ],
+      "metadata": [
+        {
+          "name": "PRAYER OF THE WITNESS",
+          "metadata": {
+            "abHeader": "Your Hero Phase",
+            "abPrayerPointsN": "4",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "DARK FLIGHT",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Lord-Celestant",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Celestant",
+      "sha256": "1b488a2af3fa23c13d8b2c01867cf7f329d6dfcfc98260e5a2446c1300b33e01",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "FURIOUS RETRIBUTION"
+      ],
+      "metadata": [
+        {
+          "name": "FURIOUS RETRIBUTION",
+          "metadata": {
+            "abHeader": "Reaction: You declared a FIGHT ability for this unit"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Lord-Relictor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Relictor",
+      "sha256": "581870985e19e347176cd7ec41d2b70d93f3181785b8cfc2c28dc4bac9ac1949",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "MORTIS PRIEST"
+      ],
+      "metadata": [
+        {
+          "name": "MORTIS PRIEST",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Lord-Terminos",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Terminos",
+      "sha256": "ab704e2a1297df1fb449df79d9fb6d37e3047a0dac412ff9d9658a0546d7c448",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RUINATION CHAMBER",
+        "EARN AN HONOURABLE DEATH",
+        "MEMORIAN"
+      ],
+      "metadata": [
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "EARN AN HONOURABLE DEATH",
+          "metadata": {
+            "abHeader": "Reaction: You declared a FIGHT ability for this unit"
+          }
+        },
+        {
+          "name": "MEMORIAN",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Lord-Veritant",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Veritant",
+      "sha256": "a82b06560f199ed08ec874a63e60729f7116155c3d08231d4e401dab14b50ba1",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RUINATION CHAMBER",
+        "STAFF OF ABJURATION",
+        "SENSE UNHOLY SORCERY"
+      ],
+      "metadata": [
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "STAFF OF ABJURATION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "SENSE UNHOLY SORCERY",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Lord-Imperatant",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Lord-Imperatant",
+      "sha256": "b60263683b0fb78d187118e4ef7ce59b487aa3d0e4483d303db603822a8728af",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "LOYAL GRYPH-HOUND",
+        "GUIDED BY LIGHTNING"
+      ],
+      "metadata": [
+        {
+          "name": "LOYAL GRYPH-HOUND",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "GUIDED BY LIGHTNING",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Your Movement Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Knight-Arcanum",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Arcanum",
+      "sha256": "f5e5029347fd51bd446686429d21ec941c3c59bc635b826e54be1b14471a0681",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "INDOMITABLE LORESEEKERS"
+      ],
+      "metadata": [
+        {
+          "name": "INDOMITABLE LORESEEKERS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Knight-Azyros",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Azyros",
+      "sha256": "9893bdbbe515590dabb468583654ef1b98d38dcd484f3c9d4cfda01af8122126",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RUINATION CHAMBER",
+        "THE LIGHT OF SIGMAR",
+        "LIGHT IN THE DARK"
+      ],
+      "metadata": [
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "THE LIGHT OF SIGMAR",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        },
+        {
+          "name": "LIGHT IN THE DARK",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), End of Any Turn"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Knight-Questor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Questor",
+      "sha256": "92e03ebce5227e51c11a17b2eb8ab91a2e35ebacc1c55c6501ad3cc5dae6bd40",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "ORDAINED QUEST",
+        "HEROIC RETRIBUTION",
+        "HIS WILL BE DONE"
+      ],
+      "metadata": [
+        {
+          "name": "ORDAINED QUEST",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Deployment Phase"
+          }
+        },
+        {
+          "name": "HEROIC RETRIBUTION",
+          "metadata": {
+            "abHeader": "Reaction: You declared a FIGHT ability for this unit"
+          }
+        },
+        {
+          "name": "HIS WILL BE DONE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Knight-Relictor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Relictor",
+      "sha256": "b575ce7712b08434bda84a780a69e5848c5bcde0d1ff5d26c44164b4e9585a40",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RELIC CENSER"
+      ],
+      "metadata": [
+        {
+          "name": "RELIC CENSER",
+          "metadata": {
+            "abHeader": "Your Shooting Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Knight-Vexillor",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Vexillor",
+      "sha256": "c3fd010c2b0ec6aadcbbe801a6ce2841048dce1b7641db66f3888949a343c8fd",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "THE BANNER OF THE REFORGED"
+      ],
+      "metadata": [
+        {
+          "name": "THE BANNER OF THE REFORGED",
+          "metadata": {
+            "abHeader": "Any Hero Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Knight-Draconis",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Knight-Draconis",
+      "sha256": "a80d66acad4e1da0e93be7c3e42041dc15979812799d34c048e8dc329408e877",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "ARCANE HERITAGE",
+        "EXTREMIS CHAMBER",
+        "WRATH OF THE DRACONITH"
+      ],
+      "metadata": [
+        {
+          "name": "ARCANE HERITAGE",
+          "metadata": {
+            "abHeader": "Reaction: Opponent declared a SPELL ability"
+          }
+        },
+        {
+          "name": "EXTREMIS CHAMBER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "WRATH OF THE DRACONITH",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Liberators",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Liberators",
+      "sha256": "20d06d3a9e6d75ce110e41857debe78b4f584a06fd5a0c9e6b4bac743c82cd61",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "STALWART DEFENDERS"
+      ],
+      "metadata": [
+        {
+          "name": "STALWART DEFENDERS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Vindictors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vindictors",
+      "sha256": "d7bc479fc86c9edba2db2aa100ccbe7a240935d211f21145ba7697f27c0a32db",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "HOLD THE SHIELDWALL"
+      ],
+      "metadata": [
+        {
+          "name": "HOLD THE SHIELDWALL",
+          "metadata": {
+            "abHeader": "Any Combat Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Vanquishers",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanquishers",
+      "sha256": "b5d41e680203cf2f6f2c1d55fe076976befbb3a8764faa6c76b1434ed3c2d02f",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "LIGHTNING STRIKES"
+      ],
+      "metadata": [
+        {
+          "name": "LIGHTNING STRIKES",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Vigilors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vigilors",
+      "sha256": "336926a38663b68991ceb865f73e121e82b7575355a9999805315a6dfaab0de2",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "NAVIGATORS OF THE STORM"
+      ],
+      "metadata": [
+        {
+          "name": "NAVIGATORS OF THE STORM",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Praetors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Praetors",
+      "sha256": "b56a7be0dbd1a179388165effaf2913cab47fd6236ec3de739d8337184c89d8a",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "SOUL-BONDED",
+        "SOUL-FORGED GUARDIANS"
+      ],
+      "metadata": [
+        {
+          "name": "SOUL-BONDED",
+          "metadata": {
+            "abHeader": "Deployment Phase"
+          }
+        },
+        {
+          "name": "SOUL-FORGED GUARDIANS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Annihilators",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Annihilators",
+      "sha256": "8478141a128119dc0d9f086b9958606d2c1e1d3d8fa2f6cccf91a3c42ab1d310",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "BLAZING IMPACT",
+        "BRACE FOR IMPACT"
+      ],
+      "metadata": [
+        {
+          "name": "BLAZING IMPACT",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        },
+        {
+          "name": "BRACE FOR IMPACT",
+          "metadata": {
+            "abHeader": "Any Charge Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Annihilators with Meteoric Grandhammers",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Annihilators-with-Meteoric-Grandhammers",
+      "sha256": "4f642febd481fcc07d7d784683c47e4286bcf78cd070c7f81bb06d2034e9ad65",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "FORCE OF A FALLING STAR",
+        "BLAZING IMPACT"
+      ],
+      "metadata": [
+        {
+          "name": "FORCE OF A FALLING STAR",
+          "metadata": {
+            "abHeader": "Any Charge Phase"
+          }
+        },
+        {
+          "name": "BLAZING IMPACT",
+          "metadata": {
+            "abHeader": "Your Movement Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Prosecutors",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Prosecutors",
+      "sha256": "03d05edd38afca2ad1297c9e76dba13c6be73af050ec320d06bad7a31043d6cd",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RUINATION CHAMBER",
+        "HERALDS OF RIGHTEOUSNESS",
+        "DISPERSED FORMATION"
+      ],
+      "metadata": [
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "HERALDS OF RIGHTEOUSNESS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DISPERSED FORMATION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Reclusians",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Reclusians",
+      "sha256": "6909fd1fa582818a378c150d4637bcab09dfb3fee09939196a12459a1d99cb63",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RUINATION CHAMBER",
+        "MEMORIAN DESCENDANTS"
+      ],
+      "metadata": [
+        {
+          "name": "RUINATION CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Reaction: This unit was picked as the target of a non- CORE ability"
+          }
+        },
+        {
+          "name": "MEMORIAN DESCENDANTS",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Questor Soulsworn",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Questor-Soulsworn",
+      "sha256": "07b7269939e7b92b463da3a6e3b85de6dd48ccd81fad3ec911092a2a99f12cb5",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "RELICTOR SOULGUIDE",
+        "ORDAINED QUEST",
+        "HIS WILL BE DONE"
+      ],
+      "metadata": [
+        {
+          "name": "RELICTOR SOULGUIDE",
+          "metadata": {
+            "abHeader": "Once Per Battle, Your Movement Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        },
+        {
+          "name": "ORDAINED QUEST",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Deployment Phase"
+          }
+        },
+        {
+          "name": "HIS WILL BE DONE",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Stormdrake Guard",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormdrake-Guard",
+      "sha256": "aaa7c5a98097ed3006f133bc5c20f84c880112f8a5675f94383d25debe5210ce",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "DISPERSED FORMATION",
+        "EXTREMIS CHAMBER",
+        "DRACONIC ONSLAUGHT"
+      ],
+      "metadata": [
+        {
+          "name": "DISPERSED FORMATION",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "EXTREMIS CHAMBER",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "DRACONIC ONSLAUGHT",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Any Combat Phase",
+            "abHeader abKeywordsBody": "KEYWORDS"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Vanguard-Hunters",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Hunters",
+      "sha256": "a7615529632daeb704fc83e3f2fab3763dc997bb7186a81ca143254ecb753ffc",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "VANGUARD CHAMBER",
+        "STAR-MARKED",
+        "ASTRAL COMPASS"
+      ],
+      "metadata": [
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "STAR-MARKED",
+          "metadata": {
+            "abHeader": "Passive"
+          }
+        },
+        {
+          "name": "ASTRAL COMPASS",
+          "metadata": {
+            "abHeader": "Once Per Battle (Army), Deployment Phase"
+          }
+        },
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Vanguard-Raptors with Hurricane Crossbows",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Raptors-with-Hurricane-Crossbows",
+      "sha256": "2dc5efd19fbe999ceb912e6a2901a0aaab72b329c5d0e6d7120796707e1b003d",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "VANGUARD CHAMBER",
+        "COORDINATED STRIKE"
+      ],
+      "metadata": [
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "COORDINATED STRIKE",
+          "metadata": {
+            "abHeader": "Your Shooting Phase"
+          }
+        },
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        }
+      ]
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "unit": "Vanguard-Raptors with Longstrike Crossbows",
+      "source": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Vanguard-Raptors-with-Longstrike-Crossbows",
+      "sha256": "169babfb8c27dbeb70eeeec03c7e17f73622b9bacceb027142ecfca0cc424e91",
+      "mechanicsExcerptUnchanged": true,
+      "nativeAbilityNames": [
+        "VANGUARD CHAMBER",
+        "HEADSHOT"
+      ],
+      "metadata": [
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        },
+        {
+          "name": "HEADSHOT",
+          "metadata": {
+            "abHeader": "Your Shooting Phase"
+          }
+        },
+        {
+          "name": "VANGUARD CHAMBER",
+          "metadata": {
+            "abHeader": "Once Per Turn (Army), Your Hero Phase"
+          }
+        }
+      ]
+    }
+  ],
+  "officialReference": {
+    "source": "https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/",
+    "sha256": "67072c75d127faca6c37573cef36331cd9d6d13e05c0cf6ce4a24ff3277f1f8e",
+    "status": "Downloads landing page checked; faction PDFs not retrieved or verified."
+  }
+}

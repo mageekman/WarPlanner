@@ -1,0 +1,41 @@
+# Seraphon and Stormcast Eternals: end-to-end audit
+
+Unpublished admin-only draft. No production lists, accounts, database policies or schema were changed. No migration is required; the existing AoS JSON storage retains the additional selection fields. Existing guide session versions and use/review identifiers remain compatible.
+
+## What was checked
+
+Fresh copies of both faction reference pages and all 59 currently indexed individual warscroll pages were read on 24 December 2026 UTC. Their distinct native abilities and mechanical excerpts match the previously reviewed snapshots: 27 Seraphon units / 59 cards and 32 Stormcast units / 73 cards. No native ability rewrite was justified. Native resource metadata was checked separately from effect prose. The existing four Seraphon and five Stormcast standard formation mappings agree with the faction pages.
+
+The source manifest records URLs, fresh hashes, native ability inventories, factual timing/resource headers, unchanged-excerpt results and unindexed source links. The official Warhammer Community downloads landing page was checked, but faction PDFs were not retrieved or verified. This is a community-reference comparison, not an official codex certification or army-legality/points audit. No raw source prose, lore, images or full profiles are bundled.
+
+The real user-provided Starboi Seraphon export was used for import validation. No real Stormcast user export was supplied during the audit; the clearly labelled synthetic Stormcast fixture exercises GW-style fields, not claimed capture from the live GW app. Both include faction, formation, regiments, duplicate/reinforced entries, model/point uncertainty, selections, save/reload, guide and quiz paths. Points in synthetic fixtures are test inputs, not reviewed current costs.
+
+## Fixed and added
+
+- Great Plan stages are explicit editable selections. The supplied Seraphon export’s three stage names survive import, saved-list editing and guide snapshots. Only recorded, recognised stages generate start-of-turn condition reminders. Manual stage-completion records persist across rounds; the user still records the resulting witnessed asterism. Interpret the Great Plan is correctly labelled an army selection, not a playable ability.
+- Spell, prayer and manifestation lore fields are explicit and editable, with source-backed suggestions and free-text fallback. Prefix lines, section-plus-bullet forms and recognised bare lore names are retained rather than mistaken for units or formation names. Unknown choices remain visible for reference.
+- Recognised bare enhancement bullets, such as Mirrorshield, populate the enhancement field while remaining in original notes/export. Explicit unknown enhancement text is preserved and flagged for review. Selected source-backed effects appear on their actual bearers; unselected items are not injected into saved-list guides or quizzes.
+- The reviewed selection inventory includes twelve Seraphon and fifteen Stormcast enhancements, the five Great Plan stages, six Seraphon lore spells/prayers, six Stormcast lore spells/prayers, and three Stormcast manifestation summoning spells. Separate manifestation warscroll effects are explicitly not claimed as mapped. Known caster roles are taken from the indexed warscroll keywords and scoped to the matching faction, rather than guessed from names. No indexed caster means lore effects remain references until eligibility is confirmed.
+- Lord of Space and Time retains its explicit Slann Starmaster restriction; it is reference-only on an unmatched bearer. Other bearer restrictions and army-building allowances still require the current publication; this is not a legality engine.
+- Guide snapshots now retain explicit army choices. Saved-list changes are detected while an existing session keeps its original selections until reset. Existing imports with choices only in notes are not silently reinterpreted; users can edit the new fields or reimport the original export.
+- Import review shows army selections and unit notes. Reinforcement markers after a points entry are accepted. Duplicate units retain separate identities, provided model counts and points are never guessed or doubled, and content after the export footer remains notes. Older named battlepacks produce a review notice without rejecting or changing the list.
+- Coverage labels use actual mapped-unit coverage rather than one internal lookup table, avoiding false missing-coverage labels for scoped data. A known enhancement cannot hide an unindexed unit’s missing native coverage in the quiz.
+- Whole-faction quizzes include reviewed enhancement/lore effects without pretending they belong to a particular unit. Saved-list quizzes include only explicit selections and actual bearers. Unknown/unresolved choices remain excluded. Effect distractors containing the tested ability title are excluded, preventing occasional title giveaways through words such as Redeploys or Beasts.
+
+Rays of Chotec was rechecked: the original guide already inherited either-player timing. Its explicit any-player setting and regression test preserve that behaviour; it is not reported as a corrected timing defect.
+
+## Remaining coverage and accuracy work
+
+1. **Keeper of the Old Ways:** the current linked enhancement refers to Further the Great Plan, absent from the current standard army ability names. The choice is retained and explained in references, but no replacement trigger is guessed and it is excluded from quizzes. Confirm against the applicable official publication before mapping it.
+2. **Catalog completeness:** 13 Seraphon and 68 Stormcast faction-page links are outside the curated index. These are links, not an assertion of 81 missing legal standard units: they include reduced-model/Scourge variants, manifestations, a keyword reference, and entries requiring current/Legends/AoR classification. The manifest lists each candidate. Prioritise classification against current battle profiles before adding unit coverage.
+3. **Manifestations and universal lores:** the three Stormcast summoning spells are reviewed; their manifestations’ own warscroll abilities remain reference-only. Universal lores and additional lores are preserved as free text, not inferred or mapped by this audit.
+4. **Battlepacks and legality:** the supplied export names General’s Handbook 2024–25. That selection is preserved with a notice to confirm intended rules. Current point costs, legal model sizes, reinforcement eligibility, regimental allowances, enhancement allowances, battle tactics and scoring remain manual checks.
+5. **Real Stormcast exports:** test an actual current export when provided. The synthetic format fixture cannot establish every GW app version’s exact formatting.
+
+## Validation
+
+The audit contracts cover source inventories/resource metadata, user-export stage retention, representative Stormcast selections, bare/explicit/unknown enhancements, reinforcement and duplicate identities, caster and bearer boundaries, selected-list quiz scope, unresolved rules, unknown-unit coverage and old-session compatibility. Existing AoS guide/quiz/data, loader, game-switch and application regressions are run alongside syntax and the production build.
+
+Browser checks use only synthetic accounts/backend records at 390px and 1440px. They exercise import popup → selection editor → save/reload → roster → selected guide cards/stage completion → saved-list quiz, plus no overflow or script errors and non-admin denial. Existing guide tests cover both turns, priority, reload, per-list progress, manual usage, resets and account isolation. Existing practice tests cover all three types, scoring, retry-missed, redaction, saved-list scope and scrolling. The 25-faction list workflow checks edit/delete/duplicate, recovery, owner isolation and AoS-only tables. No production account or data is changed by these tests.
+
+Completed results: all 17 targeted test files passed, including the 11 audit contracts. Syntax and production build checks passed. Both complete-workflow browser runs passed at 390px and 1440px, each covering both factions, with no overflow or page errors and ordinary-user denial. Existing guide, practice and 25-faction list browser suites also passed at both widths. This draft remains unpublished and AoS remains administrator only.

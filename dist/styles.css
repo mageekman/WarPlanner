@@ -937,3 +937,18 @@ html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#
 .aos-practice .practice-list-actions a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 
 .aos-practice .practice-coverage{color:var(--teal)}
+
+/* AoS: one unit dropdown per timing, with distinct ability and copy controls. */
+.aos-unit-copy-note{font-size:.8rem;color:var(--muted);margin:.35rem 0 0}
+.aos-unit-abilities{display:grid;gap:.65rem}
+.aos-unit-ability{min-width:0;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.aos-unit-ability:last-child{border-bottom:0}
+.aos-unit-ability .aos-ability-name{margin:.25rem 0 .5rem}
+.aos-ability-type{display:flex;justify-content:flex-end}
+.aos-ability-controls{display:grid;gap:.4rem;margin-top:.55rem}
+.aos-ability-instance{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;font-size:.85rem}
+.aos-ability-instance>span{color:var(--muted)}
+.aos-ability-review{display:inline-flex;align-items:center;gap:.4rem;margin:0}
+.aos-ability-review input{width:1rem;height:1rem;margin:0;accent-color:#e3c276}
+.aos-ability-instance .aos-guide-use-row{flex-basis:100%;margin:0}
+.aos-unit-ability.is-reviewed{opacity:.7}

@@ -1,0 +1,620 @@
+[
+  {
+    "synthetic": true,
+    "faction": "Slaves to Darkness",
+    "formation": "Legion of Chaos",
+    "units": [
+      "Chaos Warriors",
+      "Chaos Knights",
+      "Chaos Chosen",
+      "Chaos Lord",
+      "Chaos Sorcerer Lord",
+      "Ogroid Theridons"
+    ],
+    "enhancement": "Favoured of the Pantheon",
+    "lores": [
+      {
+        "name": "Lore of the Damned",
+        "field": "spellLore"
+      },
+      {
+        "name": "Manifestations of Malevolence",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Spite-tongue Curse",
+    "text": "Synthetic Slaves to Darkness audit 600/2000 pts\nSlaves to Darkness\nLegion of Chaos\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Damned\nManifestation Lore: Manifestations of Malevolence\nGeneral's Regiment\nChaos Warriors (100)\n • General\n • Favoured of the Pantheon\nChaos Knights (100)\nChaos Chosen (100)\nChaos Lord (100)\nChaos Sorcerer Lord (100)\nOgroid Theridons (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Soulblight Gravelords",
+    "formation": "Legion of Shyish",
+    "units": [
+      "Deathrattle Skeletons",
+      "Deadwalker Zombies",
+      "Dire Wolves",
+      "Blood Knights",
+      "Vampire Lord",
+      "Necromancer"
+    ],
+    "enhancement": "Lash of the Sire",
+    "lores": [
+      {
+        "name": "Lore of Undeath",
+        "field": "spellLore"
+      },
+      {
+        "name": "Manifestations of the Grave",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Vile Transference",
+    "text": "Synthetic Soulblight Gravelords audit 600/2000 pts\nSoulblight Gravelords\nLegion of Shyish\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Undeath\nManifestation Lore: Manifestations of the Grave\nGeneral's Regiment\nDeathrattle Skeletons (100)\n • General\n • Lash of the Sire\nDeadwalker Zombies (100)\nDire Wolves (100)\nBlood Knights (100)\nVampire Lord (100)\nNecromancer (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Gloomspite Gitz",
+    "formation": "Gloomspite Horde",
+    "units": [
+      "Moonclan Stabbas",
+      "Squig Herd",
+      "Squig Hoppers",
+      "Rockgut Troggoths",
+      "Dankhold Troggboss",
+      "Fungoid Cave-Shaman"
+    ],
+    "enhancement": "The Clammy Hand",
+    "lores": [
+      {
+        "name": "Lore of the Clammy Dank",
+        "field": "spellLore"
+      },
+      {
+        "name": "Dank Manifestations",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Bad Portents",
+    "text": "Synthetic Gloomspite Gitz audit 600/2000 pts\nGloomspite Gitz\nGloomspite Horde\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Clammy Dank\nManifestation Lore: Dank Manifestations\nGeneral's Regiment\nMoonclan Stabbas (100)\n • General\n • The Clammy Hand\nSquig Herd (100)\nSquig Hoppers (100)\nRockgut Troggoths (100)\nDankhold Troggboss (100)\nFungoid Cave-Shaman (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Cities of Sigmar",
+    "formation": "Stalwart Guardians",
+    "units": [
+      "Tahlia Vedra, Lioness of the Parch",
+      "Freeguild Marshal and Relic Envoy",
+      "Amethyst Knellmage",
+      "Conqueror Cogfort",
+      "Freeguild Command Corps Auxiliaries",
+      "Dawners Triumph",
+      "Pontifex Zenestra, Matriarch of the Great Wheel"
+    ],
+    "enhancement": "Stentorian General",
+    "lores": [
+      {
+        "name": "Spells of the Collegiate Arcane",
+        "field": "spellLore"
+      },
+      {
+        "name": "Scriptures of Sigmar",
+        "field": "prayerLore"
+      }
+    ],
+    "expectedLore": "Speed of the Twin-tailed Comet",
+    "text": "Synthetic Cities of Sigmar audit 700/2000 pts\nCities of Sigmar\nStalwart Guardians\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Spells of the Collegiate Arcane\nPrayer Lore: Scriptures of Sigmar\nGeneral's Regiment\nTahlia Vedra, Lioness of the Parch (100)\n • General\n • Stentorian General\nFreeguild Marshal and Relic Envoy (100)\nAmethyst Knellmage (100)\nConqueror Cogfort (100)\nFreeguild Command Corps Auxiliaries (100)\nDawners Triumph (100)\nPontifex Zenestra, Matriarch of the Great Wheel (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Sylvaneth",
+    "formation": "Outcasts",
+    "units": [
+      "Alarielle the Everqueen",
+      "Belthanos, First Thorn of Kurnoth",
+      "The Lady of Vines",
+      "Grove Guardian",
+      "Kurnoth Hunters with Greatbows",
+      "Spiterider Lancers"
+    ],
+    "enhancement": "Spirit of the Dark Forest",
+    "lores": [
+      {
+        "name": "Lore of the Deepwood",
+        "field": "spellLore"
+      },
+      {
+        "name": "Lore of the Spirit-Song",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Manifestations of the Deepwood",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Jade Thorns",
+    "text": "Synthetic Sylvaneth audit 600/2000 pts\nSylvaneth\nOutcasts\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Deepwood\nPrayer Lore: Lore of the Spirit-Song\nManifestation Lore: Manifestations of the Deepwood\nGeneral's Regiment\nAlarielle the Everqueen (100)\n • General\n • Spirit of the Dark Forest\nBelthanos, First Thorn of Kurnoth (100)\nThe Lady of Vines (100)\nGrove Guardian (100)\nKurnoth Hunters with Greatbows (100)\nSpiterider Lancers (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Lumineth Realm-lords",
+    "formation": "Warhost of Duality",
+    "units": [
+      "Archmage Teclis and Celennar, Spirit of Hysh",
+      "The Light of Eltharion",
+      "Sevireth, Lord of the Seventh Wind",
+      "Scinari Enlightener",
+      "Hurakan Windmage",
+      "Shrine Luminor"
+    ],
+    "enhancement": "Masterful Tactician",
+    "lores": [
+      {
+        "name": "Lore of Hysh",
+        "field": "spellLore"
+      },
+      {
+        "name": "Manifestations of Hysh",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Beacon of Hysh",
+    "text": "Synthetic Lumineth Realm-lords audit 600/2000 pts\nLumineth Realm-lords\nWarhost of Duality\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Hysh\nManifestation Lore: Manifestations of Hysh\nGeneral's Regiment\nArchmage Teclis and Celennar, Spirit of Hysh (100)\n • General\n • Masterful Tactician\nThe Light of Eltharion (100)\nSevireth, Lord of the Seventh Wind (100)\nScinari Enlightener (100)\nHurakan Windmage (100)\nShrine Luminor (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Skaven",
+    "formation": "Virulent Procession",
+    "units": [
+      "Clanrats",
+      "Stormvermin",
+      "Rat Ogors",
+      "Grey Seer",
+      "Clawlord",
+      "Warlock Engineer",
+      "Vizzik Skour, Prophet of the Horned Rat"
+    ],
+    "enhancement": "Scurry Away",
+    "lores": [
+      {
+        "name": "Lore of Ruin",
+        "field": "spellLore"
+      },
+      {
+        "name": "Noxious Prayers",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Manifestations of Doom",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Skitterleap",
+    "text": "Synthetic Skaven audit 700/2000 pts\nSkaven\nVirulent Procession\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Ruin\nPrayer Lore: Noxious Prayers\nManifestation Lore: Manifestations of Doom\nGeneral's Regiment\nClanrats (100)\n • General\n • Scurry Away\nStormvermin (100)\nRat Ogors (100)\nGrey Seer (100)\nClawlord (100)\nWarlock Engineer (100)\nVizzik Skour, Prophet of the Horned Rat (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Nighthaunt",
+    "formation": "Quicksilver Gheists",
+    "units": [
+      "Chainrasps",
+      "Grimghast Reapers",
+      "Bladegheist Revenants",
+      "Spirit Hosts",
+      "Guardian of Souls",
+      "Knight of Shrouds"
+    ],
+    "enhancement": "Ruler of the Spectral Hosts",
+    "lores": [
+      {
+        "name": "Lore of the Underworlds",
+        "field": "spellLore"
+      },
+      {
+        "name": "Infernal Sorceries",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Fell Blades",
+    "text": "Synthetic Nighthaunt audit 600/2000 pts\nNighthaunt\nQuicksilver Gheists\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Underworlds\nManifestation Lore: Infernal Sorceries\nGeneral's Regiment\nChainrasps (100)\n • General\n • Ruler of the Spectral Hosts\nGrimghast Reapers (100)\nBladegheist Revenants (100)\nSpirit Hosts (100)\nGuardian of Souls (100)\nKnight of Shrouds (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Ironjawz",
+    "formation": "Ironjawz Brawl",
+    "units": [
+      "Ardboyz",
+      "Brutes",
+      "Brute Ragerz",
+      "Gore-gruntas",
+      "Megaboss",
+      "Warchanter",
+      "Weirdnob Shaman"
+    ],
+    "enhancement": "An Eye for da Fight",
+    "lores": [
+      {
+        "name": "Lore of the Weird",
+        "field": "spellLore"
+      },
+      {
+        "name": "Warbeats",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Manifestations of Gorkamorka",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Bash ’em Ladz!",
+    "text": "Synthetic Ironjawz audit 700/2000 pts\nIronjawz\nIronjawz Brawl\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Weird\nPrayer Lore: Warbeats\nManifestation Lore: Manifestations of Gorkamorka\nGeneral's Regiment\nArdboyz (100)\n • General\n • An Eye for da Fight\nBrutes (100)\nBrute Ragerz (100)\nGore-gruntas (100)\nMegaboss (100)\nWarchanter (100)\nWeirdnob Shaman (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Kruleboyz",
+    "formation": "Kruleboyz Klaw",
+    "units": [
+      "Gutrippaz",
+      "Man-skewer Boltboyz",
+      "Monsta-killaz",
+      "Killaboss with Stab-grot",
+      "Swampcalla Shaman with Pot-grot",
+      "Beast-skewer Killbow"
+    ],
+    "enhancement": "Backstabba",
+    "lores": [
+      {
+        "name": "Lore of the Swamp",
+        "field": "spellLore"
+      },
+      {
+        "name": "Manifestations of Gorkamorka",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Da Black Pit",
+    "text": "Synthetic Kruleboyz audit 600/2000 pts\nKruleboyz\nKruleboyz Klaw\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Swamp\nManifestation Lore: Manifestations of Gorkamorka\nGeneral's Regiment\nGutrippaz (100)\n • General\n • Backstabba\nMan-skewer Boltboyz (100)\nMonsta-killaz (100)\nKillaboss with Stab-grot (100)\nSwampcalla Shaman with Pot-grot (100)\nBeast-skewer Killbow (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Ossiarch Bonereapers",
+    "formation": "Border Guards",
+    "units": [
+      "Liege-Kavalos",
+      "Mortisan Boneshaper",
+      "Mortek Guard",
+      "Kavalos Deathriders",
+      "Morghast Archai",
+      "Bone-tithe Nexus"
+    ],
+    "enhancement": "Manufactured Mind",
+    "lores": [
+      {
+        "name": "Lore of Ossian Sorcery",
+        "field": "spellLore"
+      },
+      {
+        "name": "Horrors of the Necropolis",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Empower Nadirite Weapons",
+    "text": "Synthetic Ossiarch Bonereapers audit 600/2000 pts\nOssiarch Bonereapers\nBorder Guards\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Ossian Sorcery\nManifestation Lore: Horrors of the Necropolis\nGeneral's Regiment\nLiege-Kavalos (100)\n • General\n • Manufactured Mind\nMortisan Boneshaper (100)\nMortek Guard (100)\nKavalos Deathriders (100)\nMorghast Archai (100)\nBone-tithe Nexus (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Flesh-eater Courts",
+    "formation": "Knightly Echelon",
+    "units": [
+      "Ushoran, Mortarch of Delusion",
+      "Abhorrant Archregent",
+      "Crypt Ghouls",
+      "Cryptguard",
+      "Crypt Horrors",
+      "Charnel Throne",
+      "Abhorrant Cardinal"
+    ],
+    "enhancement": "Stronger in Madness",
+    "lores": [
+      {
+        "name": "Lore of Madness",
+        "field": "spellLore"
+      },
+      {
+        "name": "Rites of Delusion",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Manifested Insanity",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Charnel Feast",
+    "text": "Synthetic Flesh-eater Courts audit 700/2000 pts\nFlesh-eater Courts\nKnightly Echelon\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Madness\nPrayer Lore: Rites of Delusion\nManifestation Lore: Manifested Insanity\nGeneral's Regiment\nUshoran, Mortarch of Delusion (100)\n • General\n • Stronger in Madness\nAbhorrant Archregent (100)\nCrypt Ghouls (100)\nCryptguard (100)\nCrypt Horrors (100)\nCharnel Throne (100)\nAbhorrant Cardinal (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Blades of Khorne",
+    "formation": "Khornate Legion",
+    "units": [
+      "Mighty Lord of Khorne",
+      "Slaughterpriest",
+      "Blood Warriors",
+      "Bloodletters",
+      "Mighty Skullcrushers",
+      "Skull Altar"
+    ],
+    "enhancement": "Magical Scorn",
+    "lores": [
+      {
+        "name": "Blood Blessings of Khorne",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Judgements of Khorne",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Uncontrollable Rage",
+    "text": "Synthetic Blades of Khorne audit 600/2000 pts\nBlades of Khorne\nKhornate Legion\nGeneral's Handbook 2026-27\nDrops: 2\nPrayer Lore: Blood Blessings of Khorne\nManifestation Lore: Judgements of Khorne\nGeneral's Regiment\nMighty Lord of Khorne (100)\n • General\n • Magical Scorn\nSlaughterpriest (100)\nBlood Warriors (100)\nBloodletters (100)\nMighty Skullcrushers (100)\nSkull Altar (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Daughters of Khaine",
+    "formation": "Coven of Blood",
+    "units": [
+      "Morathi-Khaine",
+      "The Shadow Queen",
+      "Slaughter Queen",
+      "Blood Hags",
+      "Witch Aelves",
+      "Shrine of Dark Tribute"
+    ],
+    "enhancement": "Shadow-blooded",
+    "lores": [
+      {
+        "name": "Lore of Shadows",
+        "field": "spellLore"
+      },
+      {
+        "name": "Prayers of the Khainite Cult",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Manifestations of Khaine",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Steed of Shadows",
+    "text": "Synthetic Daughters of Khaine audit 600/2000 pts\nDaughters of Khaine\nCoven of Blood\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Shadows\nPrayer Lore: Prayers of the Khainite Cult\nManifestation Lore: Manifestations of Khaine\nGeneral's Regiment\nMorathi-Khaine (100)\n • General\n • Shadow-blooded\nThe Shadow Queen (100)\nSlaughter Queen (100)\nBlood Hags (100)\nWitch Aelves (100)\nShrine of Dark Tribute (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Idoneth Deepkin",
+    "formation": "Namarti Corps",
+    "units": [
+      "Volturnos, High King of the Deep",
+      "Isharann Soulrender",
+      "Akhelian Thrallmaster",
+      "Namarti Thralls",
+      "Akhelian Allopex",
+      "Gloomtide Shipwreck",
+      "Eidolon of Mathlann, Aspect of the Sea"
+    ],
+    "enhancement": "Form of the Fangmora",
+    "lores": [
+      {
+        "name": "Lore of the Deeps",
+        "field": "spellLore"
+      },
+      {
+        "name": "Lore of the Abyss",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Steed of Tides",
+    "text": "Synthetic Idoneth Deepkin audit 700/2000 pts\nIdoneth Deepkin\nNamarti Corps\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of the Deeps\nManifestation Lore: Lore of the Abyss\nGeneral's Regiment\nVolturnos, High King of the Deep (100)\n • General\n • Form of the Fangmora\nIsharann Soulrender (100)\nAkhelian Thrallmaster (100)\nNamarti Thralls (100)\nAkhelian Allopex (100)\nGloomtide Shipwreck (100)\nEidolon of Mathlann, Aspect of the Sea (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Kharadron Overlords",
+    "formation": "Pioneers and Scavengers",
+    "units": [
+      "Arkanaut Admiral",
+      "Endrinmaster with Endrinharness",
+      "Arkanaut Company",
+      "Grundstok Thunderers",
+      "Arkanaut Frigate",
+      "Zontari Endrin Dock"
+    ],
+    "enhancement": "Shrewd Opportunist",
+    "lores": [],
+    "expectedLore": null,
+    "text": "Synthetic Kharadron Overlords audit 600/2000 pts\nKharadron Overlords\nPioneers and Scavengers\nGeneral's Handbook 2026-27\nDrops: 2\nGeneral's Regiment\nArkanaut Admiral (100)\n • General\n • Shrewd Opportunist\nEndrinmaster with Endrinharness (100)\nArkanaut Company (100)\nGrundstok Thunderers (100)\nArkanaut Frigate (100)\nZontari Endrin Dock (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Fyreslayers",
+    "formation": "Warrior Kinband",
+    "units": [
+      "Auric Runefather on Magmadroth",
+      "Grombrindal, The White Dwarf",
+      "Grimhold Exile",
+      "Grimwrath Berzerker",
+      "Hearthguard Berzerkers with Flamestrike Poleaxes",
+      "Magmic Battleforge",
+      "Auric Runemaster"
+    ],
+    "enhancement": "Blood of the Berzerker",
+    "lores": [
+      {
+        "name": "Zharrgrim Blessings",
+        "field": "prayerLore"
+      },
+      {
+        "name": "Magmic Invocations",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Prayer of Ash",
+    "text": "Synthetic Fyreslayers audit 700/2000 pts\nFyreslayers\nWarrior Kinband\nGeneral's Handbook 2026-27\nDrops: 2\nPrayer Lore: Zharrgrim Blessings\nManifestation Lore: Magmic Invocations\nGeneral's Regiment\nAuric Runefather on Magmadroth (100)\n • General\n • Blood of the Berzerker\nGrombrindal, The White Dwarf (100)\nGrimhold Exile (100)\nGrimwrath Berzerker (100)\nHearthguard Berzerkers with Flamestrike Poleaxes (100)\nMagmic Battleforge (100)\nAuric Runemaster (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Disciples of Tzeentch",
+    "formation": "Fated Blades",
+    "units": [
+      "Lord of Change",
+      "Kairos Fateweaver",
+      "Gaunt Summoner",
+      "Blue Horrors and Brimstone Horrors",
+      "Flamers of Tzeentch",
+      "Argent Shard"
+    ],
+    "enhancement": "Silver Summoner",
+    "lores": [
+      {
+        "name": "Lore of Fate",
+        "field": "spellLore"
+      },
+      {
+        "name": "Manifestations of Tzeentch",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Infernal Gateway",
+    "text": "Synthetic Disciples of Tzeentch audit 600/2000 pts\nDisciples of Tzeentch\nFated Blades\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Fate\nManifestation Lore: Manifestations of Tzeentch\nGeneral's Regiment\nLord of Change (100)\n • General\n • Silver Summoner\nKairos Fateweaver (100)\nGaunt Summoner (100)\nBlue Horrors and Brimstone Horrors (100)\nFlamers of Tzeentch (100)\nArgent Shard (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Hedonites of Slaanesh",
+    "formation": "Depraved Carnival",
+    "units": [
+      "Shalaxi Helbane",
+      "Keeper of Secrets",
+      "Glutos Orscollion, Lord of Gluttony",
+      "Contorted Epitome",
+      "Lord of Hubris",
+      "Syll’Esske, the Vengeful Allegiance"
+    ],
+    "enhancement": "Centre of Attention",
+    "lores": [
+      {
+        "name": "Lore of Extravagance",
+        "field": "spellLore"
+      },
+      {
+        "name": "Manifestations of Depravity",
+        "field": "manifestationLore"
+      }
+    ],
+    "expectedLore": "Hysterical Frenzy",
+    "text": "Synthetic Hedonites of Slaanesh audit 600/2000 pts\nHedonites of Slaanesh\nDepraved Carnival\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Extravagance\nManifestation Lore: Manifestations of Depravity\nGeneral's Regiment\nShalaxi Helbane (100)\n • General\n • Centre of Attention\nKeeper of Secrets (100)\nGlutos Orscollion, Lord of Gluttony (100)\nContorted Epitome (100)\nLord of Hubris (100)\nSyll’Esske, the Vengeful Allegiance (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Maggotkin of Nurgle",
+    "formation": "Tallyband of Nurgle",
+    "units": [
+      "Great Unclean One",
+      "Rotigus",
+      "Festus the Leechlord",
+      "Pox-Wretches",
+      "Cankerborn",
+      "Horticulous Slimux",
+      "Harbinger of Decay"
+    ],
+    "enhancement": "Grandfather’s Blessing",
+    "lores": [
+      {
+        "name": "Lore of Malignance",
+        "field": "spellLore"
+      },
+      {
+        "name": "Lore of Virulence",
+        "field": "prayerLore"
+      }
+    ],
+    "expectedLore": "Fleshy Abundance",
+    "text": "Synthetic Maggotkin of Nurgle audit 700/2000 pts\nMaggotkin of Nurgle\nTallyband of Nurgle\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Malignance\nPrayer Lore: Lore of Virulence\nGeneral's Regiment\nGreat Unclean One (100)\n • General\n • Grandfather’s Blessing\nRotigus (100)\nFestus the Leechlord (100)\nPox-Wretches (100)\nCankerborn (100)\nHorticulous Slimux (100)\nHarbinger of Decay (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Ogor Mawtribes",
+    "formation": "Hunger-Filled Tribe",
+    "units": [
+      "Redd the Maw, High Slaughtermaster",
+      "Icebrow Hunter",
+      "Frostlord on Stonehorn",
+      "Slaughtermaster",
+      "Mawpit",
+      "Kragnos, the End of Empires",
+      "Huskard on Stonehorn"
+    ],
+    "enhancement": "Leave Not a Morsel",
+    "lores": [
+      {
+        "name": "Lore of Gut Magic",
+        "field": "spellLore"
+      },
+      {
+        "name": "Lore of the Everwinter",
+        "field": "prayerLore"
+      }
+    ],
+    "expectedLore": "Blood Feast",
+    "text": "Synthetic Ogor Mawtribes audit 700/2000 pts\nOgor Mawtribes\nHunger-Filled Tribe\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Gut Magic\nPrayer Lore: Lore of the Everwinter\nGeneral's Regiment\nRedd the Maw, High Slaughtermaster (100)\n • General\n • Leave Not a Morsel\nIcebrow Hunter (100)\nFrostlord on Stonehorn (100)\nSlaughtermaster (100)\nMawpit (100)\nKragnos, the End of Empires (100)\nHuskard on Stonehorn (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Sons of Behemat",
+    "formation": "Conquering Stomp",
+    "units": [
+      "Ma Maegran, Chooser of the Mighty",
+      "King Brodd",
+      "Ancient Ghyrochs",
+      "Rock-hurlers",
+      "Kragnos, the End of Empires",
+      "Warstomper Mega-Gargant"
+    ],
+    "enhancement": "Brute of Brutes",
+    "lores": [
+      {
+        "name": "Lore of Behemat",
+        "field": "spellLore"
+      },
+      {
+        "name": "Prayers of the World Titan",
+        "field": "prayerLore"
+      }
+    ],
+    "expectedLore": "Pipsqueak Curse",
+    "text": "Synthetic Sons of Behemat audit 600/2000 pts\nSons of Behemat\nConquering Stomp\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Behemat\nPrayer Lore: Prayers of the World Titan\nGeneral's Regiment\nMa Maegran, Chooser of the Mighty (100)\n • General\n • Brute of Brutes\nKing Brodd (100)\nAncient Ghyrochs (100)\nRock-hurlers (100)\nKragnos, the End of Empires (100)\nWarstomper Mega-Gargant (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  },
+  {
+    "synthetic": true,
+    "faction": "Helsmiths of Hashut",
+    "formation": "Hashutite Host",
+    "units": [
+      "Urak Taar, the First Daemonsmith",
+      "Daemonsmith on Infernal Taurus",
+      "Infernal Cohort with Hashutite Spears",
+      "Dominator Engine with Immolation Cannons",
+      "War Despot",
+      "Anointed Sentinels",
+      "Ashen Elder"
+    ],
+    "enhancement": "Servile Automaton",
+    "lores": [
+      {
+        "name": "Lore of Infernal Power",
+        "field": "spellLore"
+      },
+      {
+        "name": "Prayers of the Scorched Sect",
+        "field": "prayerLore"
+      }
+    ],
+    "expectedLore": "Hateful Fractures",
+    "text": "Synthetic Helsmiths of Hashut audit 700/2000 pts\nHelsmiths of Hashut\nHashutite Host\nGeneral's Handbook 2026-27\nDrops: 2\nSpell Lore: Lore of Infernal Power\nPrayer Lore: Prayers of the Scorched Sect\nGeneral's Regiment\nUrak Taar, the First Daemonsmith (100)\n • General\n • Servile Automaton\nDaemonsmith on Infernal Taurus (100)\nInfernal Cohort with Hashutite Spears (100)\nDominator Engine with Immolation Cannons (100)\nWar Despot (100)\nAnointed Sentinels (100)\nAshen Elder (100)\nCreated with Warhammer Age of Sigmar: The App\nApp: synthetic audit | Data: synthetic"
+  }
+]
