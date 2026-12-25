@@ -209,3 +209,7 @@ Daughters of Khaine, Idoneth Deepkin and Kharadron Overlords use original concis
 ### Additional AoS faction pilots — 24 December 2026
 
 Initial original study summaries for Fyreslayers, Disciples of Tzeentch, Hedonites of Slaanesh, Maggotkin of Nurgle, Ogor Mawtribes, Sons of Behemat and Helsmiths of Hashut were checked against individually linked Wahapedia AoS 4 community references. The source manifest at `reports/aos-sixth-sources.json` separates factual name/link inventory from reviewed ability coverage; `reports/aos-sixth-expansion.md` records limitations. The remaining index-only entries do not supply inferred abilities. No source prose, lore, images or complete profiles are included by this addition. These references do not establish official verification or a licence to redistribute third-party rules; the existing content-rights qualifications still apply.
+
+### Expanded native AoS abilities — 24 December 2026
+
+The remaining 142 indexed units in the seven additional faction pilots now have original study summaries, bringing that cohort to 184 reviewed unit identities and 423 native cards. The retained individual community snapshots, distinct ability names and factual timing/resource metadata are documented in `reports/aos-sixth-unit-coverage.json`; scope and limitations are in `reports/aos-sixth-expanded-abilities.md`. Separate lores, enhancement tables, unindexed variants, full profiles and points are not inferred by this expansion. Existing source and content-rights qualifications continue to apply.

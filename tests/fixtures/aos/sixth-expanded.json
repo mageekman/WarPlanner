@@ -1,0 +1,107 @@
+[
+  {
+    "faction": "Fyreslayers",
+    "formation": "Warrior Kinband",
+    "guidePhase": "combat",
+    "guideUnit": "Auric Runefather on Magmadroth",
+    "guideAbility": "Raging Inferno",
+    "units": [
+      "Auric Runefather on Magmadroth",
+      "Grombrindal, The White Dwarf",
+      "Grimhold Exile",
+      "Grimwrath Berzerker",
+      "Hearthguard Berzerkers with Flamestrike Poleaxes",
+      "Magmic Battleforge"
+    ]
+  },
+  {
+    "faction": "Disciples of Tzeentch",
+    "formation": "Masters of Fate",
+    "guidePhase": "hero",
+    "guideUnit": "Lord of Change",
+    "guideAbility": "Temporal Manipulation",
+    "units": [
+      "Lord of Change",
+      "Kairos Fateweaver",
+      "Gaunt Summoner",
+      "Blue Horrors and Brimstone Horrors",
+      "Flamers of Tzeentch",
+      "Argent Shard"
+    ]
+  },
+  {
+    "faction": "Hedonites of Slaanesh",
+    "formation": "Invaders",
+    "guidePhase": "hero",
+    "guideUnit": "Shalaxi Helbane",
+    "guideAbility": "Refine Senses",
+    "units": [
+      "Shalaxi Helbane",
+      "Keeper of Secrets",
+      "Glutos Orscollion, Lord of Gluttony",
+      "Contorted Epitome",
+      "Lord of Hubris",
+      "Syll’Esske, the Vengeful Allegiance"
+    ]
+  },
+  {
+    "faction": "Maggotkin of Nurgle",
+    "formation": "Plague Cyst",
+    "guidePhase": "hero",
+    "guideUnit": "Great Unclean One",
+    "guideAbility": "Plague Wind",
+    "units": [
+      "Great Unclean One",
+      "Rotigus",
+      "Festus the Leechlord",
+      "Pox-Wretches",
+      "Cankerborn",
+      "Horticulous Slimux"
+    ]
+  },
+  {
+    "faction": "Ogor Mawtribes",
+    "formation": "Hinterland Hunters",
+    "guidePhase": "hero",
+    "guideUnit": "Redd the Maw, High Slaughtermaster",
+    "guideAbility": "The Maw Opens",
+    "units": [
+      "Redd the Maw, High Slaughtermaster",
+      "Icebrow Hunter",
+      "Frostlord on Stonehorn",
+      "Slaughtermaster",
+      "Mawpit",
+      "Kragnos, the End of Empires"
+    ]
+  },
+  {
+    "faction": "Sons of Behemat",
+    "formation": "Conquering Stomp",
+    "guidePhase": "hero",
+    "guideUnit": "Ma Maegran, Chooser of the Mighty",
+    "guideAbility": "Creepy Cantrips",
+    "units": [
+      "Ma Maegran, Chooser of the Mighty",
+      "King Brodd",
+      "Ancient Ghyrochs",
+      "Rock-hurlers",
+      "Kragnos, the End of Empires",
+      "Warstomper Mega-Gargant"
+    ]
+  },
+  {
+    "faction": "Helsmiths of Hashut",
+    "formation": "Castigation Battery",
+    "guidePhase": "hero",
+    "guideUnit": "Urak Taar, the First Daemonsmith",
+    "guideAbility": "The Curse of Stone",
+    "units": [
+      "Urak Taar, the First Daemonsmith",
+      "Daemonsmith on Infernal Taurus",
+      "Infernal Cohort with Hashutite Spears",
+      "Dominator Engine with Immolation Cannons",
+      "War Despot",
+      "Anointed Sentinels"
+    ]
+  }
+]

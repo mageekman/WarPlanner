@@ -335,8 +335,9 @@
  if(second)Object.assign(unitFactions,second.unitFactions);
  if(order)Object.assign(unitFactions,order.unitFactions);
  const unitSources=Object.fromEntries(index.units.map(u=>[u.faction+':'+u.name,u.sourceUrl]));
+ if(sixth)for(const [alias,canonical] of Object.entries(sixth.aliases||{})){const faction=alias.slice(0,alias.indexOf(':'));unitSources[alias]=unitSources[faction+':'+canonical];}
  // Faction-specific variants (notably Nagash) must not overwrite another army.
- const unitRows=(faction,name)=>Object.hasOwn(sixthUnitRules,faction+':'+name)?sixthUnitRules[faction+':'+name]:sixth?.factions.includes(faction)?null:fifth&&Object.hasOwn(fifth.unitFactions,name)&&fifth.unitFactions[name]===faction?fifthUnitRules[name]:fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
+ const unitRows=(faction,name)=>Object.hasOwn(sixthUnitRules,faction+':'+(sixth?.aliases?.[faction+':'+name]||name))?sixthUnitRules[faction+':'+(sixth?.aliases?.[faction+':'+name]||name)]:sixth?.factions.includes(faction)?null:fifth&&Object.hasOwn(fifth.unitFactions,name)&&fifth.unitFactions[name]===faction?fifthUnitRules[name]:fourth&&Object.hasOwn(fourth.unitFactions,name)&&fourth.unitFactions[name]===faction?fourthUnitRules[name]:final&&Object.hasOwn(final.unitFactions,name)&&final.unitFactions[name].includes(faction)?finalUnitRules[name]:(unitFactions[name]===faction?unitRules[name]:null);
  const slug=s=>s.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'');
  function allCards(army){
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||r.formation===army.battleFormation)).map(r=>({...r,key:r.id}));
