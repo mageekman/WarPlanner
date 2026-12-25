@@ -345,7 +345,7 @@
   const result=rules.filter(r=>(!r.faction||r.faction===army.faction)&&(!r.formation||sameName(r.formation,army.battleFormation))).map(r=>({...r,key:r.id}));
   for(const u of army.units){for(const r of rowsFor(army,u)||[])result.push({...r,key:r.id+':'+u.id,unitId:u.id,unitName:u.name,unitLabel:u.name+(army.units.filter(other=>other.name===u.name).length>1?' '+(army.units.filter(other=>other.name===u.name).findIndex(other=>other.id===u.id)+1):''),abilityName:r.abilityName||unitAbilityNames[r.id]||r.title,...(r.limitScope==='unit'?{limitId:r.id+':'+u.id}:{}),type:r.type==='Core rule'?'Unit ability':r.type,source:(r.source&&r.source!==coreUrl?r.source:null)||unitSources[army.faction+':'+u.name]||index.unit(army.faction,u.name)?.sourceUrl||factionUrls[army.faction]+slug(u.name)});}
   result.push(...(selections?.cards(army)||[]));
-  return result;
+  return result.map(r=>root.WarPlannerAosRuleOverrides?.apply(r,r.faction||army.faction)||r);
  }
  function cards(army,session){return allCards(army).filter(r=>(r.phase===session.phase||(r.phases||[]).includes(session.phase))&&(!r.rounds||r.rounds.includes(session.round))&&(r.owner==='any'||r.owner===session.turn)&&(!r.lastTurn||session.slot===1));}
  // Presentation grouping only: retain each instance's keys and manual-use scope.
@@ -365,6 +365,12 @@
  function restore(value){if(!value||value.version!==version||(!isCoreArmy(value.army)&&!Object.hasOwn(factionUrls,value.army?.faction))||value.army.gameSystem!=='aos'||!Array.isArray(value.army.units)||(!isCoreArmy(value.army)&&!value.army.units.length)||value.army.units.length>200||!phases.some(p=>p.id===value.phase)||!Number.isInteger(value.round)||value.round<1||value.round>100||!['you','opponent'].includes(value.turn)||![0,1].includes(value.slot)||![null,'you','opponent'].includes(value.first)||!value.reviewed||typeof value.reviewed!=='object'||Array.isArray(value.reviewed)||!value.used||typeof value.used!=='object'||Array.isArray(value.used)||!Array.isArray(value.history)||value.history.length>150||value.history.some(h=>!h||!phases.some(p=>p.id===h.phase)||!['you','opponent'].includes(h.turn)||![0,1].includes(h.slot)||![null,'you','opponent'].includes(h.first)||!Number.isInteger(h.round)||h.round<1)||value.army.units.some(u=>!u||typeof u.id!=='string'||typeof u.name!=='string'))return null;if(isCoreArmy(value.army)&&value.mode!=='learn')return null;return {...value,mode:value.mode==='learn'?'learn':'quick'};}
  const ruleCategories={'Core rule':'core','Core reference':'core',Command:'core-stratagem','Army ability':'army','Formation ability':'army','Army selection':'army','Unit ability':'ability',Spell:'ability',Prayer:'ability','Army command':'stratagem',Enhancement:'enhancement'};
  const ruleCategory=rule=>Object.hasOwn(ruleCategories,rule.type)?ruleCategories[rule.type]:'core';
- const api={isCoreArmy,newCoreArmy,coreListId,ruleCategory,version,phases,coreUrl,factionUrls,rules,unitRules,allCards,cards,groupCards,references,coverage,snapshot,create,next,back,scope,usageKey,toggleUse,restore};
+ function workshopRows(){
+  const result=rules.map(r=>({...r,faction:r.faction||'Core rules'}));
+  for(const u of index.units){for(const r of unitRows(u.faction,u.name)||[])result.push({...r,faction:u.faction,unitName:u.name,title:r.abilityName||unitAbilityNames[r.id]||r.title,type:r.type==='Core rule'?'Unit ability':r.type,source:(r.source&&r.source!==coreUrl?r.source:null)||u.sourceUrl||factionUrls[u.faction]});}
+  for(const faction of index.factions)result.push(...(selections?.studyCards(faction)||[]).map(r=>({...r,faction})));
+  return [...new Map(result.map(r=>{const workshopKey=JSON.stringify([r.faction,r.unitName||'',r.id]);return [workshopKey,{...r,workshopKey}];})).values()];
+ }
+ const api={workshopRows,isCoreArmy,newCoreArmy,coreListId,ruleCategory,version,phases,coreUrl,factionUrls,rules,unitRules,allCards,cards,groupCards,references,coverage,snapshot,create,next,back,scope,usageKey,toggleUse,restore};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WarPlannerAosGuideCore=api;
 })(typeof window!=='undefined'?window:globalThis);

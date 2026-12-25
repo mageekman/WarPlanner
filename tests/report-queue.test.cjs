@@ -4,7 +4,7 @@ const report=(id,status='pending')=>({id,status,entity_name:'Report '+id,issue_t
 function harness(reports){
  const listeners={},calls=[],saved={entry:{key:'rule:example',revision:2}},service={isAdmin:true,records:[],async listReports(status){calls.push(['list',status]);return structuredClone(reports);},async reload(){calls.push(['reload']);},async reviewReport(r,decision,proposal,mode,reply){calls.push(['review',r.id,decision,mode,reply]);r=reports.find(x=>x.id===r.id);r.status=({approve:'approved',reject:'rejected',backlog:'backlogged',submit:'pending',resolve:'approved'})[decision];return {...saved,report:structuredClone(r)};}};
  const document={hidden:false,querySelectorAll:()=>[],querySelector:()=>null,addEventListener:(name,handler)=>(listeners[name]??=[]).push(handler)};
- const window={WarPlannerRuleReports:{types:{summary:'Rules Summary'},windows:{},directReviewReason:()=>'',proposal:()=>({key:'rule:example'})},WarPlannerContent:{apply:()=>calls.push(['apply'])},WarPlannerAdminPage:{openReport:()=>true,discardReport(){}},refreshWarPlannerContent(){},addEventListener(){}};
+ const window={LYR_ADMIN_WORKSPACE:true,WarPlannerRuleReports:{types:{summary:'Rules Summary'},windows:{},directReviewReason:()=>'',proposal:()=>({key:'rule:example'})},WarPlannerContent:{apply:()=>calls.push(['apply'])},WarPlannerAdminPage:{openReport:()=>true,discardReport(){}},refreshWarPlannerContent(){},addEventListener(){}};
  vm.runInNewContext(code,{window,document,setInterval:()=>1,clearInterval(){},structuredClone,Date,Map,WeakMap});
  const ui=window.WarPlannerReports;ui.setService(service);
  async function click(action,id){for(const handler of listeners.click||[])await handler({target:{closest:()=>({dataset:{reportAction:action,reportId:id}})}});}

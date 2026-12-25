@@ -88,6 +88,7 @@
     await window.WarPlannerRuntimeCache?.remove('runtime-v1:'+config.supabaseUrl+':'+user.id).catch(()=>{});
     report('Your account has been deleted.');
    }}),identity.user);
+   window.WarPlannerAosRuleOverrides?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
    window.WarPlannerAosLists?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
    window.WarPlannerAosGuide?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
    window.WarPlannerAosPracticePage?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
