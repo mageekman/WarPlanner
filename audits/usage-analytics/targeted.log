@@ -1,0 +1,12 @@
+✔ tests/admin-dashboard.test.cjs (2282.746491ms)
+✔ tests/app-loader.test.cjs (174.23637ms)
+✔ tests/navigation.test.cjs (407.262124ms)
+✔ tests/usage-analytics.test.cjs (234.315473ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3148.348629

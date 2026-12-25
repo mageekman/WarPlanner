@@ -93,6 +93,8 @@
    window.WarPlannerAosGuide?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
    window.WarPlannerAosPracticePage?.setAccount({userId:identity.user.id,isAdmin:request.content?.isAdmin===true,canAccessAos:request.beta?.canAccess===true});
    window.setWarPlannerAccount?.(identity.user,lists,request.service,idMap,request.content,request.personal,request.beta);
+   window.LyrUsage?.setAccount({client,userId:identity.user.id,isAdmin:request.content?.isAdmin===true});
+   window.recordWarPlannerUsagePage?.();
    report('');
    clearConfirmation();accountId=identity.user.id;showView('app');finishLinkReturn();startupTiming('apply-and-render',stageStart);startupTiming('total',totalStart);
   }catch(error){request.beta?.dispose();request.personal?.dispose();request.service?.dispose();request.content?.dispose();if(current()){accountId=null;window.WarPlannerAccount?.setService(null);window.clearWarPlannerAccount?.();showView('entry');report(error.message||'Could not load your study space. Please reload and try again.');}}

@@ -988,3 +988,5 @@ html[data-game-system="aos"] .home-action-icon{background:#3c3528;border-color:#
 .home-action-wh40k:not(:disabled):hover {border-color:#8cd5bd;background:#203c37;}
 .home-action-wh40k:focus-visible {outline-color:#8cd5bd;}
 .home-action-wh40k:disabled {opacity:.65;cursor:wait;}
+
+.usage-privacy-choice{display:flex;align-items:start;gap:12px}.usage-privacy-choice input{width:auto!important;flex-shrink:0;margin-top:3px}

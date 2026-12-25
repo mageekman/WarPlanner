@@ -68,9 +68,9 @@
   const button=event.target.closest?.('[data-aos-guide-action],[data-aos-guide-use],[data-aos-guide-phase],[data-aos-guide-turn]');if(!button||!allowed||document.documentElement.dataset.gameSystem!=='aos')return;
   error='';const openUnits=button.dataset.aosGuideUse?[...document.querySelectorAll('.aos-unit-group')].filter(n=>n.querySelector(':scope > details')?.open).map(n=>[n.dataset.aosUnitGroup,n.dataset.aosUnitWindow]):[];const list=currentList(),s=list&&sessions[selectedId],action=button.dataset.aosGuideAction;
   try{
-   if(action==='learn-core'){setupMode='learn';selectedId=C.coreListId;sessions[selectedId]||=C.create(C.newCoreArmy(),'learn');}
+   if(action==='learn-core'){setupMode='learn';selectedId=C.coreListId;if(!sessions[selectedId]){sessions[selectedId]=C.create(C.newCoreArmy(),'learn');root.LyrUsage?.track('aos','guide_start');}}
    else if(action==='retry'){void root.WarPlannerAosLists?.load(true);}
-   else if(action==='start'&&list){sessions[selectedId]=C.create(list.army,setupMode);}
+   else if(action==='start'&&list){sessions[selectedId]=C.create(list.army,setupMode);root.LyrUsage?.track('aos','guide_start');}
    else if(action==='choose'){selectedId=null;}
    else if(s){
     if(action==='reset'){if(!root.confirm('Reset this AoS guide? Its review marks and recorded uses will be cleared. Your saved list stays unchanged.'))return;setupMode=s.mode==='learn'?'learn':'quick';delete sessions[selectedId];}
