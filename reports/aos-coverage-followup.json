@@ -1,0 +1,3559 @@
+{
+  "checkedOn": "2026-12-25",
+  "published": true,
+  "newIndexedIdentities": 320,
+  "newNativeCards": 643,
+  "newOptionalLegends": 118,
+  "indexedIdentities": 986,
+  "profileReferences": 917,
+  "newUniversalLores": [
+    "Forbidden Power",
+    "Morbid Conjuration",
+    "Twilit Sorceries"
+  ],
+  "partialLoresCompleted": 18,
+  "factionManifestationWarscrolls": 54,
+  "databaseMigration": "supabase/migrations/20261225135754_aos_khazalite_holds_coverage.sql",
+  "productionDatabaseApplied": true,
+  "otherReferences": [
+    {
+      "name": "Scourge of Ghyran Saurus Oldblood on Carnosaur",
+      "faction": "Seraphon",
+      "reference": "https://wahapedia.ru/aos4/factions/seraphon/Scourge-of-Ghyran-Saurus-Oldblood-on-Carnosaur",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "The Jaws of Itzl",
+      "faction": "Seraphon",
+      "reference": "https://wahapedia.ru/aos4/factions/seraphon/The-Jaws-of-Itzl",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Jaws of Itzl",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "The Starblood Stalkers",
+      "faction": "Seraphon",
+      "reference": "https://wahapedia.ru/aos4/factions/seraphon/The-Starblood-Stalkers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Starblood Stalkers",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Dais Arcanum",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Dais-Arcanum",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Celestian Vortex",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Celestian-Vortex",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Everblaze Comet",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Everblaze-Comet",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Hamilcar Bear-Eater",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Hamilcar-Bear-Eater",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Iridan the Witness",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Scourge-of-Ghyran-Iridan-the-Witness",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Stormcast Eternals Hero",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormcast-Eternals-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Stormreach Portal",
+      "faction": "Stormcast Eternals",
+      "reference": "https://wahapedia.ru/aos4/factions/stormcast-eternals/Stormreach-Portal",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Stormreach Portal",
+        "legends": false,
+        "profileSource": null
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Athol Khul",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Athol-Khul",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Darkfire Daemonrift",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Darkfire-Daemonrift",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Eightfold Doom-Sigil",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Eightfold-Doom-Sigil",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Godmarked Ascendant",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Godmarked-Ascendant",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Realmscourge Rupture",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Realmscourge-Rupture",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Abraxia, Spear of the Everchosen",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Scourge-of-Ghyran-Abraxia-Spear-of-the-Everchosen",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Slaves to Darkness Hero",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/Slaves-to-Darkness-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Curse-Steel Battery",
+      "faction": "Slaves to Darkness",
+      "reference": "https://wahapedia.ru/aos4/factions/slaves-to-darkness/The-Curse-Steel-Battery",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Bloodseeker Palanquin",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Bloodseeker-Palanquin",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Bloodseeker Palanquin",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Cado Ezechiar, The Hollow King",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Cado-Ezechiar-The-Hollow-King",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Cado Ezechiar, the Hollow King",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Gorslav the Gravekeeper",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Gorslav-the-Gravekeeper",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Gorslav the Gravekeeper",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Hand of Nagash",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Hand-of-Nagash",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Kosargi Nightguard",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Kosargi-Nightguard",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Kosargi Nightguard",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Sanguine Swarm",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Sanguine-Swarm",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Corpse Cart",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Scourge-of-Ghyran-Corpse-Cart",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Sekhar, Fang of Nulahmia",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Scourge-of-Ghyran-Sekhar-Fang-of-Nulahmia",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Terrorgheist",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Terrorgheist",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Terrorgheist",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "The Crimson Court",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/The-Crimson-Court",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Crimson Court",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "The Exiled Dead",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/The-Exiled-Dead",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Exiled Dead",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "The Sepulchral Guard",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/The-Sepulchral-Guard",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Sepulchral Guard",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "The Sons of Velmorn",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/The-Sons-of-Velmorn",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Sons of Velmorn",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Torgillius the Chamberlain",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Torgillius-the-Chamberlain",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Torgillius the Chamberlain",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Unholy Reliquary",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Unholy-Reliquary",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Vampire Lord on Zombie Dragon",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vampire-Lord-on-Zombie-Dragon",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Vampire Lord on Zombie Dragon",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Vargskyr",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vargskyr",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Vargskyr",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Vyrkos Blood-born",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Vyrkos-Blood-born",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Vyrkos Blood-born",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Watch Captain Halgrim",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Watch-Captain-Halgrim",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Watch Captain Halgrim",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Wight King on Skeleton Steed",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Wight-King-on-Skeleton-Steed",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Wight King on Skeletal Steed",
+        "legends": false,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=47"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Zondara\u2019s Gravebreakers",
+      "faction": "Soulblight Gravelords",
+      "reference": "https://wahapedia.ru/aos4/factions/soulblight-gravelords/Zondara-s-Gravebreakers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Zondara\u2019s Gravebreakers",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=72"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Grot Hero",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Grot-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Malevolent Moon",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Malevolent-Moon",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Mork\u2019s Mighty Mushroom",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Mork-s-Mighty-Mushroom",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Loonsmasha Fanatics",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Scourge-of-Ghyran-Loonsmasha-Fanatics",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Sporesplatta Fanatics",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Scourge-of-Ghyran-Sporesplatta-Fanatics",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scrapskuttle\u2019s Arachnacauldron",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Scrapskuttle-s-Arachnacauldron",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scuttletide",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Scuttletide",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Troggoth Hero",
+      "faction": "Gloomspite Gitz",
+      "reference": "https://wahapedia.ru/aos4/factions/gloomspite-gitz/Troggoth-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Bren Tylis, the Renegade Saint",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Bren-Tylis-the-Renegade-Saint",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Drasher Vorn, the Rampaging Beast",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Drasher-Vorn-the-Rampaging-Beast",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Drolf Ironhead, the Grizzled Explorer",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Drolf-Ironhead-the-Grizzled-Explorer",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Edmark Valoran, the Manticore Knight",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Edmark-Valoran-the-Manticore-Knight",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Grombrindal, The White Dwarf",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Grombrindal-The-White-Dwarf",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Inara Sion, the Cleansing Blade",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Inara-Sion-the-Cleansing-Blade",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Jacobus Vyne, the Jade Wizard",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Jacobus-Vyne-the-Jade-Wizard",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Freeguild Cavaliers",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Scourge-of-Ghyran-Freeguild-Cavaliers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Pontifex Zenestra",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Scourge-of-Ghyran-Pontifex-Zenestra",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Wisper",
+      "faction": "Cities of Sigmar",
+      "reference": "https://wahapedia.ru/aos4/factions/cities-of-sigmar/Wisper",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Gladewyrm",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Gladewyrm",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Kurnoth\u2019s Heralds",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Kurnoth-s-Heralds",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Kurnoth\u2019s Heralds",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Scourge of Ghyran Drycha Hamadreth",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Scourge-of-Ghyran-Drycha-Hamadreth",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Revenant Seekers",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Scourge-of-Ghyran-Revenant-Seekers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Skaeth\u2019s Wild Hunt",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Skaeth-s-Wild-Hunt",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Skaeth\u2019s Wild Hunt",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Spiteswarm Hive",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Spiteswarm-Hive",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Vengeful Skullroot",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Vengeful-Skullroot",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Ylthari\u2019s Guardians",
+      "faction": "Sylvaneth",
+      "reference": "https://wahapedia.ru/aos4/factions/sylvaneth/Ylthari-s-Guardians",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Ylthari\u2019s Guardians",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Hyshian Twinstones",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Hyshian-Twinstones",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Myari\u2019s Purifiers",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Myari-s-Purifiers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Myari\u2019s Purifiers",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Rune of Petrification",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Rune-of-Petrification",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Sanctum of Amyntok",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Sanctum-of-Amyntok",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran The Light of Eltharion",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scourge-of-Ghyran-The-Light-of-Eltharion",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Vanari Bannerblade",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Scourge-of-Ghyran-Vanari-Bannerblade",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Thyrielle\u2019s Zephyrites",
+      "faction": "Lumineth Realm-lords",
+      "reference": "https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Thyrielle-s-Zephyrites-1",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Thyrielle\u2019s Zephyrites",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Bell of Doom",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Bell-of-Doom",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Plague Censer Bearer",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Plague-Censer-Bearer",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Plague Censer Bearers",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=70"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Scourge of Ghyran Brood Terror",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Scourge-of-Ghyran-Brood-Terror",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Grey Seer on Screaming Bell",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Scourge-of-Ghyran-Grey-Seer-on-Screaming-Bell",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Skabbik\u2019s Plaguepack",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Skabbik-s-Plaguepack",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Skabbik\u2019s Plaguepack",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=70"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Skittershank\u2019s Clawpack",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Skittershank-s-Clawpack",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Skittershank\u2019s Clawpack",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=70"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Spiteclaw\u2019s Swarm",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Spiteclaw-s-Swarm",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Spiteclaw\u2019s Swarm",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=70"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Vermintide",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Vermintide",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Warp Lightning Vortex",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Warp-Lightning-Vortex",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Zikkit\u2019s Tunnelpack",
+      "faction": "Skaven",
+      "reference": "https://wahapedia.ru/aos4/factions/skaven/Zikkit-s-Tunnelpack",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Zikkit\u2019s Tunnelpack",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=70"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Mortalis Terminexus",
+      "faction": "Nighthaunt",
+      "reference": "https://wahapedia.ru/aos4/factions/nighthaunt/Mortalis-Terminexus",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Nighthaunt Hero",
+      "faction": "Nighthaunt",
+      "reference": "https://wahapedia.ru/aos4/factions/nighthaunt/Nighthaunt-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Black Coach",
+      "faction": "Nighthaunt",
+      "reference": "https://wahapedia.ru/aos4/factions/nighthaunt/Scourge-of-Ghyran-Black-Coach",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Kurdoss Valentian, the Craven King",
+      "faction": "Nighthaunt",
+      "reference": "https://wahapedia.ru/aos4/factions/nighthaunt/Scourge-of-Ghyran-Kurdoss-Valentian-the-Craven-King",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Shyish Reaper",
+      "faction": "Nighthaunt",
+      "reference": "https://wahapedia.ru/aos4/factions/nighthaunt/Shyish-Reaper",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Vault of Souls",
+      "faction": "Nighthaunt",
+      "reference": "https://wahapedia.ru/aos4/factions/nighthaunt/Vault-of-Souls",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Foot of Gork",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Foot-of-Gork",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Gork-Roara",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Gork-Roara",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Ironskull\u2019s Boyz",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Ironskull-s-Boyz",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Ironskull\u2019s Boyz",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=74"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Morgok\u2019s Krushas",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Morgok-s-Krushas",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Morgok\u2019s Krushas",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=74"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Morkspit Marsh",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Morkspit-Marsh",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Gore-gruntas",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Scourge-of-Ghyran-Gore-gruntas",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Weirdbrute Wrekkaz",
+      "faction": "Ironjawz",
+      "reference": "https://wahapedia.ru/aos4/factions/ironjawz/Scourge-of-Ghyran-Weirdbrute-Wrekkaz",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Da Kunnin\u2019 Krew",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Da-Kunnin-Krew",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Da Kunnin\u2019 Krew",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=74"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Daggok\u2019s Stab-ladz",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Daggok-s-Stab-ladz",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Daggok\u2019s Stab-ladz",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=74"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Foot of Gork",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Foot-of-Gork",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Gork-Roara",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Gork-Roara",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Morkspit Marsh",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Morkspit-Marsh",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Killaboss on Great Gnashtoof",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Scourge-of-Ghyran-Killaboss-on-Great-Gnashtoof",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Swampboss Skumdrekk",
+      "faction": "Kruleboyz",
+      "reference": "https://wahapedia.ru/aos4/factions/kruleboyz/Scourge-of-Ghyran-Swampboss-Skumdrekk",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Bone-tithe Shrieker",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Bone-tithe-Shrieker",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Kainan\u2019s Reapers",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Kainan-s-Reapers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Kainan\u2019s Reapers",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=71"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Nightmare Predator",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Nightmare-Predator",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Mortek Guard",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Scourge-of-Ghyran-Mortek-Guard",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Mortisan Boneshaper",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Scourge-of-Ghyran-Mortisan-Boneshaper",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Sinister Nullifier",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Sinister-Nullifier-1",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Soulstealer Carrion",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Soulstealer-Carrion",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Thanatek\u2019s Tithe",
+      "faction": "Ossiarch Bonereapers",
+      "reference": "https://wahapedia.ru/aos4/factions/ossiarch-bonereapers/Thanatek-s-Tithe",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Thanatek\u2019s Tithe",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=71"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Cadaverous Barricade",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Cadaverous-Barricade",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Chalice of Ushoran",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Chalice-of-Ushoran",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Corpsemare Stampede",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Corpsemare-Stampede",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Flesh-eater Courts Hero",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Flesh-eater-Courts-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Abhorrant Ghoul King",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Scourge-of-Ghyran-Abhorrant-Ghoul-King",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Abhorrant Gorewarden",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/Scourge-of-Ghyran-Abhorrant-Gorewarden",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "The Grymwatch",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/The-Grymwatch",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Grymwatch",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=71"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "The Skinnerkin",
+      "faction": "Flesh-eater Courts",
+      "reference": "https://wahapedia.ru/aos4/factions/flesh-eater-courts/The-Skinnerkin",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Skinnerkin",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=71"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Bleeding Icon",
+      "faction": "Blades of Khorne",
+      "reference": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Bleeding-Icon",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Hexgorger Skulls",
+      "faction": "Blades of Khorne",
+      "reference": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Hexgorger-Skulls",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Bloodcrushers",
+      "faction": "Blades of Khorne",
+      "reference": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Scourge-of-Ghyran-Bloodcrushers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Mighty Lord of Khorne",
+      "faction": "Blades of Khorne",
+      "reference": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Scourge-of-Ghyran-Mighty-Lord-of-Khorne",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Wrath-Axe",
+      "faction": "Blades of Khorne",
+      "reference": "https://wahapedia.ru/aos4/factions/blades-of-khorne/Wrath-Axe",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Avatar of Khaine",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Avatar-of-Khaine",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Bladewind",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Bladewind",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Bloodwrack Viper",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Bloodwrack-Viper",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Daughters of Khaine Hero",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Daughters-of-Khaine-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Gryselle\u2019s Arenai",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Gryselle-s-Arenai",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Gryselle\u2019s Arenai",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Heart of Fury",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Heart-of-Fury",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Knives of the Crone",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Knives-of-the-Crone",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Knives of the Crone",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Morgwaeth\u2019s Blade-coven",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Morgwaeth-s-Blade-coven",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Morgwaeth\u2019s Blade-coven",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Scourge of Ghyran Bloodwrack Shrine",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Scourge-of-Ghyran-Bloodwrack-Shrine",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Krethusa the Croneseer",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/Scourge-of-Ghyran-Krethusa-the-Croneseer",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "The Shadeborn",
+      "faction": "Daughters of Khaine",
+      "reference": "https://wahapedia.ru/aos4/factions/daughters-of-khaine/The-Shadeborn",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Shadeborn",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Abyssal Tendril",
+      "faction": "Idoneth Deepkin",
+      "reference": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Abyssal-Tendril",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Cyreni\u2019s Razors",
+      "faction": "Idoneth Deepkin",
+      "reference": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Cyreni-s-Razors",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Cyreni\u2019s Razors",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Elathain\u2019s Soulraid",
+      "faction": "Idoneth Deepkin",
+      "reference": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Elathain-s-Soulraid",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Elathain\u2019s Soulraid",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Incarnate of the Deep",
+      "faction": "Idoneth Deepkin",
+      "reference": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Incarnate-of-the-Deep",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Akhelian Thrallmaster",
+      "faction": "Idoneth Deepkin",
+      "reference": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Scourge-of-Ghyran-Akhelian-Thrallmaster",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Namarti Thralls",
+      "faction": "Idoneth Deepkin",
+      "reference": "https://wahapedia.ru/aos4/factions/idoneth-deepkin/Scourge-of-Ghyran-Namarti-Thralls",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Auto-Endrin",
+      "faction": "Kharadron Overlords",
+      "reference": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Auto-Endrin",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Codewright",
+      "faction": "Kharadron Overlords",
+      "reference": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Scourge-of-Ghyran-Codewright",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Grundstok Gunhauler",
+      "faction": "Kharadron Overlords",
+      "reference": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Scourge-of-Ghyran-Grundstok-Gunhauler",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Thundrik\u2019s Profiteers",
+      "faction": "Kharadron Overlords",
+      "reference": "https://wahapedia.ru/aos4/factions/kharadron-overlords/Thundrik-s-Profiteers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Thundrik\u2019s Profiteers",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Molten Infernoth",
+      "faction": "Fyreslayers",
+      "reference": "https://wahapedia.ru/aos4/factions/fyreslayers/Molten-Infernoth",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Runic Fyrewall",
+      "faction": "Fyreslayers",
+      "reference": "https://wahapedia.ru/aos4/factions/fyreslayers/Runic-Fyrewall",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Aqshy Vulkyn Flameseekers",
+      "faction": "Fyreslayers",
+      "reference": "https://wahapedia.ru/aos4/factions/fyreslayers/Scourge-of-Aqshy-Vulkyn-Flameseekers",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Auric Runeson on Magmadroth",
+      "faction": "Fyreslayers",
+      "reference": "https://wahapedia.ru/aos4/factions/fyreslayers/Scourge-of-Ghyran-Auric-Runeson-on-Magmadroth",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "The Chosen Axes",
+      "faction": "Fyreslayers",
+      "reference": "https://wahapedia.ru/aos4/factions/fyreslayers/The-Chosen-Axes",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Chosen Axes",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=65"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Zharrgron Flame-spitter",
+      "faction": "Fyreslayers",
+      "reference": "https://wahapedia.ru/aos4/factions/fyreslayers/Zharrgron-Flame-spitter",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Burning Sigil of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Burning-Sigil-of-Tzeentch",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Daemonic Simulacrum",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Daemonic-Simulacrum",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Disciples of Tzeentch Hero",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Disciples-of-Tzeentch-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Ephilim\u2019s Pandaemonium",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Ephilim-s-Pandaemonium",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Ephilim\u2019s Pandaemonium",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=68"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Eyes of the Nine",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Eyes-of-the-Nine",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Eyes of the Nine",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=68"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Mask of The Deceiver",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Mask-of-The-Deceiver-1",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Kairic Acolytes",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Scourge-of-Ghyran-Kairic-Acolytes",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Ogroid Thaumaturge",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Scourge-of-Ghyran-Ogroid-Thaumaturge",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Tome of Eyes",
+      "faction": "Disciples of Tzeentch",
+      "reference": "https://wahapedia.ru/aos4/factions/disciples-of-tzeentch/Tome-of-Eyes",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Dreadful Visage",
+      "faction": "Hedonites of Slaanesh",
+      "reference": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Dreadful-Visage",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Mesmerising Mirror",
+      "faction": "Hedonites of Slaanesh",
+      "reference": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Mesmerising-Mirror",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Aqshy Infernal Enrapturess, Herald of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "reference": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Scourge-of-Aqshy-Infernal-Enrapturess-Herald-of-Slaanesh",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Scourge of Aqshy Infernal Enrapturess",
+        "legends": false,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=30"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Scourge of Ghyran Slaangor Fiendbloods",
+      "faction": "Hedonites of Slaanesh",
+      "reference": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Scourge-of-Ghyran-Slaangor-Fiendbloods",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Syll\u2019Esske, the Vengeful Allegiance",
+      "faction": "Hedonites of Slaanesh",
+      "reference": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Scourge-of-Ghyran-Syll-Esske-the-Vengeful-Allegiance",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Wheels of Excruciation",
+      "faction": "Hedonites of Slaanesh",
+      "reference": "https://wahapedia.ru/aos4/factions/hedonites-of-slaanesh/Wheels-of-Excruciation",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Grandfather\u2019s Gardeners",
+      "faction": "Maggotkin of Nurgle",
+      "reference": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Grandfather-s-Gardeners",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Grandfather\u2019s Gardeners",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=69"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Scourge of Ghyran Rotigus",
+      "faction": "Maggotkin of Nurgle",
+      "reference": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/Scourge-of-Ghyran-Rotigus",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "The Wurmspat",
+      "faction": "Maggotkin of Nurgle",
+      "reference": "https://wahapedia.ru/aos4/factions/maggotkin-of-nurgle/The-Wurmspat",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Wurmspat",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=69"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Gorlok Blackpowder",
+      "faction": "Ogor Mawtribes",
+      "reference": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Gorlok-Blackpowder",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Gorlok Blackpowder",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=74"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Hrothgorn Mantrapper",
+      "faction": "Ogor Mawtribes",
+      "reference": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Hrothgorn-Mantrapper",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "Hrothgorn Mantrapper",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=74"
+      },
+      "classification": "recognised-name-or-alias"
+    },
+    {
+      "name": "Scourge of Ghyran Gnoblar Scraplauncher",
+      "faction": "Ogor Mawtribes",
+      "reference": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Scourge-of-Ghyran-Gnoblar-Scraplauncher",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Ironblaster",
+      "faction": "Ogor Mawtribes",
+      "reference": "https://wahapedia.ru/aos4/factions/ogor-mawtribes/Scourge-of-Ghyran-Ironblaster",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Kraken-eater Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "reference": "https://wahapedia.ru/aos4/factions/sons-of-behemat/Scourge-of-Ghyran-Kraken-eater-Mega-Gargant",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Helsmiths of Hashut Hero",
+      "faction": "Helsmiths of Hashut",
+      "reference": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Helsmiths-of-Hashut-Hero",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran Infernal Cohort with Hashutite Blades",
+      "faction": "Helsmiths of Hashut",
+      "reference": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Scourge-of-Ghyran-Infernal-Cohort-with-Hashutite-Blades",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "Scourge of Ghyran War Despot",
+      "faction": "Helsmiths of Hashut",
+      "reference": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/Scourge-of-Ghyran-War-Despot",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": null,
+      "classification": "unconfirmed-reference"
+    },
+    {
+      "name": "The Blood of the Bull",
+      "faction": "Helsmiths of Hashut",
+      "reference": "https://wahapedia.ru/aos4/factions/helsmiths-of-hashut/The-Blood-of-the-Bull",
+      "originalStatus": "not-located-in-profile-columns",
+      "currentMatch": {
+        "name": "The Blood of the Bull",
+        "legends": true,
+        "profileSource": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=69"
+      },
+      "classification": "recognised-name-or-alias"
+    }
+  ],
+  "unmatchedProfiles": [],
+  "regimentsRecognised": 78,
+  "regimentsWithReviewedAdditionalRules": [
+    "Thengin\u2019s Grudgesettlers",
+    "Fjori\u2019s Flamebearers",
+    "Fjori\u2019s Vengeance",
+    "Gotrek Gurnisson",
+    "The Horns of Quetzl",
+    "The Beacon of Zhanuax",
+    "Big Drogg Fort-kicker",
+    "Bundo Whalebiter",
+    "One-eyed Grunnock",
+    "Enforcers of the Tithe",
+    "Exile Scavengers",
+    "Goroan Scions",
+    "Krong the Club",
+    "Nurgle\u2019s Gift",
+    "Snerk\u2019s Trogg-Fer-Hire",
+    "Squires of the Everchosen",
+    "The Lost-Song Spirits",
+    "Bloodthirsty Shiver",
+    "Cogfort Raiders",
+    "Dawnrider Lance",
+    "Drekki\u2019s Privateers",
+    "Drycha\u2019s Talons",
+    "Elthwin\u2019s Thorns",
+    "Khinerai Death Flight",
+    "Namarti Shore Raid",
+    "Norgrimm\u2019s Rune Throng",
+    "Reinholt\u2019s Sharpshooters",
+    "Rogue Engine",
+    "Saviours of Cinderfall",
+    "Sigil Convocation",
+    "Sky-port Profiteers",
+    "The Blacktalons",
+    "The Crimson Lash",
+    "The Horizon Seekers",
+    "The Twisted Branch",
+    "Valnir\u2019s Stormwing",
+    "Ven Denst\u2019s Hounds",
+    "Brand\u2019s Oathbound",
+    "Diseased Revellers",
+    "Godmarked Ascendant",
+    "Hargax\u2019s Pit-beasts",
+    "Krittok\u2019s Clawpack",
+    "Lord Skaldior\u2019s Chosen",
+    "Mask of the Deceiver",
+    "Phulgoth\u2019s Shudderhood",
+    "Seeker of the Dread Dirge",
+    "Seekers of Silver",
+    "The Coven of Thryx",
+    "The Curse-Steel Battery",
+    "The Exiled One",
+    "The Pustules",
+    "The Red Revelation",
+    "Volt-Klaw\u2019s Enginecoven",
+    "Mist-clad Revellers",
+    "The Accursed Reflection",
+    "Blades of the Hollow King",
+    "Casket of Resurrections",
+    "Craventhrone Executioners",
+    "Heralds of the Bone-tithe",
+    "Jerrion\u2019s Delegation",
+    "Karahtet\u2019s Siege Breaker",
+    "Neferata\u2019s Royal Echelon",
+    "The Beast of Castle Sternieste",
+    "The Horror of Hallow\u2019s Watch",
+    "The Liche\u2019s Hand",
+    "The Scarlet Jury",
+    "The Scions of the Necropolis",
+    "The Sorrowmourn Choir",
+    "The Sternieste Garrison",
+    "The Summerking\u2019s Entourage",
+    "Veremord\u2019s Shamblers",
+    "Big Grikk\u2019s Kruleshots",
+    "Braggit\u2019s Bottle-snatchaz",
+    "Da Hurtlin\u2019 Hogz",
+    "Da Kountin\u2019 Krew",
+    "Odo Godswallow",
+    "Skulkrik\u2019s Loonladz",
+    "The Shinestealaz"
+  ],
+  "regimentsAwaitingAdditionalRules": [],
+  "factions": [
+    {
+      "faction": "Seraphon",
+      "additions": [
+        {
+          "name": "Blessed Tetaxi, Prophet of Tepok",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Ripperdactyl Chief",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Terradon Chief",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Saurus Scar-Veteran on Aggradon",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Saurus Scar-Veteran",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Sunblood Pack",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Slann Starmaster",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Stegadon Chief",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Ripperdactyl Riders (2 models)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Terradon Riders (2 models)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Shadowstrike Starhost",
+          "represented": true,
+          "held": true
+        },
+        {
+          "name": "Thunderquake Starhost",
+          "represented": true,
+          "held": true
+        },
+        {
+          "name": "Reptilian Cunning",
+          "represented": true,
+          "held": true
+        },
+        {
+          "name": "Beastmaster",
+          "represented": true,
+          "held": true
+        },
+        {
+          "name": "Titanic Slam",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Chameleonic Camouflage",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Armour Cruncher",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    },
+    {
+      "faction": "Stormcast Eternals",
+      "additions": [
+        {
+          "name": "Knight-Judicator with Gryph Hounds",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Stormcoven",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Lord-Aquilor",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Lord-Celestant on Dracoth",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Vandus Hammerhand",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Concussors",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Concussors (1 model)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Desolators",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Desolators (1 model)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Fulminators",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Fulminators (1 model)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Tempestors",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dracothian Guard Tempestors (1 model)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Stormstrike Palladors",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Vanguard-Palladors with Shock Handaxes",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Vanguard-Palladors with Starstrike Javelins",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Stormstrike Palladors",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Tornus the Redeemed",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Lord-Vigilant on Morrgryph",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Iridan the Witness",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Neave Blacktalon",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Aetherwings",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gardus Steel Soul",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Stormstrike Chariot",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Neave\u2019s Companions",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Stormdrake Guard (1 model)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Drakesworn Templar",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Lord-Celestant on Stardrake",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Lorai, Child of the Abyss",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gryph-hounds",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Uncaged Lightning",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Veterans of Amberstone Watch",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Pyrotechnic Souls",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Stormreach Portal",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of the Storm"
+      ]
+    },
+    {
+      "faction": "Slaves to Darkness",
+      "additions": [
+        {
+          "name": "Beasts of Nurgle",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Bloodcrushers",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Bloodletters",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Centaurion Marshal",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Chaos Spawn",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Darkoath Savagers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Fiends",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Flamers of Tzeentch",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Gaunt Summoner on Disc of Tzeentch",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gunnar Brand",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Hellflayer",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Plaguebearers",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Raptoryx",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Chaos Lord on Karkadrak",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Chaos Warriors",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Screamers of Tzeentch",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Only for the Legion of the First Prince army context. Its replacement army rules are not yet reviewed."
+        },
+        {
+          "name": "Singri Brand",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "The Oathsworn Kin",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Brand of Unbreakable Bonds",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Brand of Apoplexy",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Brand of the Unaligned",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Dread Banner",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Banner of Rage",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Blasted Standard",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Eroding Icon",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Banner of Screaming Flesh",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Malevolence"
+      ]
+    },
+    {
+      "faction": "Soulblight Gravelords",
+      "additions": [
+        {
+          "name": "Belladamma Volga, First of the Vyrkos",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Blades of the Hollow King",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Ivya Volga, The Outcast",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Kritza, the Rat Prince",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Lady Annika, the Thirsting Blade",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Radukar the Beast",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Radukar the Wolf",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Revenant Draconith",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Vengorian Lord",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "The Empty Graveyard",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Never-Dead",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Incarnadine Killers",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of the Grave"
+      ]
+    },
+    {
+      "faction": "Gloomspite Gitz",
+      "additions": [
+        {
+          "name": "Kragnos, the End of Empires",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Loonboss on Mangler Squigs",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Fellwater Troggoths",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Sunsteala Wheelas",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Fizzcap",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Spoofshrooms",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Glitzy Bitz Rolla",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Loonshrine",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Dank Manifestations"
+      ]
+    },
+    {
+      "faction": "Cities of Sigmar",
+      "additions": [
+        {
+          "name": "Allies of the Free Cities Auric Hearthguard",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Allies of the Free Cities Vanari Auralan Sentinels",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Allies of the Free Cities Vanari Auralan Wardens",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Allies of the Free Cities Vulkyn Flameseekers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Assassin",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Battlemage",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Battlemage on Celestial Hurricanum",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Battlemage on Griffon",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Battlemage on Luminark of Hysh",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Black Ark Corsairs",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Black Ark Fleetmaster",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Black Guard",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Bleakswords",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Celestial Hurricanum",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Cogsmith",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dark Riders",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Darkshards",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Drakespawn Chariot",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Drakespawn Knights",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dreadlord on Black Dragon",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Dreadspears",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Erasmus Zonn, the Enlightened One",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Executioners",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gate Gargants",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gyrobomber",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gyrocopter",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Hammerers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Ironbreakers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Irondrakes",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Kharibdyss",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Longbeards",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Luminark of Hysh",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Runelord",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Alchemite Warforger",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Pontifex Zenestra, Matriarch of the Great Wheel",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourgerunner Chariot",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Sorceress",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Sorceress on Black Dragon",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Steam Tank",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Steam Tank Commander",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "War Hydra",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Warden King",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Twin-tailed Comet of Honour",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Living City Cross",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Aqshian Order of Merit",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Prototype Arco-combustor Uninhibitor",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Emergency Bellows",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Grapple-net Launcher",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    },
+    {
+      "faction": "Sylvaneth",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Kurnoth Hunters with Greatswords",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Treelord Ancient",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "The Twistweald",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Aspect of Harvestboon",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Aspect of Ironbark",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Aspect of Heartwood",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of the Deepwood"
+      ]
+    },
+    {
+      "faction": "Lumineth Realm-lords",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Alarith Stonemage",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Scinari Loreseeker",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Ydrilan Riverblades",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Perfect Footwork",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Patient Strike",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Dazzling Phalanx",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Hysh"
+      ]
+    },
+    {
+      "faction": "Skaven",
+      "additions": [
+        {
+          "name": "Deathmaster Crixxit",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Gutter Runners",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Night Runners",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Plague Priest",
+          "indexed": true,
+          "active": true,
+          "legends": true,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Grey Seer on Screaming Bell",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Verminlord Corruptor",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Transplanted Brains",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Anabolic Accelerators",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Serrated Bone Protrusions",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Doom"
+      ]
+    },
+    {
+      "faction": "Nighthaunt",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Black Coach",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Spirit Hosts",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Vociferous Defamers",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Backstabbing Betrayers",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Cowards and Deserters",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Infernal Sorceries"
+      ]
+    },
+    {
+      "faction": "Ironjawz",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Brutes",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Megaboss",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Big \u2019Un",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Angry \u2019Un",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Fast \u2019Un",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Gorkamorka"
+      ]
+    },
+    {
+      "faction": "Kruleboyz",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Killaboss on Great Gnashtoof",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Killaboss with Stab-grot",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Spittin\u2019 \u2019Un",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Sly \u2019Un",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Quick \u2019Un",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Gorkamorka"
+      ]
+    },
+    {
+      "faction": "Ossiarch Bonereapers",
+      "additions": [
+        {
+          "name": "Nagash, Supreme Lord of the Undead",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Mortis Reapers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Vokmortian, Master of the Bone-tithe",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Perpetually Empowered Weapons",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Elongated Tibias",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Utterly Unquestioning",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Horrors of the Necropolis"
+      ]
+    },
+    {
+      "faction": "Flesh-eater Courts",
+      "additions": [
+        {
+          "name": "Crypt Flayers (2 models)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Crypt Horrors (2 models)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Nagash, Supreme Lord of the Undead",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Royal Decapitator",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Varghulf Courtier",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Homage and Fealty",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Defenders of Chivalry",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Loyal Squires",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifested Insanity"
+      ]
+    },
+    {
+      "faction": "Blades of Khorne",
+      "additions": [
+        {
+          "name": "Aspiring Deathbringer",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Warscroll source unavailable; native abilities need review."
+        },
+        {
+          "name": "Exalted Deathbringer",
+          "indexed": true,
+          "active": false,
+          "legends": false,
+          "review": "Warscroll source unavailable; native abilities need review."
+        },
+        {
+          "name": "Scourge of Aqshy Blood Warriors",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Bloodletters",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Brass Flesh",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Blade-limbs",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Scorpion Tails",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Judgements of Khorne"
+      ]
+    },
+    {
+      "faction": "Daughters of Khaine",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Khainite Shadowstalkers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Melusai Ironscale",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Ulguan Reactions",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Talismans of Shadow",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Tenebrous Aura",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Khaine"
+      ]
+    },
+    {
+      "faction": "Idoneth Deepkin",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Isharann Tidecaster",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Namarti Reavers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Ironshell Barnacles",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Stonefoot Anemone",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Aqshian Sea Nettles",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Lore of the Abyss"
+      ]
+    },
+    {
+      "faction": "Kharadron Overlords",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Endrinriggers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Null-Khemist",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Artycle 15, Point 4",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Artycle 20, Amendment 2",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Artycle 25, Point 6",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    },
+    {
+      "faction": "Fyreslayers",
+      "additions": [],
+      "options": [],
+      "manifestationLoresCompleted": [
+        "Magmic Invocations"
+      ]
+    },
+    {
+      "faction": "Disciples of Tzeentch",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Ogroid Thaumaturge",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Screamers of Tzeentch",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Vision of Defiant Supremacy",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Vision of Destined Conquest",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Vision of Arcane Sacrifice",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Argent Shards",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Tzeentch"
+      ]
+    },
+    {
+      "faction": "Hedonites of Slaanesh",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Blissbarb Seekers",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Thricefold Discord",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Obsession with Control",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Obsession with Form",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Obsession with Pain",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": [
+        "Manifestations of Depravity"
+      ]
+    },
+    {
+      "faction": "Maggotkin of Nurgle",
+      "additions": [
+        {
+          "name": "Pusgoyle Blightlords (1 model)",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Sloven Knights",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Snuggling Sickness",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Chuckling Murrain",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "The Weeping Flux",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    },
+    {
+      "faction": "Ogor Mawtribes",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Frostlord on Thundertusk",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Huskard on Thundertusk",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Extremely Obstinate",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Horn Toss",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Grumpy Alpha",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    },
+    {
+      "faction": "Sons of Behemat",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Gatebreaker Mega-Gargant",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Mancrusher Gargant",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "That Boy\u2019s Not Right",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Up For It",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Always on Guard",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Battered Shrimp",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Colossal Slam",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Earthshaking Roar",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Hammer Throw",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Rancid Flatulence",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Windmill Walloping",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    },
+    {
+      "faction": "Helsmiths of Hashut",
+      "additions": [
+        {
+          "name": "Scourge of Aqshy Anointed Sentinels",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        },
+        {
+          "name": "Scourge of Aqshy Daemonsmith on Infernal Taurus",
+          "indexed": true,
+          "active": true,
+          "legends": false,
+          "review": null
+        }
+      ],
+      "options": [
+        {
+          "name": "Infernal Motivators",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Earthwrack Stabilisers",
+          "represented": true,
+          "held": false
+        },
+        {
+          "name": "Bullfather\u2019s Scorn",
+          "represented": true,
+          "held": false
+        }
+      ],
+      "manifestationLoresCompleted": []
+    }
+  ]
+}

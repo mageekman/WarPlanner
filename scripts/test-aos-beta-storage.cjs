@@ -9,6 +9,8 @@ try{
  async function as(user,sql,params=[]){await db.exec('begin;set local role authenticated;');try{await db.query("select set_config('request.jwt.claims',$1,true)",[JSON.stringify({sub:user,role:'authenticated',user_metadata:{aosBeta:true,isAdmin:true}})]);const result=await db.query(sql,params);await db.exec('commit');return result;}catch(e){await db.exec('rollback');throw e;}}
  const army={gameSystem:'aos',name:'Synthetic beta list',faction:'Seraphon',limit:2000,units:[{id:'u',name:'Skinks'}]},insert='insert into public.aos_army_lists(user_id,list_id,army) values($1,$2,$3)',join="insert into public.aos_beta_memberships(user_id,agreement_version) values($1,'aos-beta-v1')";
  await as(admin,insert,[admin,'admin-list',army]);
+ for(const faction of require('../dist/aos-unit-index').factions)await as(admin,'update public.aos_army_lists set army=$1 where list_id=$2',[{...army,faction},'admin-list']);
+ await assert.rejects(as(admin,'update public.aos_army_lists set army=$1 where list_id=$2',[{...army,faction:'Unsupported faction'},'admin-list']),/check constraint/);
  await assert.rejects(as(closed,insert,[closed,'closed-list',army]),/row-level security/);
  assert.equal((await as(closed,'select * from public.aos_army_lists')).rows.length,0);
  await assert.rejects(as(closed,join,[one]),/row-level security/);
@@ -19,7 +21,7 @@ try{
  assert.equal((await as(one,'select joined_at from public.aos_beta_memberships')).rows[0].joined_at!==null,true);
  await assert.rejects(as(one,"update public.aos_beta_memberships set agreement_version='anything'"),/permission denied/);
  await assert.rejects(as(one,'insert into public.site_admins(user_id) values($1)',[one]),/permission denied/);
- await as(one,insert,[one,'retained-list',army]);await as(two,insert,[two,'other-list',army]);
+ await as(one,insert,[one,'retained-list',{...army,faction:'Khazalite Holds'}]);await as(two,insert,[two,'other-list',army]);
  assert.equal((await as(one,'select * from public.aos_army_lists')).rows.length,1);
  await assert.rejects(as(one,insert,[two,'stolen',army]),/row-level security/);
  assert.equal((await as(one,'update public.aos_army_lists set revision=2 where user_id=$1 returning *',[two])).rows.length,0);
@@ -36,7 +38,7 @@ try{
  assert.equal((await as(one,'delete from public.aos_army_lists returning *')).rows.length,0);
  await assert.rejects(as(one,insert,[one,'after-leaving',army]),/row-level security/);
  assert.equal((await db.query('select * from public.aos_army_lists where user_id=$1',[one])).rows.length,1);
- await as(one,join,[one]);assert.equal((await as(one,'select * from public.aos_army_lists')).rows[0].list_id,'retained-list');
+ await as(one,join,[one]);assert.equal((await as(one,'select * from public.aos_army_lists')).rows[0].list_id,'retained-list');assert.equal((await as(one,'select * from public.aos_army_lists')).rows[0].army.faction,'Khazalite Holds');
  await assert.rejects(as(one,insert,[one,'delete-test',army]),/saved_list_deleted/);
  for(const table of ['aos_beta_memberships','aos_army_lists','aos_deleted_army_lists']){await db.exec('begin;set local role anon;');try{await assert.rejects(db.query('select * from public.'+table),/permission denied/);}finally{await db.exec('rollback');}}
  await db.query('delete from auth.users where id=$1',[one]);assert.equal((await db.query('select * from public.aos_beta_memberships where user_id=$1',[one])).rows.length,0);assert.equal((await db.query('select * from public.aos_army_lists where user_id=$1',[one])).rows.length,0);assert.equal((await db.query('select * from public.saved_army_lists')).rows.length,1);assert.equal((await db.query('select * from public.site_admins')).rows.length,1);

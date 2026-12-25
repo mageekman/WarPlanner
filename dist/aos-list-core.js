@@ -5,7 +5,7 @@
  const S=node?require('./aos-army-selections.js'):root.WarPlannerAosSelections;
  const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,''),copy=v=>structuredClone(v);
  const factions=index.factions;
- function search(query,faction){return index.units.filter(u=>u.faction===faction&&!u.requiredGroup&&[u.name,...(u.aliases||[])].some(name=>norm(name).includes(norm(query))));}
+ function search(query,faction,includeLegends=false){return index.units.filter(u=>u.faction===faction&&!u.requiredGroup&&(includeLegends||!u.legends)&&[u.name,...(u.aliases||[])].some(name=>norm(name).includes(norm(query))));}
  function newArmy(faction='Seraphon'){if(!factions.includes(faction))throw Error('Choose a supported AoS faction.');return {gameSystem:'aos',name:'',faction,limit:2000,points:0,battleFormation:'',notes:'',units:[],origin:'aos-builder',version:'AoS beta — points and eligibility entered by you'};}
  function number(value,label,min,max,optional=false){if(optional&&(value===''||value===null||value===undefined))return null;const n=Number(value);if(!Number.isInteger(n)||n<min||n>max)throw Error(label+' must be a whole number from '+min+' to '+max+'.');return n;}
  function text(value,label,max=500){const s=String(value||'').trim();if(s.length>max)throw Error(label+' is too long.');return s;}

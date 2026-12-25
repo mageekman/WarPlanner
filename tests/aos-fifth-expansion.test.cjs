@@ -3,7 +3,7 @@ const F=require('../dist/aos-fifth-expansion.js'),C=require('../dist/aos-guide-c
 const factions=['Daughters of Khaine','Idoneth Deepkin','Kharadron Overlords'],norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const roster=(faction,names)=>({gameSystem:'aos',name:'Synthetic army',faction,limit:2000,units:names.map((name,i)=>({id:'u'+i,name,modelCount:1,points:100,catalogUnitId:I.units.find(u=>u.faction===faction&&u.name===name)?.id}))});
 test('61 indexed identities have 122 reviewed unit cards and the mapped standard formations',()=>{
- const units=I.units.filter(u=>factions.includes(u.faction));assert.equal(units.length,61);assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);assert.equal(Object.values(F.units).flat().length,122);assert.equal(F.rules.length,33);
+ const units=I.units.filter(u=>factions.includes(u.faction)&&M.entries.some(m=>m.unit===u.name&&m.faction===u.faction));assert.equal(units.length,61);assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);assert.equal(Object.values(F.units).flat().length,122);assert.equal(F.rules.length,33);
  for(const u of units){const m=M.entries.find(m=>m.unit===u.name&&m.faction===u.faction);assert.equal(m.source,u.sourceUrl);assert.match(m.sha256,/^[a-f0-9]{64}$/);assert.deepEqual(F.units[u.name].map(a=>norm(a.name)).sort(),m.abilities.map(norm).sort());const a=roster(u.faction,[u.name]);assert.equal(C.coverage(a).units.length,0);const cards=C.allCards(a).filter(c=>c.unitCoverageReviewed);assert.equal(cards.length,F.units[u.name].length);assert.ok(cards.every(c=>c.source===u.sourceUrl));L.validate(a);}
  for(const [f,n] of [[factions[0],6],[factions[1],6],[factions[2],4]])assert.equal(new Set(F.rules.filter(r=>r.faction===f&&r.formation).map(r=>r.formation)).size,n);
 });
@@ -27,6 +27,6 @@ test('transport counts, permissions, CP and printed unit limits remain separate'
  assert.equal(rows.find(r=>r.name==='Two Bodies, One Soul').limitScope,undefined);assert.equal(rows.find(r=>r.name==='Command the Fleet').limitScope,'unit');
 });
 test('shared effects are not exclusive-owner questions and list-only choices stay scoped',()=>{
- for(const f of factions){const b=Q.buildBank({faction:f});assert.equal(b.coveredUnits.length,I.units.filter(u=>u.faction===f).length);assert.ok(Object.values(b.counts).every(n=>n>0));assert.ok(!b.questions.some(q=>q.type==='units'&&['Mobile Repairs','Incoming!'].includes(q.explanation.name)));}
+ for(const f of factions){const b=Q.buildBank({faction:f});assert.equal(b.coveredUnits.length,I.units.filter(u=>u.faction===f&&!u.legends&&!u.coverageReview&&!u.compatibilityReview).length);assert.ok(Object.values(b.counts).every(n=>n>0));assert.ok(!b.questions.some(q=>q.type==='units'&&['Mobile Repairs','Incoming!'].includes(q.explanation.name)));}
  const a=roster('Kharadron Overlords',['Arkanaut Admiral','Arkanaut Company','Arkanaut Frigate','Endrinmaster with Endrinharness']);for(const q of Q.buildBank({faction:a.faction,army:a}).questions.filter(q=>q.type==='units'))assert.ok(q.options.every(o=>a.units.some(u=>u.name===o.label)));
 });

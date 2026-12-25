@@ -3,7 +3,7 @@ const F=require('../dist/aos-fourth-expansion.js'),C=require('../dist/aos-guide-
 const factions=['Ossiarch Bonereapers','Flesh-eater Courts','Blades of Khorne'],norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const roster=(faction,names)=>({gameSystem:'aos',name:'Synthetic army',faction,limit:2000,units:names.map((name,i)=>({id:'u'+i,name,modelCount:1,points:100,catalogUnitId:I.units.find(u=>u.faction===faction&&u.name===name)?.id}))});
 test('83 new identities have 176 source-matched unit cards and six standard formations each',()=>{
- const units=I.units.filter(u=>factions.includes(u.faction));assert.equal(units.length,83);assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);assert.equal(Object.values(F.units).flat().length,176);assert.equal(F.rules.length,42);
+ const units=I.units.filter(u=>factions.includes(u.faction)&&M.entries.some(m=>m.unit===u.name&&m.faction===u.faction));assert.equal(units.length,83);assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);assert.equal(Object.values(F.units).flat().length,176);assert.equal(F.rules.length,42);
  for(const u of units){const m=M.entries.find(m=>m.unit===u.name&&m.faction===u.faction);assert.equal(m.source,u.sourceUrl);assert.match(m.sha256,/^[a-f0-9]{64}$/);assert.deepEqual(F.units[u.name].map(a=>norm(a.name)).sort(),m.abilities.map(norm).sort());const a=roster(u.faction,[u.name]);assert.equal(C.coverage(a).units.length,0);const cards=C.allCards(a).filter(c=>c.unitCoverageReviewed);assert.equal(cards.length,F.units[u.name].length);assert.ok(cards.every(c=>c.source===u.sourceUrl));L.validate(a);}
  for(const f of factions){const groups=new Set(F.rules.filter(r=>r.faction===f&&r.formation).map(r=>r.formation));assert.equal(groups.size,6);assert.ok(F.rules.filter(r=>r.faction===f).every(r=>r.quizEffect));}
 });
@@ -21,7 +21,7 @@ test('discipline, blood tithe and chanting values never become CP charges; condi
  assert.equal(rows.find(r=>r.name==='Voice of Nagash').owner,'opponent');assert.equal(rows.find(r=>r.name==='Predator Knights').owner,'opponent');assert.equal(rows.find(r=>r.name==='Drawn by Blood').owner,'opponent');
 });
 test('shared effects avoid exclusive-owner questions, timing clues are safe and saved-list scope is retained',()=>{
- for(const f of factions){const b=Q.buildBank({faction:f});assert.equal(b.coveredUnits.length,I.units.filter(u=>u.faction===f).length);assert.ok(Object.values(b.counts).every(n=>n>0));assert.ok(!b.questions.some(q=>q.type==='units'&&['Wicked Predator','Slaughterous Charge','Brass Collar of Khorne','Scorn of Sorcery'].includes(q.explanation.name)));}
+ for(const f of factions){const b=Q.buildBank({faction:f});assert.equal(b.coveredUnits.length,I.units.filter(u=>u.faction===f&&!u.legends&&!u.coverageReview&&!u.compatibilityReview).length);assert.ok(Object.values(b.counts).every(n=>n>0));assert.ok(!b.questions.some(q=>q.type==='units'&&['Wicked Predator','Slaughterous Charge','Brass Collar of Khorne','Scorn of Sorcery'].includes(q.explanation.name)));}
  const a=roster('Blades of Khorne',['Slaughterpriest','Bloodsecrator','Bloodletters','Mighty Skullcrushers']);for(const q of Q.buildBank({faction:a.faction,army:a}).questions.filter(q=>q.type==='units'))assert.ok(q.options.every(o=>a.units.some(u=>u.name===o.label)));
  const same=roster('Blades of Khorne',['Bloodsecrator','Bloodsecrator']),s=C.create(same),r=C.allCards(same).filter(r=>r.abilityName==='Rage of Khorne');C.toggleUse(r[0],s);assert.ok(s.used[C.usageKey(r[1],s)]);
 });

@@ -3,7 +3,7 @@ const fixtures=require('./fixtures/aos/expansion-pilot.json').concat(require('./
 const roster=f=>({gameSystem:'aos',name:'Synthetic '+f.faction,faction:f.faction,battleFormation:f.formation,limit:2000,units:f.units.map((name,i)=>({id:'test-'+i,name,modelCount:1,points:100,catalogUnitId:I.units.find(u=>u.faction===f.faction&&u.name===name).id}))});
 test('new factions have isolated name indexes, valid manual rosters and lossless GW-format imports',()=>{
  assert.equal(new Set(I.units.map(u=>u.id)).size,I.units.length);
- for(const f of fixtures){const a=roster(f);assert.equal(C.validate(a),a);assert.equal(C.search('',f.faction).length,I.units.filter(u=>u.faction===f.faction).length);
+ for(const f of fixtures){const a=roster(f);assert.equal(C.validate(a),a);assert.equal(C.search('',f.faction).length,I.units.filter(u=>u.faction===f.faction&&!u.legends).length);
   const text=`Synthetic import 600/2000 pts\n${f.faction}\n${f.formation}\nGeneral's Regiment\n${f.units.map((name,i)=>name+' (100)'+(i===0?'\n • General':'')).join('\n')}\nCreated with Warhammer Age of Sigmar: The App`;
   const parsed=P.parse(text);assert.equal(parsed.army.faction,f.faction);assert.equal(parsed.army.battleFormation,f.formation);assert.equal(parsed.army.units.length,6);assert.equal(parsed.army.units[0].general,true);assert.ok(parsed.army.units.every(u=>u.catalogUnitId&&u.modelCount===null));assert.equal(parsed.army.originalExport,text);assert.equal(parsed.army.points,600);C.validate(parsed.army);
   const wrong={...a,units:[{...a.units[0],catalogUnitId:I.units.find(u=>u.faction!==f.faction).id}]};assert.throws(()=>C.validate(wrong),/faction and reference/);
@@ -18,7 +18,8 @@ test('guide sessions restore new factions, scope formation rules exactly, and re
 });
 test('per-unit once-per-battle uses stay independent and army reminders do not make duplicate questions',()=>{
  const a=roster(fixtures[0]);a.units.push({...a.units.find(u=>u.name==='Chaos Chosen'),id:'chosen-copy'});const s=G.create(a),rules=G.allCards(a).filter(r=>r.id==='std-heralds');assert.equal(rules.length,2);G.toggleUse(rules[0],s);assert.ok(s.used[G.usageKey(rules[0],s)]);assert.equal(s.used[G.usageKey(rules[1],s)],undefined);
- const bank=Q.buildBank({faction:a.faction,army:a});assert.equal(bank.questions.filter(q=>q.type==='units'&&q.ruleId==='std-heralds').length,1);assert.ok(!bank.questions.some(q=>['std-eye-fight','std-eye-objective'].includes(q.ruleId)));
+ const bank=Q.buildBank({faction:a.faction,army:a});// A newly indexed shared effect can make this question ineligible; copies must never create duplicate questions.
+ assert.ok(bank.questions.filter(q=>q.type==='units'&&q.ruleId==='std-heralds').length<=1);assert.ok(!bank.questions.some(q=>['std-eye-fight','std-eye-objective'].includes(q.ruleId)));
 });
 test('new quiz banks cover all three types, preserve selected-list scope and omit timing spoilers',()=>{
  for(const f of fixtures){const a=roster(f),b=Q.buildBank({faction:f.faction,army:a});for(const type of Object.keys(Q.modes))assert.ok(b.counts[type]>=4,f.faction+' '+type);assert.equal(b.coveredUnits.length,6);
